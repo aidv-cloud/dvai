@@ -1,0 +1,136 @@
+# Danh sách sản phẩm: Kiosk
+
+- **Danh mục gốc:** https://www.dinhvangcomputer.vn/kiosk/
+- **Tổng số sản phẩm trên web:** 127
+- **Số sản phẩm thu thập thực tế:** 127
+- **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
+
+> Base URL: `https://www.dinhvangcomputer.vn/kiosk/` | Mặc định: BH 12T | Còn hàng
+
+- [Màn hình ghép 55 inch VIDEO WALL 120 - 600 inch](kiosk/man-hinh-ghep-55-inch-video-wall-120-600-inch/) | Liên Hệ
+- [Màn hình ghép 49 inch VIDEO WALL 120 - 600 inch](kiosk/man-hinh-ghep-49-inch-video-wall-120-600-inch/) | Liên Hệ
+- [Màn hình ghép 43 inch VIDEO WALL 120 - 600 inch](kiosk/man-hinh-ghep-43-inch-video-wall-120-600-inch/) | Liên Hệ
+- [Màn hình cảm ứng công nghiệp 85 inch COMQ QMT85IR](kiosk/man-hinh-cam-ung-cong-nghiep-85-inch-comq-qmt85ir/) | Liên Hệ
+- [Màn hình cảm ứng công nghiệp 75 inch COMQ QMT75IR](kiosk/man-hinh-cam-ung-cong-nghiep-75-inch-comq-qmt75ir/) | Liên Hệ
+- [Màn hình cảm ứng công nghiệp 65 inch COMQ QMT65IR](kiosk/man-hinh-cam-ung-cong-nghiep-65-inch-comq-qmt65ir/) | Liên Hệ
+- [Màn hình cảm ứng công nghiệp 55 inch COMQ QMT55IR](kiosk/man-hinh-cam-ung-cong-nghiep-55-inch-comq-qmt55ir/) | Liên Hệ
+- [Màn hình cảm ứng công nghiệp 43 inch COMQ QMT43C](kiosk/man-hinh-cam-ung-cong-nghiep-43-inch-comq-qmt43c/) | Liên Hệ
+- [Màn hình cảm ứng công nghiệp 32 inch COMQ QMT32C](kiosk/man-hinh-cam-ung-cong-nghiep-32-inch-comq-qmt32c/) | Liên Hệ
+- [Màn hình cảm ứng công nghiệp 24 inch COMQ QMT24C](kiosk/man-hinh-cam-ung-cong-nghiep-24-inch-comq-qmt24c/) | Liên Hệ
+- [Màn hình cảm ứng công nghiệp 22 inch COMQ QMT22C](kiosk/man-hinh-cam-ung-cong-nghiep-22-inch-comq-qmt22c/) | Liên Hệ
+- [Màn hình cảm ứng công nghiệp 19 inch COMQ QMT19C](kiosk/man-hinh-cam-ung-cong-nghiep-19-inch-comq-qmt19c/) | Liên Hệ
+- [Màn hình cảm ứng công nghiệp 17 inch ComQ QMT17C (S)](kiosk/man-hinh-cam-ung-cong-nghiep-17-inch-comq-qmt17c-s/) | Liên Hệ
+- [Màn hình cảm ứng 17 inch COMQ QMT17C (P)](kiosk/man-hinh-cam-ung-17-inch-comq-qmt17c-p/) | Liên Hệ
+- [Màn hình cảm ứng 15.6 inch COMQ QMT156](kiosk/man-hinh-cam-ung-156-inch-comq-qmt156/) | Liên Hệ
+- [Màn hình cảm ứng 15 inch COMQ QMT15C](kiosk/man-hinh-cam-ung-15-inch-comq-qmt15c/) | Liên Hệ
+- [Màn hình tương tác thông minh ComQ i-Touch 86PMT](kiosk/man-hinh-tuong-tac-thong-minh-comq-itouch-86pmt/) | Liên Hệ
+- [Màn hình tương tác thông minh ComQ i-Touch 75PMT](kiosk/man-hinh-tuong-tac-thong-minh-comq-itouch-75pmt/) | Liên Hệ
+- [Màn hình tương tác thông minh ComQ i-Touch 100PMT](kiosk/man-hinh-tuong-tac-thong-minh-comq-itouch-100pmt/) | Liên Hệ
+- [Màn hình tương tác thông minh COMQ i-TOUCH 86IMT](kiosk/man-hinh-tuong-tac-thong-minh-comq-itouch-86imt/) | Liên Hệ
+- [Màn hình tương tác thông mình COMQ i-TOUCH 75IMT](kiosk/man-hinh-tuong-tac-thong-minh-comq-itouch-75imt/) | Liên Hệ
+- [Màn hình tương tác thông minh COMQ i-TOUCH 65IMT](kiosk/man-hinh-tuong-tac-thong-minh-comq-itouch-65imt/) | Liên Hệ
+- [Màn hình tương tác thông mình COMQ i-TOUCH 55IMT](kiosk/man-hinh-tuong-tac-thong-minh-comq-itouch-55imt/) | Liên Hệ
+- [Màn hình tương tác thông mình COMQ i-TOUCH 100IMT](kiosk/man-hinh-tuong-tac-thong-minh-comq-itouch-100imt/) | Liên Hệ
+- [Màn hình tương tác thông minh ComQ i-Touch 86SMT](kiosk/man-hinh-tuong-tac-thong-minh-comq-itouch-86smt/) | Liên Hệ
+- [Màn hình tương tác thông minh ComQ i-Touch 75SMT](kiosk/man-hinh-tuong-tac-thong-minh-comq-itouch-75smt/) | Liên Hệ
+- [Màn hình tương tác thông minh ComQ i-Touch 65SMT](kiosk/man-hinh-tuong-tac-thong-min-comq-itouch-65smt/) | Liên Hệ
+- [Màn hình tương tác thông minh ComQ i-Touch 100SMT](kiosk/man-hinh-tuong-tac-thong-minh-comq-itouch-100smt/) | Liên Hệ
+- [Màn hình tương tác thông minh COMQ QMT 85IR](kiosk/man-hinh-tuong-tac-thong-minh-comq-qmt-85ir/) | Liên Hệ
+- [Màn hình tương tác thông minh COMQ QMT 75IR](kiosk/man-hinh-tuong-tac-thong-minh-comq-qmt-75ir/) | Liên Hệ
+- [Màn hình tương tác thông minh COMQ QMT 65IR](kiosk/man-hinh-tuong-tac-thong-minh-comq-qmt-65ir/) | Liên Hệ
+- [Màn hình tương tác thông minh COMQ QMT 55IR](kiosk/man-hinh-tuong-tac-thong-minh-comq-qmt-55ir/) | Liên Hệ
+- [Màn hình tương tác thông minh ComQ QMT 100IR](kiosk/man-hinh-tuong-tac-thong-minh-comq-qmt-100ir/) | Liên Hệ
+- [Hệ thống báo động đỏ y tế ComQ Medical Red Alert System CMRAS](kiosk/he-thong-bao-dong-do-y-te-comq-medical-red-alert-system-cmras/) | Liên Hệ
+- [Giải pháp tìm đường ComQ Tower Wayfinding cho tòa nhà, Office center](kiosk/giai-phap-tim-duong-comq-tower-wayfinding-cho-toa-nha-office-center/) | Liên Hệ
+- [Giải pháp tìm đường ComQ Eco.Park Way-finding khu du lịch](kiosk/giai-phap-tim-duong-comq-ecopark-wayfinding/) | Liên Hệ
+- [Thiết bị đánh gia hài lòng ComQ Q-Tab 1032 BMT_Le](kiosk/thiet-bi-danh-gia-hai-long-comq-qtab-1032-bmtle/) | Liên Hệ
+- [Thiết bị đánh gia hài lòng ComQ Q-Tab 1032 BMT](kiosk/thiet-bi-danh-gia-hai-long-comq-qtab-1032-bmt/) | Liên Hệ
+- [Phần mềm gọi số tại quầy_Countercaller v1.2.4](kiosk/phan-mem-goi-so-tai-quaycountercaller-v124/) | Liên Hệ
+- [Phần mềm điều khiển trung tâm COMQ QMS SYS BackOffice](kiosk/phan-mem-dieu-khien-trung-tam-comq-qms-sys-backoffice/) | Liên Hệ
+- [Hệ thống xếp hàng tự động trạm dịch vụ COMQ QMS](kiosk/he-thong-xep-hang-tu-dong-tram-dich-vu-comq-qms/) | Liên Hệ
+- [Kiosk Y Tế Thông Minh ComQ Q-KIOSK 2783VMT P80](kiosk/kiosk-y-te-thong-minh-comq-qkiosk-2783vmt-p80/) | Liên Hệ
+- [Hệ thống xếp hàng tự động ngân hàng COMQ QMS](kiosk/he-thong-xep-hang-tu-dong-ngan-hang-comq-qms/) | Liên Hệ
+- [KIOSK Thông Minh COMQ Q-Kiosk 2783VMT_DA06](kiosk/kiosk-thong-minh-comq-qkiosk-2783vmtda06/) | Liên Hệ
+- [Hệ thống xếp hàng tự động hành chính công COMQ QMS](kiosk/he-thong-xep-hang-tu-dong-hanh-chinh-cong-comq-qms/) | Liên Hệ
+- [Kiosk Trí tuệ nhận tạo AI ComQ Q-Kiosk 24VMT AI-U5](kiosk/kiosk-tri-tue-nhan-tao-ai-comq-qkiosk-24vmt-aiu5/) | Liên Hệ
+- [Hệ thống xếp hàng tự động bệnh viện COMQ QMS](kiosk/he-thong-xep-hang-tu-dong-benh-vien-comq-qms/) | Liên Hệ
+- [Kiosk Quảng Cáo COMQ Q-KIOSK 4950SNT](kiosk/kiosk-quang-cao-comq-qkiosk-4950snt/) | Liên Hệ
+- [Bộ hiển thị tại quầy Display couter CDP LE04](kiosk/bo-hien-thi-tai-quay-display-couter-cdp-le04/) | Liên Hệ
+- [Kiosk tra cứu thông tin ComQ Q-KIOSK 27A VMT P80](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-27a-vmt-p80/) | Liên Hệ
+- [Kiosk tra cứu thông tin ComQ Q-KIOSK 2783 VMT P80 (Windows)](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-2783-vmt-p80-windows/) | Liên Hệ
+- [Kiosk tra cứu thông tin ComQ Q-KIOSK 2737 VMT P80 (Windows)](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-2737-vmt-p80-windows/) | Liên Hệ
+- [Kiosk tra cứu thông tin ComQ Q-KIOSK 2443 CMT P80](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-2443-cmt-p80/) | Liên Hệ
+- [Kiosk tra cứu thông tin ComQ Q-KIOSK 22A VMT P80](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-22a-vmt-p80/) | Liên Hệ
+- [Kiosk tra cứu thông tin ComQ Q-KIOSK 2237 VMT P80](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-2237-vmt-p80/) | Liên Hệ
+- [Kiosk tra cứu thông tin ComQ Q-KIOSK 2243 CMT P80](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-2243-cmt-p80/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 1519 WMT P80](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-1519-wmt-p80/) | Liên Hệ
+- [Kiosk tra cứu thông tin ComQ Q-KIOSK 10IS](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-10is/) | Liên Hệ
+- [Kiosk tra cứu thông tin ComQ Q-Kiosk 105SF](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-105sf/) | Liên Hệ
+- [Kiosk tra cứu thông tin ComQ Q-KIOSK 10515SA](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-10515sa/) | Liên Hệ
+- [Kiosk Face ID chấm công đo nhiệt độ ComQ Q-Kiosk F07NV](kiosk/kiosk-face-id-cham-cong-do-nhiet-do-comq-qkiosk-f07nv/) | Liên Hệ
+- [Kiosk quảng cáo sạc pin COMQ Q-KIOSK 65A PBC](kiosk/kiosk-quang-cao-sac-pin-comq-qkiosk-65a-pbc/) | Liên Hệ
+- [Kiosk quảng cáo sạc pin COMQ Q-KIOSK 55A PBC](kiosk/kiosk-quang-cao-sac-pin-comq-qkiosk-55a-pbc/) | Liên Hệ
+- [Kiosk quảng cáo sạc pin COMQ Q-KIOSK 43A PBC](kiosk/kiosk-quang-cao-sac-pin-comq-qkiosk-43a-pbc/) | Liên Hệ
+- [Kiosk quảng cáo COMQ Q-KIOSK 65ASNT](kiosk/kiosk-quang-cao-comq-qkiosk-65asnt/) | Liên Hệ
+- [Kiosk quảng cáo COMQ Q-KIOSK 6540SNT](kiosk/kiosk-quang-cao-comq-qkiosk-6540snt/) | Liên Hệ
+- [Kiosk quảng cáo COMQ Q-KIOSK 55ASNT](kiosk/kiosk-quang-cao-comq-qkiosk-55asnt/) | Liên Hệ
+- [Kiosk quảng cáo COMQ Q-KIOSK 5540 SNT](kiosk/kiosk-quang-cao-comq-qkiosk-5540-snt/) | Liên Hệ
+- [Kiosk quảng cáo COMQ Q-KIOSK 43A SNT](kiosk/kiosk-quang-cao-comq-qkiosk-43a-snt/) | Liên Hệ
+- [Kiosk quảng cáo COMQ Q-KIOSK 4340SNT](kiosk/kiosk-quang-cao-comq-qkiosk-4340snt/) | Liên Hệ
+- [Kiosk công nghiệp ComQ Q-KIOSK 22 PKK Series](kiosk/kiosk-cong-nghiep-comq-qkiosk-22-pkk-series/) | Liên Hệ
+- [Kiosk bãi xe ComQ AUTO-PARKING Q-KIOSK 2283 PKK](kiosk/kiosk-bai-xe-comq-autoparking-qkiosk-2283-pkk/) | Liên Hệ
+- [Kiosk xếp hàng tự động ComQ Q-KIOSK 32TAG_V1](kiosk/kiosk-xep-hang-tu-dong-comq-qkiosk-32tagv1/) | Liên Hệ
+- [Kiosk bán hàng tự động COMQ Q-KIOSK 3283 MMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-3283-mmt/) | Liên Hệ
+- [Kiosk bán hàng tự động COMQ Q-KIOSK 3237 MMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-3237-mmt/) | Liên Hệ
+- [Kiosk bán hàng tự động ComQ Q-KIOSK 2483 MMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-2483-mmt/) | Liên Hệ
+- [Kiosk bán hàng tự động ComQ Q-KIOSK 2437 MMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-2437-mmt/) | Liên Hệ
+- [Kiosk bán hàng tự động COMQ Q-KIOSK 2285 MMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-2285-mmt/) | Liên Hệ
+- [Kiosk bán hàng tự động COMQ Q-KIOSK 2283 MMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-2283-mmt/) | Liên Hệ
+- [Kiosk bán hàng tự động COMQ Q-KIOSK 2237 MMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-2237-mmt/) | Liên Hệ
+- [Kiosk bán hàng tự động COMQ Q-KIOSK 4385 PMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-4385-pmt/) | Liên Hệ
+- [Kiosk bán hàng tự động COMQ Q-KIOSK 4383 PMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-4383-pmt/) | Liên Hệ
+- [Kiosk bán hàng tự động COMQ Q-KIOSK 3283 PMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-3283-pmt/) | Liên Hệ
+- [Kiosk bán hàng tự động COMQ Q-KIOSK 2285 PMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-2285-pmt/) | Liên Hệ
+- [Kiosk bàn hàng tự động COMQ Q-KIOSK 2283 PMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-2283-pmt/) | Liên Hệ
+- [Kiosk bán hàng tự động COMQ Q-KIOSK 2237 PMT](kiosk/kiosk-ban-hang-tu-dong-comq-qkiosk-2237-pmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 4383CMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-4383cmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 3283 CMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-3283-cmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 6585TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-6585tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 6583TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-6583tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 5587Le TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-5587le-tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 5587 TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-5587-tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 5585TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-5585tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 5583TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-5583tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 4385TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-4385tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 4383TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-4383tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 4350TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-4350tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 3283TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-3283tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 3243TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-3243tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 3237TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-3237tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 2285TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-2285tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin COMQ Q-KIOSK 2283TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-2283tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin ComQ Q-KIOSK 2237TMT](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-2237tmt/) | Liên Hệ
+- [Kiosk tra cứu thông tin ComQ Q-KIOSK 2219 CMT_Le](kiosk/kiosk-tra-cuu-thong-tin-comq-qkiosk-2219-cmtle/) | Liên Hệ
+- [Kiosk Dịch Vụ Công TĐ ComQ Q-Kiosk 19KMT_DA06](kiosk/kiosk-dich-vu-cong-td-comq-qkiosk-19kmtda06/) | Liên Hệ
+- [Kiosk Dịch Vụ Công TĐ ComQ Q-Kiosk 17KMT_DA06](kiosk/kiosk-dich-vu-cong-td-comq-qkiosk-17kmtda06/) | Liên Hệ
+- [Kiosk in cấp số thứ tự ComQ Q-KIOSK 2485CMT](kiosk/kiosk-in-cap-so-thu-tu-comq-qkiosk-2485cmt/) | Liên Hệ
+- [Kiosk in cấp số thứ tự ComQ Q-KIOSK 2483CMT](kiosk/kiosk-in-cap-so-thu-tu-comq-qkiosk-2483cmt/) | Liên Hệ
+- [Kiosk in cấp số thứ tự ComQ Q-KIOSK 2437CMT](kiosk/kiosk-in-cap-so-thu-tu-comq-qkiosk-2437cmt/) | Liên Hệ
+- [Kiosk in cấp số thứ tự ComQ Q-KIOSK 2285CMT](kiosk/kiosk-in-cap-so-thu-tu-comq-qkiosk-2285cmt/) | Liên Hệ
+- [Kiosk in cấp số thứ tự ComQ Q-KIOSK 2283 CMT](kiosk/kiosk-in-cap-so-thu-tu-comq-qkiosk-2283-cmt/) | Liên Hệ
+- [Kiosk in cấp số thứ tự ComQ Q-KIOSK 2237CMT](kiosk/kiosk-in-cap-so-thu-tu-comq-qkiosk-2237cmt/) | Liên Hệ
+- [Kiosk in cấp số thứ tự ComQ Q-KIOSK 1783 CMT](kiosk/kiosk-in-cap-so-thu-tu-comq-qkiosk-1783-cmt/) | Liên Hệ
+- [Kiosk in cấp số thứ tự ComQ Q-KIOSK 1743 CMT](kiosk/kiosk-in-cap-so-thu-tu-comq-qkiosk-1743-cmt/) | Liên Hệ
+- [Kiosk in cấp số thứ tự ComQ Q-KIOSK 1737 CMT](kiosk/kiosk-in-cap-so-thu-tu-comq-qkiosk-1737-cmt/) | Liên Hệ
+- [Kiosk in cấp số thứ tự ComQ Q-KIOSK 1583 CMT](kiosk/kiosk-in-cap-so-thu-tu-comq-qkiosk-1583-cmt/) | Liên Hệ
+- [Kiosk in cấp số thứ tự ComQ Q-KIOSK 1543 CMT](kiosk/kiosk-in-cap-so-thu-tu-comq-qkiosk-1543-cmt/) | Liên Hệ
+- [Kiosk in cấp số thứ tự ComQ Q-KIOSK 1537 CMT](kiosk/kiosk-in-cap-so-thu-tu-comq-qkiosk-1537-cmt/) | Liên Hệ
+- [Màn hình quảng cáo chuyên dụng 86 inch IQBOARD LE086MD (4K, 8ms, 60Hz, 30.000 giờ)](kiosk/man-hinh-quang-cao-chuyen-dung-86-inch-iqboard-le086md/) | 43.545.000đ
+- [Màn hình quảng cáo chuyên dụng 75 inch IQBOARD LE075MD (4K, 8ms, 60Hz, 30.000 giờ)](kiosk/man-hinh-quang-cao-chuyen-dung-75-inch-iqboard-le075md/) | 34.105.000đ
+- [Màn hình quảng cáo chuyên dụng 65 inch IQBOARD LE065MD (4K, 8ms, 60Hz, 30.000 giờ)](kiosk/man-hinh-quang-cao-chuyen-dung-65-inch-iqboard-le065md/) | 26.410.000đ
+- [Màn hình quảng cáo chuyên dụng 55 inch IQBOARD LE055MD (4K, 8ms, 60Hz, 30.000 giờ)](kiosk/man-hinh-quang-cao-chuyen-dung-55-inch-iqboard-le055md/) | 22.305.000đ
+- [Màn hình quảng cáo chuyên dụng 43 inch IQBOARD LE043MD (4K, 8ms, 60Hz, 30.000 giờ)](kiosk/man-hinh-quang-cao-chuyen-dung-43-inch-iqboard-le043md/) | 15.590.000đ
+- [Màn Hình Quảng Cáo Chân Đứng 65 inch IQBOARD LE065KD (Không Chạm, FHD, IPS, 9:16, 8ms @ 60Hz)](kiosk/man-hinh-quang-cao-chan-dung-65-inch-iqboard-le065kd/) | 34.105.000đ
+- [Màn Hình Quảng Cáo Chân Đứng 55 inch IQBOARD LE055KD (Không Chạm, FHD, IPS, 9:16, 8ms @ 60Hz)](kiosk/man-hinh-quang-cao-chan-dung-55-inch-iqboard-le055kd/) | 25.842.000đ
+- [Màn Hình Quảng Cáo Chân Đứng 43 inch IQBOARD LE043KD (Không Chạm, FHD, IPS, 9:16, 8ms @ 60Hz)](kiosk/man-hinh-quang-cao-chan-dung-43-inch-iqboard-le043kd/) | 23.500.000đ
+- [Màn hình tương tác Hikvision DS‑D5B65RB/EL (65 inch, 4K, 16:9, ≤ 5ms)](kiosk/man-hinh-tuong-tac-hikvision-dsd5b65rbel-65-inch-4k/) | Liên Hệ

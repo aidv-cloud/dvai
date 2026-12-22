@@ -1,0 +1,156 @@
+# Danh sách sản phẩm: MAINBOARD
+
+- **Danh mục gốc:** https://www.dinhvangcomputer.vn/mainboard/
+- **Tổng số sản phẩm trên web:** 147
+- **Số sản phẩm thu thập thực tế:** 147
+- **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
+
+> Base URL: `https://www.dinhvangcomputer.vn/mainboard/` | Mặc định: BH 12T | Còn hàng
+
+- [Mainboard Asus Prime H610M-K D4 (DDR4)](mainboard/mainboard-asus-prime-h610mk-d4/) | 1.798.000đ
+- [Mainboard Gigabyte B450M S2H (rev. 1.x)](mainboard/mainboard-gigabyte-b450m-s2h/) | Liên Hệ
+- [Mainboard Gigabyte B450M AORUS ELITE (rev. 1.x)](mainboard/mainboard-gigabyte-b450m-aorus-elite/) | 2.250.000đ
+- [Mainboard Gigabyte B450 AORUS M (rev. 1.x)](mainboard/mainboard-gigabyte-b450-aorus-m/) | Liên Hệ
+- [Mainboard Gigabyte B450 AORUS PRO (rev. 1.0)](mainboard/mainboard-gigabyte-b450-aorus-pro/) | 2.990.000đ
+- [Mainboard Gigabyte X570S AORUS ELITE AX (rev. 1.1)](mainboard/mainboard-gigabyte-x570s-aorus-elite-ax/) | Liên Hệ
+- [Mainboard Gigabyte X570 AORUS ULTRA](mainboard/mainboard-gigabyte-x570-aorus-ultra-rev-10/) | 8.590.000đ
+- [Mainboard Gigabyte X570 GAMING X](mainboard/mainboard-gigabyte-x570-gaming-x-rev-10/) | Liên Hệ
+- [Mainboard Gigabyte X570 AORUS ELITE (rev. 1.0)](mainboard/mainboard-gigabyte-x570-aorus-elite/) | Liên Hệ
+- [Mainboard Gigabyte B660M AORUS PRO AX (rev. 1.x)](mainboard/mainboard-gigabyte-b660m-aorus-pro-ax/) | 4.250.000đ
+- [Mainboard Gigabyte B660M D3H DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-b660m-d3h-ddr4/) | Liên Hệ
+- [Mainboard Gigabyte B660M AORUS PRO (rev. 1.0)](mainboard/mainboard-gigabyte-b660m-aorus-pro/) | 4.150.000đ
+- [Mainboard Gigabyte B660M GAMING X (rev. 1.0)](mainboard/mainboard-gigabyte-b660m-gaming-x/) | 3.650.000đ
+- [Mainboard Gigabyte B660M GAMING X AX (rev. 1.0)](mainboard/mainboard-gigabyte-b660m-gaming-x-ax/) | 3.750.000đ
+- [Mainboard Gigabyte B660M AORUS ELITE AX DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-b660m-aorus-elite-ax-ddr4/) | Liên Hệ
+- [Mainboard Gigabyte B660M AORUS ELITE DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-b660m-aorus-elite-ddr4/) | Liên Hệ
+- [Mainboard Gigabyte B660 AORUS ELITE AX DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-b660-aorus-elite-ax-ddr4/) | 5.290.000đ
+- [Mainboard Gigabyte B660 AORUS ELITE DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-b660-aorus-elite-ddr4/) | 4.850.000đ
+- [Mainboard Gigabyte B660 AORUS MASTER (rev. 1.x)](mainboard/mainboard-gigabyte-b660-aorus-master/) | 5.250.000đ
+- [Mainboard Gigabyte Z690I AORUS ULTRA PLUS DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-z690i-aorus-ultra-plus-ddr4/) | 7.650.000đ
+- [Mainboard Gigabyte Z690I AORUS ULTRA LITE DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-z690i-aorus-ultra-lite-ddr4/) | 8.150.000đ
+- [Mainboard Gigabyte Z690I AORUS ULTRA (rev. 1.0)](mainboard/mainboard-gigabyte-z690i-aorus-ultra/) | 8.150.000đ
+- [Mainboard Gigabyte Z690 GAMING X (rev. 1.0/1.1)](mainboard/mainboard-gigabyte-z690-gaming-x/) | 5.950.000đ
+- [Mainboard Gigabyte Z690 UD AX (rev. 1.x)](mainboard/mainboard-gigabyte-z690-ud-ax/) | 5.950.000đ
+- [Mainboard Gigabyte Z690 AORUS ELITE (rev. 1.0)](mainboard/mainboard-gigabyte-z690-aorus-elite/) | 6.690.000đ
+- [Mainboard Gigabyte Z690 GAMING X DDR4 V2 (rev. 1.0)](mainboard/mainboard-gigabyte-z690-gaming-x-ddr4-v2/) | 5.950.000đ
+- [Mainboard Gigabyte Z690 AORUS ELITE DDR4 V2 (rev. 1.0)](mainboard/mainboard-gigabyte-z690-aorus-elite-ddr4-v2/) | 6.950.000đ
+- [Mainboard Gigabyte GA-X79-UD5 (rev. 1.0)](mainboard/mainboard-gigabyte-gax79ud5/) | Liên Hệ
+- [Mainboard Gigabyte GA-X79S-UP5-WIFI (rev. 1.0)](mainboard/mainboard-gigabyte-gax79sup5wifi-rev-10/) | Liên Hệ
+- [Mainboard Gigabyte GA-X79S-UP5-WIFI (rev. 1.1)](mainboard/mainboard-gigabyte-gax79sup5wifi/) | Liên Hệ
+- [Mainboard Gigabyte B450M H (rev. 1.x)](mainboard/mainboard-gigabyte-b450m-h-rev-1x/) | Liên Hệ
+- [Mainboard Gigabyte B450 AORUS PRO WIFI (rev. 1.x)](mainboard/mainboard-gigabyte-b450-aorus-pro-wifi/) | Liên Hệ
+- [Mainboard Gigabyte B450 Gaming X (rev. 1.x)](mainboard/mainboard-gigabyte-b450-gaming-x/) | 2.350.000đ
+- [Mainboard Gigabyte B550 VISION D-P (rev. 1.x)](mainboard/mainboard-gigabyte-b550-vision-dp/) | 6.750.000đ
+- [Mainboard Gigabyte B550I AORUS PRO AX (rev. 1.0)](mainboard/mainboard-gigabyte-b550i-aorus-pro-ax-rev-10/) | 5.050.000đ
+- [Mainboard Gigabyte B550M H (rev. 1.0)](mainboard/mainboard-gigabyte-b550m-h/) | 2.650.000đ
+- [Mainboard Gigabyte B550M GAMING (rev. 1.x)](mainboard/mainboard-gigabyte-b550m-gaming/) | 2.650.000đ
+- [Mainboard Gigabyte B550M S2H (rev. 1.x)](mainboard/mainboard-gigabyte-b550m-s2h/) | 2.690.000đ
+- [Mainboard Gigabyte B550M DS3H (rev. 1.x)](mainboard/mainboard-gigabyte-b550m-ds3h/) | 2.690.000đ
+- [Mainboard Gigabyte B550M AORUS PRO (rev. 1.0)](mainboard/mainboard-gigabyte-b550m-aorus-pro/) | 3.550.000đ
+- [Mainboard Gigabyte B550M AORUS ELITE (rev. 1.x)](mainboard/mainboard-gigabyte-b550m-aorus-elite/) | Liên Hệ
+- [Mainboard Gigabyte B550M AORUS PRO-P (rev. 1.0)](mainboard/mainboard-gigabyte-b550m-aorus-prop/) | Liên Hệ
+- [Mainboard Gigabyte B550M DS3H AC (rev. 1.x)](mainboard/mainboard-gigabyte-b550m-ds3h-ac/) | 2.950.000đ
+- [Mainboard Gigabyte B550M AORUS PRO AX (rev. 1.1)](mainboard/mainboard-gigabyte-b550m-aorus-pro-ax/) | 5.050.000đ
+- [Mainboard Gigabyte B550 AORUS ELITE (rev. 1.0)](mainboard/mainboard-gigabyte-b550-aorus-elite/) | 4.450.000đ
+- [Mainboard Gigabyte B550 GAMING X (rev. 1.0)](mainboard/mainboard-gigabyte-b550-gaming-x/) | 3.250.000đ
+- [Mainboard Gigabyte B550 AORUS MASTER (rev. 1.0)](mainboard/mainboard-gigabyte-b550-aorus-master/) | 7.790.000đ
+- [Mainboard Gigabyte B550 AORUS ELITE AX V2 (rev. 1.0)](mainboard/mainboard-gigabyte-b550-aorus-elite-ax-v2-rev-10/) | 8.050.000đ
+- [Mainboard Gigabyte B550 AORUS ELITE V2 (rev. 1.0)](mainboard/mainboard-gigabyte-b550-aorus-elite-v2/) | 3.990.000đ
+- [Mainboard Gigabyte B550 AORUS PRO V2 (rev. 1.0)](mainboard/mainboard-gigabyte-b550-aorus-pro-v2/) | 4.450.000đ
+- [Mainboard Gigabyte B550 AORUS PRO AX (rev. 1.1)](mainboard/mainboard-gigabyte-b550-aorus-pro-ax/) | 5.250.000đ
+- [Mainboard Gigabyte  B550I AORUS PRO AX (rev. 1.1)](mainboard/mainboard-gigabyte-b550i-aorus-pro-ax/) | Liên Hệ
+- [Mainboard Gigabyte H510M DS2 (rev. 1.0)](mainboard/mainboard-gigabyte-h510m-ds2/) | 1.490.000đ
+- [Mainboard Gigabyte H510M HD3P (rev. 1.0)](mainboard/mainboard-gigabyte-h510m-hd3p/) | Liên Hệ
+- [Mainboard Gigabyte H410M H V3 (rev. 1.1/1.3)](mainboard/mainboard-gigabyte-h410m-h-v3/) | 1.650.000đ
+- [Mainboard Gigabyte H410M DS2V V3 (rev. 1.1/1.3)](mainboard/mainboard-gigabyte-h410m-ds2v-v3/) | 1.750.000đ
+- [Mainboard Gigabyte H410M S2 V3 (rev. 1.1/1.3)](mainboard/mainboard-gigabyte-h410m-s2-v3/) | 1.650.000đ
+- [Mainboard Gigabyte H510M DS2V (rev. 1.3/1.6)](mainboard/mainboard-gigabyte-h510m-ds2v/) | 1.950.000đ
+- [Mainboard Gigabyte H510M S2H V2 (rev. 1.3)](mainboard/mainboard-gigabyte-h510m-s2h-v2-rev-13/) | 2.090.000đ
+- [Mainboard Gigabyte B560I AORUS PRO AX (rev. 1.0)](mainboard/mainboard-gigabyte-b560i-aorus-pro-ax/) | 4.290.000đ
+- [Mainboard Gigabyte B560M POWER (rev. 1.x)](mainboard/mainboard-gigabyte-b560m-power/) | Liên Hệ
+- [Mainboard Gigabyte B560M D2V (rev. 1.x)](mainboard/mainboard-gigabyte-b560m-d2v/) | 2.490.000đ
+- [Mainboard Gigabyte B560M H (rev. 1.x)](mainboard/mainboard-gigabyte-b560m-h/) | 2.590.000đ
+- [Mainboard Gigabyte B560M GAMING HD (rev. 1.x)](mainboard/mainboard-gigabyte-b560m-gaming-hd/) | Liên Hệ
+- [Mainboard Gigabyte GA-B560M-D3P (rev. 1.0)](mainboard/mainboard-gigabyte-gab560md3p/) | Liên Hệ
+- [Mainboard Gigabyte B560M DS3H AC (rev. 1.x)](mainboard/mainboard-gigabyte-b560m-ds3h-ac/) | Liên Hệ
+- [Mainboard Gigabyte B560M D3H (rev. 1.x)](mainboard/mainboard-gigabyte-b560m-d3h/) | 2.990.000đ
+- [Mainboard Gigabyte B560M DS3H PLUS (rev. 1.0)](mainboard/mainboard-gigabyte-b560m-ds3h-plus/) | 2.649.000đ
+- [Mainboard Gigabyte B560 HD3 (rev. 1.x)](mainboard/mainboard-gigabyte-b560-hd3/) | 3.090.000đ
+- [Mainboard Gigabyte B560 AORUS PRO AX (rev. 1.0)](mainboard/mainboard-gigabyte-b560-aorus-pro-ax/) | 4.750.000đ
+- [Mainboard Gigabyte Q570M D3H (rev. 1.0)](mainboard/mainboard-gigabyte-q570m-d3h/) | Liên Hệ
+- [Mainboard Gigabyte Z590I AORUS ULTRA (rev. 1.0)](mainboard/mainboard-gigabyte-z590i-aorus-ultra/) | 7.090.000đ
+- [Mainboard Gigabyte Z590M GAMING X (rev. 1.0)](mainboard/mainboard-gigabyte-z590m-gaming-x/) | 5.200.000đ
+- [Mainboard Gigabyte Z590M (rev. 1.0)](mainboard/mainboard-gigabyte-z590m-rev-10/) | 5.290.000đ
+- [Mainboard Gigabyte Z590 UD (rev. 1.0)](mainboard/mainboard-gigabyte-z590-ud/) | 4.250.000đ
+- [Mainboard Gigabyte Z590 UD AC (rev. 1.x)](mainboard/mainboard-gigabyte-z590-ud-ac/) | 4.350.000đ
+- [Mainboard Gigabyte Z590 VISION D (rev. 1.0)](mainboard/mainboard-gigabyte-z590-vision-d/) | Liên Hệ
+- [Mainboard Gigabyte Z590 VISION G (rev. 1.0)](mainboard/mainboard-gigabyte-z590-vision-g/) | 6.650.000đ
+- [Mainboard Gigabyte GA-X58A-UD3R (rev. 2.0)](mainboard/mainboard-gigabyte-gax58aud3r-rev-20/) | Liên Hệ
+- [Mainboard Gigabyte GA-X58A-UD7 (rev. 2.0)](mainboard/mainboard-gigabyte-gax58aud7-rev-20/) | Liên Hệ
+- [Mainboard Gigabyte GA-X58-USB3 (rev. 1.0)](mainboard/mainboard-gigabyte-gax58usb3/) | Liên Hệ
+- [Mainboard Gigabyte GA-EX58-EXTREME (rev. 1.0)](mainboard/mainboard-gigabyte-gaex58extreme/) | Liên Hệ
+- [Mainboard Gigabyte GA-EX58-UD5 (rev. 1.0)](mainboard/mainboard-gigabyte-gaex58ud5/) | Liên Hệ
+- [Mainboard Gigabyte GA-EX58-DS4 (rev. 1.0)](mainboard/mainboard-gigabyte-gaex58ds4/) | Liên Hệ
+- [Mainboard Gigabyte GA-EX58-UD4 (rev. 1.0)](mainboard/mainboard-gigabyte-gaex58ud4/) | Liên Hệ
+- [Mainboard Gigabyte GA-EX58-UD3R-SLI (rev. 1.0)](mainboard/mainboard-gigabyte-gaex58ud3rsli/) | Liên Hệ
+- [Mainboard Gigabyte GA-EX58-UD3R (rev. 1.7)](mainboard/mainboard-gigabyte-gaex58ud3r/) | Liên Hệ
+- [Mainboard Gigabyte GA-X58A-UD5 (rev. 1.0)](mainboard/mainboard-gigabyte-gax58aud5/) | Liên Hệ
+- [Mainboard Gigabyte G1.Assassin (rev. 1.0)](mainboard/mainboard-gigabyte-g1assassin/) | Liên Hệ
+- [Mainboard Gigabyte G1.Sniper (rev. 1.0)](mainboard/mainboard-gigabyte-g1sniper/) | Liên Hệ
+- [Mainboard Gigabyte G1.Guerrilla (rev. 1.0)](mainboard/mainboard-gigabyte-g1guerrilla/) | Liên Hệ
+- [Mainboard Gigabyte GA-X58A-OC (rev. 1.0)](mainboard/mainboard-gigabyte-gax58aoc/) | Liên Hệ
+- [Mainboard Gigabyte GA-X58A-UD9 (rev. 1.0)](mainboard/mainboard-gigabyte-gax58aud9/) | Liên Hệ
+- [Mainboard Gigabyte H610I DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-h610i-ddr4/) | Liên Hệ
+- [Mainboard Gigabyte H610M S2 DDR4 (rev. 1.1/1.3)](mainboard/mainboard-gigabyte-h610m-s2-ddr4-rev-1113/) | Liên Hệ
+- [Mainboard Gigabyte H610M H DDR4 (rev. 1.1/1.3)](mainboard/mainboard-gigabyte-h610m-h-ddr4-rev-1113/) | Liên Hệ
+- [Mainboard Gigabyte H610M S2H DDR4 (rev. 1.1/1.3)](mainboard/mainboard-gigabyte-h610m-s2h-ddr4-rev-1113/) | Liên Hệ
+- [Mainboard Gigabyte B660M POWER DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-b660m-power-ddr4/) | Liên Hệ
+- [Mainboard Gigabyte B660 DS3H AX DDR4 (rev. 1.0/1.1)](mainboard/mainboard-gigabyte-b660-ds3h-ax-ddr4/) | 3.450.000đ
+- [Mainboard Gigabyte B660 DS3H DDR4 (rev. 1.0/1.1)](mainboard/mainboard-gigabyte-b660-ds3h-ddr4/) | 3.990.000đ
+- [Mainboard Gigabyte B660 DS3H AC DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-b660-ds3h-ac-ddr4/) | 3.950.000đ
+- [Mainboard Gigabyte B660 DS3H AC (rev. 1.0)](mainboard/mainboard-gigabyte-b660-ds3h-ac/) | 4.950.000đ
+- [Mainboard Gigabyte GA-X79-UD7 (rev. 1.0)](mainboard/mainboard-gigabyte-gax79ud7/) | Liên Hệ
+- [Mainboard Gigabyte GA-X99-UD7 WIFI (rev. 1.0)](mainboard/mainboard-gigabyte-gax99ud7-wifi/) | Liên Hệ
+- [Mainboard Gigabyte GA-X99-Gaming 7 WIFI (rev. 1.0)](mainboard/mainboard-gigabyte-gax99gaming-7-wifi/) | Liên Hệ
+- [Mainboard Gigabyte GA-X99-SOC Champion (rev. 1.0)](mainboard/mainboard-gigabyte-gax99soc-champion/) | Liên Hệ
+- [Mainboard Gigabyte H610M HD3P (rev. 2.0)](mainboard/mainboard-gigabyte-h610m-hd3p/) | Liên Hệ
+- [Mainboard Gigabyte B660I AORUS PRO DDR4 (rev. 1.x)](mainboard/mainboard-gigabyte-b660i-aorus-pro-ddr4/) | 5.390.000đ
+- [Mainboard Gigabyte B660M GAMING DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-b660m-gaming-ddr4-rev-10/) | Liên Hệ
+- [Mainboard Gigabyte B660M GAMING AC DDR4 (rev. 1.x)](mainboard/mainboard-gigabyte-b660m-gaming-ac-ddr4/) | Liên Hệ
+- [Mainboard Gigabyte B660M GAMING AC (rev. 1.0)](mainboard/mainboard-gigabyte-b660m-gaming-ac/) | 3.150.000đ
+- [Mainboard Gigabyte B660M DS3H AX DDR4 (rev. 1.x)](mainboard/mainboard-gigabyte-b660m-ds3h-ax-ddr4/) | 3.450.000đ
+- [Mainboard Gigabyte B660M AORUS PRO DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-b660m-aorus-pro-ddr4/) | Liên Hệ
+- [Mainboard Gigabyte B660M GAMING X DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-b660m-gaming-x-ddr4/) | 3.550.000đ
+- [Mainboard Gigabyte B660M GAMING X AX DDR4 (rev. 1.x)](mainboard/mainboard-gigabyte-b660m-gaming-x-ax-ddr4/) | 3.550.000đ
+- [Mainboard Gigabyte B660 GAMING X DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-b660-gaming-x-ddr4/) | 4.450.000đ
+- [Mainboard Gigabyte B660 AORUS MASTER DDR4 (rev. 1.x)](mainboard/mainboard-gigabyte-b660-aorus-master-ddr4/) | 5.350.000đ
+- [Mainboard Gigabyte B660 GAMING X AX DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-b660-gaming-x-ax-ddr4/) | 3.750.000đ
+- [Mainboard Gigabyte B660 GAMING X (rev. 1.0)](mainboard/mainboard-gigabyte-b660-gaming-x/) | 4.290.000đ
+- [Mainboard Gigabyte Z690I AORUS ULTRA DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-z690i-aorus-ultra-ddr4/) | 8.090.000đ
+- [Mainboard Gigabyte Z690M AORUS ELITE AX DDR4 (rev. 1.x)](mainboard/mainboard-gigabyte-z690m-aorus-elite-ax-ddr4/) | 6.290.000đ
+- [Mainboard Gigabyte Z690M AORUS ELITE DDR4 (rev. 1.0)](mainboard/mainboard-gigabyte-z690m-aorus-elite-ddr4/) | 5.250.000đ
+- [Mainboard Gigabyte Z690 AERO G DDR4 (rev. 1.x)](mainboard/mainboard-gigabyte-z690-aero-g-ddr4/) | 7.750.000đ
+- [Mainboard Gigabyte Z690 AORUS PRO DDR4 (rev. 1.x)](mainboard/mainboard-gigabyte-z690-aorus-pro-ddr4/) | 7.750.000đ
+- [Mainboard Gigabyte Z690 AERO G (rev. 1.x)](mainboard/mainboard-gigabyte-z690-aero-g/) | 7.950.000đ
+- [Mainboard Gigabyte Z690 AORUS ELITE AX DDR4 V2 (rev. 1.0)](mainboard/mainboard-gigabyte-z690-aorus-elite-ax-ddr4-v2/) | 6.890.000đ
+- [Mainboard Gigabyte Z690 AORUS ELITE AX (rev. 1.x)](mainboard/mainboard-gigabyte-z690-aorus-elite-ax/) | 7.490.000đ
+- [Mainboard Gigabyte Z690 AORUS ULTRA (rev. 1.x)](mainboard/mainboard-gigabyte-z690-aorus-ultra/) | 8.350.000đ
+- [Mainboard Gigabyte Z690 AORUS TACHYON (rev. 1.0)](mainboard/mainboard-gigabyte-z690-aorus-tachyon/) | 13.490.000đ
+- [Mainboard Gigabyte Z690 AERO D (rev. 1.x)](mainboard/mainboard-gigabyte-z690-aero-d/) | 11.850.000đ
+- [Mainboard Gigabyte Z690 AORUS MASTER (rev. 1.x)](mainboard/mainboard-gigabyte-z690-aorus-master/) | 11.850.000đ
+- [Mainboard Gigabyte Z690 AORUS XTREME (rev. 1.0)](mainboard/mainboard-gigabyte-z690-aorus-xtreme/) | 22.850.000đ
+- [Mainboard Gigabyte Z690 AORUS XTREME WATERFORCE (rev. 1.0)](mainboard/mainboard-gigabyte-z690-aorus-xtreme-waterforce/) | 52.590.000đ
+- [Mainboard Gigabyte Z690 AORUS PRO (rev. 1.x)](mainboard/mainboard-gigabyte-z690-aorus-pro/) | 8.490.000đ
+- [Mainboard MSI PRO H610M-B DDR4](mainboard/mainboard-msi-pro-h610m-b-ddr4/) | Liên Hệ
+- [Mainboard MSI H510M-A PRO (Intel H510, Socket 1200, m-ATX, 2 khe Ram DDR4)](mainboard/mainboard-msi-h510m-a-pro-intel-h510-socket-1200-m-atx-2-khe-ram-ddr4/) | 1.690.000đ
+- [Mainboard Gigabyte B660M DS3H DDR4](mainboard/mainboard-gigabyte-b660m-ds3h-ddr4/) | 3.020.000đ
+- [Mainboard MSI H510M PRO E](mainboard/mainboard-msi-h510m-pro-e/) | 1.749.000đ
+- [Mainboard Gigabyte Z690 AORUS ELITE DDR4](mainboard/mainboard-gigabyte-z690-aorus-elite-ddr4/) | 6.969.000đ
+- [Mainboard Gigabyte H510M H](mainboard/mainboard-gigabyte-h510m-h/) | Liên Hệ
+- [Mainboard Gigabyte B560M GigabyteMING HD](mainboard/mainboard-gigabyte-b560m-gigabyteming-hd/) | 2.290.000đ
+- [Mainboard Gigabyte B560M DS3H V2](mainboard/mainboard-gigabyte-b560m-ds3h-v2/) | Liên Hệ
+- [Mainboard ASUS PRIME H510M E (Intel H510, Socket 1200, m-ATX, 2 khe Ram DDR4)](mainboard/mainboard-asus-prime-h510m-e-intel-h510-socket-1200-matx-2-khe-ram-ddr4/) | 1.990.000đ
+- [Mainboard ASUS PRIME H410M-K (Intel H410, Socket 1200, m-ATX, 2 khe Ram DDR4)](mainboard/mainboard-asus-prime-h410m-k/) | Liên Hệ
+- [Mainboard MB MSI - H410M A PRO](mainboard/mainboard-mb-msi-h410m-a-pro/) | 1.630.000đ
+- [Mainboard Gigabyte H410M S2H (phiên bản 1.0)](mainboard/mainboard-gigabyte-h410m-s2h-phien-ban-1-0/) | 1.690.000đ
+- [Bo mạch chủ vi tính GIGABYTE B460M-D2V](mainboard/bo-mach-chu-vi-tinh-gigabyte-b460m-d2v/) | 2.500.000đ

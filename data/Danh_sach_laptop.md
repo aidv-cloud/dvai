@@ -1,0 +1,1103 @@
+# Danh sách sản phẩm: Laptop VP - Gaming
+
+- **Danh mục gốc:** https://www.dinhvangcomputer.vn/laptop/
+- **Tổng số sản phẩm trên web:** 1095
+- **Số sản phẩm thu thập thực tế:** 1094
+- **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
+
+> Base URL: `https://www.dinhvangcomputer.vn/laptop/` | Mặc định: BH 12T | Còn hàng
+
+- [Laptop Asus Vivobook 14 X1404VA-NK125W (Core i5-1335U, 8GB DDR4, 256GB, 14 Inch FHD, Wi-Fi 6E, Win 11 Home, Bạc)](laptop/laptop-asus-vivobook-14-x1404vank125w/) | 18.990.000đ
+- [Laptop ASUS ExpertBook P1403CVA-C5H16-50W (Intel Core 5 210H, 16GB, 512GB, 14 inch FHD 60Hz, Windows 11 Home)](laptop/laptop-asus-expertbook-p1403cvac5h1650w/) | 25.500.000đ
+- [Laptop ASUS Expertbook Ultra B9406CAA-X7321TW (Intel Core Ultra X7 358H, 32GB DDR5, 1TB SSD, 14 inch OLED 2.8K 120Hz cảm ứng, Intel Arc Graphics)](laptop/laptop-asus-expertbook-ultra-b9406caax7321tw/) | 66.000.000đ
+- [Laptop HP 15-FD2050WM D4JK5UA (Core Ultra 5-225U, 8GB DDR5, SSD 512GB, 15.6 inch FHD Touch, Win 11, Natural Silver, Nhập Khẩu)](laptop/laptop-hp-15fd2050wm-d4jk5ua/) | 17.490.000đ
+- [Laptop Asus Vivobook 15 X1504VA-NJ025W (Intel Core i5-1335U, 8GB RAM, 512GB SSD, 15.6 inch FHD, Win 11, Bạc)](laptop/laptop-asus-vivobook-15-x1504va-nj025w/) | 19.390.000đ
+- [Laptop Asus Vivobook 14 X1404VA-NK125W (Intel Core i5-1335U, 8GB Ram, 512GB SSD, Intel Iris Xe, 14 inch FHD, Win 11, Bạc)](laptop/laptop-asus-vivobook-14-x1404va-nk125w/) | 15.500.000đ
+- [Laptop MSI Prestige 14 AI+ Evo C2VMG-020VN ( Core Ultra 7 258V, 32GB RAM, 1TB SSD, 14 inch 2.8K, Intel Arc Graphics, Windows 11 Home )](laptop/laptop-msi-prestige-14-ai-evo-c2vmg020vn/) | 33.950.000đ
+- [Laptop Lenovo ThinkPad T14s Gen 4 21F600AAVA (Intel Core i7-1355U, 16GB, 512GB, Intel Iris Xe, 14 inch WUXGA, NoOS, Đen)](laptop/laptop-lenovo-thinkpad-t14s-gen-4-21f600aava/) | 33.990.000đ
+- [Laptop Dell 15 DC15250 DC5I5357W1 ( Core i5-1334U, 16GB RAM, 512GB SSD, Intel Graphics, 15.6 inch FHD, Windows 11 Home, OfficeHome24)](laptop/laptop-dell-15-dc15250-dc5i5357w1/) | 24.500.000đ
+- [Laptop Dell 15 DC15250 CPH997 (Core i7-1355U, 16GB RAM, 1TB SSD, 15.6 inch FHD, IPS, 120Hz, Windows 11 Home, Bạc)](laptop/laptop-dell-15-dc15250-cph997/) | 27.390.000đ
+- [Laptop Dell 15 DC15250 CPH99 (Core i5-1334U. 16GB RAM, 512GB SSD, 15.6 inch FHD, 120Hz, Win 11 Home, Office, Bạc)](laptop/laptop-dell-15-dc15250-cph99/) | 22.990.000đ
+- [Laptop Dell 15 DC15250 71071928 ( Core i5-1334U, 16GB RAM, 512GB SSD, Intel Graphics, 15.6 inch FHD,  Win 11, OfficeHS24+365, Bạc)](laptop/laptop-dell-15-dc15250-71071928/) | 22.450.000đ
+- [Laptop HP OmniBook X Flip 14-FM0086TU BZ7Q0PA (Core Ultra 5-226V, 16GB RAM, 1TB SSD, 14.0 inch 2K, Windows 11 Home)](laptop/laptop-hp-omnibook-x-flip-14fm0086tu-bz7q0pa/) | 31.950.000đ
+- [Laptop ASUS Gaming V16 V3607VU-RP216W (Intel Core 7 240H, RTX 4050, 16 inch FHD 144Hz, 16GB, 512GB, Win 11, Đen)](laptop/laptop-asus-gaming-v16-v3607vurp216w/) | 31.450.000đ
+- [Laptop gaming Lenovo Legion Pro 7 16IAX10H 83F5008WVN (Ultra 9 275HX, 32GB, 1TB, RTX 5080, 16 Inch WQXGA, Win11)](laptop/laptop-gaming-lenovo-legion-pro-7-16iax10h-83f5008wvn/) | 122.450.000đ
+- [Laptop Lenovo LOQ 15IRX9 83DV012LVN (i5-13450HX, Ram 12GB, SSD 512GB, RTX3050 6GB, Windows 11 Home, 2Y, Xám)](laptop/laptop-lenovo-loq-15irx9-83dv012lvn/) | 27.990.000đ
+- [Laptop MSI Gaming Bravo 15 B5DD-275VN (R7-5800H/ 8GB/ 512GB SSD/ 4GB RX5500M/ 15.6 IPS/ WIN11/)](laptop/laptop-msi-gaming-bravo-15-b5dd-275vn/) | 20.990.000đ
+- [Laptop Lenovo ThinkPad L14 Gen 6 21S60025VA (Ultra 7 255H, 16GB, 512GB, Intel Arc, 14 inch WUXGA, NoOS, Đen)](laptop/laptop-lenovo-thinkpad-l14-gen-6-21s60025va/) | 43.890.000đ
+- [Laptop Lenovo ThinkPad E14 Gen 7 21SX0030VN (Ultra 7 255H, 16GB, 1TB, Windows 11 Home, 2Y, Đen)](laptop/laptop-lenovo-thinkpad-e14-gen-7-21sx0030vn/) | 41.490.000đ
+- [Laptop Lenovo ThinkPad E16 Gen 3 21SR002LVA (Intel Core Ultra 7 255H, 16GB, 512GB, Intel Arc, 16 inch WUXGA, NoOS, Đen)](laptop/laptop-lenovo-thinkpad-e16-gen-3-21sr002lva/) | 38.100.000đ
+- [Laptop Lenovo ThinkPad E14 Gen 7 21SX002NVA (Intel Core Ultra 5 225H, 16GB, 512GB, Intel Graphics, 14 inch WUXGA IPS, NoOS, Đen)](laptop/laptop-lenovo-thinkpad-e14-gen-7-21sx002nva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E16 Gen 3 21SR002JVA (Intel Core Ultra 5 225U, 16GB, 512GB, Intel Graphics, 16 inch WUXGA IPS 60Hz, NoOS, Đen)](laptop/laptop-lenovo-thinkpad-e16-gen-3-21sr002jva/) | 31.550.000đ
+- [Laptop Acer Swift Go SFG14-72-55HZ NX.KRKSV.002 ( Core Ultra 5, 16GB RAM, 512GB SSD, 14 inch 2.2K, Windows 11 Home)](laptop/laptop-acer-swift-go-sfg147255hz-nxkrksv002/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1503CVA-I508-50W (Core i5-13420H, 8GB RAM, 512GB SSD, 15.6 inch FHD, Windows 11 Home, Xám)](laptop/laptop-asus-expertbook-p1503cvai50850w/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1403CVA-I716-50W (Core i7-13620H, 16GB RAM, 512GB SSD, 14 inch FHD, Windows 11 Home)](laptop/laptop-asus-expertbook-p1403cvai71650w/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1403CVA-I516-63WS (Core i5-13420H, 16GB RAM, 512GB SSD, 14 inch FHD, Windows 11 Home)](laptop/laptop-asus-expertbook-p1403cvai51663ws/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1403CVA-I508-50W (Core i5-13420H, 8GB RAM, 512GB SSD, 14 inch FHD, IPS, Windows 11 Home)](laptop/laptop-asus-expertbook-p1403cvai50850w/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1403CVA-I308256-63W (Core i3-1315U, 8GB RAM, 256GB SSD, 14 inch FHD, IPS, Windows 11 Home)](laptop/laptop-asus-expertbook-p1403cvai30825663w/) | Liên Hệ
+- [Laptop ASUS ExpertBook BM1403CDA-S60974W (Ryzen™ 5 7535HS, 16GB RAM, 512GB SSD, 14 inch FHD, Windows 11 Home)](laptop/laptop-asus-expertbook-bm1403cdas60974w/) | Liên Hệ
+- [Laptop Lenovo ThinkPad T14s Gen 4 21F600A9VA ( Core i5-1335U, 16GB RAM, 512GB SSD, Intel Graphics, 14 inch WUXGA, No OS)](laptop/laptop-lenovo-thinkpad-t14s-gen-4-21f600a9va/) | Liên Hệ
+- [Laptop Lenovo ThinkPad T14 Gen 6 21QC0002VA (Core Ultra 5 225H, 32GB RAM, 512GB SSD, 14 inch WUXGA, No OS)](laptop/laptop-lenovo-thinkpad-t14-gen-6-21qc0002va/) | Liên Hệ
+- [Laptop Lenovo ThinkPad T16 Gen 6 21QC0000VA (Intel Core™ Ultra 5 225H, 24GB RAM, 512GB SSD, 14 inch WUXGA, NoOS)](laptop/laptop-lenovo-thinkpad-t16-gen-6-21qc0000va/) | Liên Hệ
+- [Laptop HP Spectre x360 14-EU0051TU A2NL3PA (Core Ultra 7- 155H, 16GB RAM, 1TB SSD, Intel Graphisc, 14.0 inch 2.8K 2880 x 1800,  Windows 11 Home, 1Y)](laptop/laptop-hp-spectre-x360-14eu0051tu-a2nl3pa/) | Liên Hệ
+- [Laptop HP OmniBook 7 14-FR0024TU C1MN0PA (Core Ultra 7-255H, 32GB RAM, 512GB SSD, 14.0 inch 2K, Windows 11 Home, 1Y, Bạc)](laptop/laptop-hp-omnibook-7-14fr0024tu-c1mn0pa/) | 34.250.000đ
+- [Laptop HP OmniBook 5 Flip 14-FP0057TU BZ7Q6PA (Core 5-120V, 16GB RAM, 512GB SSD, 14.0 inch WUXGA, W11SL, 1Y, Bạc)](laptop/laptop-hp-omnibook-5-flip-14fp0057tu-bz7q6pa/) | 26.450.000đ
+- [Laptop HP OmniBook X Flip 14-FM0088TU BZ7Q2PA (Core Ultra 5-226V, 16GB RAM, 512GB SSD, 14.0 inch 2K, Windows 11 Home)](laptop/laptop-hp-omnibook-x-flip-14fm0088tu-bz7q2pa/) | 31.350.000đ
+- [Laptop HP OmniBook 5 AI 16-AF1046TU BZ7Q8PA (Intel Core Ultra 5-225U, 16GB RAM, 512GB SSD, Intel Graphics, màn 16 inch WUXGA, Windows 11 Home SL, Bạc)](laptop/laptop-hp-omnibook-5-ai-16af1046tu-bz7q8pa/) | 28.500.000đ
+- [Laptop HP EliteBook 8 G1i C1CR0PT (Core Ultra 7-225U, 32GB RAM, 512GB SSD, Intel Graphics, 14 inch WUXGA, Windows 11 Pro)](laptop/laptop-hp-elitebook-8-g1i-c1cr0pt/) | Liên Hệ
+- [Laptop HP EliteBook 8 G1i C1CQ8PT (Core Ultra 7-225U, 32GB RAM, 512GB SSD, Intel Graphics, 14 inch WUXGA, Windows 11 Pro, 3Y)](laptop/laptop-hp-elitebook-8-g1i-c1cq8pt/) | Liên Hệ
+- [Laptop HP EliteBook 840 G10 A25BFPA (Core i7-1365U, 32GB RAM, 1TB SSD, Intel Graphics, 14 inch WUXGA, FreeDOS, 3Y)](laptop/laptop-hp-elitebook-840-g10-a25bfpa/) | Liên Hệ
+- [Laptop ASUS TUF Gaming F16 FX607VJ-RL034W (Intel Core 5 210H, RTX 3050 6GB, 16 inch FHD 144Hz, 16GB, 512GB, Win 11, Xám)](laptop/laptop-asus-tuf-gaming-f16-fx607vjrl034w/) | Liên Hệ
+- [Laptop Asus Vivobook 15 X1502VA-BQ886W (Intel Core i7-13620H, 16GB, 512GB, Intel UHD, 15.6 inch FHD IPS, Win 11, Bạc)](laptop/laptop-asus-vivobook-15-x1502vabq886w/) | Liên Hệ
+- [Laptop ASUS Gaming Vivobook 16X K3605VC-RP431W (Intel Core i5-13420H, RTX 3050 4GB, 16 inch WUXGA IPS, 16GB, 512GB, Win 11, Đen)](laptop/laptop-asus-gaming-vivobook-16x-k3605vcrp431w/) | Liên Hệ
+- [Laptop MSI Prestige 13 AI Evo_A1MG-062VN (Intel Core Ultra 7-155H, 32GB, 1TB, 13.3 inch, Windows 11, Gray, 24 tháng)](laptop/laptop-msi-prestige-13-ai-evoa1mg062vn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E14 Gen 7 21SX002SVA ( Core Ultra 7 255H, 16GB RAM, 512GB SSD, Intel Graphics, 14 inch WUXGA, NoOS)](laptop/laptop-lenovo-thinkpad-e14-gen-7-21sx002sva/) | Liên Hệ
+- [Laptop Dell 15 DC15250-i5U165W11SLU (Core i5-1334U, 16GB RAM, 512GB SSD, 15.6 inch FHD, IPS, Windows 11 Home)](laptop/laptop-dell-15-dc15250i5u165w11slu/) | 22.450.000đ
+- [Laptop Dell 16 DC16250 C7U161W11BLU ( Core 7 150U, 16GB RAM, 1TB SSD, 16 inch FHD+Touch, UMA, Windows 11 Home, Office Home 2024, Đen, 1Y)](laptop/laptop-dell-16-dc16250-c7u161w11blu/) | Liên Hệ
+- [Laptop Dell Latitude 3450 71076115 (Core i7-1355U, 16GB RAM, 512GB SSD, Intel Graphics, 14 inch FHD, Win 11 Home)](laptop/laptop-dell-latitude-3450-71076115/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1503CVA-I716-50W (Core i7-13620H, 16GB RAM, 512GB SSD, 15.6 inch FHD, Windows 11 Home, Xám)](laptop/laptop-asus-expertbook-p1503cvai71650w/) | 17.850.000đ
+- [Laptop ASUS ExpertBook B5405CCA-NZ0785X (Core™ Ultra 7, 32GB RAM, 512GB SSD, 14 inch WQXGA, 144Hz, Windows 11 Pro, 3Y)](laptop/laptop-asus-expertbook-b5405ccanz0785x/) | Liên Hệ
+- [Laptop ASUS ExpertBook B5405CCA-NZ0784X (Core™ Ultra 5, 32GB RAM, 512GB SSD, 14 inch WQXGA, 144Hz, Windows 11 Pro, 3Y)](laptop/laptop-asus-expertbook-b5405ccanz0784x/) | 30.820.000đ
+- [Laptop MSI Cyborg 14 A13VE-090VN (i7-13620H, RTX 4050 6GB, 16GB RAM, 512GB SSD, 14 inch, 144Hz, W11H)](laptop/laptop-msi-cyborg-14-a13ve090vn/) | 25.590.000đ
+- [Laptop Lenovo ThinkPad T14 Gen 6 21QC0008VA ( Core Ultra 7 255H, 32GB RAM, 1TB SSD, 14 inch WUXGA, No OS)](laptop/laptop-lenovo-thinkpad-t14-gen-6-21qc0008va/) | Liên Hệ
+- [Laptop HP EliteBook X360 1040 G11 AM9G8PT (Core Ultra 7- 155H, 16GB RAM, 1TB SSD, Intel Graphisc, 14 inch WUXGA, Windows 11 Pro, 3Y)](laptop/laptop-hp-elitebook-x360-1040-g11-am9g8pt/) | Liên Hệ
+- [Laptop HP OmniBook 7 14-FS0042TU C1MP3PA (Core 5-210H, 24GB RAM, 512GB SSD, Intel Graphisc,14.0 inch 2K 1920 x 1200, Windows 11 Home)](laptop/laptop-hp-omnibook-7-14fs0042tu-c1mp3pa/) | Liên Hệ
+- [Laptop HP OmniBook 7 14-FR0033TU C1MN2PA (Core Ultra 5-225U, 16GB RAM, 512GB SSD, Intel Graphisc,14.0 inch WUXGA, Windows 11 Home)](laptop/laptop-hp-omnibook-7-14fr0033tu-c1mn2pa/) | 26.990.000đ
+- [Laptop HP OmniBook 7 14-FR0027TU C1MN1PA (Core Ultra 7-255U, 16GB RAM, 512GB SSD, 14.0 inch 2K, Windows 11 Home, 1Y, Bạc)](laptop/laptop-hp-omnibook-7-14fr0027tu-c1mn1pa/) | Liên Hệ
+- [Laptop HP 15-FD1289TU C2CV8PA (Core Ultra 7-155H, 16GB RAM, 512GB SSD, Intel Graphics,15.6 inch FHD,  Windows 11 Home, 1Y)](laptop/laptop-hp-15fd1289tu-c2cv8pa/) | 27.990.000đ
+- [Laptop HP OmniBook 7 16-az0040TU C2DR3PA (Core 9-270H, 32GB RAM, 512GB SSD, Intel Graphics,16 inch, 2k 1920 x 1200, Windows 11 Home, 1Y, Bạc)](laptop/laptop-hp-omnibook-7-16az0040tu-c2dr3pa/) | 39.390.000đ
+- [Laptop HP EliteBook 6 G1i BQ9M8PT (Ultra 5 225U, 8GB RAM, 512GB SSD, 14.0 inch WUXGA, Win 11 Home SL, 1Y)](laptop/laptop-hp-elitebook-6-g1i-bq9m8pt/) | Liên Hệ
+- [Laptop HP ProBook 440 G11 A74B5PT (Core ultra 5-125U, 16GB RAM, 512GB SSD, 14 inch WUXGA, Win 11 Home, 1Y)](laptop/laptop-hp-probook-440-g11-a74b5pt/) | Liên Hệ
+- [Laptop Asus Vivobook S14 M3407KA-SF034WS (AMD Ryzen AI 5 330, 16GB, 512GB, AMD Radeon, 14 inch WUXGA OLED, Win 11, Office, Bạc)](laptop/laptop-asus-vivobook-s14-m3407kasf034ws/) | 27.680.000đ
+- [Laptop Gigabyte AORUS 16X AKG-53VNC94SH (i7-14650HX, 16GB, 1TBSSD, 16.0QHD+, RTX4060, Win11, xám)](laptop/laptop-gigabyte-aorus-16x-akg53vnc94sh/) | Liên Hệ
+- [Laptop Asus Zenbook 14 UX3405CA-PZ204WS (Intel Core Ultra 9 285H, 32GB, 1TB, Intel Arc, 14 inch 3K OLED, Cảm ứng, Win 11, Office, Xanh)](laptop/laptop-asus-zenbook-14-ux3405capz204ws/) | Liên Hệ
+- [Laptop ASUS Gaming V16 V3607VH-RP024W (Intel Core 5 210H, RTX 5050 8GB, 16 inch WUXGA 144Hz, 16GB, 512GB, Win 11, Đen)](laptop/laptop-asus-gaming-v16-v3607vhrp024w/) | Liên Hệ
+- [Laptop HP 14-ep0110TU 8C5K9PA (i7 -1355U, 16GB DDR4, 512GB SSD, 14 Inch FHD, Wlax, BT5, 3C4 1WHr, W11SL, BẠC)](laptop/laptop-hp-14ep0110tu-8c5k9pa/) | Liên Hệ
+- [Laptop Dell DC15250-5434BLK M4CFY (Intel i5-1334U, 8GB, 512GB SSD, 15.6 inch FHD cảm ứng, WIN11, CARBON BLACK, Nhập Khẩu)](laptop/laptop-dell-dc152505434blk-m4cfy/) | 16.600.000đ
+- [Laptop Lenovo IdeaPad Slim 3 16IRH10 83K20001VN (Intel Core i7-13620H, 16GB, 512GB, Intel UHD, 16 inch WUXGA IPS 60Hz, Win 11, Xám)](laptop/laptop-lenovo-ideapad-slim-3-16irh10-83k20001vn/) | Liên Hệ
+- [Laptop HP 240 G10 9H2E1PT (Intel core i5-1335U, 8GB, 256GB, 14.0 inch FHD, Intel UHD Graphics, W11SL, BẠC)](laptop/laptop-hp-240-g10-9h2e1pt/) | Liên Hệ
+- [Laptop HP 240 G10 9H2E0PT (i3-1315U, 8GB DDR4, 512GB SSD, 14 inch FHD, Windows 11)](laptop/laptop-hp-240-g10-9h2e0pt/) | Liên Hệ
+- [Laptop HP 240 G10 B73THAT (i3-1315U, 8GB DDR4, 256GB SSD, 14 inch FHD, Windows 10)](laptop/laptop-hp-240-g10-b73that/) | Liên Hệ
+- [Laptop HP 250R G9 AX3C8AT (i3-1315U, 8GB DDR4, 512GB SSD, 15.6 inch FHD, Windows 11)](laptop/laptop-hp-250r-g9-ax3c8at/) | 17.990.000đ
+- [Laptop HP ProBook 440 G10 B73SJAT (i5 1334U, 8GB, 512GB SSD, 14 inch FHD, Win11, Silver, Nhôm)](laptop/laptop-hp-probook-440-g10-b73sjat/) | Liên Hệ
+- [Laptop HP ProBook 445 G10 878T4PA (R5 7530U, RAM 16GB, SSD 512GB, 14 inch FHD Touch, Windows 11)](laptop/laptop-hp-probook-445-g10-878t4pa/) | Liên Hệ
+- [Laptop HP ProBook 450 G10 9H1N6PT (Intel Core i7-1355U, 8GB, 512GB, 15.6 inch FHD, Win 11, Bạc)](laptop/laptop-hp-probook-450-g10-9h1n6pt/) | Liên Hệ
+- [Laptop HP Probook 450 G10 B73TPAT (i5-1334U, 16GB DDR4, 512GB SSD, 15.6 inch FHD, Windows 11)](laptop/laptop-hp-probook-450-g10-b73tpat/) | Liên Hệ
+- [Laptop HP 245 G10 A20TDPT (Ryzen 5 7530U, 8 GB RAM, 512 GB SSD, 14 inch FHD 60Hz, Windows 11)](laptop/laptop-hp-245-g10-a20tdpt/) | 13.390.000đ
+- [Laptop HP ZBook Firefly 16 G11 Mobile Workstation 8K927AV (Core Ultra 7 155H, RAM 32GB, 1TB SSD, RTX A500 4GB, Win11)](laptop/laptop-hp-zbook-firefly-16-g11-mobile-workstation-8k927av/) | 55.290.000đ
+- [Laptop HP 240 G10 B73TLAT (i5-1335U, Ram 16GB, SSD 512GB, Windows 11 Home, 1Y, Bạc)](laptop/laptop-hp-240-g10-b73tlat/) | Liên Hệ
+- [Laptop HP VICTUS 15-fa2731TX B85LNPA (i5-13420H, 16GB, 512GB, RTX 3050, 15.6 inch FHD 144Hz, Win 11, Đen)](laptop/laptop-hp-victus-15fa2731tx-b85lnpa/) | 21.890.000đ
+- [Laptop HP 15 fr0032TU BZ7T9PA (i7 13620H, 16GB, 512GB, 15.6 inch FHD, Win11, Bạc)](laptop/laptop-hp-15-fr0032tu-bz7t9pa/) | 19.790.000đ
+- [Laptop HP 14-ep1007TU 9Z2W1PA (Intel Core 7 150U, 16GB, 512GB, Intel Graphics, 14 inch FHD, Win 11, Bạc)](laptop/laptop-hp-14ep1007tu-9z2w1pa/) | Liên Hệ
+- [Laptop HP 14-ep1179TU C89ZSPA (Intel Core 5 120U, 16GB, 512GB, Intel Graphics, 14 inch FHD, Win 11, Bạc)](laptop/laptop-hp-14ep1179tu-c89zspa/) | Liên Hệ
+- [Laptop HP 14-ep1011TU 9Z2W3PA (Intel Core 5 120U, 16GB, 512GB, 14 inch FHD, Win 11, Bạc)](laptop/laptop-hp-14ep1011tu-9z2w3pa/) | Liên Hệ
+- [Laptop HP 14s-ep0128TU 8U6L5PA (Intel Core i5-1335U, 8GB, 512GB, Intel Iris Xe, 14 inch FHD, Win 11, Bạc)](laptop/laptop-hp-14sep0128tu-8u6l5pa/) | Liên Hệ
+- [Laptop HP 14-ep0220TU B73VWPA (i3-1315U, 8GB, 512GB, Intel UHD, 14 inch FHD, Win 11, Bạc)](laptop/laptop-hp-14ep0220tu-b73vwpa/) | Liên Hệ
+- [Laptop Asus Vivobook 15 X1504VA-NJ069W (i3-1315U, 8GB RAM, 512GB SSD, Intel Iris Xe, 15.6 inch FHD, Win 11, Bạc)](laptop/laptop-asus-vivobook-15-x1504vanj069w/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1503CVA-I516-63WS (i5-13420H, 16GB, 512GB, Intel UHD, 15.6 inch FHD, Win 11, Office, Xám)](laptop/laptop-asus-expertbook-p1503cvai51663ws/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1 P1503CVA-i308256-63W (i3-1315U, 8GB, 256GB, 15.6 inch FHD, Windows 11)](laptop/laptop-asus-expertbook-p1-p1503cvai30825663w/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1403CVA-i308-50W (Intel Core i3-1315U, 8GB, 512GB, Intel UHD, 14 inch FHD, Win 11, Xám)](laptop/laptop-asus-expertbook-p1403cvai30850w/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1403CVA-C5H16-63WS (Intel Core 5 210H, 16GB, 512GB, Intel Graphics, 14 inch FHD, Win 11, Office, Xám)](laptop/laptop-asus-expertbook-p1403cvac5h1663ws/) | 24.190.000đ
+- [Laptop ASUS ExpertBook B1 B1403CTA-S60046W (Intel Core 3 N355, 256GB, 8GB, 14.0 inch FHD 60Hz, Windows 11 Home)](laptop/laptop-asus-expertbook-b1-b1403ctas60046w/) | Liên Hệ
+- [Laptop Dell Pro 14 Essential PV14250-150U-161TBW (Core 7 150U, 16GB, 1TB, 14 inch FHD+, Win11, Platinium Silver, 2Y)](laptop/laptop-dell-pro-14-essential-pv14250150u161tbw/) | 28.450.000đ
+- [Laptop Dell Pro 14 Essential PV14250-150U-161TBU (Core 7 150U, 16GB, 1TB, 14 inch FHD+, NoOS, Platinium Silver, 2Y)](laptop/laptop-dell-pro-14-essential-pv14250150u161tbu/) | 27.590.000đ
+- [Laptop Dell 15 DC15250 i7U161W11SLU (i7-1355U, 16GB, 1TB, 15.6 inch FHD 120Hz, Win 11, Office, Silver, 1Y)](laptop/laptop-dell-15-dc15250-i7u161w11slu/) | Liên Hệ
+- [Laptop Dell Pro 14 Essential PV14250 71084489 (Core 5-120U, Ram 16GB, SSD 1TB, 14 inch, Windows 11 Home, 2Y, Silver)](laptop/laptop-dell-pro-14-essential-pv14250-71084489/) | Liên Hệ
+- [Laptop Acer Nitro V ANV15-41-R2UP (AMD Ryzen 5 6600H, RAM 16GB DDR5, SSD 512GB, RTX 2050 4GB, 15.6 inch FHD 165Hz, Win 11)](laptop/laptop-acer-nitro-v-anv1541r2up/) | Liên Hệ
+- [Laptop Asus ZenBook Duo UX8406CA-PZ109WS (Intel Core Ultra 9 285H, 32GB, 1 TB, 14 inch 3K OLED, Cảm ứng, Win 11, Office, Xám)](laptop/ux8406capz109ws/) | Liên Hệ
+- [Laptop ASUS ROG Flow Z13 GZ302 GZ302EA-RU145WS (AMD Ryzen AI MAX+ 395, 128GB, 1TB, 13.4inch WQXGA, AMD Radeon Graphics, Win11H, Office, Đen)](laptop/laptop-asus-rog-flow-z13-gz302-gz302earu145ws/) | 92.980.000đ
+- [Laptop Asus Gaming ROG Zephyrus G14 GA403WM-QS051WS 2025 (AMD Ryzen AI 9 HX 370, RTX 5060 8GB, 14 inch 3K OLED 120Hz, 32GB, 1TB, Win 11, Office, Xám)](laptop/laptop-asus-gaming-rog-zephyrus-g14-ga403wmqs051ws/) | Liên Hệ
+- [Laptop Dell XPS 13 DX13260 DX3C5376W1 (Core 5 320, 16GB, 512GB, 13.4 inch 2.5K 120Hz cảm ứng, Win 11, Office)](laptop/laptop-dell-xps-13-dx13260-dx3c5376w1/) | 46.990.000đ
+- [Laptop Apple MacBook Air 13 M5 (CPU 10 Core, GPU 10 Core, 32GB, 512GB, 13.6 inch Liquid Retina, sạc 70W, macOS) – 2026](laptop/laptop-apple-macbook-air-13-m5-32gb-512gb/) | 46.990.000đ
+- [Laptop Apple MacBook Air 15 M5 (CPU 10 Core, GPU 10 Core, 24GB, 512GB, 15.3 inch Liquid Retina, macOS, sạc 70W) – 2026](laptop/laptop-apple-macbook-air-15-m5-24gb-512gb/) | 48.990.000đ
+- [Laptop Dell 15 DC15250 71084747 (Core i7-1355U, 16GB, 512GB, 15.6 inch FHD 120Hz, Win 11, Office, Bạc)](laptop/laptop-dell-15-dc15250-71084747/) | 26.990.000đ
+- [Laptop Lenovo IdeaPad Slim 5 14AKP10 83HX00F5VN (Ryzen AI 5 330, 16GB, 512GB, 14 inch WUXGA OLED, Win 11, Xám)](laptop/laptop-lenovo-ideapad-slim-5-14akp10-83hx00f5vn/) | 34.990.000đ
+- [Laptop Lenovo V15 G5 IRL 83HF00BRVA (Core i5-13420H, 8GB, 512GB, 15.6 inch FHD, NoOS, Xám)](laptop/laptop-lenovo-v15-g5-irl-83hf00brva/) | 23.500.000đ
+- [Laptop Dell 15 DC15255 DC5R5802W1 (Ryzen 5 7530U, 16GB, 512GB, 15.6 inch FHD 120Hz, Win 11, Office, Bạc)](laptop/laptop-dell-15-dc15255-dc5r5802w1/) | 20.990.000đ
+- [Laptop Acer Nitro ProPanel ANV16-72-782F (Core 7 240H, 16GB, 512GB, RTX 5050 8GB, 16 inch WUXGA 180Hz, Win 11, Đen)](laptop/laptop-acer-nitro-propanel-anv16-72-782f/) | 45.990.000đ
+- [Laptop Apple MacBook Pro 16 M5 Pro (CPU 18 Core, GPU 20 Core, 24GB, 1TB, 16.2 inch Liquid Retina XDR, macOS) – 2026](laptop/laptop-apple-macbook-pro-16-m5-pro-24gb-1tb/) | 81.990.000đ
+- [Laptop Acer Aspire 7 A715-59G-53RH (Core 5 210H, 16GB, 512GB, RTX 4050 6GB, 15.6 inch FHD 144Hz, Win 11, Đen)](laptop/laptop-acer-aspire-7-a715-59g-53rh/) | 32.490.000đ
+- [Laptop ASUS Vivobook S14 S3407VA-LY147W (Core 5 210H, 16GB, 512GB, 14 inch WUXGA, Win 11, Bạc)](laptop/laptop-asus-vivobook-s14-s3407va-ly147w/) | 24.990.000đ
+- [Laptop ASUS ExpertBook P3 PM3406CHA-LY0089W (Ryzen 7 8840HS, 16GB, 512GB, 14 inch WUXGA, Win 11, Xám)](laptop/laptop-asus-expertbook-p3-pm3406cha-ly0089w/) | 29.990.000đ
+- [Laptop Apple MacBook Pro 14 PROLED XDR M5 Max (CPU 18 Core, GPU 32 Core, 36GB, 2TB, 14.2 inch OLED, macOS) 2026](laptop/laptop-apple-macbook-pro-14-proled-xdr-m5-max-36gb-2tb/) | 123.990.000đ
+- [Laptop ASUS Vivobook 14 X1407CA-LY008W (Core Ultra 5 225H, 16GB, 512GB, 14 inch WUXGA, Win 11, Bạc)](laptop/laptop-asus-vivobook-14-x1407ca-ly008w/) | 25.990.000đ
+- [Laptop Acer Aspire Lite 15 AL15-36P-30TN (Core 3 N350, 8GB, 512GB, 15.6 inch FHD, Win 11, Bạc) – NX.DDASV.001](laptop/laptop-acer-aspire-lite-15-al15-36p-30tn/) | 19.990.000đ
+- [Laptop ASUS TUF Gaming A16 FA607NUQ-RL007W (Ryzen 7 170, 16GB, 512GB, RTX 4050 6GB, 16 inch WUXGA 144Hz, Win 11, Xám)](laptop/laptop-asus-tuf-gaming-a16-fa607nuq-rl007w/) | 44.490.000đ
+- [Laptop Dell 14 DC14250 DC4C5386W (Core 5 120U, 16GB, 512GB, 14 inch FHD+, Win 11, Office 2024, Bạc)](laptop/laptop-dell-14-dc14250-dc4c5386w/) | 30.990.000đ
+- [Laptop ASUS Vivobook 14 X1404VA-EB355W (Core 7 150U, 16GB, 512GB, 14 inch FHD, Win 11, Bạc)](laptop/laptop-asus-vivobook-14-x1404va-eb355w/) | 25.990.000đ
+- [Laptop Apple MacBook Pro 16 M5 Pro (CPU 18 Core, GPU 20 Core, 48GB, 1TB, 16.2 inch Liquid Retina XDR, macOS) – 2026](laptop/laptop-apple-macbook-pro-16-m5-pro-48gb-1tb/) | 98.490.000đ
+- [Laptop ASUS Vivobook 16 M1652DA-MB060W (Ryzen 5 3501U, 16GB, 256GB, 16 inch WUXGA, Win 11, Bạc)](laptop/laptop-asus-vivobook-16-m1652da-mb060w/) | 18.990.000đ
+- [Laptop Apple MacBook Pro 14 PROLED XDR M5 Pro (CPU 18 Core, GPU 20 Core, 48GB, 1TB, 14.2 inch OLED cảm ứng, macOS) 2026](laptop/laptop-apple-macbook-pro-14-proled-xdr-m5-pro-48gb-1tb/) | 102.749.000đ
+- [Laptop ASUS TUF Gaming A15 FA506NCG-HN390W (Ryzen 7 155, 16GB, 512GB, RTX 3050 4GB, 15.6 inch FHD 144Hz, Win 11, Đen)](laptop/laptop-asus-tuf-gaming-a15-fa506ncg-hn390w/) | 37.490.000đ
+- [Laptop Dell 15 DC15250 1XVHG V2 (Core i5-1334U, 24GB, 512GB, 15.6 inch FHD cảm ứng, Win 11, Đen)](laptop/laptop-dell-15-dc15250-1xvhg-v2/) | 27.990.000đ
+- [Laptop Lenovo IdeaPad Slim 3 14AHP10 83K9004QVN (Ryzen 5 125, 8GB, 512GB, 14 inch WUXGA, Win 11, Office 2024, Xám)](laptop/laptop-lenovo-ideapad-slim-3-14ahp10-83k9004qvn/) | 25.990.000đ
+- [Laptop xách tay Dell Alienware 15 DA15265-7348BLK (Ryzen 7 260, 16GB, 1TB, RTX 5060 8GB, 15.3 inch WUXGA 165Hz, Win 11, Đen)](laptop/laptop-dell-alienware-15-da15265-7348blk/) | 40.000.000đ
+- [Laptop HP 15-FD2015ST (Core Ultra 5 225U, 8GB, 512GB, 15.6 inch FHD, vân tay, Win 11, Bạc)](laptop/laptop-hp-15-fd2015st/) | 16.900.000đ
+- [Laptop Dell 15 DC15250-7427BLK (Core i7-1355U, 16GB, 512GB, 15.6 inch FHD cảm ứng, Win 11, Đen)](laptop/laptop-dell-15-dc15250-7427blk/) | 21.850.000đ
+- [Laptop Dell 16 DC16251-5506SLV (Core 5 120U, 8GB, 512GB, 16 inch FHD+ cảm ứng, Win 11, Bạc)](laptop/laptop-dell-16-dc16251-5506slv/) | 17.990.000đ
+- [Laptop Dell 14 DC14250-5094BLK (Core 5 120U, 8GB, 512GB, 14 inch FHD, Win 11, Đen)](laptop/laptop-dell-14-dc14250-5094blk/) | 17.990.000đ
+- [Laptop Dell 15 D15261-5508BLU (Core 5 320, 8GB, 512GB, 15.3 inch FHD+ cảm ứng, Win 11, Celestial Blue)](laptop/laptop-dell-15-d15261-5508blu/) | 16.590.000đ
+- [Laptop Dell XPS 13 DX13260-7386STR (Core Ultra 7 355, 16GB, 512GB, 13.4 inch 2.5K 120Hz cảm ứng, Win 11, Storm)](laptop/laptop-dell-xps-13-dx13260-7386str/) | 35.890.000đ
+- [Laptop Dell XPS 13 DX13260-5953SKY (Core 5 320, 8GB, 512GB, 13.4 inch 2.5K 120Hz cảm ứng, Win 11, Sky)](laptop/laptop-dell-xps-13-dx13260-5953sky/) | 24.900.000đ
+- [Laptop Apple MacBook Pro 16 M5 Max (CPU 18 Core, GPU 40 Core, 48GB, 2TB, 16.2 inch Liquid Retina XDR, macOS) – 2026](laptop/laptop-apple-macbook-pro-16-m5-max-48gb-2tb/) | 134.990.000đ
+- [Laptop Apple MacBook Air 13 M4 (CPU 10 Core, GPU 10 Core, 24GB, 512GB, 13.6 inch Liquid Retina, sạc 70W, macOS) – 2025](laptop/laptop-apple-macbook-air-13-m4-24gb-512gb/) | 39.990.000đ
+- [Laptop ASUS Vivobook 16 M1652DA-MB044W (Ryzen 5 3501U, 8GB, 256GB, 16 inch WUXGA, Win 11, Bạc)](laptop/laptop-asus-vivobook-16-m1652da-mb044w/) | 16.490.000đ
+- [Laptop Lenovo IdeaPad Slim 3 16IWC11 83RS002KVN (Core 5 320, 8GB, 512GB, 16 inch WUXGA, Win 11, Xám)](laptop/laptop-lenovo-ideapad-slim-3-16iwc11-83rs002kvn/) | 22.990.000đ
+- [Laptop Lenovo LOQ 15IRH11E 83Y9003WVN (Core 5 205H, 16GB, 512GB, RTX 3050 6GB, 15.3 inch WUXGA 165Hz, Win 11, Xám)](laptop/laptop-lenovo-loq-15irh11e-83y9003wvn/) | 31.990.000đ
+- [Laptop Lenovo Yoga Slim 7 14ILL11 83R0003BVN (Core Ultra 5 226V, 16GB, 512GB, 14 inch WUXGA OLED, Win 11, Office)](laptop/laptop-lenovo-yoga-slim-7-14ill11-83r0003bvn/) | 34.990.000đ
+- [Laptop ASUS TUF Gaming F16 FX607VJR-TU320W (Core 5 205H, 16GB, 512GB, RTX 3050 6GB, 16 inch WUXGA 144Hz, Win 11, Xám)](laptop/laptop-asus-tuf-gaming-f16-fx607vjr-tu320w/) | 39.990.000đ
+- [Laptop Lenovo LOQ 15ARP10E 83S000DEVN (Ryzen 7 170, 16GB, 512GB, RTX 3050 6GB, 15.6 inch FHD 144Hz, Win 11, Xám)](laptop/laptop-lenovo-loq-15arp10e-83s000devn/) | 34.990.000đ
+- [Laptop ASUS Vivobook 15 X1504MA-BQ632W (Core 5 320, 8GB, 512GB, 15.6 inch FHD, Win 11, Bạc)](laptop/laptop-asus-vivobook-15-x1504ma-bq632w/) | 26.990.000đ
+- [Laptop ASUS Vivobook 14 X1404VA-EB2372W (Core 3 100U, 16GB, 256GB, 14 inch FHD, Win 11, Bạc)](laptop/laptop-asus-vivobook-14-x1404va-eb2372w/) | 19.490.000đ
+- [Laptop Acer Nitro ProPanel ANV16-I12-53VH (Core 5 205H, 16GB, 512GB, RTX 3050 4GB, 16 inch WUXGA 165Hz, Win 11, Xám)](laptop/laptop-acer-nitro-propanel-anv16-i12-53vh/) | 36.990.000đ
+- [Laptop Lenovo IdeaPad Slim 5 14IPH11 83S5000DVN (Core Ultra 5 322, 16GB, 512GB, 14 inch WUXGA OLED, Win 11, Xám)](laptop/laptop-lenovo-ideapad-slim-5-14iph11-83s5000dvn/) | 32.990.000đ
+- [Laptop ASUS ExpertBook P1 P1503CVAY-S73484W (Core 3 100U, 8GB, 256GB, 15.6 inch FHD, Win 11, Xám)](laptop/laptop-asus-expertbook-p1-p1503cvay-s73484w/) | 16.990.000đ
+- [Laptop ASUS Vivobook Go 14 E1404FA-EB1941W (Ryzen 5 7520U, 8GB, 512GB, 14 inch FHD, Win 11, Đen)](laptop/laptop-asus-vivobook-go-14-e1404fa-eb1941w/) | 22.990.000đ
+- [Laptop Acer Nitro V 15 ANV15-41-R1JY (Ryzen 5 6600H, 16GB, 512GB, RTX 3050 6GB, 15.6 inch FHD 165Hz, Win 11, Đen)](laptop/laptop-acer-nitro-v-15-anv15-41-r1jy/) | 22.990.000đ
+- [Laptop Thunderobot Gaming 911S (Core i5-13420H, 16GB, 512GB, RTX 3050 4GB, 15.6 inch FHD 144Hz, Win 11 Pro, Đen)](laptop/laptop-thunderobot-gaming-911s/) | 27.190.000đ
+- [Laptop Apple MacBook Air 13 M5 (CPU 10 Core, GPU 10 Core, 24GB, 1TB, 13.6 inch Liquid Retina, macOS) – 2026](laptop/laptop-apple-macbook-air-13-m5-24gb-1tb/) | 49.750.000đ
+- [Laptop ASUS Vivobook S16 S5608QA-MB354W (Snapdragon X X1-26-101, 16GB, 512GB, 16 inch WUXGA, Win 11, Xám)](laptop/laptop-asus-vivobook-s16-s5608qa-mb354w/) | 29.990.000đ
+- [Laptop ASUS Zenbook 14 UX3480QA-U1029W (Snapdragon X X1-26-100, 16GB, 512GB, 14 inch WUXGA OLED, Win 11, Hồng)](laptop/laptop-asus-zenbook-14-ux3480qa-u1029w/) | 34.490.000đ
+- [Laptop Apple MacBook Air 13 M5 (CPU 10 Core, GPU 10 Core, 24GB, 512GB, 13.6 inch Liquid Retina, sạc 70W, macOS) – 2026](laptop/laptop-apple-macbook-air-13-m5-24gb-512gb/) | 41.490.000đ
+- [Laptop Apple MacBook Pro 14 M5 (CPU 10 Core, GPU 10 Core, 24GB, 1TB, 14.2 inch Liquid Retina XDR, macOS) – 2025](laptop/laptop-apple-macbook-pro-14-m5-24gb-1tb/) | 60.490.000đ
+- [Laptop Apple MacBook Pro 14 M4 Pro (CPU 14 Core, GPU 20 Core, 24GB, 512GB, 14.2 inch XDR Nano-texture, macOS) – 2024](laptop/laptop-apple-macbook-pro-14-m4-pro-24gb-512gb-nano/) | 70.990.000đ
+- [Laptop Lenovo ThinkPad E16 Gen 3 21SR004XVN (Intel Core Ultra 5 225U, 16GB, 512GB, 16 inch WUXGA, Windows 11 Home, Đen)](laptop/laptop-lenovo-thinkpad-e16-gen-3-21sr004xvn/) | 38.700.000đ
+- [Laptop Thunderobot T-Book 15A (Ryzen 3 3200U, 8GB, 512GB, 15.6 inch FHD IPS, Win 11 Pro, Xám)](laptop/laptop-thunderobot-t-book-15a/) | 14.190.000đ
+- [Laptop Lenovo IdeaPad Slim 3 14IWC11 83RQ002PVN (Core 5 320, 8GB, 512GB, 14 inch WUXGA, Win 11, Xám)](laptop/laptop-lenovo-ideapad-slim-3-14iwc11-83rq002pvn/) | 22.990.000đ
+- [Laptop Lenovo LOQ 15IRX9 83DV01ALVN (Core i7-13650HX, 16GB, 512GB, RTX 4050 6GB, 15.6 inch FHD 144Hz, Win 11, Xám)](laptop/laptop-lenovo-loq-15irx9-83dv01alvn/) | 43.990.000đ
+- [Laptop Lenovo LOQ 15IRH11E 83Y9003YVN (Core 7 230H, 8GB, 512GB, RTX 3050 6GB, 15.3 inch WUXGA 165Hz, Win 11, Xám)](laptop/laptop-lenovo-loq-15irh11e-83y9003yvn/) | 38.990.000đ
+- [Laptop Apple MacBook Pro 14 M5 (CPU 10 Core, GPU 10 Core, 16GB, 1TB, 14.2 inch Liquid Retina XDR, macOS) – 2025](laptop/laptop-apple-macbook-pro-14-m5-16gb-1tb/) | 54.990.000đ
+- [Laptop Apple MacBook Pro 14 M6 (CPU 12 Core, GPU 12 Core, 24GB, 1TB, 14.2 inch Liquid Retina XDR, macOS) – 2026](laptop/laptop-apple-macbook-pro-14-m6-24gb-1tb/) | 60.490.000đ
+- [Laptop Apple MacBook Air 13 M5 (CPU 10 Core, GPU 10 Core, 16GB, 1TB, 13.6 inch Liquid Retina, macOS) – 2026](laptop/laptop-apple-macbook-air-13-m5-16gb-1tb/) | 44.250.000đ
+- [Laptop Apple MacBook Air 15 M5 (CPU 10 Core, GPU 10 Core, 16GB, 512GB, 15.3 inch Liquid Retina, macOS) – 2026](laptop/laptop-apple-macbook-air-15-m5-16gb-512gb/) | 41.990.000đ
+- [Laptop ASUS Gaming V16 V3607VU-TK416W (Core 5 210H, 16GB, 512GB, RTX 4050 6GB, 16 inch WUXGA 144Hz, Win11, Đen)](laptop/laptop-asus-gaming-v16-v3607vu-tk416w/) | 41.990.000đ
+- [Laptop ASUS Vivobook 14 X1404VA-EB2313W (Core 3 100U, 8GB, 256GB, 14 inch FHD IPS, Win11, Bạc)](laptop/laptop-asus-vivobook-14-x1404va-eb2313w/) | 16.490.000đ
+- [Laptop ASUS TUF Gaming A15 FA506NCG-HN396W (Ryzen 7 155, 8GB, 512GB, RTX 3050 4GB, 15.6 inch FHD 144Hz, Win11, Đen)](laptop/laptop-asus-tuf-gaming-a15-fa506ncg-hn396w/) | 25.990.000đ
+- [Laptop Acer Nitro ProPanel ANV15-52-50VA (Core 5 210H, 16GB, 512GB, RTX 3050 6GB, 15.6 inch FHD 180Hz, Win11, Đen)](laptop/laptop-acer-nitro-propanel-anv15-52-50va/) | 29.990.000đ
+- [Laptop Apple MacBook Pro 14 M6 (CPU 12 Core, GPU 12 Core, 32GB, 1TB, 14.2 inch Liquid Retina XDR, macOS) – 2026](laptop/laptop-apple-macbook-pro-14-m6-32gb-1tb/) | 65.990.000đ
+- [Laptop Asus ExpertBook P1403CVAY-516D4-50W (Intel Core 5 Processor 210H, ,14 inch FHD 60Hz, 16 GB, 512GB, Win 11, Xám)](laptop/laptop-asus-expertbook-p1403cvay-516d4-50w/) | 22.550.000đ
+- [Laptop Asus Vivobook 14 X1404MA-EB027W (Core 3 304, 8GB DDR5, 512GB, 14 inch FHD IPS, Win 11 Home, Bạc)](laptop/laptop-asus-vivobook-14-x1404ma-eb027w/) | 22.990.000đ
+- [Laptop Acer Aspire Lite 15 AL15-53P-56EC (Core 5 120U, 16GB DDR4, 512GB, 15.6 inch FHD IPS, Win 11 Home, Bạc)](laptop/laptop-acer-aspire-lite-15-al15-53p-56ec/) | 22.990.000đ
+- [Laptop Asus TUF Gaming A15 FA506NCG-HN329W (Ryzen 7 8845HS, RTX 3050 4GB, 16GB DDR5, 512GB, 15.6 inch FHD 144Hz, Win 11, Đen)](laptop/laptop-asus-tuf-gaming-a15-fa506ncg-hn329w/) | 27.990.000đ
+- [Laptop MSI Cyborg 15 A13UC-2082VN (Core i7-13620H, RTX 3050 4GB, 16GB DDR5, 512GB, 15.6 inch FHD 144Hz, Win 11)](laptop/laptop-msi-cyborg-15-a13uc-2082vn/) | 30.690.000đ
+- [Laptop Lenovo LOQ 15AHP11 83TN0040VN (Ryzen 7 250, RTX 5050 8GB, 16GB, 512GB, 15.3 inch WUXGA 165Hz, Win 11, Xám)](laptop/laptop-lenovo-loq-15ahp11-83tn0040vn/) | 46.990.000đ
+- [Laptop Apple MacBook Air M5 13 inch (CPU 10 Core, GPU 8 Core, 16GB, 512GB, 13.6 inch Liquid Retina, macOS) – 2026](laptop/laptop-apple-macbook-air-m5/) | 35.290.000đ
+- [Laptop Apple MacBook Pro 14 M5 Pro (CPU 15 Core, GPU 16 Core, 24GB, 1TB, 14.2 inch Liquid Retina XDR, macOS) – 2026](laptop/laptop-apple-macbook-pro-14-m5-pro/) | 79.690.000đ
+- [Laptop Apple MacBook Air M5 15 inch (CPU 10 Core, GPU 10 Core, 24GB, 1TB, 15.3 inch Liquid Retina, macOS) – 2026](laptop/laptop-apple-macbook-air-m5-15/) | 54.190.000đ
+- [Laptop Acer Aspire Go 15 AI AG15-52P-52WT (Ultra 5 115U/AI/16GB/512GB/15.6" FHD IPS/Win11/Bạc) – NX.JWKSV.001](laptop/laptop-acer-aspire-go-15-ai-ag1552p52wt/) | 21.990.000đ
+- [Laptop Gigabyte Gaming A16 GA6H-CMHH2VN893SH (i5-13420H, 16GB, 512GB, RTX 4050 6GB/16" WUXGA 165Hz, Win11, Đen)](laptop/laptop-gigabyte-gaming-a16-ga6hcmhh2vn893sh/) | Liên Hệ
+- [Laptop Dell Pro 15 Essential PV15250 VKVKD (Core 3 100U, 8GB, 512GB, 15.6" FHD 120Hz, Ubuntu, Đen)](laptop/laptop-dell-pro-15-essential-pv15250-vkvkd/) | 15.690.000đ
+- [Laptop ASUS Vivobook 14 X1407CA-LY203W (Ultra 5 225H, AI, 16GB, 512GB, 14" WUXGA, Win11, Bạc)](laptop/laptop-asus-vivobook-14-x1407caly203w/) | 24.890.000đ
+- [Laptop Apple MacBook Pro 14 M6 (CPU 12 Core, GPU 12 Core, 16GB, 1TB, 14.2 inch Liquid Retina XDR, macOS) – 2026](laptop/laptop-apple-macbook-pro-14-m6/) | 54.690.000đ
+- [Laptop Acer Aspire 7 A715-59G-59RD (Core 5 210H, 16GB, 512GB, RTX 3050 4GB, 15.6" FHD 144Hz, Win11) – NH.DXUSV.001](laptop/laptop-acer-aspire-7-a71559g59rd/) | 24.690.000đ
+- [Laptop Acer Aspire Lite 14 AL14-44P-R0SP (Ryzen 7 7730U/8GB/512GB/FHD+ IPS/Win11, Bạc) – NX.DMCSV.003](laptop/laptop-acer-aspire-lite-14-al1444pr0sp/) | 19.490.000đ
+- [Laptop Lenovo IdeaPad Slim 3 14IPH11 83UQ003PVN (Ultra 7 355, AI, 16GB, 512GB, 14" WUXGA, Win11)](laptop/laptop-lenovo-ideapad-slim-3-14iph11-83uq003pvn/) | 25.990.000đ
+- [Laptop Gaming Acer Nitro ProPanel ANV15-52-50RB (Core 5 210H, 16GB, 512GB, RTX 4050 6GB, 15.6" FHD 180Hz, Win11)](laptop/laptop-gaming-acer-nitro-propanel-anv155250rb/) | 32.490.000đ
+- [Laptop Gaming HP Victus 15-FA2451TX D17WPPA (i5-13420H, 16GB, 512GB, RTX 4050 6GB, 15.6" FHD 144Hz, Win11)](laptop/laptop-gaming-hp-victus-15fa2451tx-d17wppa/) | 29.490.000đ
+- [Laptop HP 250R G10 C3SH6AT (Core 5 120U, 8GB, 512GB SSD, 15.6" FHD IPS, Win11, 1 Year, Bạc)](laptop/laptop-hp-250r-g10-c3sh6at/) | 18.990.000đ
+- [Laptop Dell 14 DC14250 - DC4C5375W1 (Core 5 120U, 16GB DDR5, 512GB SSD, 14" FHD, OfficeH24+365, Win11, 2 Years)](laptop/laptop-dell-14-dc14250-dc4c5375w1/) | 27.990.000đ
+- [Laptop Apple MacBook Neo 13" A18 Pro 8GB 512GB Touch ID (2026) - Chính Hãng Apple Việt Nam](laptop/macbook-neo-13-a18-pro-8gb-512gb-touch-id-2026-chinh-hang-apple/) | 21.290.000đ
+- [Laptop Apple MacBook Neo 13" A18 Pro 8GB 256GB (2026) - Chính Hãng Apple Việt Nam](laptop/laptop-apple-macbook-neo-13-a18-pro-8gb-256gb-2026/) | 18.690.000đ
+- [Laptop Apple MacBook Air M4 13" 16GB 256GB (2025) - Chính Hãng Apple Việt Nam](laptop/laptop-apple-macbook-air-m4-13-16gb-256gb-2025-chinh-hang-apple-viet-nam/) | 24.990.000đ
+- [Laptop Apple MacBook Air M5 13 inch (10CPU/8GPU/16GB/512GB/13.6 inch Liquid Retina/macOS) – 2026](laptop/laptop-apple-macbook-air-m5-13-10cpu8gpu16gb512gb136-liquid-retinamacos-2026/) | 34.890.000đ
+- [Laptop ASUS Zenbook 14 UX3405CA-ST1713W (Ultra 5 225H/ Intel Arc /16GB/512GB/14](laptop/laptop-asus-zenbook-14-ux3405cast1713w/) | 32.490.000đ
+- [Laptop Lenovo IdeaPad Slim 3 14AHP10 83K9004RVN (Ryzen 7 155/8GB/512GB/14](laptop/laptop-lenovo-ideapad-slim-3-14ahp10-83k9004rvn/) | 20.490.000đ
+- [Laptop Lenovo LOQ 15IRH11E 83Y9003VVN (Core 5 205H, 8GB, SSD 512GB, RTX 3050 6GB, 15.3](laptop/laptop-lenovo-loq-15irh11e-83y9003vvn/) | 24.490.000đ
+- [Microsoft Surface Pro 12-inch Copilot+ PC 2110 (16GB Ram, 512 SSD, Snapdragon X Plus, 12inch, Win11, Platinum, 1Y)](laptop/microsoft-surface-pro-12inch-copilot-pc-2110/) | 39.990.000đ
+- [Laptop Lenovo ThinkPad E14 Gen 7 21SX00BNVN (Ultra 5 135H, 16GB DDR5, 512GB SSD, 14 inch WUXGA  60Hz, Windows 11 Home)](laptop/laptop-lenovo-thinkpad-e14-gen-7-21sx00bnvn/) | 35.100.000đ
+- [Laptop Lenovo Legion 5 15IPH11 83RW0023VN (Intel Core Ultra 7 356H, RTX 5060 8GB, 15.3 inch WQXGA OLED 165Hz, 16GB | 512GB, Win 11, Office, Đen)](laptop/laptop-lenovo-legion-5-15iph11-83rw0023vn/) | 57.890.000đ
+- [Laptop Dell Pro 15 Essential PV15250 (Core 3-100U, Ram 8GB, SSD 512GB, 15.6 inch, Ubuntu, 1Y, Đen)](laptop/laptop-dell-pro-15-essential-pv15250/) | 14.150.000đ
+- [Laptop HP EliteBook 6 G1i BQ9M9PT (Ultra 5 225H, 16GB, 512GB, Intel Graphics, 14 inch WUXGA IPS, Win 11)](laptop/laptop-hp-elitebook-6-g1i-bq9m9pt/) | 30.900.000đ
+- [Laptop ASUS ROG Strix SCAR 16 G635LX-RW192W (Intel Core Ultra 9 275HX, 64GB, 2TB, 16 inch 2.5K WQXGA, RTX 5090 24GB, Windows 11 Home, Đen)](laptop/laptop-asus-rog-strix-scar-16-g635lxrw192w/) | Liên Hệ
+- [Laptop Gaming Gigabyte G5 MF5 H2VN353KH (i7-13620H, 16GB, 512GB, RTX 4050, 15.6 inch FHD 144Hz, Win11)](laptop/laptop-gaming-gigabyte-g5-mf5-h2vn353kh/) | Liên Hệ
+- [Laptop MSI Sword 16 HX B14VEKG-856VN (I7-14700HX, 16GB RAM, 1TB PCIE, VGA 6GB RTX4050, 16.0 Inch FHD+)](laptop/laptop-msi-sword-16-hx-b14vekg856vn/) | Liên Hệ
+- [Laptop MSI Prestige 13 AI Evo A1MG 062VN (Ultra 7-155H, 32GB LPDDR5x, SSD 1TB, VGA Onboard, 13.3 QHD 2K8 OLED, 100% DCI-P3, Win11)](laptop/laptop-msi-prestige-13-ai-evo-a1mg-062vn/) | Liên Hệ
+- [Laptop Lenovo IdeaPad Slim 5 14AKP10 83HX001JVN (Ryzen AI 7 350, 32 GB, 1TB, Radeon 860M, 14 inch WUXGA, Win11)](laptop/laptop-lenovo-ideapad-slim-5-14akp10-83hx001jvn/) | Liên Hệ
+- [Laptop gaming Acer Nitro Lite 16 NL16 71G 71UJ (i7-13620H, 16GB RAM, 512GB SSD, RTX 3050, 16 Inch WUXGA 165Hz, Win11)](laptop/laptop-gaming-acer-nitro-lite-16-nl16-71g-71uj/) | 30.990.000đ
+- [Laptop Gaming HP OMEN MAX 16 ah0212TX C1WR1PA (Ultra 9 275HX, 64GB, 2TB SSD, 16.0 inch, 2560 x 1600, Win11)](laptop/laptop-gaming-hp-omen-max-16-ah0212tx-c1wr1pa-ultra-9-275hx-64gb-2tb-ssd-160-inch-2560-x-1600-win11/) | Liên Hệ
+- [Laptop Lenovo ThinkPad P14s Gen 5 T 21G2003NVA (Ultra 7 155H, RTX 500 Ada, 14.5 inch 3K, 32GB, 512GB, NoOS, Đen)](laptop/laptop-lenovo-thinkpad-p14s-gen-5-t-21g2003nva/) | Liên Hệ
+- [Laptop LENOVO THINKPAD E14 GEN 5 21JK00H4VA (INTEL CORE I5-13420H,  16GB RAM, 512GB SSD, WF &BT, 14 INCH WUXGA 300N, NO OS)](laptop/laptop-lenovo-thinkpad-e14-gen-5-21jk00h4va/) | Liên Hệ
+- [Laptop HP ENVY X360 13-BF0092TU 76V59PA (CORE I7-1250U, 8GB RAM, 512GB SSD, INTEL GRAPHICS, 13.3INCH 2.8K TOUCH, WEBCAM, 4 CELL, WLAN AX+BT, PEN, WIN11 HOME 64)](laptop/laptop-hp-envy-x360-13bf0092tu-76v59pa/) | Liên Hệ
+- [Laptop HP ELITEBOOK 640 G10 873H3PA (CORE I7-1355U, 16GB RAM, 512GB SSD, INTEL GRAPHICS, 14 INCH FHD, WEBCAM, 3 CELL, WLAN AX+BT, FINGERPRINT, SMCARD, WIN11 HOME 64)](laptop/laptop-hp-elitebook-640-g10-873h3pa/) | 32.700.000đ
+- [Laptop HP ELITEBOOK 640 G10 873H2PA (CORE I7-1355U, 16GB RAM, 512GB SSD, INTEL GRAPHICS, 14 INCH FHD, WEBCAM, 3 CELL, WLAN AX+BT, FINGERPRINT, SMCARD, WIN11 HOME 64)](laptop/laptop-hp-elitebook-640-g10-873h2pa/) | Liên Hệ
+- [Laptop HP ELITEBOOK 640 G10 873G4PA (CORE I5-1335U, 16GB RAM, 512GB SSD, INTEL GRAPHICS, 14 INCH FHD, WEBCAM, 3 CELL, WLAN AX+BT, FINGERPRINT, SMCARD, WIN11 HOME 64)](laptop/laptop-hp-elitebook-640-g10-873g4pa/) | Liên Hệ
+- [Laptop HP ELITEBOOK 640 G10 873G2PA (CORE I5-1335U, 8GB RAM, 512GB SSD, INTEL GRAPHICS, 14 INCH FHD, WEBCAM, 3 CELL, WLAN AX+BT, FINGERPRINT, SMCARD, WIN11 HOME 64)](laptop/laptop-hp-elitebook-640-g10-873g2pa/) | Liên Hệ
+- [Laptop HP 15S-FQ5144TU 7C0R8PA (I7-1255U, 16GB, 512GB SSD, 15.6INCH FHD, Win11 Home 64)](laptop/laptop-hp-15sfq5144tu-7c0r8pa/) | Liên Hệ
+- [Laptop HP PROBOOK 450 G10 9H8V8PT (CORE I5-1340P, 16GB RAM, 512GB SSD, INTEL GRAPHICS, 15.6INCH FHD TOUCH, WEBCAM, 3 CELL, WLAN AX+BT, FINGERPRINT, WIN11 HOME 64SILVER)](laptop/laptop-hp-probook-450-g10-9h8v8pt/) | Liên Hệ
+- [Laptop HP PROBOOK 450 G10 873L0PA (CORE I7-1360P, 16GB RAM, 512GB SSD, INTEL GRAPHICS, 15.6 INCH FHD TOUCH, WEBCAM, 3 CELL, WLAN AX+BT, FINGERPRINT, WIN11 HOME 64)](laptop/laptop-hp-probook-450-g10-873l0pa/) | Liên Hệ
+- [Laptop HP PROBOOK 440 G10 873C1PA (CORE I7-1360P, 16GB RAM, 512GB SSD, INTEL GRAPHICS, 14 INCH FHD TOUCH, WEBCAM, 3 CELL, WLAN AX+BT, FINGERPRINT, WIN11 HOME 64)](laptop/laptop-hp-probook-440-g10-873c1pa/) | Liên Hệ
+- [Laptop HP PROBOOK 440 G10 873B2PA (CORE I5-1340P, 16GB RAM, 512GB SSD, INTEL GRAPHICS, 14 INCH FHD TOUCH, WEBCAM, 3 CELL, WLAN AX+BT, FINGERPRINT, WIN11 HOME 64)](laptop/laptop-hp-probook-440-g10-873b2pa/) | Liên Hệ
+- [Laptop HP 15-FD0237TU 9Q972PA (CORE I5-1334U, 8GB RAM, 512GB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WEBCAM, 3 CELL, WLAN AX+BT, WIN11 HOME 64)](laptop/laptop-hp-15fd0237tu-9q972pa/) | Liên Hệ
+- [Laptop HP 15-FD0235TU 9Q970PA (CORE I5-1334U, 16GB RAM, 512GB SSD, INTEL GRAPHICS, 15.6INCH FHD, WEBCAM, 3 CELL, WLAN AX+BT, WIN11 HOME 64)](laptop/laptop-hp-15fd0235tu-9q970pa/) | Liên Hệ
+- [Laptop HP 15S-FQ5228TU 8U240PA (CORE I3-1215U, 8GB RAM, 512GB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WEBCAM, 3 CELL, WLAN AC+BT, WIN11 HOME 64)](laptop/laptop-hp-15sfq5228tu-8u240pa/) | Liên Hệ
+- [Laptop HP 15S-FQ5231TU 8U241PA (CORE I3-1215U, 8GB RAM, 256GB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WEBCAM, 3 CELL, WLAN AC+BT, WIN11 HOME 64)](laptop/laptop-hp-15sfq5231tu-8u241pa/) | Liên Hệ
+- [Laptop HP 15-FD1062TU 9Z2Y0PA (CORE ULTRA 5-125H, 16GB RAM, 1TB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WEBCAM, 3 CELL, WLAN AX+BT, WIN11 HOME 64)](laptop/laptop-hp-15fd1062tu-9z2y0pa/) | Liên Hệ
+- [Laptop HP 15-FD1060TU 9Z2X8PA (CORE ULTRA 7-155H, 16GB RAM, 512GB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WEBCAM, 3 CELL, WLAN AX+BT, WIN11 HOME 64, NATURAL SILVER)](laptop/laptop-hp-15fd1060tu-9z2x8pa/) | Liên Hệ
+- [Laptop HP 15-FD1058TU 9Z2X6PA (ULTRA 7-155H, 16GB RAM, 1TB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WEBCAM, 3 CELL, WLAN AX+BT, WIN 11 HOME 64)](laptop/laptop-hp-15fd1058tu-9z2x6pa/) | Liên Hệ
+- [Laptop HP 15-FD1045TU 9Z2X1PA (Core 5-120U, 16GB, 512GB, 15.6 inch FHD)](laptop/laptop-hp-15fd1045tu-9z2x1pa/) | Liên Hệ
+- [Laptop HP 15-FD1043TU 9Z2W9PA (CORE 5-120U,16GB RAM, 1TB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WEBCAM, 3 CELL, WLAN AX+BT, WIN11 HOME 64, NATURAL SILVER)](laptop/laptop-hp-15fd1043tu-9z2w9pa/) | Liên Hệ
+- [Laptop HP 15-FD1039TU 9Z2W7PA (CORE 7-150U, 16GB RAM, 512GB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WEBCAM, 3 CELL, WLAN AX+BT, WIN11 HOME 64, NATURAL SILVER)](laptop/laptop-hp-15fd1039tu-9z2w7pa/) | Liên Hệ
+- [Laptop DELL LATITUDE 3440 71038103 (I7-1355U, 16GB RAM, 512GB SSD, INTEL IRIS XE GRAPHICS, 14 INCH FHD, 3C 42WH, AX+BT, WIN 11 HOME)](laptop/laptop-dell-latitude-3440-71038103/) | Liên Hệ
+- [Laptop DELL LATITUDE 3440 L3440-i51335U-08512GW (I5-1335U, 8GB RAM, 512GB SSD,14 INCH FHD, 3 CELLS, WIN 11)](laptop/laptop-dell-latitude-3440-l3440i51335u08512gw/) | Liên Hệ
+- [Laptop HP 14-ep0112TU 8C5L1PA (i5 -1335U, 16GB DDR4, 512GB SSD, 14 Inch FHD, Wlax, BT5, 3C4 1WHr, W11SL, BẠC)](laptop/laptop-hp-14-ep0112tu-8c5l1pa/) | 20.900.000đ
+- [Laptop HP 240 G10 9H2E5PT (i7-1355U, 8GB RAM, 512GB SSD, 14.0 Inch FHD, WL, BT, 3C, W11SL, BẠC)](laptop/laptop-hp-240-g10-9h2e5pt/) | 22.800.000đ
+- [Laptop HP Pavilion 14-dv2075TU 7C0W2PA (i5-1235U, 8GB RAM, 512GB SSD, Intel Graphics, 14 Inch FHD, Webcam, 3 Cell, Wlan ax+BT, Win11 Home 64, Natural Silver)](laptop/laptop-hp-pavilion-14dv2075tu-7c0w2pa/) | Liên Hệ
+- [Laptop HP 240 G10 9H2E3PT (i5-1335U, 8GB RAM, 512GB SSD, 14.0 Inch FHD, WL, BT, 3C, W11SL, BẠC)](laptop/laptop-hp-240-g10-9h2e3pt/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2063TX 7C0Q2PA (i5-1235U, 8GB DDR4, 512GB SSD, 15.6 Inch FHD, Wlac, BT5, 3C41WHr, ALUp, W11SL, 2G_MX550, BẠC)](laptop/laptop-hp-pavilion-15-eg2063tx-7c0q2pa/) | Liên Hệ
+- [Laptop DELL LATITUDE 5340 71021490 (I5-1335U, 8GB RAM, 256GB SSD, INTEL IRIS XE GRAPHICS, 13.3 INCH FHD, UBUNTU)](laptop/laptop-dell-latitude-5340-71021490/) | Liên Hệ
+- [Laptop LENOVO THINKPAD X1 CARBON GEN 11 21HNS5E600 (I7-1370P, 32GB RAM, 512GB SSD, Intel Iris Xe Graphics, 14 Inch WUXGA, No OS)](laptop/laptop-lenovo-thinkpad-x1-carbon-gen-11-21hns5e600/) | Liên Hệ
+- [Laptop LENOVO THINKPAD X13 GEN 4 21EXS0EK00 (I7-1355U, 32GB RAM, 512GB SSD, 13.3 Inch WUXGA, Iris Xe Graphics, No OS)](laptop/laptop-lenovo-thinkpad-x13-gen-4-21exs0ek00/) | Liên Hệ
+- [Laptop LENOVO THINKPAD X13 GEN 4 21EXS0EJ00 (I5-1335U, 16GB RAM, 512GB SSD, 13.3 WUXGA, Iris Xe Graphics, No OS)](laptop/laptop-lenovo-thinkpad-x13-gen-4-21exs0ej00/) | Liên Hệ
+- [Laptop LENOVO THINKPAD T14S GEN 4 21F6S0C200 (I7-1355U, 32GB RAM, 512GB SSD, Intel Iris Xe Graphics, 14 Inch WUXGA, No OS)](laptop/laptop-lenovo-thinkpad-t14s-gen-4-21f6s0c200/) | Liên Hệ
+- [Laptop ASUS ExpertBook B1 B1402CBA-NK1560W (I5-1235U, 8GB RAM, 512GB SSD, Intel UHD Graphics, 14 Inch FHD, Win 11 Home)](laptop/laptop-asus-expertbook-b1-b1402cba-nk1560w/) | Liên Hệ
+- [Laptop ASUS ExpertBook B1 B1402CBA-NK1583W (I5-1235U, 8GB RAM, 256GB SSD, Intel UHD Graphics, 14 Inch FHD, Win 11 Home)](laptop/laptop-asus-expertbook-b1-b1402cba-nk1583w/) | Liên Hệ
+- [Laptop HP 240 G9 6L1X7PA (i3-1215U, 8 GB RAM, 256 SSD, 14 inch FHD, Intel Iris Xe Graphics, Win 10 Home)](laptop/laptop-hp-240-g9-6l1x7pa/) | Liên Hệ
+- [Laptop HP PAVILION 14-DV2076TU 7C0P4PA (I5-1235U, 8GB RAM, 256GB SSD, INTEL GRAPHICS, 14 INCH FHD, WIN11 HOME 64)](laptop/laptop-hp-pavilion-14-dv2076tu-7c0p4pa/) | Liên Hệ
+- [Laptop Lenovo Thinkpad T14 Gen 4 21HD006BVA (I5-1335U, 16GB RAM, 512GB SSD, 14INCH 2.2K IPS)](laptop/laptop-lenovo-thinkpad-t14-gen-421hd006bva/) | Liên Hệ
+- [Laptop Dell XPS 13 9315 (i7-1250U, 32GB RAM, 1TB SSD, 13.4 Inch FHD+, Intel Iris Xe Graphics, Windows 11)](laptop/laptop-dell-xps-13-9315-i7-1250u/) | Liên Hệ
+- [Laptop Dell XPS 13 9315 (i7-1250U, 16GB RAM, 512GB SSD, 13.4 Inch FHD+, Intel Iris Xe Graphics, Windows 11)](laptop/laptop-dell-xps-13-9315/) | Liên Hệ
+- [Laptop HP Pavilion 15-EG2089TU 7C0R1PA (i7-1260P, 8GB RAM, 512GB SSD, 15.6 Inch FHD, Windows 11 Home SL)](laptop/laptop-hp-pavilion-15-eg2089tu-7c0r1pa/) | Liên Hệ
+- [Laptop HP 240 G9 6L1Y2PA (i5-1235U, 8GB RAM, 512G SSD, Intel Iris X Graphics, 14 Inch FHD+, Windows 11 Home)](laptop/laptop-hp-240-g9-6l1y2pa/) | Liên Hệ
+- [Laptop Dell Latitude E7470 P61G001 hàng like new Full Box Bảo hành 3 tháng (I5-6200, RAM 8GB, SSD 256GB, Cảm ứng 2K)](laptop/laptop-dell-7470-hang-like-new-full-box/) | Liên Hệ
+- [Laptop HP Elitebook 630 G9 6M145PA (i7-1255U/ RAM 8GD4/ 512G SSD/ 13.3FHD/ Win 11)](laptop/laptop-hp-elitebook-630-g9-6m145pa-i71255u/) | Liên Hệ
+- [Laptop HP Elitebook 630 G9 6M143PA (i5-1235U/ RAM 8GD4/ 512GSSD/ 13.3FHD/ Win 11S)](laptop/laptop-hp-elitebook-630-g9-6m143pa/) | Liên Hệ
+- [Laptop MSI GF63 Thin 11SC-664VN (i5-11400H/ RAM 8GB/ 512GB SSD/ GTX 1650 4GB/ 15.6 FHD/ Win11/ Đen)](laptop/laptop-msi-gf63-thin-11sc664vn-i511400h-ram-8gb-512gb-ssd-gtx-1650-4gb-156-fhd-win11-den/) | Liên Hệ
+- [Laptop MSI GF63 Thin 11UC 443VN (i5 11400H/ RAM 8GB/ 512GB SSD/ RTX3050 4GB/ 15.6inch FHD)](laptop/laptop-msi-gf63-thin-11uc-443vn-i5-11400h/) | Liên Hệ
+- [Laptop MSI Modern 15 A11M-1024VN (i5-1155G7/ RAM 8GB/ SSD 512GB/ 15.6 inch FHD/ Win10)](laptop/laptop-msi-modern-15-a11m1024vn-i5-1155g7/) | Liên Hệ
+- [Laptop HP ProBook 440 G9 6M0X3PA (i5-1235U/ RAM 8GB/ SSD 512GB/ 14 inch FHD/ Win11 Home 64)](laptop/laptop-hp-probook-440-g9-6m0x3pa-i5-1235u/) | Liên Hệ
+- [Laptop HP ProBook 450 G9 6M107PA (Core i7-1260P/ RAM 16GB/ 512GB SSD/ 15.6 inch FHD/ Win11 Home 64)](laptop/laptop-hp-probook-450-g9-6m107pa-core-i7-1260p/) | Liên Hệ
+- [Laptop Asus ExpertBook P2451FA BV3111 (i3 10110U/4GB RAM/256GB SSD/14 FHD/Dos/Đen)](laptop/laptop-asus-expertbook-p2451fa-bv3111/) | Liên Hệ
+- [Laptop Dell XPS 13 DX13260 71102177 (Core 5 320, 16GB, 512GB, 13.4 inch 2.5K 120Hz cảm ứng, Win 11, Office, Sky)](laptop/laptop-dell-xps-13-dx13260-71102177/) | 46.990.000đ
+- [Laptop Dell Inspiron 14 5441 71092476 (Snapdragon X X1-26-100, 16GB, 512GB, 14 inch FHD+, Win 11, Office, Xám)](laptop/laptop-dell-inspiron-14-5441-71092476/) | 28.990.000đ
+- [Laptop Dell 15 DC15250 71084746 (Core i5-1334U, 16GB, 512GB, 15.6 inch FHD 120Hz, Win 11, Office, Bạc)](laptop/laptop-dell-15-dc15250-71084746/) | 25.990.000đ
+- [Laptop Lenovo LOQ 15IRH11E 83Y9003XVN (Core 7 230H, 16GB, 512GB, RTX 3050 6GB, 15.3 inch WUXGA 165Hz, Win 11, Xám)](laptop/laptop-lenovo-loq-15irh11e-83y9003xvn/) | 43.990.000đ
+- [Laptop Lenovo V14 G5 IRL 83HD005JVN (Core i5-13420H, 16GB, 512GB, 14 inch FHD, Win 11, Xám)](laptop/laptop-lenovo-v14-g5-irl-83hd005jvn/) | 27.990.000đ
+- [Laptop MSI Cyborg 15 Black Edition A13VEO-2610VN (Core i5-13420H, 16GB, 512GB, RTX 4050 6GB, 15.6 inch 144Hz, Win 11)](laptop/laptop-msi-cyborg-15-black-edition-a13veo-2610vn/) | 31.990.000đ
+- [Laptop Apple MacBook Pro 16 PROLED XDR M5 Max (CPU 18 Core, GPU 32 Core, 36GB, 2TB, 16.3 inch OLED, macOS) 2026](laptop/laptop-apple-macbook-pro-16-proled-xdr-m5-max-36gb-2tb/) | 130.990.000đ
+- [Laptop Acer Predator Helios Neo 16S PHN16S-I51-98CX (Ultra 9 386H, 16GB, 512GB, RTX 5060 8GB, 16 inch OLED 165Hz, Win11)](laptop/laptop-acer-predator-helios-neo-16s-phn16s-i51-98cx/) | 72.990.000đ
+- [Laptop ASUS ROG Strix G16 G614PH-TS118W (Ryzen 9 8940HX, 16GB, 512GB, RTX 5050 8GB, 16 inch 2.5K 300Hz, Win 11)](laptop/laptop-asus-rog-strix-g16-g614ph-ts118w/) | 52.990.000đ
+- [Laptop ASUS Vivobook 16 M1652DA-MB212W (Ryzen 5 3501U, 16GB, 512GB, 16 inch WUXGA, Win 11, Bạc)](laptop/laptop-asus-vivobook-16-m1652da-mb212w/) | 21.490.000đ
+- [Laptop Lenovo Yoga Slim 7 14IPH11 83QM002EVN (Core Ultra 7 355, 32GB, 1TB, 14 inch OLED WUXGA, Win 11, Office)](laptop/laptop-lenovo-yoga-slim-7-14iph11-83qm002evn/) | 55.990.000đ
+- [Laptop Acer Swift Air 14 SFA14-I31-36GM (Core 3 304, 12GB, 512GB, 14 inch WUXGA 120Hz, Win 11)](laptop/laptop-acer-swift-air-14-sfa14-i31-36gm/) | 21.990.000đ
+- [Laptop ASUS Vivobook Go 15 E1504FA-BQ4821W (Ryzen 5 40, 8GB, 512GB, 15.6 inch FHD, Win 11, Bạc)](laptop/laptop-asus-vivobook-go-15-e1504fa-bq4821w/) | 22.990.000đ
+- [Laptop Thunderobot T-Book 15N (Core i5-13420H, 16GB, 512GB, 15.6 inch FHD, Win 11 Pro)](laptop/laptop-thunderobot-t-book-15n-i5-13420h-16gb-512gb/) | 20.990.000đ
+- [Laptop ASUS Gaming V16 V3607VJ-RP071W (Core 5 210H, 16GB, 512GB, RTX 3050 6GB, 16 inch WUXGA 144Hz, Win 11)](laptop/laptop-asus-gaming-v16-v3607vj-rp071w/) | 29.990.000đ
+- [Laptop Lenovo Legion 5 15AHP11 83Q7001HVN (Ryzen 7 250, 16GB, 512GB, RTX 5050 8GB, 15.3 inch OLED 2.5K 165Hz, Win 11)](laptop/laptop-lenovo-legion-5-15ahp11-83q7001hvn/) | 55.990.000đ
+- [Laptop Asus Zenbook 14 UX3405CA-ST630W (Ultra 7 255H/16GB/512GB/14](laptop/laptop-asus-zenbook-14-ux3405cast630w/) | 35.990.000đ
+- [Laptop Lenovo ThinkPad P16s Gen 4 (Ultra 7 265H, Ram 32GB, 512GB SSD, VGA RTX1000_8GB, 16 inch WUXGA, No OS, 3 Yrs Premier Support)](laptop/laptop-lenovo-thinkpad-p16s-gen-4/) | 90.000.000đ
+- [Máy tính xách tay HP ZBook 8 G2i 14 Mobile Workstation DS3W8AT (Ultra 7 366H, RAM 48GB, 1TB SSD, Intel Graphics, 14 WUXGA, Win 11 Pro)](laptop/may-tinh-xach-tay-hp-zbook-8-g2i-14-mobile-workstation-ds3w8at/) | 64.990.000đ
+- [Laptop ASUS Vivobook 14 X1404VAP-V14.C58256 (Core 5 120U, 8GB, 256GB, 14 inch FHD, Intel Graphics, Win 11 Home, Quiet Blue)](laptop/laptop-asus-vivobook-14-x1404vapv14c58256/) | 16.320.000đ
+- [Laptop HP 15-FD1899NR (Intel Core 7 150U, 16GB DDR4, 512GB, 15.6 inch FHD, Wi-Fi 6, Windows 11 Home, Natural Silver)](laptop/laptop-hp-15fd1899nr/) | 22.490.000đ
+- [Laptop HP 15-FC0235DX (AMD Ryzen 7 7730U, 16GB DDR4, 512GB, 15.6 inch FHD IPS, Windows 11 Home, Natural Silver)](laptop/laptop-hp-15fc0235dx/) | 20.990.000đ
+- [Laptop Dell 16 DC16251_P131F001 (Intel Core 5 120U, 8GB DDR5, 512GB, 16 inch FHD+ Touchscreen, Windows 11, Silver, Nhập Khẩu)](laptop/laptop-dell-16-dc16251p131f001/) | 18.490.000đ
+- [Laptop MSI Titan 18 HX A2WJ-1200VN (Core Ultra 9 290HX Plus, 96GB DDR5, 2TB, 18 inch UHD+ MiniLED 240Hz, Win 11 Home, Đen)](laptop/laptop-msi-titan-18-hx-a2wj1200vn/) | 190.990.000đ
+- [Laptop MSI Raider 16 HX B2WH-258VN (Core Ultra 9 275HX, 32GB DDR5, 1TB, 16 inch QHD+ 240Hz, Win 11 Home)](laptop/laptop-msi-raider-16-hx-b2wh-258vn/) | 83.950.000đ
+- [Laptop Gaming MSI Stealth 18 HX AI A2XWJG 073VN (Core Ultra 9 275HX, 64GB, 2TB, RTX 5090 24GB, 18 inch UHD+ Mini LED 120Hz, Win 11 Home, Đen)](laptop/laptop-gaming-msi-stealth-18-hx-ai-a2xwjg-073vn/) | 148.900.000đ
+- [Laptop MSI Crosshair A16 HX MLG Edition E8WGK-093VN (Ryzen 9 8940HX, 16GB DDR5, 1TB, RTX 5070 8GB, 16 inch QHD+ 240Hz, Windows 11 Home, Trắng)](laptop/laptop-msi-crosshair-a16-hx-mlg-edition-e8wgk093vn/) | 65.950.000đ
+- [Laptop MSI Crosshair A16 HX MLG Edition E8WFK-067VN (Ryzen 9 8940HX, 16GB, 1TB, RTX 5060 8GB, 16 inch QHD+ 240Hz, Win 11, Trắng)](laptop/laptop-msi-crosshair-a16-hx-mlg-edition-e8wfk067vn/) | 59.950.000đ
+- [Laptop HP  14-em0023AU D0BG7PA (Ryzen 5 7520U, 16GB DDR4, 512GB, 14 inch FHD, Win 11 Home)](laptop/laptop-hp-14em0023au-d0bg7pa/) | 25.890.000đ
+- [Laptop MSI Crosshair 16 HX E14WEK-077VN (i7-14650HX, 16GB, 1TB, 16 inch IPS QHD+ 240Hz, RTX 5050, Windows 11 Home)](laptop/laptop-msi-crosshair-16-hx-e14wek077vn/) | 52.890.000đ
+- [Laptop MSI Crosshair 16 HX AI D2XWFKG-036VN (Intel Core Ultra 7 255HX, RTX 5060, 16 inch QHD+ 240Hz, 16GB, 1TB, Win 11, Xám)](laptop/laptop-msi-crosshair-16-hx-ai-d2xwfkg036vn/) | 52.850.000đ
+- [Laptop MSI Prestige N16 Flip AI+ C1XMT-017VN (NVIDIA RTX Spark N1X, 64GB, 2TB, 16 inch OLED 2.8K Cảm Ứng, NVIDIA Blackwell RTX, Windows 11 Pro)](laptop/laptop-msi-prestige-n16-flip-ai-c1xmt017vn/) | 139.890.000đ
+- [Laptop MSI Prestige N16 Flip AI+ C1XMT-016VN (NVIDIA RTX Spark N1X, 128GB, 2TB, 16 inch Tandem OLED UHD+ 120Hz, NVIDIA Blackwell RTX, Windows 11)](laptop/laptop-msi-prestige-n16-flip-ai-c1xmt016vn/) | 222.990.000đ
+- [Laptop MSI Prestige 16 AI+ C3MG-024VN (Intel Core Ultra X9 processor 388H, Intel Arc, 16 inch 2.8K OLED, 32GB, 1TB, Win 11)](laptop/laptop-msi-prestige-16-ai-c3mg024vn/) | 56.890.000đ
+- [Laptop MSI Prestige 13 AI+ A3MG-036VN (Intel Core Ultra 9 386H, Intel Arc graphics, 13.3 inch 2.8K, 32GB, 1TB, Windows 11 Home, Xám)](laptop/laptop-msi-prestige-13-ai-a3mg036vn/) | 53.890.000đ
+- [Laptop MSI Modern 16S AI+ G3MG-058VN (Intel Core Ultra 7 355,  32GB, 1TB, Intel Graphics, 16 inch FHD+ OLED, Win 11, Xám)](laptop/laptop-msi-modern-16s-ai-g3mg058vn/) | 42.850.000đ
+- [Laptop MSI Modern 16S G3MG-016VN (Intel Core 7 350, 16GB, 1TB, Intel Graphics, 16 inch FHD 120Hz, Win 11, Xám)](laptop/laptop-msi-modern-16s-g3mg016vn/) | 32.950.000đ
+- [Laptop MSI Modern 14 F1MG-432VN (Intel Core 5 120U, 16GB, 512GB, 14 inch FHD IPS, Windows 11 Home, Bạc)](laptop/laptop-msi-modern-14-f1mg432vn/) | 20.990.000đ
+- [Laptop Acer Gaming Nitro ProPanel ANV16S-41-R337 (AMD Ryzen 7 260, 8GB, 16GB, 16 inch, Windows 11 Home)](laptop/laptop-acer-gaming-nitro-propanel-anv16s41r337-amd-ryzen-7-260-8gb-16gb-16-inch-windows-11-home/) | 41.200.000đ
+- [Laptop Acer Gaming Nitro Lite 16 NL16-71G-56WQ (Intel Core i5-13420H, 16GB DDR5, 512GB, 16 inch, Windows 11 Home)](laptop/laptop-acer-gaming-nitro-lite-16-nl1671g56wq-intel-core-i513420h-16gb-ddr5-512gb-16-inch-windows-11-home/) | Liên Hệ
+- [Laptop gaming Acer Nitro ProPanel ANV15-52-72BM (Intel Core i7-13620H, 16GB DDR4, 512GB, 15.6 inch FHD, Windows 11 Home)](laptop/laptop-gaming-acer-nitro-propanel-anv155272bm/) | 33.980.000đ
+- [Laptop MSI Modern 15 F1MG-1225VN (Intel Core 5 120U, 16GB DDR4, 512GB, 15.6 inch FHD, Windows 11 Home)](laptop/laptop-msi-modern-15-f1mg1225vn/) | 18.900.000đ
+- [Laptop MSI Prestige 13 AI+ Evo A2VMG-040VN (Intel Core Ultra 7 258V, 32GB, 1TB, 13.3 Inch, Windows 11 Home)](laptop/laptop-msi-prestige-13-ai-evo-a2vmg040vn/) | 41.900.000đ
+- [Laptop Dell Pro 15 Essential PV15250 (Core i7-1355U, 8GB DDR5, 512GB, 15.6 inch FHD)](laptop/laptop-dell-pro-15-essential-pv15250-core-i71355u-8gb-ddr5-512gb-156-inch-fhd/) | Liên Hệ
+- [Laptop MSI Katana 15 B13VEK-2440VN (Core i7-13620H, 16GB, 1TB, 15.6 inch FHD, Windows 11 Home)](laptop/laptop-msi-katana-15-b13vek2440vn/) | 33.950.000đ
+- [Laptop Asus ExpertBook P1503CVA-C5H08-50W (Intel Core 5 210H, 8GB DDR5, 512GB, 15.6 inch, Wi-Fi 6, Windows 11 Home, Fingerprint)](laptop/laptop-asus-expertbook-p1503cvac5h0850w/) | Liên Hệ
+- [Laptop Asus ExpertBook P1403CVA-C5H08-50W (Intel Core 5 210H, 8GB, SSD 512GB, 14 inch, Windows 11 Home, Wi-Fi 6, Fingerprint)](laptop/laptop-asus-expertbook-p1403cvac5h0850w/) | 20.990.000đ
+- [Laptop Laptop gaming MSI Katana 15 HX_B14WEK 027VN (Intel Core i7-14650HX, 32GB DDR5, SSD 512GB, 15.6 inch, Windows 11 Home)](laptop/laptop-laptop-gaming-msi-katana-15-hxb14wek-027vn/) | 45.950.000đ
+- [Laptop Gigabyte AERO X16_1VH93VNC94AH (AMD Ryzen™ AI 7 350, 16GB DDR5, SSD 1TB, 16 inch QHD, Windows 11 Home)](laptop/laptop-gigabyte-aero-x161vh93vnc94ah/) | 43.350.000đ
+- [Laptop Gigabyte A16 GA63H_3VHK3VN893SH (AMD Ryzen 7 260, 16GB DDR5, SSD 512GB, 16 inch FHD, Windows 11)](laptop/laptop-gigabyte-a16-ga63h3vhk3vn893sh/) | 37.450.000đ
+- [Laptop Gigabyte Gaming A16 GA63H_ 3THK3VN893SH (AMD Ryzen™ 7 260, 16GB, 512GB, 16 inch, Windows 11 Home)](laptop/laptop-gigabyte-gaming-a16-ga63h-3thk3vn893sh/) | 34.910.000đ
+- [Laptop ASUS B1503CVA-S78655W (Intel Core 5 120U, 8GB DDR5, 512GB SSD, 15.6 inch FHD, Windows 11 Home)](laptop/laptop-asus-b1503cvas78655w/) | Liên Hệ
+- [Laptop HP EliteBook 640 G10 BH3E4PT (Intel Core i7-1335U, 16GB, 512GB, Intel Iris Xe, 14 inch FHD, Win 11, Bạc)](laptop/laptop-hp-elitebook-640-g10-bh3e4pt/) | 32.100.000đ
+- [Laptop HP EliteBook 640 G10 BH3E3PT (Intel Core i5-1335U, 16GB, 512GB, Intel Iris Xe, 14 inch FHD, Win 11, Bạc)](laptop/laptop-hp-elitebook-640-g10-bh3e3pt/) | Liên Hệ
+- [Laptop Dell Pro 15 Essential PV 15250 P112F013 (Intel i5-1334U, 8GB, 512GB SSD, 15.6 inch FHD, Intel Graphics DOS, Nhập Khẩu)](laptop/laptop-dell-pro-15-essential-pv-15250-p112f013/) | Liên Hệ
+- [Laptop HP Probook 445 G10 9H8X7PT (AMD Ryzen 7 7730U, 16GB, 512GB, AMD Radeon, 14 inch FHD IPS, Win 11, Bạc)](laptop/laptop-hp-probook-445-g10-9h8x7pt/) | Liên Hệ
+- [Laptop HP ENVY x360 14-fa0095AU AY8U5PA (AMD Ryzen 7 8840HS, 16GB, 512GB, AMD Radeon, 14 inch 3K OLED, Cảm ứng, Win 11, Bạc)](laptop/laptop-hp-envy-x360-14fa0095au-ay8u5pa/) | Liên Hệ
+- [Laptop Gaming HP OMEN 14-fb0135TX AY8V1PA (Intel Core Ultra 7 155H, RTX 4060 8GB, 14 inch 2.8K OLED 120Hz, 16GB, 1TB, Win 11)](laptop/laptop-gaming-hp-omen-14fb0135tx-ay8v1pa/) | Liên Hệ
+- [Laptop Asus ROG Zephyrus DUO 16 GX651AX-SR050WS (Core Ultra 9 386H, RTX 5090, 16-inch 3K cảm ứng, 64GB, 2TB, Windows 11, Xám)](laptop/laptop-asus-rog-zephyrus-duo-16-gx651axsr050ws/) | 198.400.000đ
+- [Laptop ASUS ROG Zephyrus G14 GA403 GA403WM-QS058WS (AMD Ryzen AI 9 HX 370, RTX 5060, 14 inch 3K OLED, 32GB, 1TB, Windows 11 Home + Microsoft Office Home 2024 + Microsoft 365 Basic, Trắng)](laptop/laptop-asus-rog-zephyrus-g14-ga403-ga403wmqs058ws/) | Liên Hệ
+- [Laptop ASUS ROG Strix G18 G815LR-S9211W (Intel Core Ultra 9 275HX, RTX 5070 Ti 12GB, 18 inch 2.5K IPS 240Hz, 32GB, 1TB, Win 11, Xám)](laptop/laptop-asus-rog-strix-g18-g815lrs9211w/) | Liên Hệ
+- [Laptop ASUS ROG Strix SCAR 18 G835LR-SA130W (Intel Core Ultra 9 275HX, RTX 5070 Ti, 18 inch 2.5K 240Hz, 32GB, 1TB, Win 11, Đen)](laptop/laptop-asus-rog-strix-scar-18-g835lrsa130w/) | Liên Hệ
+- [Laptop ASUS ROG Strix G16 G615JHR-S5069W (Intel Core i7-14650HX, RTX 5050 8GB, 16 inch 2,5K IPS 240Hz, 32GB, 1TB, Win 11, Xám)](laptop/laptop-asus-rog-strix-g16-g615jhrs5069w/) | Liên Hệ
+- [Laptop ASUS Gaming V16 V3607VU-RP290W (Intel Core 5 210H, RTX 4050 6GB, 16GB DDR5, 512GB SSD, 16 inch WUXGA 144Hz, Windows 11 Home)](laptop/laptop-asus-gaming-v16-v3607vurp290w/) | Liên Hệ
+- [Laptop Dell DC15250-7292BLK_M0RCP ( Intel i7-1355U, 16GB, 1TB SSD, 15.6 inch FHD, Cảm ứng WIN11 Bản Quyền, Carbon Black, Nhập Khẩu)](laptop/laptop-dell-dc152507292blkm0rcp/) | Liên Hệ
+- [Laptop Msi Crosshair 16 HX AI D2XWGKG-034VN (Ultra 7 255HX, RTX 5070, 16GB DDR5, 1TB SSD, 16 inch QHD+ 240Hz, Windows 11 Home)](laptop/laptop-msi-crosshair-16-hx-ai-d2xwgkg034vn/) | Liên Hệ
+- [Laptop MSI Venture A15 AI A2HMG-003VN (AMD Ryzen 7 260, 16GB DDR5, 512GB SSD, 15.6 inch Full HD 144Hz, Windows 11 Home)](laptop/laptop-msi-venture-a15-ai-a2hmg003vn/) | Liên Hệ
+- [Laptop MSI Modern 15 H AI C2HMG-220VN (Intel Core Ultra 7 255H, 16GB, 512GB, 15.6 inch FHD, Intel Arc Graphics, Windows 11 Home SEA, Đen)](laptop/laptop-msi-modern-15-h-ai-c2hmg220vn/) | 23.900.000đ
+- [Laptop MSI Stealth 16 AI+ B3WF-007VN (Intel Core Ultra 9 386H, RTX 5060 GDDR7 8GB, 16 inch QHD+, 32GB, 1TB, Windows 11 Home, Đen)](laptop/laptop-msi-stealth-16-ai-b3wf-007vn/) | Liên Hệ
+- [Laptop MSI Stealth 16 AI+ B3WG-008VN (Intel Core Ultra 9 386H, RTX 5070 GDDR7 8GB, 16 inch QHD+, 32GB, 1TB, Windows 11 Home, Đen)](laptop/laptop-msi-stealth-16-ai-b3wg008vn/) | Liên Hệ
+- [Laptop MSI Prestige 14 AI+ D3MG-022VN (Ultra 7 355, 32GB LPDDR5X, 1TB SSD, 14 inch OLED Full HD+ 60Hz, Windows 11 Home, Copilot+ PC)](laptop/laptop-msi-prestige-14-ai-d3mg022vn/) | 46.890.000đ
+- [Laptop MSI Prestige 14 Flip AI+ D3MTG-021VN (Intel Core Ultra 9 386H, Intel Arc graphics, 14 inch FHD+, Touch Screen, 32GB, 1TB, Windows 11 Home, Xám)](laptop/laptop-msi-prestige-14-flip-ai-d3mtg021vn/) | 54.450.000đ
+- [Laptop Dell 14 DC14255 R7165W11SLU (AMD Ryzen 7 250, 16GB, 512GB, AMD Radeon, 14 inch FHD+, Win 11, Office, Bạc)](laptop/laptop-dell-14-dc14255-r7165w11slu/) | 25.750.000đ
+- [Laptop ASUS ROG Zephyrus G14 GA403WR-QS156WS (AMD Ryzen AI 9 HX 370, RTX 5070 Ti, 14 inch 3K 120Hz 3K OLED, 32GB, 1TB, Win 11, Office, Xám)](laptop/laptop-asus-rog-zephyrus-g14-ga403wr-qs156ws/) | Liên Hệ
+- [Laptop ASUS ROG Zephyrus G14 GA403WP-QS045WS (AMD Ryzen AI 9 HX 370, RTX5070, 14 inch 3K 120Hz 3K OLED, 32GB, 1TB, Win 11, Office, Xám)](laptop/laptop-asus-rog-zephyrus-g14-ga403wpqs045ws/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1 P1403CVA-C3U08-50W (Core 3 100U, 8GB, 512GB, FingerPrint, 14 inch FHD, Windows 11 Home, 2Y OnSite Service)](laptop/laptop-asus-expertbook-p1-p1403cvac3u0850w/) | Liên Hệ
+- [Laptop Lenovo V14 G5 IRL 83HD005FVA (i7-13620H, 16GB DDR5, 512GB, 14 Inch, WiFi 6, LAN RJ45, 1.37Kg, Win 11)](laptop/laptop-lenovo-v14-g5-irl-83hd005fva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad T14 Gen 6 21QG004JVA (Intel Core Ultra 5 228V, 32GB, 1TB, 14 Inch, Wi-Fi 7, Thunderbolt 4, Camera 5MP IR, Fingerprint)](laptop/laptop-lenovo-thinkpad-t14-gen-6-21qg004jva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad T14 Gen 6 21QG004HVA (Intel Core Ultra 5 228V, 32GB, 512GB, 14 Inch, Wi-Fi 7, Camera IR 5MP, Fingerprint)](laptop/laptop-lenovo-thinkpad-t14-gen-6-21qg004hva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad T14 Gen 6 21QG004FVA (Core Ultra 7 258V, 32GB, 14.0 Inch WUXGA IPS 400 Nits, WiFi 7, Thunderbolt 4, Fingerprint, 1.38Kg)](laptop/laptop-lenovo-thinkpad-t14-gen-6-21qg004fva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad T14 Gen 6 21QG004EVA (Intel Core Ultra 7 258V, 32GB, 512GB, WiFi 7, Fingerprint, IR Camera)](laptop/laptop-lenovo-thinkpad-t14-gen-6-21qg004eva/) | Liên Hệ
+- [Laptop Lenovo Thinkpad T14 Gen 6 21QG002PVN (Intel Core Ultra 7 258V, 32GB, 1TB PCIe 5.0, 14 inch, Wi-Fi 7, Windows 11 Pro)](laptop/laptop-lenovo-thinkpad-t14-gen-6-21qg002pvn/) | Liên Hệ
+- [Laptop HP Omnibook 7 16-AZ0043TU C2CX3PA (Intel Core 7 240H, 32GB DDR5, 512GB, 16 Inch WUXGA, Windows 11 Home + Office)](laptop/laptop-hp-omnibook-7-16az0043tu-c2cx3pa/) | 34.900.000đ
+- [Laptop HP OmniBook 5 16-ag1067AU BZ7U5PA (AMD Ryzen AI 7 350, 16GB, 512GB, 16 inch WUXGA IPS, Windows 11 Home + Office Home 2024)](laptop/laptop-hp-omnibook-5-16ag1067au-bz7u5pa/) | 27.680.000đ
+- [Laptop HP EliteBook 6 G1i 13 BQ9M4PT (Intel Core Ultra 5 235U, 16GB DDR5, 512GB, 13.3 inch WUXGA IPS, Windows 11 Pro)](laptop/laptop-hp-elitebook-6-g1i-13-bq9m4pt/) | 32.900.000đ
+- [Laptop HP 240R G10 240RG10_C3SG9AT (Intel Core 5 120U, 8GB RAM DDR4, 512GB, 14 Inch FHD IPS, Intel Graphics, Windows 11 Home)](laptop/laptop-hp-240r-g10-240rg10c3sg9at/) | 21.450.000đ
+- [Laptop Dell 15 DC15250_I7U161W11SLU_5 (Intel Core i7-1355U, 16GB DDR5, 1TB SSD, 15.6 Inch FHD IPS, WiFi 6, Windows 11 Home, Office HS24)](laptop/laptop-dell-15-dc15250i7u161w11slu5/) | 27.990.000đ
+- [Laptop Dell Vostro 3530 2H1TPI7 (Core i7-1355U, 8GB, 512GB SSD, 15.6 inch FHD, Intel Graphics DOS)](laptop/laptop-dell-vostro-3530-2h1tpi7/) | Liên Hệ
+- [Laptop Dell 15 DC15250 CPH991 (Intel Core i7-1355U, 16GB DDR5, 1TB, 15.6 inch FHD 120Hz, Win 11 Home, Office Home 2024)](laptop/laptop-dell-15-dc15250-cph991/) | 27.690.000đ
+- [Laptop Dell Pro 15 Essential PV 15250 P112F013 (Intel i7-1355U, 8GB, 512GB SSD, 15.6 inch FHD, Intel Graphics DOS, Nhập Khẩu)](laptop/laptop-dell-pro-15-essential-pv-15250-p112f013-intel-i71355u-8gb-512gb-ssd-156-inch-fhd-intel-graphics-dos/) | Liên Hệ
+- [Laptop Dell 14 DC14250_F0FTK7 (Intel Core 7 150U, 16GB DDR5, 512GB, 14 Inch FHD+ 1920x1200, Windows 11 Home, Office Home & Student 22024)](laptop/laptop-dell-14-dc14250f0ftk7/) | 31.490.000đ
+- [Laptop Dell XPS 13 9350_XPSU7541W1 (Intel Core Ultra 7 256V, 16GB, 1TB, 13.4 Inch QHD+ OLED Touch, WiFi 7, Windows 11 Home)](laptop/laptop-dell-xps-13-9350xpsu7541w1/) | Liên Hệ
+- [Laptop Asus Vivobook 14 M1407GA-LY270W (AMD Ryzen AI 7 445, AMD Radeon Graphics, 14.0-inch WUXGA, 16GB, 512GB, Windows 11 Home, Bạc)](laptop/laptop-asus-vivobook-14-m1407galy270w/) | 22.790.000đ
+- [Laptop Asus Vivobook 16 X1607CA-MB980W (Intel Core Ultra 5 225H, 16GB, 512GB, 16 inch WUXGA 60Hz, Win 11, Bạc)](laptop/laptop-asus-vivobook-16-x1607camb980w/) | 25.590.000đ
+- [Laptop ASUS Vivobook S14 M3407GA-SF030W (AMD RYZEN AI 7 445, AMD Radeon, 14 inch WUXGA OLED, 16GB, 512GB, Win 11, Xám)](laptop/laptop-asus-vivobook-s14-m3407gasf030w/) | 26.790.000đ
+- [Laptop ASUS ExpertBook P5 P5405CSA-NZ0017W (Intel Core Ultra 7 258V, Intel Arc, 14 inch WQXGA 144Hz, 32GB, 1TB, Win 11, Xám)](laptop/laptop-asus-expertbook-p5-p5405csanz0017w/) | Liên Hệ
+- [Laptop ROG Zephyrus G16 GU605CR-QR265WS (Intel Core Ultra 9 285H, RTX 5070 Ti 12GB GDDR7, 16-inch WQXGA, 32GB, 1TB, Windows 11 Home SL, Trắng)](laptop/laptop-rog-zephyrus-g16-gu605crqr265ws/) | Liên Hệ
+- [Laptop ASUS Zenbook 14 UM3406GA-QD075WS (AMD Ryzen AI 7 445, AMD Radeon, 14 inch WUXGA OLED, 16GB, 512GB, Win 11, Office, Đen)](laptop/laptop-asus-zenbook-14-um3406gaqd075ws-amd-ryzen-ai-7-445-amd-radeon-14-inch-wuxga-oled-16gb-512gb-win-11-office-den/) | 29.550.000đ
+- [Laptop ASUS Zenbook 14 UM3406GA-QD073WS (AMD Ryzen AI 7 445, AMD Radeon, 14 inch WUXGA OLED, 32GB, 1TB, Win 11, Office, Đen)](laptop/laptop-asus-zenbook-14-um3406gaqd073ws/) | 36.010.000đ
+- [Laptop Asus Vivobook S S14 S3407CA-SF913W (Ultra 5 255H, 16GB, 512GB SSD, 14 inch WUXGA, Win11, Gray, Vỏ nhôm)](laptop/laptop-asus-vivobook-s-s14-s3407ca-sf913w/) | 27.890.000đ
+- [Laptop Asus Vivobook S S14 S3407CA-SF923W (Ultra 7 255H, 16GB, 512GB SSD, 14 inch WUXGA, Win11, Gray, Vỏ nhôm)](laptop/laptop-asus-vivobook-s-s14-s3407casf923w/) | 27.690.000đ
+- [Laptop ASUS Zenbook 14 UX3405CA-ST628W (Intel Core Ultra 5 225H, 14.0-inch 3K OLED,16GB, 512GB, Windows 11 Home SL, Xanh)](laptop/laptop-asus-zenbook-14-ux3405ca-st628w/) | 29.500.000đ
+- [Laptop ASUS Zenbook 14 UX3405CA-ST648W (Intel Core Ultra 9 285H, 14.0-inch 3K OLED, 32GB, 1TB, Windows 11 Home SL, Xanh)](laptop/laptop-asus-zenbook-14-ux3405ca-st648w/) | 38.580.000đ
+- [Laptop ASUS Zenbook 14 UX3405CA-ST629W (Intel Core Ultra 7 255H, 14.0-inch 3K OLED, 32GB, 512GB, Windows 11 Home SL, Xanh)](laptop/laptop-asus-zenbook-14-ux3405cast629w/) | 35.470.000đ
+- [Laptop Lenovo ThinkPad X1 Carbon Gen 13 21NS010CVN (Ultra 7 258V, 32GB LPDDR5x, 1TB NVMe, 14 Inch 2.8K OLED 120Hz, Win 11 Pro, Vân Tay)](laptop/laptop-lenovo-thinkpad-x1-carbon-gen-13-21ns010cvn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad X13 21LU004KVA (Intel Core Ultra 7 155H, 16GB, 512GB, 13.3 Inch WUXGA IPS, WiFi 7, Bluetooth 5.3, 1.17Kg)](laptop/laptop-lenovo-thinkpad-x13-21lu004kva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad T14s 21R10005VN (Intel Core Ultra 5 225U, 16GB, 512GB, 14 Inch, Intel Graphics, Windows 11 Pro)](laptop/laptop-lenovo-thinkpad-t14s-21r10005vn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E16 21SR002KVA (Intel Core Ultra 5 225U, 16GB DDR5 5600MHz, 1TB SSD, 16 Inch, WiFi 6E, Fingerprint)](laptop/laptop-lenovo-thinkpad-e16-21sr002kva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E14 21M7004XVA (Intel Core Ultra 7 155H, 16GB DDR5, 1TB SSD PCIe Gen4, 14 Inch WUXGA IPS, WiFi 6E, Fingerprint)](laptop/laptop-lenovo-thinkpad-e14-21m7004xva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E14_21JK00PFVA (Intel Core i7-1355U, 16GB DDR4, 512GB, 14 Inch, WiFi 6)](laptop/laptop-lenovo-thinkpad-e1421jk00pfva/) | Liên Hệ
+- [Laptop Asus Gaming ROG Zephyrus G14 GA403GM-SY004W (AI 9 465, 32GB, 1TB, RTX 5060 8GB, 14 inch 3K 120Hz, Win11,Grey, Vỏ nhôm)](laptop/laptop-asus-gaming-rog-zephyrus-g14-ga403gmsy004w/) | Liên Hệ
+- [Laptop HP OmniBook X 14-fe1010QU B53KBPA (Snapdragon X Plus X1P-42-100, 16GB, 512GB, 14 inch 2.2 K Cảm ứng, Win 11, Bạc)](laptop/laptop-hp-omnibook-x-14fe1010qu-b53kbpac/) | Liên Hệ
+- [Laptop HP OmniBook 5 AI 16-AF1048TU BZ7Q9PA (Intel Core Ultra 5 225U, 16GB, 512GB, Intel Graphic, 16 inch WUXGA, Win 11, Office, Bạc)](laptop/laptop-hp-omnibook-5-ai-16af1048tu-bz7q9pa/) | 26.150.000đ
+- [Laptop HP Omen Gaming 16-am0180TX BX8Y6PA (Ultra 5 225H, 16GB, 512GB, RTX 5050 8GB, 16 inch WUXGA 165Hz, Win11, Black)](laptop/laptop-hp-omen-gaming-16am0180tx-bx8y6pa/) | Liên Hệ
+- [Laptop HP Omen Gaming 16-AM0178TX BX8Y4PA (Ultra 5 225H, 16GB, 512GB, RTX 5060 8GB, 16 inch WUXGA 165Hz, Win11, Black)](laptop/laptop-hp-omen-gaming-16am0178tx-bx8y4pa/) | Liên Hệ
+- [Laptop Dell Latitude 9420_70261781 (Intel Core i5-1145G7, 16GB LPDDR4, 512GB, 14 Inch, Windows 10 Pro)](laptop/laptop-dell-latitude-942070261781/) | Liên Hệ
+- [Laptop Dell Pro 14 Plus PB14250_42LTU5PB14250 (Intel Core Ultra 5 235U vPro, 32GB DDR5, 512GB SSD, 14 inch FHD+ Non-Touch, WiFi, Bluetooth, Windows 11 Home)](laptop/laptop-dell-pro-14-plus-pb1425042ltu5pb14250/) | Liên Hệ
+- [Laptop Dell Pro 14 Plus PB14250_PB14250-235U-16512W (Intel Core Ultra 5 235U vPro, 16GB DDR5, 512GB SSD, 14 Inch, Fingerprint, Backlit Keyboard, Win 11 Home)](laptop/laptop-dell-pro-14-plus-pb14250pb14250235u16512w/) | Liên Hệ
+- [Laptop Dell Pro 13 Plus PB13250_42LTU7PB13250 (Intel Core Ultra 7 265U, 16GB DDR5, 512GB SSD, 13.3 Inch FHD+, WiFi, Bluetooth, Windows 11 Home)](laptop/laptop-dell-pro-13-plus-pb1325042ltu7pb13250/) | Liên Hệ
+- [Laptop Dell Latitude 5450_L5450-125U-16512U (Intel Core Ultra 5 125U, 16GB DDR5, 512GB, 14 Inch, Intel Wi-Fi 6E, Bluetooth 5.3)](laptop/laptop-dell-latitude-5450l5450125u16512u/) | Liên Hệ
+- [Laptop Dell Pro 14 PC14250_42LTU7PC14250-WP (Intel Core Ultra 7 255U, 16GB DDR5, 512GB SSD, 14 Inch FHD+ Non-Touch, WiFi, Bluetooth, Windows 11 Pro)](laptop/laptop-dell-pro-14-pc1425042ltu7pc14250wp/) | Liên Hệ
+- [Laptop Dell Pro 14 PC14250_PC14250-225U-16512WH (Intel Core Ultra 5 225U, 16GB DDR5, 512GB SSD, 14 Inch FHD+ IPS, Win 11 Home)](laptop/laptop-dell-pro-14-pc14250pc14250225u16512wh/) | Liên Hệ
+- [Laptop Dell Pro 14 E PV14250_71084490 (Intel Core 7 150U, 16GB RAM, 512GB SSD, 14 inch WUXGA, IPS Anti-Glare 300 nits, Win 11 Home)](laptop/laptop-dell-pro-14-e-pv1425071084490/) | 30.290.000đ
+- [Laptop Dell Pro 14 E PV14250_PV14250-120U-16512U (Intel Core 5 120U, 16GB DDR5 5200MT/s, 512GB SSD NVMe, 14 inch)](laptop/laptop-dell-pro-14-e-pv14250pv14250120u16512u/) | Liên Hệ
+- [Laptop Dell Pro 14 E PV14250_PV14250-120U-08512W (Intel Core 5 120U, 8GB DDR5 5200MHz, 512GB, 14.0 Inch WUXGA IPS, Windows 11 Home, WiFi 6)](laptop/laptop-dell-pro-14-e-pv14250pv14250120u08512w/) | Liên Hệ
+- [Laptop Dell Pro 14 E PV14250_PV14250-120U-08512U (Intel Core 5 120U, 8GB DDR5, 512GB SSD, 14.0 inch FHD+ WVA, WiFi 6, Ubuntu, Bạc)](laptop/laptop-dell-pro-14-e-pv14250pv14250120u08512u/) | Liên Hệ
+- [Laptop Dell Pro 14 E PV14250_71084488 (Intel Core 3 100U, 8GB DDR5 5200MHz, SSD 512GB PCIe NVMe, 14.0 inch FHD+ WVA 60Hz, WiFi 6, Pin 3 Cell 41Wh)](laptop/laptop-dell-pro-14-e-pv1425071084488/) | Liên Hệ
+- [Laptop Dell 16 Plus DB16250_X65NW9 (Intel Core Ultra 9 288V, RAM 32GB DDR5, SSD 2TB, 16 Inch, Màu Xanh)](laptop/laptop-dell-16-plus-db16250x65nw9/) | 56.900.000đ
+- [Laptop Dell 16 Plus DB16250_X65NW7 (Intel Ultra 7 256V, 16GB DDR5, 1TB SSD PCIe NVMe, 16.0 Inch QHD)](laptop/laptop-dell-16-plus-db16250x65nw7/) | 40.950.000đ
+- [Laptop Dell 14 DC14250_71083580 (Intel Core 7-150U, 16GB RAM, 512GB SSD, Platinum Silver)](laptop/laptop-dell-14-dc1425071083580/) | 30.990.000đ
+- [Laptop Dell 14 DC14255_DC4AI5278W1 (AMD Ryzen AI 5 330, 16GB RAM, 512GB SSD, 14 Inch WUXGA, Office Home 2024, Silver Metal)](laptop/laptop-dell-14-dc14255dc4ai5278w1/) | 25.490.000đ
+- [Laptop Dell Inspiron 15 3530 P16WD (Intel Core i7-1355U, 16GB DDR4, 1TB PCIe, 15.6 inch FHD 120Hz, Windows 11 Home + Office Home & Student 2021)](laptop/laptop-dell-inspiron-15-3530-p16wd/) | 27.450.000đ
+- [Laptop Dell Inspiron 14 5441 N4O10441W1 (16GB LPDDR5X, SSD 1TB, 14 Inch FHD+ WVA, Windows 11 Home + Office Home 2024)](laptop/laptop-dell-inspiron-14-5441-n4o10441w1/) | 28.990.000đ
+- [Laptop HP OmniBook 7 Aero 13-bg1083AU BZ7R9PA (AMD Ryzen AI 7 350, AMD Radeon 860M, 13.3 inch WUXGA IPS, 32GB, 512GB, Win 11, OfficeHS24 + M365, Bạc)](laptop/laptop-hp-omnibook-7-aero-13bg1083au-bz7r9pa/) | 34.560.000đ
+- [Laptop HP OmniBook 5 16-ag1068AU BZ7T0PA (AMD Ryzen AI 5 340, AMD Radeon 840M, 16 inch WUXGA,Touch, 16 GB, 512 GB, Windows 11 Home, Office, Bạc)](laptop/laptop-hp-omnibook-5-16ag1068au-bz7t0pa/) | 26.850.000đ
+- [Laptop HP OmniBook 7 Aero 13-bg1085AU BZ7U6PA (AMD Ryzen AI 7 350, AMD Radeon 860M Graphics, 13.3 inch WUXGA IPS, 16GB, 512GB, Win 11, Office, Bạc)](laptop/laptop-hp-omnibook-7-aero-13bg1085au-bz7u6pa/) | 30.450.000đ
+- [Laptop HP OmniBook 5 AI 16-af1052TU U7 C1MN6PA (U7-255U, Ram 32GB, SSD 512GB, 16 inch 2K Touch, Windows 11 Home, 1Y, Bạc)](laptop/laptop-hp-omnibook-5-ai-16af1052tu-u7-c1mn6pa/) | 32.450.000đ
+- [Laptop HP OmniBook X Flip 14-fk0092AU BZ7P5PA (AMD Ryzen AI 5 340, AMD Radeon 840M, 14 inch WUXGA Cảm ứng, Pen, 16 GB, 512 GB, Windows 11 Home, Office, Bạc)](laptop/laptop-hp-omnibook-x-flip-14fk0092au-bz7p5pa/) | 31.270.000đ
+- [Laptop HP 14-ep1137TU C2CY8PA (Intel Core Ultra 7 155H, Intel Arc Graphics, 14 inch FHD, 16 GB, 512 GB, Windows 11 Home SL, Bạc)](laptop/laptop-hp-14ep1137tu-c2cy8pa/) | 25.950.000đ
+- [Laptop HP OmniBook 5 16-ag1069AU BZ7T1PA (AMD Ryzen AI 5 340, AMD Radeon 840M, 16 inch WUXGA, 16 GB, 512 GB, Windows 11 Home, Office, Bạc)](laptop/laptop-hp-omnibook-5-16ag1069au-bz7t1pa/) | 25.950.000đ
+- [Laptop Lenovo Legion 5 15IRX10 83LY00A7VN (Intel Core i7-14700HX, RTX 5050, 15.1 inch WQXGA OLED, 16GB, 512GB, Win 11, Đen)](laptop/laptop-lenovo-legion-5-15irx10-83ly00a7vn/) | Liên Hệ
+- [Laptop Lenovo ThinkBook 14 G8 IAL 21SJ0070VN (Ultra 5 225H, 16GB DDR5, 512GB SSD, 14 inch WUXGA 60Hz, Windows 11 Home)](laptop/laptop-lenovo-thinkbook-14-g8-ial-21sj0070vn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad X9-15 Gen 1 21Q6004YVN (Intel Core Ultra 5-226V, 16GB LPDDR5x, 1TB SSD, 15.3 inch 2.8K OLED 120Hz, Windows 11 Pro)](laptop/laptop-lenovo-thinkpad-x915-gen-1-21q6004yvn/) | 49.990.000đ
+- [Laptop Lenovo ThinkPad X9-15 Gen 1 21Q60051VN (Intel Core Ultra 5 228V, 32GB LPDDR5x, 1TB SSD, 15.3 inch 2.8K OLED 120Hz, Windows 11 Pro)](laptop/laptop-lenovo-thinkpad-x915-gen-1-21q60051vn/) | Liên Hệ
+- [Laptop Lenovo Thinkpad X9-14 Gen 1 U5 21QA006EVN (Intel Core Ultra 5 226V, 32GB Onboard, 1TB SSD, 14 inch WUXGA OLED 60Hz, Windows 11 Pro)](laptop/laptop-lenovo-thinkpad-x914-gen-1-u5-21qa006evn/) | Liên Hệ
+- [Laptop Lenovo Thinkpad X9-14 Gen 1 U5 21QA006GVN (Intel Core Ultra 5 228V, 32GB Onboard, 1TB SSD, 14 inch WUXGA OLED 60Hz, Windows 11 Pro)](laptop/laptop-lenovo-thinkpad-x914-gen-1-u5-21qa006gvn/) | 49.990.000đ
+- [Laptop Lenovo LOQ 15AHP10 83JG0047VN (AMD Ryzen 7 250, RTX 5050 8GB GDDR7, 15.6 inch FHD, 16GB, 512GB, Windows 11 Home, Xám)](laptop/laptop-lenovo-loq-15ahp10-83jg0047vn/) | Liên Hệ
+- [Laptop Lenovo Legion 7 16IAX10 83KY001VVN (Intel Core Ultra 9 275HX, RTX 5070 8GB, 16 inch WQXGA, 32GB, 1TB, Win 11, Office 24, Trắng)](laptop/laptop-lenovo-legion-7-16iax10-83ky001vvn/) | Liên Hệ
+- [Laptop Lenovo Legion 7 16IAX10 83KY001UVN (Intel Core Ultra 9 275HX, RTX 5060 8GB, 16 inch WQXGA, 32GB, 1TB, Win 11, Office 24, Trắng)](laptop/laptop-lenovo-legion-7-16iax10-83ky001uvn/) | 80.210.000đ
+- [Laptop Lenovo Legion Pro 7 FIFA World Cup 26 Edition 16IAX10H 83F500JGVN (Intel Core Ultra 9 275HX, RTX 5070 Ti, 16 inch WQXGA 240Hz, 32GB, 1TB, Win 11, Đen)](laptop/laptop-lenovo-legion-pro-7-fifa-world-cup-26-edition-16iax10h-83f500jgvn/) | 112.990.000đ
+- [Laptop Lenovo Legion 5 15IRX10 83LY00HQVN (i7-13650HX, RTX 5060 8GB, 16GB DDR5, 512GB SSD, 15.3 inch WUXGA 165Hz, Windows 11 Home)](laptop/laptop-lenovo-legion-5-15irx10-83ly00hqvn/) | 51.980.000đ
+- [Laptop Lenovo Legion 5 15IRX10 83LY00HRVN (i7-13650HX, RTX 5050 8GB, 16GB DDR5, 512GB SSD, 15.3 inch WUXGA 165Hz, Windows 11 Home)](laptop/laptop-lenovo-legion-5-15irx10-83ly00hrvn/) | 48.980.000đ
+- [Laptop Lenovo ThinkBook 14 G8 IAL 21SJ00EAVN (U5-135H, 16GB, 512GB PCIE, 14.0 WUXGA, WIN11, XÁM)](laptop/laptop-lenovo-thinkbook-14-g8-ial-21sj00eavn/) | 32.190.000đ
+- [HP ZBook Fury G1i 16 inch Mobile Workstation B14E8AV (Intel Core Ultra 9 285HX, 32GB DDR5, 1TB NVMe SSD, 16 inch WQXGA 120Hz, Windows 11 Pro)](laptop/hp-zbook-fury-g1i-16-inch-mobile-workstation-b14e8av/) | Liên Hệ
+- [Laptop HP ZBook X G1i 16 Mobile Workstation B4YT2AV (Intel Core Ultra 7 255H, 32GB DDR5, 1TB NVMe, 16 inch 2.5K 400nit, WiFi 7, Windows 11 Pro)](laptop/laptop-hp-zbook-x-g1i-16-mobile-workstation-b4yt2av/) | Liên Hệ
+- [Laptop HP ZBook Power 16 G11 Mobile Workstation 9A660AV (Intel Core Ultra 7 155H, 32GB DDR5, 1TB, 16 inch WUXGA IPS, Windows 11 Pro)](laptop/laptop-hp-zbook-power-16-g11-mobile-workstation-9a660av/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E14 Gen 7 21U2003QVN (Intel® Core™ Ultra 5-226V, 14 inch WUXGA 60Hz, 16GB, 512GB, Windows 11 Home SL)](laptop/laptop-lenovo-thinkpad-e14-gen-7-21u2003qvn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E14 Gen 7 21SX005NVN (Ultra 5-225U, 16GB, 512GB, Windows 11 Home SL)](laptop/laptop-lenovo-thinkpad-e14-gen-7-21sx005nvn/) | 33.190.000đ
+- [Laptop Lenovo ThinkPad X1 2-in-1 Gen 10 21NU004TVN (Ultra 7-258V, 32GB, 1TB, 14 inch WUXGA 60Hz,Windows 11 Pro)](laptop/laptop-lenovo-thinkpad-x1-2in1-gen-10-21nu004tvn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad X13 Gen 6 21RK00AWVN (Intel Core Ultra 7 255H, Integrated Intel Arc 140T, 13.3 inch WUXGA IPS, 32GB, 512GB, Win11, Đen)](laptop/laptop-lenovo-thinkpad-x13-gen-6-21rk00awvn/) | 61.990.000đ
+- [Laptop Lenovo ThinkPad X13 Gen 6 21RK00AVVN (Intel Core Ultra 7 255H, Integrated Intel Arc 140T, 13.3 inch WUXGA IPS, 32GB, 1TB, Win11, Đen)](laptop/laptop-lenovo-thinkpad-x13-gen-6-21rk00avvn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad X13 Gen 6 21RK00AMVA (Intel Core Ultra 7 255H, Integrated Intel Arc 140T, 13.3 inch WUXGA IPS, 32GB, 512GB, NoOS, Đen)](laptop/laptop-lenovo-thinkpad-x13-gen-6-21rk00amva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad X1 Carbon Gen 13 21NS010BVN (Ultra 7-258V, 32GB RAM, 512GB SSD, 14 inch 2.8K OLED, Win 11 Pro)](laptop/laptop-lenovo-thinkpad-x1-carbon-gen-13-21ns010bvn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad X9-14 Gen 1 21QA006JVN (Ultra 7-258V, Intel Graphics, 32GB, 512GB, Windows 11 Pro)](laptop/laptop-lenovo-thinkpad-x914-gen-1-21qa006jvn/) | 53.710.000đ
+- [Laptop Lenovo Thinkpad X9-14 Gen 1 21QA006DVN (U5-226V, Ram 16GB, SSD 512GB, Windows 11 Pro, 3Y, Xám)](laptop/laptop-lenovo-thinkpad-x914-gen-1-21qa006dvn/) | 43.900.000đ
+- [Laptop Lenovo ThinkPad X9-14 Gen 1 21QA006LVN (Intel Core Ultra 7 258V, Intel Arc Graphics 140V, 14 inch 2.8K OLED Touch, 32GB, 1TB, Win 11 Pro, Xám)](laptop/laptop-lenovo-thinkpad-x914-gen-1-21qa006lvn/) | 61.900.000đ
+- [HP ZBook Power 16 G11 Mobile Workstation 9A673AV (Core Ultra 7 155H, RAM 16GB DDR5, SSD 1TB, NVIDIA RTX 2000 Ada 8GB, 16 inch)](laptop/hp-zbook-power-16-g11-mobile-workstation-9a673av/) | Liên Hệ
+- [HP ZBook 8 G1i 14 Mobile Workstation B25DMAV (Intel Core Ultra 7 255H, 32GB DDR5, 1TB, 14 inch WUXGA Touch, Win 11 HSL, Wi-Fi 7, 1.41Kg)](laptop/hp-zbook-8-g1i-14-mobile-workstation-b25dmav/) | 76.000.000đ
+- [Laptop HP ZBook Firefly 14 G11 Mobile Workstation 8K0H6AV (Intel Core Ultra 7 155H, 16GB DDR5, 1TB, 14 inch, WiFi 7, Fingerprint, Windows 11)](laptop/laptop-hp-zbook-firefly-14-g11-mobile-workstation-8k0h6av/) | Liên Hệ
+- [Laptop HP ZBook Firefly 14 G8 Mobile Workstation 275W0AV (Intel Core i7-1165G7, 16GB DDR4, 1TB NVMe PCIe, 14 Inch Full HD, Windows 10 Pro, WiFi 6, Silver)](laptop/laptop-hp-zbook-firefly-14-g8-mobile-workstation-275w0av/) | Liên Hệ
+- [Laptop HP ZBook Firefly 14 G8 Mobile Workstation 275V5AV (Intel Core i5-1135G7, 16GB, 512GB NVMe, 14 Inch FHD IPS, Windows 10 Pro, FingerPrint, WiFi 6)](laptop/laptop-hp-zbook-firefly-14-g8-mobile-workstation-275v5av/) | Liên Hệ
+- [Laptop HP OmniBook UF 14-fh0040TU B13VHPA (Intel Core Ultra 7 258V, 32GB RAM, 1TB SSD, Windows 11, WiFi 7)](laptop/laptop-hp-omnibook-uf-14fh0040tu-b13vhpa/) | Liên Hệ
+- [Laptop HP EliteBook X Flip G1i B9FF4PT (Intel Core Ultra 7 258V, 32GB, 1TB, 14 inch, Windows 11 Pro)](laptop/laptop-hp-elitebook-x-flip-g1i-b9ff4pt/) | Liên Hệ
+- [Laptop HP EliteBook X360 1040 G11 AM9H2PT (Intel Core Ultra 7 165H, 16GB, 1TB, 14 inch WUXGA Touch, Windows 11 Pro, 1.38Kg)](laptop/laptop-hp-elitebook-x360-1040-g11-am9h2pt/) | Liên Hệ
+- [Laptop HP Elitebook X360 1030G8 3G1C4PA (Intel Core i7-1165G7, 16GB LPDDR4x, 512GB, 13.3 inch FHD, Windows 10 Pro)](laptop/laptop-hp-elitebook-x360-1030g8-3g1c4pa/) | Liên Hệ
+- [Laptop HP EB X360 830 G11 A7RC0PT (Intel Core Ultra 7 165U, 16GB, SSD 512GB, 13.3 Inch, Win 11 Pro)](laptop/laptop-hp-eb-x360-830-g11-a7rc0pt/) | Liên Hệ
+- [Laptop HP EliteBook 830 G9 6Z973PA (Intel Core i7-1255U, RAM 8GB DDR5, SSD 512GB PCIe NVMe, 13.3 Inch WUXGA, Windows 11 Pro, Silver)](laptop/laptop-hp-elitebook-830-g9-6z973pa/) | Liên Hệ
+- [Laptop HP Elitebook 6 G1i BQ9N5PT (Intel Core Ultra 7 265U, 16GB DDR5 5600MHz, 512GB, 14 Inch, Windows 11 Pro)](laptop/laptop-hp-elitebook-6-g1i-bq9n5pt/) | Liên Hệ
+- [Laptop HP Elitebook 6 G1i BQ9N0PT (Intel Core Ultra 5 235U, 16GB, 512GB, 14.0 inch, Windows 11 Pro, Bạc)](laptop/laptop-hp-elitebook-6-g1i-bq9n0pt/) | Liên Hệ
+- [Laptop HP Elitebook 6 G1i BQ9N4PT (Intel Core Ultra 7 255H, 16GB DDR5, 512GB, 14 Inch, Windows 11 Home, Silver)](laptop/laptop-hp-elitebook-6-g1i-bq9n4pt/) | 39.900.000đ
+- [Laptop HP EliteBook 645 G11 A8WS9PT (AMD Ryzen 5 7535U, RAM 16GB DDR5, SSD 512GB NVMe, AMD Radeon 660M, 14inch, Windows 11, WiFi 6E, 1.39Kg)](laptop/laptop-hp-elitebook-645-g11-a8ws9pt/) | Liên Hệ
+- [Laptop Lenovo Thinkpad X9-14 Gen 1 21QA006FVN (U5-226V, Ram 32GB, SSD 512GB, Windows 11 Pro, 3Y, Xám)](laptop/laptop-lenovo-thinkpad-x914-gen-1-21qa006fvn/) | 48.850.000đ
+- [Laptop HP EliteBook 6 G1i 13 BQ9M3PT (Intel Core Ultra 5 225U, RAM 16GB DDR5, SSD 512GB, 13.3 Inch, Windows 11 Home SL, Silver)](laptop/laptop-hp-elitebook-6-g1i-13-bq9m3pt/) | Liên Hệ
+- [Laptop HP Probook 4 G1i 16 BQ5E4PT (Intel Core Ultra 7 255H, 16GB DDR5 5600MHz, 512GB PCIe NVMe, Windows 11 Home SL)](laptop/laptop-hp-probook-4-g1i-16-bq5e4pt/) | 32.980.000đ
+- [Laptop HP Probook 4 G1i 16 BQ5D7PT (Intel Core Ultra 5 225H, RAM 16GB DDR5, SSD 512GB NVMe, Intel UHD Graphics, 16 Inch WUXGA IPS, Windows 11 Home, Silver)](laptop/laptop-hp-probook-4-g1i-16-bq5d7pt/) | Liên Hệ
+- [Laptop HP Probook 460 G11 A74C6PT (Ultra 7 155H, 16GB DDR5, 512GB SSD, RTX 2050 4GB, 16.0 Inch WUXGA Touch, Windows 11 Home)](laptop/laptop-hp-probook-460-g11-a74c6pt/) | Liên Hệ
+- [Laptop Lenovo IdeaPad Slim 5 14IMH10 83V6001GVN (Ultra 5 135H, 16GB, 512GB, 14 inch WUXGA OLED 60Hz, Windows 11 Home)](laptop/laptop-lenovo-ideapad-slim-5-14imh10-83v6001gvn/) | 29.950.000đ
+- [Laptop Lenovo ThinkPad X13 Gen 6 21RK00ARVN (Ultra 5 225H, Ram 32GB, SSD 512GB, Windows 11 Pro, 3Y, Đen)](laptop/laptop-lenovo-thinkpad-x13-gen-6-21rk00arvn/) | Liên Hệ
+- [Laptop HP Probook 460 G11 A74MSPT (Intel Core Ultra 5 125H, 16GB DDR5 5600, 512GB NVMe, RTX 2050 4GB, 16.0 Inch WUXGA Touch, Windows 11 Home)](laptop/laptop-hp-probook-460-g11-a74mspt/) | Liên Hệ
+- [Laptop Lenovo ThinkPad X13 Gen 6 21RK00ASVN (Ultra 5 225H, Ram 32GB, SSD 1TB, Windows 11 Pro, 3Y, Đen)](laptop/laptop-lenovo-thinkpad-x13-gen-6-21rk00asvn/) | Liên Hệ
+- [Laptop Lenovo Yoga Slim 7 14AGP11 83QS001DVN (AMD Ryzen AI 7 445, AMD Radeon 840M Graphics, 14 inch WUXGA, 16GB, 512GB, Windows 11 Home, Xanh)](laptop/laptop-lenovo-yoga-slim-7-14agp11-83qs001dvn/) | 36.900.000đ
+- [Laptop Lenovo IdeaPad Slim 5 14AGP11 83S1003GVN (RYZEN AI 7 445, 32GB, 1TB PCIE, 14.0 WUXGA OLED, WIN11, Xám)](laptop/laptop-lenovo-ideapad-slim-5-14agp11-83s1003gvn/) | 41.990.000đ
+- [Laptop HP Probook 440G11 A74B9PT (Intel Core Ultra 5 125H, 16GB, SSD 512GB NVMe, 14 inch WUXGA, WiFi 6E, Bluetooth 5.3, Windows 11, 1.39kg)](laptop/laptop-hp-probook-440g11-a74b9pt/) | Liên Hệ
+- [Laptop HP OmniBook X Flip 14-fm0076TU BZ7P6PA (Intel Core Ultra 7 258V, 32GB RAM, 512GB SSD, Intel Arc 140V GPU 16GB, 14 inch)](laptop/laptop-hp-omnibook-x-flip-14fm0076tu-bz7p6pa/) | 45.890.000đ
+- [Laptop HP OmniBook 5 Flip 14-fp0055TU BZ7Q4PA (Intel Core 7 150U, 24GB LPDDR5, 512GB,14 inch WUXGA IPS cảm ứng, WiFi 6E, pin 68Wh, Windows 11 Home)](laptop/laptop-hp-omnibook-5-flip-14fp0055tu-bz7q4pa/) | 32.450.000đ
+- [Laptop HP OmniBook 7 14-fs0032TU C1NT8PA (Intel Core 9 270H, 32GB RAM, 512GB SSD, 14 inch, Wi-Fi 6E, Bluetooth 5.3, 1.41kg)](laptop/laptop-hp-omnibook-7-14fs0032tu-c1nt8pa/) | 39.900.000đ
+- [Laptop HP OmniBook 5 AI 16-af1054TU - C1MN8PA (Ultra 7 255U, 32GB LPDDR5x, 512GB SSD, 16 inch, Wi-Fi 6E, Windows 11 Home)](laptop/laptop-hp-omnibook-5-ai-16af1054tu-c1mn8pa/) | 32.650.000đ
+- [Laptop HP VICTUS 16-r0231TX 9Q982PA (i5-13500H, RTX 3050 6GB, RAM 32GB DDR5, SSD 512GB, 16.1 inch FHD 144Hz, Win 11)](laptop/laptop-hp-victus-16r0231tx-9q982pa/) | Liên Hệ
+- [Laptop HP Envy X360 CONVERT 13-AY1056AU 601Q8PA (AMD Ryzen 7 5800U, RAM 8GB DDR4, SSD 256GB, 13.3 inch FHD, Windows 11 Home SL)](laptop/laptop-hp-envy-x360-convert-13ay1056au-601q8pa/) | Liên Hệ
+- [Laptop HP ENVY 13-ba1536TU 4U6M5PA  (i5-1135G7, RAM 8GB DDR4, SSD 512GB, 13.3 inch, Windows 10 Home SL)](laptop/laptop-hp-envy-13ba1536tu-4u6m5pa-i51135g7-ram-8gb-ddr4-ssd-512gb-133-inch-windows-10-home-sl/) | Liên Hệ
+- [Laptop HP 240 G10 9H2E6PT (Intel Core i7-1355U, 16GB RAM DDR4 3200MHz, 512GB PCIe NVMe SSD, 14 inch, Windows 11, 1.47kg)](laptop/laptop-hp-240-g10-9h2e6pt/) | Liên Hệ
+- [Laptop HP 240R G10 C3RU7AT (Intel Core 5-120U, 16GB DDR4, 512GB SSD, 14 inch FHD IPS, Windows 11 Home, 1.4kg)](laptop/laptop-hp-240r-g10-c3ru7at/) | 23.490.000đ
+- [Laptop HP 240 G10 B93GXAT (i5-1334U, 8GB RAM, 512GB SSD, 14.0 inch FHD, WiFi, Bluetooth, Windows 11 Home, Bạc, 1 năm bảo hành)](laptop/laptop-hp-240-g10-b93gxat/) | Liên Hệ
+- [Laptop Dell Latitude 5450 (Intel Core Ultra 5 125U, 16GB DDR5, 512GB, 14 inch, WiFi 6E, Bluetooth 5.3)](laptop/laptop-dell-latitude-5450/) | 24.490.000đ
+- [Laptop Dell Pro 15 Essential (Core i7-1355U, 8GB DDR5, 512GB SSD, 15.6 inch FHD, Cam & Mic, WLAN + BT, US ENG KB, Ubuntu)](laptop/laptop-dell-pro-15-essential-core-i71355u-8gb-ddr5-512gb/) | 18.450.000đ
+- [Laptop Dell DC15250 (Intel Core i5-1334U, 8GB DDR4, 512GB SSD NVMe, 15.6, WiFi 6, Bluetooth 5.3, Ubuntu)](laptop/laptop-dell-dc15250/) | 19.650.000đ
+- [LAPTOP DELL PRO 15 ESSENTIAL PV15255 (AMD RYZEN 5 7520U, 8GB, 512GB, 15.6 FHD, US ENG KB, UBUNTU, BLACK)](laptop/laptop-dell-pro-15-essential-pv15255-amd-ryzen-5-7520u/) | 12.850.000đ
+- [Laptop Dell Latitude 3340 (Core i3-1315U, 8GB RAM, 256GB SSD, 13.3 inch FHD,  W11 Pro, Titan Gray)](laptop/laptop-dell-latitude-3340-core-i31315u-8gb-ra/) | Liên Hệ
+- [Laptop Dell Gaming G3 3590 (Core i5- 9300H, Ram 16GB, SSD 512GB, GTX 1650, FHD)](laptop/laptop-dell-gaming-g3-3590-core-i5-9300h-ram-16gb-ssd-512gb-gtx-1650-fhd/) | Liên Hệ
+- [Laptop Dell Latitude E7470 (Core i5-6300U, RAM 8GB, SSD 256GB, 14 inch Full HD cảm ứng)](laptop/laptop-dell-latitude-e7470-core-i56300u-ram-8gb-ssd-256gb-14-inch-full-hd-cam-ung/) | Liên Hệ
+- [Laptop HP 15-FD0250WM (Intel Core i5-1334U, 8GB DDR4, 512GB SSD, 15.6, Intel UHD Graphics, Windows 11 bản quyền)](laptop/laptop-hp-15fd0250wm/) | Liên Hệ
+- [Laptop Dell PV 15250 Essential ( Intel Core 3-100U, 8GB RAM, 512GB SSD, 15.6, Màu Đen)](laptop/laptop-dell-pv-15250-essential/) | 13.450.000đ
+- [Laptop Dell DC15250-5315BLK 1XVHG (Intel Core i5-1334U, 8GB DDR4, 512GB SSD NVMe, 15.6, WiFi 6, Bluetooth 5.3, Windows 11 Home)](laptop/laptop-dell-dc152505315blk-1xvhg/) | Liên Hệ
+- [Laptop Dell DC15255-A1175 G8MK9 (Ryzen 7 7730U, 16GB RAM, 512GB SSD, 15.6, Windows 11, Black)](laptop/laptop-dell-dc15255a1175/) | 22.950.000đ
+- [Laptop Dell DC15250-7982BLK H5YXJ (Intel Core i7-1355U, 16GB RAM, 1TB SSD, 15.6, Windows 11)](laptop/laptop-dell-dc152507982blk/) | Liên Hệ
+- [Laptop HP Probook 4 G1i 16 BQ5D3PT (Ultra 5 225U, 8GB DDR5, 512GB SSD, 16 inch WUXGA, Windows 11)](laptop/laptop-hp-probook-4-g1i-16-bq5d3pt/) | Liên Hệ
+- [Laptop Dell Inspiron 15 3530 P16WD22 (i5-1334U, 16GB, 512GB, 15.6 inch FHD 120Hz, Windows 11)](laptop/laptop-dell-inspiron-15-3530-p16wd22/) | 21.450.000đ
+- [Laptop Dell 15 DC15250-i5U165W11SLU-5 (i5-1334U, 16GB, 512GB, 15.6 inch FHD 120Hz, Windows 11)](laptop/laptop-dell-15-dc15250i5u165w11slu5/) | 24.490.000đ
+- [Laptop Dell Inspiron 15 3530 N5I5530W1 (i5-1334U, 16 GB, 512 GB, 15.6 inch FHD 120Hz, Windows 11)](laptop/laptop-dell-inspiron-15-3530-n5i5530w1/) | Liên Hệ
+- [Laptop Dell Pro 14 Essential PV14250 PV14250-120U-16512W-BL (Intel Core 5-120U, 16 GB, 512 GB, 14 inch Full HD+ 60Hz, Windows 11)](laptop/laptop-dell-pro-14-essential-pv14250-pv14250120u16512wbl/) | Liên Hệ
+- [Laptop HP ProBook 440 G11 A74BHPT (Ultra 7 155U, 16GB, 512GB, Intel Graphics, 14 inch WUXGA, Win 11, Bạc)](laptop/laptop-hp-probook-440-g11-a74bhpt/) | Liên Hệ
+- [Laptop HP VICTUS 15-fa2732TX B85LPPA (Intel Core i5-13420H, RTX 4050 6GB, 15.6 inch FHD 144Hz, 16GB, 512GB, Win 11, Đen)](laptop/laptop-hp-victus-15fa2732tx-b85lppa/) | Liên Hệ
+- [Laptop Lenovo ThinkBook 16 G8 IRL 21SH0094VA (Intel Core 5 210H, 16GB, 1TB, Intel Graphics, 16 inch WUXGA IPS 60Hz, NoOS, Xám)](laptop/laptop-lenovo-thinkbook-16-g8-irl-21sh0094va/) | Liên Hệ
+- [Laptop Lenovo ThinkBook 16 Gen 7 21MS007GVN (Ultra 5 125U, 512GB, 16GB, WUXGA, Win11)](laptop/laptop-lenovo-thinkbook-16-gen-7-21ms007gvn/) | Liên Hệ
+- [Laptop Lenovo ThinkBook 14 Gen 7 21MR0072VN (Ultra 7 155U, 512GB, 16GB, WUXGA, Win11)](laptop/laptop-lenovo-thinkbook-14-gen-7-21mr0072vn/) | Liên Hệ
+- [Laptop Lenovo ThinkBook 14 G8 IRL 21SG007MVA (Intel Core 5 210H, 16GB, 512GB, Intel Graphics, 14 inch WUXGA IPS, NoOS, Xám)](laptop/laptop-lenovo-thinkbook-14-g8-irl-21sg007mva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad X13 Gen 5 21LU004TVN (Ultra 7 155H, 16GB, 1TB, Intel Arc Graphics, 13.3 inch WUXGA, Win 11 Pro, Đen)](laptop/laptop-lenovo-thinkpad-x13-gen-5-21lu004tvn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad P16s Gen3 T 21KS0032VA (Ultra 7 155H, 16 GB, 512GB, RTX 500 Ada, 16 inch WUXGA No OS, Đen)](laptop/laptop-lenovo-thinkpad-p16s-gen3-t-21ks0032va/) | Liên Hệ
+- [Laptop Lenovo ThinkPad P14s Gen 5 T 21G20053VA (Ultra 7 155H, RTX 500 Ada, 14.5 inch WUXGA IPS, 32GB, 512GB, NoOS, Đen)](laptop/laptop-lenovo-thinkpad-p14s-gen-5-t-21g20053va/) | Liên Hệ
+- [Laptop Lenovo ThinkPad L16 Gen 2 21SA000NVA (Ultra 7 255H, 16GB, 512GB, 2Y, Đen)](laptop/laptop-lenovo-thinkpad-l16-gen-2-21sa000nva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad L16 Gen 1 21L3003LVA (Ultra 7 155H, Ram 16GB, SSD 512GB, 2Y, Đen)](laptop/laptop-lenovo-thinkpad-l16-gen-1-21l3003lva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E14 Gen 7 21SX0031VN (Intel Core Ultra 7 255H, 32GB, 512GB, Intel Arc 140T, 14 inch WUXGA IPS, Win 11, Đen)](laptop/laptop-lenovo-thinkpad-e14-gen-7-21sx0031vn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E14 Gen 7 21T90022VA (Intel Core 7 240H, 16GB, 1TB, Intel Graphics, 14 inch WUXGA IPS, NoOS, Đen)](laptop/laptop-lenovo-thinkpad-e14-gen-7-21t90022va/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E16 Gen 3 21TF003QVA (Intel Core 5 210H, 16 GB, 512GB, Intel Graphics, 16 inch WUXGA IPS, NoOS, Đen)](laptop/laptop-lenovo-thinkpad-e16-gen-3-21tf003qva/) | Liên Hệ
+- [Laptop Dell 16 DC16250 71076092 (Core 5 120U, 16GB, 1TB SSD, 16 inch FHD+, Win 11, Office, Black, 1Y)](laptop/laptop-dell-16-dc16250-71076092/) | 27.400.000đ
+- [Laptop Dell Inspiron 5440 71053697 (Core 5 120U, 16GB, 1TB SSD, 14 inch FHD+, Win 11, Office, Vỏ nhôm, 1Y)](laptop/laptop-dell-inspiron-5440-71053697/) | 26.900.000đ
+- [Laptop Gaming MSI Cyborg 15 AI A1VEK-245VN ( Core Ultra 5 135H, 16GB RAM, 512GB SSD, RTX 4050 6GB GDDR6, 15.6 inch FHD, Windows 11 Home SEA)](laptop/laptop-gaming-msi-cyborg-15-ai-a1vek245vn/) | Liên Hệ
+- [Laptop ASUS TUF Gaming F16 FX607VJB-RL151W ( Intel Core 5 210H, 16GB RAM, 512GB SSD, RTX 3050 6GB GDDR6, 16 inch FHD+ ,144Hz, Windows 11 Home)](laptop/laptop-asus-tuf-gaming-f16-fx607vjbrl151w/) | Liên Hệ
+- [Laptop MSI Sword 16 HX B14VFKG 045VN ( Core i7-14700HX. 16GB RAM, 1TB SSD, RTX 4060 GDDR6 8GB, 16 inch QHD+, Windows 11 Home)](laptop/laptop-msi-sword-16-hx-b14vfkg-045vn/) | Liên Hệ
+- [Laptop MSI Prestige 14 AI Evo C1MG 081VN (Core Ultra 5 125H, 16GB RAM, 512GB SSD, 14 inch 2.8K OLED, Windows 11 Home)](laptop/laptop-msi-prestige-14-ai-evo-c1mg-081vn/) | Liên Hệ
+- [Laptop Dell Inspiron 14 5440 C7U165W11IBD2 (Core 7 150U, 16GB RAM, 512GB SSD, MX570A 2GB, Windows 11 Home)](laptop/laptop-dell-inspiron-14-5440-c7u165w11ibd2/) | 29.450.000đ
+- [Laptop Dell Pro 14 PC14250 71076111 ( Core 5 120U, 16GB RAM, 1TB SSD, Intel Graphics, 14 inch FHD+, Win 11 Home)](laptop/laptop-dell-pro-14-pc14250-71076111/) | Liên Hệ
+- [Laptop Dell Pro 13 Plus PB13250-236V-16512W ( Core Ultra 5 236V vPro, 16GB RAM, 512GB SSD, 13.3FHD+, Windows 11 Home)](laptop/laptop-dell-pro-13-plus-pb13250236v16512w/) | Liên Hệ
+- [Laptop Dell 16 DC16251 DC6C7557W1 ( Core 7 150U, 16GB RAM, 1TB SSD, Nvidia GT 2GB MX570A, 16 inch FHD+, Widows 11 Home)](laptop/laptop-dell-16-dc16251-dc6c7557w1/) | 35.750.000đ
+- [Laptop Dell Latitude 3450 L3450-1335U-16512W ( Core i5-1335U, 16GB RAM, 512GB SSD, 14 inch FHD, Windows 11 Home)](laptop/laptop-dell-latitude-3450-l34501335u16512w/) | Liên Hệ
+- [Laptop Dell 15 DC15250 DC5I7748W1 ( Core i7-1355U, 16GB RAM, 512GB SSD, 15.6 inch FHD, Windows 11 Home)](laptop/laptop-dell-15-dc15250-dc5i7748w1/) | Liên Hệ
+- [Laptop Dell 16 Plus DB16250-DB6U5387W1 (Core Ultra 5 226V, 16GB RAM, 1TB SSD, 16.0 inch 2.5K, Windows 11 Home)](laptop/laptop-dell-16-plus-db16250db6u5387w1/) | 34.490.000đ
+- [Laptop Dell Inspiron 14 5440 71059084 (Core 7-150U, 16GB RAM, 1TB SSD, MX570A 2GB, 14 inch 2.2K, Windows 11 Home, Xanh, 1Y)](laptop/laptop-dell-inspiron-14-5440-71059084/) | Liên Hệ
+- [Laptop Dell Latitude 3450 L3450-1335U-08512W (Core i5-1335U, 8GB RAM, 512GB SSD, Intel UHD Graphics, 14 inch FHD, Windows 11 Home)](laptop/laptop-dell-latitude-3450-l34501335u08512w/) | Liên Hệ
+- [Laptop Dell Latitude 3450 L3450-1335U-08512U-FBL (Core i5-1335U, 8GB RAM, 512GB SSD, 14 inch FHD, Ubuntu, 1Y)](laptop/laptop-dell-latitude-3450-l34501335u08512ufbl/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1503CVA-i308-50W (Core i3-1315U, 8GB RAM, 512GB SSD, Intel UHD, 15.6 inch FHD, Windows 11 Home, Xám)](laptop/laptop-asus-expertbook-p1503cvai30850w/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1403CVA-S61256 (Core i7-13620H, 16GB RAM, 512GB SSD, 14 inch FHD, No OS)](laptop/laptop-asus-expertbook-p1403cvas61256/) | Liên Hệ
+- [Laptop MSI Thin 15 B13UCX-2080VN ( Core i5-13420H, 16GB RAM, 512GB SSD, RTX 2050 4GB, 15.6 inch FHD IPS 144Hz, Windows 11 Home SL)](laptop/laptop-msi-thin-15-b13ucx2080vn/) | Liên Hệ
+- [Laptop Lenovo V15 G4 IRU 83A100URVN ( Core i5-13420H, 8GB RAM, 512GB SSD, 15,6 inch FHD, No OS)](laptop/laptop-lenovo-v15-g4-iru-83a100urvn/) | Liên Hệ
+- [Laptop Lenovo V14 G4 IRU 83A000S4VN ( Core i3-1315U, 8GB RAM, 512GB SSD, 14 inch FHD, Windows11 Home SL)](laptop/laptop-lenovo-v14-g4-iru-83a000s4vn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad T14 Gen 6 21QC000CVN ( Core™Ultra 5 225H, 32GB RAM, 512GB SSD, 14.0 inch WUXGA, Windows 11 Pro)](laptop/laptop-lenovo-thinkpad-t14-gen-6-21qc000cvn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad T14 Gen 6 21QC000BVN (Intel Ultra 5 225H, 32GB RAM, 1TB SSD, 14 inch WUXGA, Win 11 Pro)](laptop/laptop-lenovo-thinkpad-t14-gen-6-21qc000bvn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad T14 Gen 6 21QC000KVN (Intel Core Ultra 7 255H, 48GB RAM, 1TB SSD, 14 inch WUXGA, Windows 11 Pro)](laptop/laptop-lenovo-thinkpad-t14-gen-6-21qc000kvn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad P16s Gen3 T 21KS0033VA (Intel Core Ultra 7 155H-4.80 GHZ, RTX 500 Ada 4GB, 2 X 16GB RAM, 1TB SSD, 16 inch WUXGA,  No OS)](laptop/laptop-lenovo-thinkpad-p16s-gen3-t-21ks0033va/) | Liên Hệ
+- [Laptop Lenovo ThinkPad P14s Gen 5 T 21G2003PVA (Intel Core Ultra 7 155H-4.80 GHZ, RTX 500 4GB, 32GB RAM, 1TB SSD, 14, 5 inch 3K, NoOS)](laptop/laptop-lenovo-thinkpad-p14s-gen-5-t-21g2003pva/) | Liên Hệ
+- [Laptop Lenovo IdeaPad Slim 3 15IRH10 83K1000GVN (Intel Core i5-13420H, 24GB RAM, 512GB SSD, 15.3 inch WUXGA, Win 11 Home, Xám)](laptop/laptop-lenovo-ideapad-slim-3-15irh10-83k1000gvn/) | Liên Hệ
+- [Laptop Lenovo IdeaPad Slim 3 14IRH10 83K00008VN (Intel Core i5-13420H, 16GB, 512GB, Intel UHD Graphics, 14 inch WUXGA, Win 11, Xám)](laptop/laptop-lenovo-ideapad-slim-3-14irh10-83k00008vn/) | Liên Hệ
+- [Laptop HP OmniBook 7 14-FS0043TU C1MN3PA (Core 5-210H, 16GB RAM, 512GB SSD, Intel Graphisc,14.0 inch 2K 1920 x 1200, Windows 11 Home, 1Y, Bạc)](laptop/laptop-hp-omnibook-7-14fs0043tu-c1mn3pa/) | 27.990.000đ
+- [Laptop HP EliteBook 8 G1i C1CQ7PT (Core Ultra 5-225U, 16GB RAM, 512GB SSD, Intel Graphics, 14 inch WUXGA, Windows 11 Pro, 3Y)](laptop/laptop-hp-elitebook-8-g1i-c1cq7pt/) | Liên Hệ
+- [Laptop HP EliteBook 8 G1i C1CE4PT (Core Ultra 5-225U, 16GB RAM, 512GB SSD, Intel Graphics, 14 inch WUXGA, Windows 11 Pro, 3Y)](laptop/laptop-hp-elitebook-8-g1i-c1ce4pt/) | Liên Hệ
+- [Laptop HP EliteBook 8 G1i BS8H1PT (Core Ultra 7-265U, 32GB RAM, 512GB SSD, Intel Graphics, 14 inch WUXGA, Windows 11 Pro, 3Y)](laptop/laptop-hp-elitebook-8-g1i-bs8h1pt/) | Liên Hệ
+- [Laptop HP EliteBook 8 G1i BS8G8PT (Core Ultra 5-235U, 16GB RAM, 512GB SSD, Intel Graphics, 14 inch WUXGA, Windows 11 Pro, 3Y)](laptop/laptop-hp-elitebook-8-g1i-bs8g8pt/) | Liên Hệ
+- [Laptop HP EliteBook 840 G11 A7RA4PT (Core Ultra 7-155U, 16GB RAM, 512GB SSD, Intel Graphics, 14 inch WUXGA, Win 11 Home SL, 3Y)](laptop/laptop-hp-elitebook-840-g11-a7ra4pt/) | Liên Hệ
+- [Laptop HP EliteBook 840 G11 A7QZ8PT (Core Ultra 5-125U, 16GB RAM, 512GB SSD, Intel Graphics, 14 inch WUXGA, Win 11 Home SL, 3Y)](laptop/laptop-hp-elitebook-840-g11-a7qz8pt/) | Liên Hệ
+- [Laptop HP EliteBook 840 G10 A27P0PA (Core i5-1335U, 16GB RAM, 512GB SSD, Intel Graphics, 14 inch WUXGA, 3Y)](laptop/laptop-hp-elitebook-840-g10-a27p0pa/) | Liên Hệ
+- [Laptop HP EliteBook 840 G10 A25BGPA (Core i7-1365U, 32GB RAM, 1TB SSD, Intel Graphics, 14 inch WUXGA, Win 11 Pro, 3Y)](laptop/laptop-hp-elitebook-840-g10-a25bgpa/) | Liên Hệ
+- [Laptop HP EliteBook 840 G10 875X5PA (Core I5-1345U, 16GB RAM, 512GB SSD, Intel Graphics, 14 inch WUXGA, Windows 11 Pro, 3Y)](laptop/laptop-hp-elitebook-840-g10-875x5pa/) | Liên Hệ
+- [Laptop HP EliteBook 6 G1i 13 BQ9M6PT (Ultra 7 255U, 16GB RAM, 512GB SSD, 13,3 inch WUXGA, Win 11 Home SL, 1Y, Bạc)](laptop/laptop-hp-elitebook-6-g1i-13-bq9m6pt/) | 36.490.000đ
+- [Laptop HP EliteBook 6 G1i 13 BQ9L8PT (Core Ultra 5 225U, 16GB RAM, 512GB SSD, 13,3 inch WUXGA, Win 11 Home SL, 1Y, Bạc)](laptop/laptop-hp-elitebook-6-g1i-13-bq9l8pt/) | 33.890.000đ
+- [Laptop HP Elitebook 640 G11 A7LB4PT  (Core ultra 7-165U, 16GB  RAM, 512GB SSD, Intel Graphics, 14,0 inch WUXGA, Win 11 Home, 1Y)](laptop/laptop-hp-elitebook-640-g11-a7lb4pt/) | 33.950.000đ
+- [Laptop HP Elitebook 640 G11 A7LA3PT (Ultra 7 255H, 16GB RAM, 512GB SSD, 14 inch WUXGA, Win 11 Home, 1Y)](laptop/laptop-hp-elitebook-640-g11-a7la3pt/) | Liên Hệ
+- [Laptop HP Probook 4 G1i-BQ5H9PT (Ultra 7 255H, 16GB RAM, 512GB SSD, Intel Graphics , 14 inch WUXGA, Win 11 Home, 1Y)](laptop/laptop-hp-probook-4-g1ibq5h9pt/) | 36.490.000đ
+- [Laptop HP Probook 4 G1i 16 BQ5E6PT (Ultra 7 255U, 16GB RAM, 512GB SSD, 16 inch WUXGA, Windows 11 Home SL, 1Y, Bạc)](laptop/laptop-hp-probook-4-g1i-16-bq5e6pt/) | Liên Hệ
+- [Laptop HP Probook 4 G1i 16 BQ5E1PT (Ultra 7 255U, 16GB RAM, 512GB SSD,Integrated Intel Graphics, 16.0 inch WUXGA, Win 11 Home SL, 1Y, Bạc)](laptop/laptop-hp-probook-4-g1i-16-bq5e1pt/) | Liên Hệ
+- [Laptop HP Probook 4 G1i 16 BQ5D8PT (Ultra 5 225H, 16GB RAM, 512GB SSD,16.0 inch WUXGA, Win 11 Home, Bạc)](laptop/laptop-hp-probook-4-g1i-16-bq5d8pt/) | Liên Hệ
+- [Laptop HP Probook 4 G1i 16 BQ5D4PT (Ultra 5 225U, 16GB RAM, 512GB SSD,16.0 inch WUXGA, Win 11 Home, 1Y, Bạc)](laptop/laptop-hp-probook-4-g1i-16-bq5d4pt/) | 29.450.000đ
+- [Laptop HP ProBook 4 G1i-BQ5C7PT(Core ultra 7-225U, 16GB RAM, 512GB SSD, intel graphics, 14 inch WUXGA, Win 11 Home, 1Y)](laptop/laptop-hp-probook-4-g1ibq5c7pt/) | 32.990.000đ
+- [Laptop HP ProBook 4 G1i-BQ5B4PT(Core ultra 5-225U, 16GB RAM, 512GB SSD, intel graphics, 14 inch WUXGA, Win 11 Home, 1Y)](laptop/laptop-hp-probook-4-g1ibq5b4pt/) | Liên Hệ
+- [Laptop HP ProBook 4 G1i-BQ5B3PT(Core ultra 5-225U, 16GB RAM, 512GB SSD, intel graphics, 14 inch WUXGA, Win 11 Home, 1Y)](laptop/laptop-hp-probook-4-g1ibq5b3pt/) | 34.950.000đ
+- [Laptop HP ProBook 440 G11 A74BLPA (Core ultra 7-155U, 16GB RAM, 512GB SSD, intel graphics, 14 inch WUXGA, Win 11 Home, 1Y)](laptop/laptop-hp-probook-440-g11-a74blpa/) | Liên Hệ
+- [Laptop HP ProBook 440 G11 A74B4PT (Core ultra 5-125U, 8GB RAM, 512GB SSD, 14 inch WUXGA, Win 11 Home, 1Y)](laptop/laptop-hp-probook-440-g11-a74b4pt/) | Liên Hệ
+- [Laptop HP ProBook 440 G10 B73SKAT ( i5-1334U, 16GB RAM, 512GB SSD, 14.0 Inch FHD, WL, AX+BT, WIN11 HOME, 1Y)](laptop/laptop-hp-probook-440-g10-b73skat/) | Liên Hệ
+- [Laptop HP 250 G9 AG4X7AT (i5-1235U,8GB RAM, 512GB SSD, 15.6 inch FHD, WL, BT5, Win 11, 1Y, Bạc)](laptop/laptop-hp-250-g9-ag4x7at/) | Liên Hệ
+- [Laptop HP 240R G9 B90Y6AT (i5-1334U, 8GB RAM, 512GB SSD, 14.0 Inch FHD, WL, BT, 3C, W11H, 1Y)](laptop/laptop-hp-240r-g9-b90y6at/) | Liên Hệ
+- [Laptop ASUS ExpertBook B3405CCA-LY0080W (Ultra 7-255H, 16GB, 512GB, 14 inch WQXGA, Intel Graphics, Windows 11 Home, Xám)](laptop/laptop-asus-expertbook-b3405ccaly0080w/) | 31.490.000đ
+- [Laptop ASUS ExpertBook B3405CCA-LY0077W (Ultra 5-225H,16GB, 512GB, 14 inch WQXGA, Intel Graphics, Windows 11 Home, Xám)](laptop/laptop-asus-expertbook-b3405ccaly0077w/) | 26.390.000đ
+- [Laptop LENOVO THINKPAD X1 CARBON GEN 13 21NX003CVN (Intel Core Ultra 5 225U, 16GB RAM, 512GB SSD, 14 Inch WUXGA, Windows 11 Pro)](laptop/laptop-lenovo-thinkpad-x1-carbon-gen-13-21nx003cvn/) | Liên Hệ
+- [Laptop Lenovo Yoga Slim 7 14ILL10 83JX0086VN (Ultra 5-226V, 512GB, 16GB,14 inch 2.8K WUXGA OLED, Win 11, Office, Xám)](laptop/laptop-lenovo-yoga-slim-7-14ill10-83jx0086vn-ultra-5226v-512gb-16gb14-inch-28k-wuxga-oled-win-11-office-xam/) | Liên Hệ
+- [Laptop HP Victus 16-s1142AX AZ0C7PA (R7-8845HS, Ram 16GB, SSD 512GB, RTX 4060 8GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-victus-16s1142ax-az0c7pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0358TX AD9T3PA  (Intel Core i5-13500H, Ram 16GB, SSD 512GB, RTX 3050 6GB, Windows 11 Home, Đen)](laptop/laptop-hp-victus-16r0358tx-ad9t3pa/) | Liên Hệ
+- [Laptop HP VICTUS 15-fb3115AX BX9C9PA (AMD Ryzen 7-7445H, RTX 4050, 16GB, 512GB, Windows 11 Home, Đen)](laptop/laptop-hp-victus-15fb3115ax-bx9c9pa/) | Liên Hệ
+- [Laptop HP VICTUS 16-r0228TX 9Q979PA (Intel Core i5-13500H, RTX 4050 6GB, 32GB, 512GB, Windows 11 Home)](laptop/laptop-hp-victus-16r0228tx-9q979pa-intel-core-i513500h-rtx-4050-6gb-32gb-512gb-windows-11-home/) | Liên Hệ
+- [Laptop Lenovo V14 G4 IRU 83A00012VN ( I7-1355U, 16GB RAM, SSD 512GB, Intel UHD Graphics, 14.0 inch HD, WIN11 )](laptop/laptop-lenovo-v14-g4-iru-83a00012vn/) | Liên Hệ
+- [Laptop Dell Inspiron 3530 N5I5407W1 (Intel Core i5-1334U, 8GB, 512GB, 15.6 inch FHD, Windows 11 + Office)](laptop/laptop-dell-inspiron-3530-n5i5407w1/) | Liên Hệ
+- [Laptop Dell Inspiron 15 3530 N3530-i3U085W11SLU (I3-1305U, 8GB, 512GB, 15.6 inch FHD, WIN 11 + OFFICE)](laptop/laptop-dell-inspiron-15-3530-n3530i3u085w11slu/) | Liên Hệ
+- [Laptop Dell 15 DC15250 71073959 (Intel Core i7-1355U, 16GB, 512GB, Intel Graphics, 15.6 inch FHD IPS, Win 11, OfficeHS24+365)](laptop/laptop-dell-15-dc15250-71073959/) | Liên Hệ
+- [Laptop HP OmniBook 7 AI 16-az0038TU C2CX1PA (Intel Core 5 210H, RAM 24GB, SSD 512GB, màn 16 inch WUXGA, Intel Graphics, Win 11, màu Bạc)](laptop/laptop-hp-omnibook-7-ai-16az0038tu-c2cx1pa/) | 28.490.000đ
+- [Laptop Lenovo Legion 5 15IRX10 - 83LY00HWVN (Core i7-14700HX, RAM 16GB DDR5, SSD 512GB, RTX 5060 8GB, OLED 2.5K 165Hz, pin 80Wh, Wi-Fi 7, bàn phím RGB, Windows 11)](laptop/laptop-lenovo-legion-5-15irx10-83ly00hwvn/) | Liên Hệ
+- [Laptop Gigabyte AERO X16 EG61H-X161VH93VNC64AH (Ryzen AI 7 350, RTX 5060 8GB, RAM 32GB DDR5, SSD 1TB, Màn 16 inch WQXGA 165Hz, Win 11)](laptop/laptop-gigabyte-aero-x16-eg61hx161vh93vnc64ah/) | Liên Hệ
+- [Laptop Gigabyte Gaming A16 GA6H-CVHI3VNC94SH (i7-13620H, RTX 5060 8GB, 16GB DDR5, 1TB SSD, 15.6 inch 2.5K 165Hz, Win 11)](laptop/laptop-gigabyte-gaming-a16-ga6hcvhi3vnc94sh/) | Liên Hệ
+- [Laptop MSI Stealth A16 AI - A3XWFG-018VN (Ryzen AI 9 HX 370, RTX 5060 8GB, 32GB RAM, 1TB SSD, Win 11, 99.9Wh)](laptop/laptop-msi-stealth-a16-ai-a3xwfg018vn/) | Liên Hệ
+- [Laptop Lenovo IdeaPad Slim 3 15Q8X10 83N3002PVN (RAM 16GB LPDDR5x, SSD 512GB, Wi-Fi 6E, Pin 60Wh, Windows 11 Home)](laptop/laptop-lenovo-ideapad-slim-3-15q8x10-83n3002pvn/) | 21.490.000đ
+- [Laptop Gigabyte Gaming A16 GA6H-CTHI3VN893SH (i7-13620H, 16GB DDR5, 512GB SSD, RTX 5050 8GB, 16 inch FHD+, 165Hz, Win 11)](laptop/laptop-gigabyte-gaming-a16-ga6hcthi3vn893sh/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E14 Gen 7 21T90025VN (Intel Core 7 240H, RAM 16GB DDR5, SSD 512GB, màn 14 inch WUXGA, Wi-Fi 6E, Windows 11)](laptop/laptop-lenovo-thinkpad-e14-gen-7-21t90025vn/) | 36.490.000đ
+- [Laptop Lenovo ThinkPad E16 Gen 3 21SR002GVA (Ultra 5 225U, Ram 16GB, SSD 512GB, 16 inch)](laptop/laptop-lenovo-thinkpad-e16-gen-3-21sr002gva/) | Liên Hệ
+- [Laptop Lenovo LOQ 15IRX10 - 83JE00PEVN (i7-13650HX, 16GB RAM, 512GB SSD, RTX 5050 8GB, 15.6inch)](laptop/laptop-lenovo-loq-15irx10-83je00pevn/) | 40.490.000đ
+- [Laptop Lenovo LOQ 15ARP9 - 83JC00LVVN (Ryzen 5 7235HS, RAM 16GB DDR5, SSD 512GB, RTX 3050 6GB, 15.6 inch FHD 144Hz, Win 11)](laptop/laptop-lenovo-loq-15arp9-83jc00lvvn/) | Liên Hệ
+- [Laptop Lenovo LOQ 15ARP9 83JC00M3VN (RAM 16GB DDR5, SSD 1TB, RTX 3050 6GB, 15.6” FHD 144Hz, Win 11)](laptop/laptop-lenovo-loq-15arp9-83jc00m3vn/) | Liên Hệ
+- [Laptop ASUS ROG Strix G18 G815LM-S9088W (32GB DDR5-5600, 1TB PCIe 4.0 NVMe SSD, NVIDIA GeForce RTX 5060, 18-inch 2.5K IPS 240Hz, Wi-Fi 7, Windows 11 Home)](laptop/laptop-asus-rog-strix-g18-g815lms9088w/) | Liên Hệ
+- [Laptop ASUS ROG Strix G18 G815LP-S9102W (RAM 32GB DDR5, SSD 1TB, VGA RTX 5070, Màn 18 inch 2.5K 240Hz, Win 11, Màu Volt Green)](laptop/laptop-asus-rog-strix-g18-g815lps9102w/) | Liên Hệ
+- [Laptop Lenovo IdeaPad Slim 5 14Q8X9 - 83HL000KVN (512GB SSD, Wi-Fi 7, Bluetooth 5.4, Windows 11 Home, 1.48kg, Xám)](laptop/laptop-lenovo-ideapad-slim-5-14q8x9-83hl000kvn/) | 24.990.000đ
+- [Laptop Lenovo IdeaPad Slim 5 OLED 14AKP10 83HX001KVN (512GB SSD,14 inch, Wifi 7, Bluetooth5.4, Windows11,1.39kg, Nhôm)](laptop/laptop-lenovo-ideapad-slim-5-oled-14akp10-83hx001kvn/) | 23.090.000đ
+- [HP OmniBook 5 16 BC1047NR ( AMD Ryzen 7 8840U, RAM 16GB, SSD 512GB, Màn hình 16 inch 2K IPS, Pin 59Wh, 1.8kg)](laptop/hp-omnibook-5-16-bc1047nr/) | Liên Hệ
+- [HP OmniBook X Flip 16 inch 2-in-1 (Intel Arc 140V 8GB, RAM 16GB, SSD 512GB, Màn hình 16 inch 2K cảm ứng, 1.88kg)](laptop/hp-omnibook-x-flip-16-inch-2in1/) | Liên Hệ
+- [HP OmniBook X Flip 14 2-in-1 -  FM0013DX (RAM 16GB, SSD 512GB, 14 inch 2K cảm ứng, Intel Arc 130V, Win 11, 1.39kg)](laptop/hp-omnibook-x-flip-14-2in1-FM0013DX/) | Liên Hệ
+- [Laptop Dell 14 Premium - DA14250 (Intel Core Ultra 7, 16GB RAM, 512GB, 14.5 inch, Wi-Fi 7, Bluetooth 5.4)](laptop/laptop-dell-14-premium-da14250/) | Liên Hệ
+- [Laptop ASUS Vivobook S 16 S5606CA-RI171WS (Intel Core Ultra 7 255H, 16GB, 512GB, Intel Arc, 16 inch 3K OLED, Win 11, Office, Xanh)](laptop/laptop-asus-vivobook-s-16-s5606cari171ws/) | Liên Hệ
+- [Laptop ASUS TUF Gaming A14 FA401KM-RG010WS (AMD Ryzen AI 7 350, RTX 5060 8GB GDD7, 14-inch 2.5K WQXGA, 32GB, 1TB, Windows 11 Home, Xám)](laptop/laptop-asus-tuf-gaming-a14-fa401kmrg010ws/) | Liên Hệ
+- [Laptop ASUS ROG Strix G16 G615LR-S5289W (Intel Core Ultra 7 255HX, RTX 5070 Ti 12GB, 16 inch 2.5K IPS 240Hz, 16GB, 1TB, Win 11, Xám)](laptop/laptop-asus-rog-strix-g16-g615lrs5289w/) | Liên Hệ
+- [Laptop ASUS Vivobook S14 S3407VA-LY053W (Intel Core i7-13620H, 16GB, 512GB, Intel UHD, 14 inch WUXGA, Win 11, Bạc)](laptop/laptop-asus-vivobook-s14-s3407valy053w/) | 29.900.000đ
+- [Laptop Asus Vivobook S14 M3407KA-SF032WS (AMD Ryzen AI 7 350, 32GB, 512GB, AMD Radeon, 14 inch WUXGA OLED 60Hz, Win 11, Office, Bạc)](laptop/laptop-asus-vivobook-s14-m3407kasf032ws/) | Liên Hệ
+- [Laptop Asus Vivobook Go 15 E1504GA-BQ1141W (Intel Core i3-N305, 8GB, 256GB, Intel UHD, 15.6 inch FHD 60Hz, Win 11, Bạc)](laptop/laptop-asus-vivobook-go-15-e1504gabq1141w/) | Liên Hệ
+- [Laptop Asus Vivobook Go 14 E1404FA-NK177W (Ryzen 5 7520U, 16GB, 512GB, 14 inch FHD, AMD Radeon Graphics, Win 11, Bạc)](laptop/laptop-asus-vivobook-go-14-e1404fank177w/) | Liên Hệ
+- [Laptop Asus Vivobook Go 15 E1504FA-BQ1150W (AMD Ryzen 5 7520U, 16GB, 512GB, AMD Radeon, 15.6 ich FHD, Win 11, Bạc)](laptop/laptop-asus-vivobook-go-15-e1504fabq1150w/) | Liên Hệ
+- [Laptop Asus Vivobook Go 15 E1504FA-NJ454W (Ryzen 5 7520U, 16GB, 512GB, 15.6 inch FHD, AMD Radeon Graphics, Win 11, Bạc)](laptop/laptop-asus-vivobook-go-15-e1504fanj454w-ryzen-5-7520u-16gb-512gb-156-inch-fhd-amd-radeon-graphics-win-11-bac/) | Liên Hệ
+- [Laptop Asus Vivobook S16 S3607CA-SH082WS (Intel Core Ultra 5 225H, 16GB, 512GB, Intel Arc, 16 inch FHD OLED 60Hz, Win 11, Office, Xám)](laptop/laptop-asus-vivobook-s16-s3607cash082ws/) | Liên Hệ
+- [Laptop Asus Vivobook S16 S3607CA-SH083WS (Intel Core Ultra 7 255H, 16GB, 512GB, Intel Arc Graphics, 16 inch FHD OLED, Win 11, Office, Xám)](laptop/laptop-asus-vivobook-s16-s3607cash083ws/) | Liên Hệ
+- [Laptop ASUS Gaming Vivobook 16X K3605VC-RP491W (Intel Core i7-13620H, 16GB, 512GB, 16 inch WUXGA, RTX 3050 4GB, Windows 11 Home, Đen)](laptop/laptop-asus-gaming-vivobook-16x-k3605vcrp491w/) | Liên Hệ
+- [Laptop ASUS Gaming V16 K3607VJ-RP092W (Intel Core 5 210H, 16GB, 512GB, RTX 3050, 16 inch WUXGA 144Hz, Win 11, Đen)](laptop/laptop-asus-gaming-v16-k3607vjrp092w-intel-core-5-210h-16gb-512gb-rtx-3050-16-inch-wuxga-144hz-win-11-den/) | Liên Hệ
+- [Laptop ASUS Gaming V16 K3607VU-RP280W (Intel Core 5 Processor 210H, 16GB, 512GB, RTX 4050, 16 inch WUXGA 144Hz, Win 11, Đen)](laptop/laptop-asus-gaming-v16-k3607vurp280w/) | Liên Hệ
+- [Laptop Asus Gaming V16 K3607VJ-RP106W (Intel Core 7 240H, 16GB, 512GB, RTX 3050 6GB, 16 inch WUXGA, Win 11, Đen)](laptop/laptop-asus-gaming-v16-k3607vjrp106w/) | Liên Hệ
+- [Laptop Asus Vivobook 16 K3607VU-RP280W (Intel Core 5 Processor 210H, 16GB, 512GB, RTX 4050, 16 inch WUXGA 144Hz, Win 11, Đen)](laptop/laptop-asus-vivobook-16-k3607vurp280w/) | Liên Hệ
+- [Laptop ASUS TUF Gaming F16 FX607VU-RL045W (Intel Core 5 210H, 16GB, 512GB, 16 inch FHD+, RTX 4050, Windows 11 Home, Xám)](laptop/laptop-asus-tuf-gaming-f16-fx607vurl045w/) | Liên Hệ
+- [Laptop ASUS TUF Gaming F16 FX608JPR-RV044W (Intel Core i7 14650HX, RTX 5070, 16 inch FHD+ 165Hz, 16GB, 1TB, Win 11, Xám)](laptop/laptop-asus-tuf-gaming-f16-fx608jprrv044w/) | Liên Hệ
+- [Laptop ASUS TUF Gaming F16 FX608JH-RV039W (Intel Core i5-13450HX, RTX 5050, 16GB, 1TB, 16 inch WUXGA, Windows 11 Home, Xám)](laptop/laptop-asus-tuf-gaming-f16-fx608jhrv039w/) | Liên Hệ
+- [Laptop Asus Vivobook 14 OLED A1405VA-KM257W (Intel Core i5-13500H, 16GB, 512GB, Intel UHD, 14 inch 2.8K OLED, Win 11, Đen)](laptop/laptop-asus-vivobook-14-oled-a1405vakm257w/) | Liên Hệ
+- [Laptop Asus Vivobook 14 X1405VA-LY623W (Intel Core i5-13420H, 16GB, 512GB, 14 inch WUXGA, Win 11, Bạc)](laptop/laptop-asus-vivobook-14-x1405valy623w/) | 16.190.000đ
+- [Laptop Asus Vivobook 15 X1504VA-BQ2076W (Intel Core i5-1334U, 16GB, 512GB, Intel Iris Xe, 15.6 inch FHD IPS, Win 11, Bạc)](laptop/laptop-asus-vivobook-15-x1504vabq2076w/) | 20.890.000đ
+- [Laptop Asus Vivobook 15 X1504ZA-NJ1039W (Intel Core i7-1255U, 16GB, 512GB, Intel Iris Xe, 15.6 inch FHD, Win 11, Bạc)](laptop/laptop-asus-vivobook-15-x1504zanj1039w/) | Liên Hệ
+- [Laptop ASUS Vivobook 15 OLED A1505VA-MA505W (I5-13420H, 16GB, 512GB, 15.6 inch 2.8K OLED 120Hz, Win 11, Bạc)](laptop/laptop-asus-vivobook-15-oled-a1505vama505w/) | Liên Hệ
+- [Laptop Asus Vivobook 15 X1502VA-BQ885W (Intel Core i5-13420H, 16GB, 512GB, Intel UHD, 15.6 inch FHD IPS, Win 11, Bạc)](laptop/laptop-asus-vivobook-15-x1502vabq885w/) | Liên Hệ
+- [Laptop Asus Vivobook 15 A1505V-L1688W (Intel Core i7-13620H, 16GB, 512GB, Intel UHD, 15.6 inch FHD, Win 11, Bạc)](laptop/laptop-asus-vivobook-15-a1505vl1688w/) | Liên Hệ
+- [Laptop ASUS Gaming V16 V3607VU-RP343W (Intel Core 5 210H, RTX 4050 6GB, 16 inch WUXGA 144Hz, 16GB, 512GB, Win 11, Đen)](laptop/laptop-asus-gaming-v16-v3607vurp343w/) | 32.890.000đ
+- [Laptop ASUS Gaming V16 V3607VH-RP025W (Intel Core 7 240H, RTX 5050 8GB, 16 inch WUXGA 144Hz, 16GB, 512GB, Win 11, Đen)](laptop/laptop-asus-gaming-v16-v3607vhrp025w/) | Liên Hệ
+- [Laptop Lenovo Legion 5 15IRX10 83LY004JVN (i7-14700HX, RTX 5060 8GB, 15.1 inch WQXGA OLED, 24GB, 1TB, Win 11, Office, Đen)](laptop/laptop-lenovo-legion-5-15irx10-83ly004jvn/) | Liên Hệ
+- [Laptop gaming Lenovo Legion Pro 7 16IAX10H 83F5008VVN (Ultra 9 275HX, 32GB, 1TB, RTX 5070 Ti, 16 Inch WQXGA 240Hz, Win11 + Office 2024)](laptop/laptop-gaming-lenovo-legion-pro-7-16iax10h-83f5008vvn/) | Liên Hệ
+- [Laptop gaming Lenovo Legion 5 15IRX10 83LY004GVN (i7-14700HX, 24GB, 1TB, RTX 5070, 15.1 Inch WQXGA 165Hz, Windows 11)](laptop/laptop-gaming-lenovo-legion-5-15irx10-83ly004gvn/) | Liên Hệ
+- [Laptop Lenovo Legion Pro 5 16IAX10 83F3003VVN (Intel Core Ultra 9 275HX, RTX 5060 8GB, 16 inch WQXGA OLED, 32GB, 1TB, Win 11, Office, Đen)](laptop/laptop-lenovo-legion-pro-5-16iax10-83f3003vvn/) | Liên Hệ
+- [Laptop Gaming ASUS ROG Strix SCAR 18 G835LX SA208W (Ultra 9 275HX, 64GB, 2TB,  RTX 5090, 18 Inch 2.5K 240Hz, Windows 11)](laptop/laptop-gaming-asus-rog-strix-scar-18-g835lx-sa208w/) | Liên Hệ
+- [Laptop Gaming MSI Stealth A16 AI+ A3XWHG 085VN (Ryzen AI 9 HX 370, 32GB, 1TB, RTX 5070 Ti, 16 Inch QHD+ 240Hz, Windows 11)](laptop/laptop-gaming-msi-stealth-a16-ai-a3xwhg-085vn/) | Liên Hệ
+- [Laptop Acer Gaming Nitro V 15 ProPanel ANV15-52-59AA NH.QZ9SV.002 (i5-13420H, 16GB, 512GB, RTX 5050, 15.6 Inch FHD IPS 180Hz, Win 11, Đen)](laptop/laptop-acer-gaming-nitro-v-15-propanel-anv155259aa-nhqz9sv002/) | Liên Hệ
+- [Laptop Gaming Acer Nitro V ANV15-51-55CA NH.QN8SV.004 (Intel Core i5-13420H, RTX 4050 6GB, 16GB, 512GB, 15.6 inch FHD, Win 11, Đen)](laptop/laptop-gaming-acer-nitro-v-anv155155ca-nhqn8sv004/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1403CVA-i516-50W (Intel Core i5-13420H | Intel UHD | 14 inch FHD | 16GB | 512GB | Xám | Win 11)](laptop/laptop-asus-expertbook-p1403cvai51650w/) | Liên Hệ
+- [Laptop Asus ExpertBook P1 P1403CVA-i716-63WS (i7-13620H/ Onboard graphics/ 16GB/ 512GB/ Windows 11 + Office + Microsoft)](laptop/laptop-asus-expertbook-p1-p1403cvai71663ws/) | Liên Hệ
+- [Laptop Gaming Acer Aspire 7 A715 59G 73LB (i7-12650H, 16GB, 512GB, RTX 3050, 5.6 inch FHD 144Hz, Windows 11)](laptop/laptop-gaming-acer-aspire-7-a715-59g-73lb/) | Liên Hệ
+- [Laptop gaming Acer Nitro V ANV16 41 R7EN (Ryzen 7 8845HS, 32GB, 512GB, RTX 3050 6GB, 16 Inch WUXGA 165Hz, Win11)](laptop/laptop-gaming-acer-nitro-v-anv16-41-r7en/) | Liên Hệ
+- [Laptop Gaming MSI Katana 15 B13VEK 2415VN (i5-13420H, 8GB, 512GB, RTX 4050, 15.6 inch FHD 144Hz, Win11)](laptop/laptop-gaming-msi-katana-15-b13vek-2415vn/) | Liên Hệ
+- [Laptop Gaming HP VICTUS 15 fb3116AX BX8U4PA (Ryzen 7 7445H, 16 GB, 512 GB, RTX 3050, 15 Inch FHD 144 Hz, Win11)](laptop/laptop-gaming-hp-victus-15-fb3116ax-bx8u4pa/) | Liên Hệ
+- [Laptop MSI Gaming Thin 15 B13UC-2044VN (I7-13620H, 16GB, 512GB PCIE, VGA 4GB RTX3050, 15.6 FHD)](laptop/laptop-msi-gaming-thin-15-b13uc2044vn/) | 21.890.000đ
+- [Laptop Gaming MSI Katana 15 B13VEK 252VN (i7-13620H, 8GB, 512GB, RTX 4050, 15.6 Inch FHD 144Hz, Win11)](laptop/laptop-gaming-msi-katana-15-b13vek-252vn/) | Liên Hệ
+- [Laptop Gaming Acer Nitro V ANV15 51 91T5 (i9-13900H, 16GB, 512GB, RTX 4060 8GB, 15.6 Inch FHD 144Hz, Win11)](laptop/laptop-gaming-acer-nitro-v-anv15-51-91t5/) | Liên Hệ
+- [Laptop MSI Katana 15 B13VFK-676VN (I7-13620H, 16GB, 1TB PCIE, VGA 8GB RTX4060, 15.6 FHD 144HZ, WIN11)](laptop/laptop-msi-katana-15-b13vfk676vn/) | Liên Hệ
+- [Laptop Acer Aspire Lite 15 AL15-72P-581V (i5-13500H, Onboard graphics, 16GB, 512GB, Windows 11)](laptop/laptop-acer-aspire-lite-15-al1572p581v-i513500h-onboard-graphics-16gb-512gb-windows-11/) | Liên Hệ
+- [Laptop Asus Vivobook 15 X1504VA-BQ165W (Intel Core 5 120U, 16GB, 512GB, 15.6 inch FHD IPS 60Hz, Win 11, Bạc)](laptop/laptop-asus-vivobook-15-x1504vabq165w-intel-core-5-120u-16gb-512gb-156-inch-fhd-ips-60hz-win-11-bac/) | Liên Hệ
+- [Máy tính xách tay Lenovo ThinkPad X9-14 Gen 1 - 21QA006KVN (U7-258V, 32GB DDR5X, 1TB SSD, 3C55, Windows 11 Pro, Xám)](laptop/may-tinh-xach-tay-lenovo-thinkpad-x914-gen-1-21qa006kvn/) | Liên Hệ
+- [Máy tính xách tay HP EliteBook x360 1040 G11- AM9G7PT (Core Ultra 7-155H, 16GB RAM, 512GB SSD, Webcam, 6 Cell, Wi-Fi 6 + Bluetooth, Windows 11 Pro, Bạc)](laptop/may-tinh-xach-tay-hp-elitebook-x360-1040-g11-am9g7pt/) | Liên Hệ
+- [Máy tính xách tay HP ProBook 440 G10 - 9H8U4PT (i5-1335U, 8GB RAM, 512GB SSD, Intel Graphics, Webcam, 3 Cell, Wi-Fi 6 + Bluetooth, Windows 11 Home, Bạc)](laptop/may-tinh-xach-tay-hp-probook-440-g10-9h8u4pt/) | Liên Hệ
+- [Laptop gaming Lenovo LOQ 15IRX9 83DV013PVN (i5-13450HX, 12GB, 512GB, RTX 3050 6GB, 15.6 inch FHD 144Hz, Win 11)](laptop/laptop-gaming-lenovo-loq-15irx9-83dv013pvn/) | Liên Hệ
+- [Laptop gaming Acer Nitro V ANV15 51 500A (i5-13420H, 32GB, 512GB, RTX 2050 4GB, 15.6 inch FHD 180Hz, Win11)](laptop/laptop-gaming-acer-nitro-v-anv15-51-500a/) | Liên Hệ
+- [Laptop Lenovo LOQ 15ARP9 83JC00HYVN (AMD Ryzen 5 7235HS, RTX 3050 6GB, 15.6 inch FHD 144Hz, 24 GB, 512GB, Win 11, Xám)](laptop/laptop-lenovo-loq-15arp9-83jc00hyvn/) | Liên Hệ
+- [Laptop Asus Zenbook S 14 OLED UX5406SA-PV140WS (Ultra 7 258V, 14 inch 3K OLED, Intel Arc, 32GB, 1TB, Win 11, Office,Trắng)](laptop/laptop-asus-zenbook-s-14-oled-ux5406sapv140ws/) | Liên Hệ
+- [Laptop Msi Prestige 16 AI Studio B1VFG-082VN (Ultra 9-185H, GeForce RTX 4060, 32GB, 1TB, Windows 11)](laptop/laptop-msi-prestige-16-ai-studio-b1vfg082vn/) | Liên Hệ
+- [Laptop Dell Inspiron 16 5640 N5640-C7U161W11IBU (Intel Core 7 150U, 16GB, 1TB, Intel Iris Xe, 16 inch FHD +, Win 11, Office, Xanh)](laptop/laptop-dell-inspiron-16-5640-n5640c7u161w11ibu/) | Liên Hệ
+- [Laptop Asus Vivobook S 14 OLED M5406WA-PP071WS (AMD Ryzen AI 9 HX 370, 32GB, 1TB, AMD Radeon, 14 inch 3K OLED 120Hz, Win 11, Bạc)](laptop/laptop-asus-vivobook-s-14-oled-m5406wapp071ws-amd-ryzen-ai-9-hx-370-32gb-1tb-amd-radeon-14-inch-3k-oled-120hz-win-11-bac/) | Liên Hệ
+- [Laptop Asus Zenbook S 14 OLED UX5406SA-PV140WS (Ultra 7 258V, 14 inch 3K OLED, Intel Arc, 32GB, 1TB, Win 11, Office,Trắng)](laptop/laptop-asus-zenbook-s-14-oled-ux5406sapv140ws-ultra-7-258v-14-inch-3k-oled-intel-arc-32gb-1tb-win-11-officetrang/) | Liên Hệ
+- [Laptop Dell XPS 9350 XPS9350-U5IA165W11GR-FP (Intel Core Ultra 5 226V, 16GB, 512GB, Intel Arc, 13.4 inch QHD +, Win 11, Office, Đen)](laptop/laptop-dell-xps-9350-xps9350u5ia165w11grfp/) | 67.490.000đ
+- [Laptop Lenovo Yoga Slim 7 14IMH9 83CV008EVN (Ultra 5 125H, 1TB, 16GB, Intel Arc, 14 inch WUXGA OLED, Win 11, Office, Xám)](laptop/laptop-lenovo-yoga-slim-7-14imh9-83cv008evn/) | Liên Hệ
+- [Laptop Gigabyte G6 KF-73VN854KH (i7-13700H, 16GD5, 1TBSSD, 16.0FHD+, 165Hz, WF6E, BT, 54Wh, 8G RTX 4060, RGB, W11SL, đen)](laptop/laptop-gigabyte-g6-kf73vn854kh-i713700h-16gd5-1tbssd-160fhd-165hz-wf6e-bt-54wh-8g-rtx-4060-rgb-w11sl-den/) | Liên Hệ
+- [Laptop Gigabyte G6 MF-72VN854KH G6-MF-72VN854KH (i7-13700H, 16GD5, 1TBSSD, 16.0FHD+, 165Hz, W11SL, đen)](laptop/laptop-gigabyte-g6-mf72vn854kh-g6mf72vn854kh/) | Liên Hệ
+- [Laptop Gigabyte G6 MF-72VN853KH (i7-13700H, 16GD5, 512SSD, 16.0FHD+, 165Hz, W11SL)](laptop/laptop-gigabyte-g6-mf72vn853kh/) | Liên Hệ
+- [Laptop Gigabyte G6 KF-H3VN854KH 9RC56KF0HJJANIVN000 (i7-13620H, 16GD5, 1TBSSD, 16.0FHD+, 165Hz, W11SL, đen)](laptop/laptop-gigabyte-g6-kfh3vn854kh-9rc56kf0hjjanivn000/) | Liên Hệ
+- [Laptop Gigabyte G6 MF-H2PH853KH 9RC56MF0HJIIXIPH000 (i7-13620H, 16GD5, 512SSD, 165Hz, RGB, W11SL, đen)](laptop/laptop-gigabyte-g6-mfh2ph853kh-9rc56mf0hjiixiph000/) | Liên Hệ
+- [Laptop Gigabyte G5 MF5-52VN383SH 9RC55MF5FEID91VN0D0 (i5-13500H, 8GD5, 512SSD, 15.6FHD, 144Hz, W11SL, đen)](laptop/laptop-gigabyte-g5-mf552vn383sh-9rc55mf5feid91vn0d0/) | Liên Hệ
+- [Laptop ASUS TUF Gaming F16 FX608JHR-RV037W (i7-14650HX, RTX 5050, 16 inch FHD 165Hz, 16GB, 1TB, Win 11, Xám)](laptop/laptop-asus-tuf-gaming-f16-fx608jhrrv037w/) | Liên Hệ
+- [Laptop Gigabyte Aero X16 1VH93VNC94DH (Ryzen AI 7 350, 16GB, 1TB SSD, RTX 5060, Win 11, trắng)](laptop/laptop-gigabyte-aero-x16-1vh93vnc94dh/) | 45.590.000đ
+- [Laptop Gigabyte Aero X16 1VH93VNC64AH (Ryzen AI 7 350, 32GB, 1TB SSD, RTX 5060, Win 11, xám)](laptop/laptop-gigabyte-aero-x161vh93vnc64ah/) | Liên Hệ
+- [Laptop Gigabyte GAMING A16 CWHI3VNC94SH (i7-13620H, 16GB, 1TB SSD, RTX 5070, Win 11, đen)](laptop/laptop-gigabyte-gaming-a16-cwhi3vnc94sh/) | 41.450.000đ
+- [Laptop Gigabyte GAMING A16 CVHI3VNC93SH (i7-13620H, 16GB, 512SSD, 16.0WQXGA, RTX5060, Win11, đen)](laptop/laptop-gigabyte-gaming-a16-cvhi3vnc93sh/) | 37.950.000đ
+- [Laptop Gigabyte GAMING A16 CVHI3VN893SH (i7-13620H, 16GB, 512SSD, 16.0FHD+, RTX5060, Win11, đen)](laptop/laptop-gigabyte-gaming-a16-cvhi3vn893sh/) | 37.550.000đ
+- [Laptop Gigabyte GAMING A16 CTHH3VN893SH (i5-13420H, 16GB, 512SSD, 16.0FHD+, RTX5050, Win11, đen)](laptop/laptop-gigabyte-gaming-a16-cthh3vn893sh/) | 32.450.000đ
+- [Laptop Gigabyte GAMING A16 CMHI2VN894SH (i7-13620H, 16GB, 1TBSSD, 16.0FHD+, RTX4050, Win11, đen)](laptop/laptop-gigabyte-gaming-a16-cmhi2vn894sh/) | Liên Hệ
+- [Laptop Gigabyte GAMING A16 CMHI2VN893SH (i7-13620H, 16GB, 512SSD, 16.0FHD+, RTX4050, Win11, đen)](laptop/laptop-gigabyte-gaming-a16-cmhi2vn893sh/) | 30.450.000đ
+- [Laptop Gigabyte AORUS MASTER 16 BYHC5VNE64SH (U9-275HX, 32GB, 1TBSSD, 16.0WQXGA, OLED, RTX5080, Win11, đen)](laptop/laptop-gigabyte-aorus-master-16-byhc5vne64sh/) | Liên Hệ
+- [Laptop Gigabyte AORUS 16X ASG-53VNC54SH 9RX6LASGDDJIXDVN010 (i7-14650HX, 16GB, RTX4070, Win11, xám)](laptop/laptop-gigabyte-aorus-16x-asg53vnc54sh-9rx6lasgddjixdvn010/) | Liên Hệ
+- [Laptop Gigabyte AORUS 16X 9KG-43VNC54SH 9RX6L9KGDSJIXDVN010 (i7-13650HX, 16GB, RTX4060, Win11, xám)](laptop/laptop-gigabyte-aorus-16x-9kg43vnc54sh-9rx6l9kgdsjixdvn010/) | Liên Hệ
+- [Laptop Gigabyte G6X 9KG-43VN854SH 9RC6L9KGHSJIX1VN000 (i7-13650HX, 16GB, 1TBSSD, RTX4060, Win11, đen)](laptop/laptop-gigabyte-g6x-9kg43vn854sh-9rc6l9kghsjix1vn000/) | Liên Hệ
+- [Laptop Gigabyte G6X 9MG-42VN854SH 9RC6L9MGHSJIX1VN000 (i7-13650HX, 16GB, 1TBSSD, RTX4050, Win11, đen)](laptop/laptop-gigabyte-g6x-9mg42vn854sh-9rc6l9mghsjix1vn000/) | Liên Hệ
+- [Laptop Gigabyte G6X 9KG-43VN853SH 9RC6L9KGHSIIX1VN000 (i7-13650HX, 16GB, 512SSD, RTX4060, Win11, đen)](laptop/laptop-gigabyte-g6x-9kg43vn853sh-9rc6l9kghsiix1vn000/) | Liên Hệ
+- [Laptop Gigabyte G6X 9MG-42VN853SH 9RC6L9MGHSIIX1VN000 (i7-13650HX, 16GB, 512SSD, RTX4050, Win11, đen)](laptop/laptop-gigabyte-g6x-9mg42vn853sh-9rc6l9mghsiix1vn000/) | Liên Hệ
+- [Laptop Gigabyte G6 MF-72VN854KH (i7-13700H, 16GB, 1TBSSD, 16.0FHD+, RTX4050, Win11, đen)](laptop/laptop-gigabyte-g6-mf72vn854kh/) | Liên Hệ
+- [Laptop Gigabyte G6 KF-H3VN853KH 9RC56KF0HJIIXIVN000 (i7-13620H, 16GB, 512SSD, 16.0FHD+, RTX4060, Win11, đen)](laptop/laptop-gigabyte-g6-kfh3vn853kh-9rc56kf0hjiixivn000/) | Liên Hệ
+- [Laptop Gigabyte G6 MF-H2VN854KH 9RC56MF0HJJIXIVN000 (i7-13620H, 16GB, 1TBSSD, 16.0FHD+, RTX4050, Win11, đen)](laptop/laptop-gigabyte-g6-mfh2vn854kh-9rc56mf0hjjixivn000/) | Liên Hệ
+- [Laptop Gigabyte G6 MF-H2VN853KH 9RC56MF0HJIIXIVN000 (i7-13620H, 16GB, 512SSD, 16.0FHD+, RTX4050, Win11, đen)](laptop/laptop-gigabyte-g6-mfh2vn853kh-9rc56mf0hjiixivn000/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E14 Gen 7 21SX002QVA (Intel Core Ultra 5 225U, 16GB, 512GB, 14 inch WUXGA, Intel Graphics, NoOS, Đen)](laptop/laptop-lenovo-thinkpad-e14-gen-7-21sx002qva/) | 34.490.000đ
+- [Laptop ASUS Zenbook 14 UM3406KA-PP590WS (AMD Ryzen AI 7 350, 32GB, 1TB, 14 inch 3K OLED, AMD Radeon Graphics, Windows 11 Home + Microsoft Office, Đen)](laptop/laptop-asus-zenbook-14-um3406kapp590ws/) | 31.890.000đ
+- [Laptop ASUS Zenbook 14 UM3406KA-PP113WS (RYZEN AI 7 350, AMD Radeon, 14 inch 3K 120Hz, 16GB, 512GB, Win 11, Office, Đen)](laptop/laptop-asus-zenbook-14-um3406kapp113ws/) | Liên Hệ
+- [Laptop Asus Zenbook S 16 UM5606KA-RK113WS (AMD Ryzen AI 7 350 Processor 2.0GHz, 24GB, 1TB, AMD Radeon, 16 inch 3K OLED, Win 11, Office, Xám)](laptop/laptop-asus-zenbook-s-16-um5606kark113ws/) | 39.899.000đ
+- [Laptop Asus Zenbook S 16 UM5606KA-RK127WS (Ryzen AI 7 350/ Ram 24GB, SSD 1TB, Windows 11 Home, Office, 2Y, Bạc)](laptop/laptop-asus-zenbook-s-16-um5606kark127ws/) | Liên Hệ
+- [Laptop Asus Vivobook 14 X1404ZA-NK386W (Intel Core i3-1215U, 8GB, 512GB, Intel UHD, 14 inch FHD, Win 11, Xanh)](laptop/laptop-asus-vivobook-14-x1404zank386w/) | Liên Hệ
+- [Laptop Asus Vivobook 15 OLED A1505VA-MA468W (Intel Core i5-13500H, 16GB, 512GB, Intel Iris Xe, 15.6 inch 2.8K, Win 11, Đen)](laptop/laptop-asus-vivobook-15-oled-a1505vama468w/) | 17.999.000đ
+- [Laptop Asus Vivobook 15 OLED A1505VA-MA492W (Intel Core i7-13700H, 16GB, 512GB, 15.6 inch 2.8K OLED, Win 11, Bạc)](laptop/laptop-asus-vivobook-15-oled-a1505vama492w/) | Liên Hệ
+- [Laptop Asus Vivobook 15 A1505VA-L1688W (i7 13620H, 16GB, 512GB SSD, 15.6 inch FHD 60HZ, Win11, Silver)](laptop/laptop-asus-vivobook-15-a1505val1688w/) | 20.890.000đ
+- [Laptop Asus Vivobook 15 OLED A1505VA-MA469W (Intel Core i9-13900H, 16GB, 512GB, 15.6 inch 2.8K, Win 11, Bạc)](laptop/laptop-asus-vivobook-15-oled-a1505vama469w/) | Liên Hệ
+- [Laptop ASUS Vivobook S 15 S5507QA-MA092WS Copilot+ X Plus (X1P, 16GB LPDDR5X ,512GB PCIe ,15.6 3K OLED ,WIN11 + MS OFFICE ,BẠC)](laptop/laptop-asus-vivobook-s-15-s5507qama092ws/) | Liên Hệ
+- [Laptop Asus Vivobook 14 A1407CA-LY008WS (Intel Core Ultra 5 225H, 16GB, 512GB, Intel Arc, 14 inch WUXGA IPS, Win 11, Office, Bạc)](laptop/laptop-asus-vivobook-14-a1407caly008ws/) | Liên Hệ
+- [Laptop Asus Vivobook 16 A1607QA-MB067WS (Snapdragon X X1 26 100, 16GB, 512GB, 16 inch WUXGA, Win 11, Office, Bạc)](laptop/laptop-asus-vivobook-16-a1607qamb067ws/) | Liên Hệ
+- [Laptop ASUS Vivobook S16 S3607VA-RP056WS (i7-13620H, 16GB, 512GB, 16 Inch WUXGA 144Hz, Win11)](laptop/laptop-asus-vivobook-s16-s3607varp056ws/) | 24.490.000đ
+- [Laptop Asus Zenbook 14 OLED UX3405MA-PP152W (Intel Core Ultra 7 155H, 32GB, 1TB, Intel Arc, 14 inch 3K OLED 120 Hz, Win 11, Xanh)](laptop/laptop-asus-zenbook-14-oled-ux3405mapp152w/) | Liên Hệ
+- [Laptop Asus Zenbook 14 UX3405CA-PZ368WS (Intel Core Ultra 7 255H, 16GB, 512GB, Intel Arc, 14 inch 3K OLED, Cảm ứng, Win 11, Office, Xanh)](laptop/laptop-asus-zenbook-14-ux3405capz368ws/) | Liên Hệ
+- [Laptop Asus Zenbook 14 UX3405CA-PZ187WS (Intel Core Ultra 5 225H, 16GB, 512GB, Intel Arc, 14 inch 3K OLED, Win 11, Office, Xanh, Pen)](laptop/laptop-asus-zenbook-14-ux3405capz187ws/) | Liên Hệ
+- [Laptop ASUS ExpertBook B1 B1402CVA-NK0104W (Intel Core i3-1315U, 256GB, 8GB, Intel UHD, 14 inch FHD, Win 11, Đen)](laptop/laptop-asus-expertbook-b1-b1402cvank0104w/) | Liên Hệ
+- [Laptop Asus ExpertBook B5 B5404CMA-Q70249W (Ultra 5 125H, Ram 16GB, SSD 512GB, Windows 11, 2Y)](laptop/laptop-asus-expertbook-b5-b5404cmaq70249w/) | Liên Hệ
+- [Laptop ASUS ExpertBook P5 P5405CSA-NZ0450WS (Intel Core Ultra 5-226V, Intel Arc 130V, 14 inch WQXGA, 16GB, 512GB, Win 11 Home, Office, Xám)](laptop/laptop-asus-expertbook-p5-p5405csanz0450ws/) | 27.990.000đ
+- [Laptop ASUS ExpertBook P5 P5405CSA-NZ0016W (Intel Core Ultra 5 226V, Intel Arc 130V, 14 inch WQXGA 144Hz, 16GB, 512GB, Win 11, Xám)](laptop/laptop-asus-expertbook-p5-p5405csanz0016w/) | 31.990.000đ
+- [Laptop ASUS ExpertBook P1 P1403CVA-i7SE16-63WS (Intel Core i7-13700H, Intel UHD, 14 inch FHD, 16GB, 512GB, Win 11, Office, Xám)](laptop/laptop-asus-expertbook-p1-p1403cvai7se1663ws/) | Liên Hệ
+- [Laptop Asus ExpertBook P1503CVA-i7SE16-50W (i7-13700H, Ram 16GB, SSD 512GB, Windows 11 Home, 2Y, Xám)](laptop/laptop-asus-expertbook-p1503cvai7se1650w/) | Liên Hệ
+- [Laptop ASUS ExpertBook P1503CVA-i516-50W (Intel Core i5-13420H, Intel UHD, 16GB, 512GB, 15.6 inch FHD Win 11, Xám)](laptop/laptop-asus-expertbook-p1503cvai51650w/) | Liên Hệ
+- [Laptop ASUS ExpertBook P3405CVA-NZ0077W (Intel Core i7-13620H, 16GB, 512GB, 14 inch WQXGA, Intel UHD, Windows 11 Home, Xám)](laptop/laptop-asus-expertbook-p3405cvanz0077w/) | 26.990.000đ
+- [Laptop Asus ExpertBook P3405CVA-NZ0027W (i5 13420H, 16GB, 512GB SSD, 14 inch WQXGA 144Hz, Win11, Grey, Vỏ nhôm)](laptop/laptop-asus-expertbook-p3405cvanz0027w/) | Liên Hệ
+- [Laptop ASUS ExpertBook P3605CVA-PL0042W (Intel Core i5-13420H, 16GB, 512GB, 16 inch WQXGA, Intel UHD , Windows 11 Home, Xám)](laptop/laptop-asus-expertbook-p3605cvapl0042w/) | Liên Hệ
+- [Laptop ASUS ROG Strix G615J G615JMR-S5155W (Intel Core i7-14650HX, RTX 5070 8GB, 16 inch 2.5K IPS 240Hz, 32GB, 1TB, Win 11, Xám)](laptop/laptop-asus-rog-strix-g615j-g615jmrs5155w/) | Liên Hệ
+- [Laptop ASUS ROG Strix G615J G615JPR-S5107W (Intel Core i7-14650HX, RTX 5070 8GB, 16 inch 2.5K IPS 240Hz, 32GB, 1TB, Win 11, Xám)](laptop/laptop-asus-rog-strix-g615j-g615jprs5107w/) | Liên Hệ
+- [Laptop ASUS ROG Flow Z13 GZ302EA-RU080WS (AMD Ryzen AI MAX+ 395, 32GB, 1TB, AMD Radeon, 13.4 inch 2.5K 180Hz, Win 11, Office, Đen)](laptop/laptop-asus-rog-flow-z13-gz302earu080ws-amd-ryzen-ai-max-395-32gb-1tb-amd-radeon-134-inch-25k-180hz-win-11-office-den/) | Liên Hệ
+- [Laptop Asus Gaming ROG Zephyrus G16 GU605MI-QR116W (Intel Ultra 9 185H, RTX 4070 8GB, 32GB, 1TB, 16 inch 2.5K OLED 240Hz, Win 11, Xám)](laptop/laptop-asus-gaming-rog-zephyrus-g16-gu605miqr116w/) | Liên Hệ
+- [Laptop Asus Gaming ROG Zephyrus G16 GU605MV-QR135W (Intel Ultra 9 185H, RTX 4060 8GB, 32GB, 1TB, 16 inch 2.5K OLED 240Hz, Win 11, Xám)](laptop/laptop-asus-gaming-rog-zephyrus-g16-gu605mvqr135w/) | Liên Hệ
+- [Laptop Asus Gaming ROG Zephyrus G16 GU605MV-QR196W 2024 (Intel Ultra 9 185H, RTX 4060 8GB, 32GB, 1 TB, 16 inch 2.5K, Win 11, Trắng)](laptop/laptop-asus-gaming-rog-zephyrus-g16-gu605mvqr196w/) | Liên Hệ
+- [Laptop Asus Gaming ROG Zephyrus G16 GU605MV-QR196WS 2024 (Intel Ultra 9 185H, RTX 4060 8GB, 32GB, 1 TB, 16 inch 2.5K, Win 11, Trắng)](laptop/laptop-asus-gaming-rog-zephyrus-g16-gu605mvqr196ws/) | Liên Hệ
+- [Laptop Asus Gaming ROG Zephyrus G16 GA605WI-QR090WS 2025 (AMD Ryzen AI 9 HX 370, RTX 4070 8GB, 16 inch WQXGA OLED, 32 GB, 1 TB, Win 11)](laptop/laptop-asus-gaming-rog-zephyrus-g16-ga605wiqr090ws/) | Liên Hệ
+- [Laptop ASUS ROG Zephyrus G16 GA605WI-QR156WS 2025 (Ryzen AI 9 HX 370, RTX4070, 16 inch WQXGA, 32GB, 1TB, Win 11 Home + Office, Xám)](laptop/laptop-asus-rog-zephyrus-g16-ga605wiqr156ws/) | Liên Hệ
+- [Laptop Asus Gaming ROG Zephyrus G16 GA605WI-QR152WS 2025 (AMD Ryzen AI 9 HX 370, RTX 4070, 16 inch OLED 2.5K 240Hz, 32GB, 1TB, Win 11, Office, Trắng)](laptop/laptop-asus-gaming-rog-zephyrus-g16-ga605wiqr152ws/) | Liên Hệ
+- [Laptop ASUS ROG Zephyrus G16 GA605WV-QR142WS 2025 (Ryzen AI 9 HX 370, RTX4060, 16 inch WQXGA, 32GB, 1TB, Win 11 Home + Office, Xám)](laptop/laptop-asus-rog-zephyrus-g16-ga605wvqr142ws/) | Liên Hệ
+- [Laptop ASUS ROG Zephyrus G16 GA605WV-QR146WS 2024 (AMD Ryzen AI 9 HX 370, RTX 4060 8GB, 16 inch WQXGA 240Hz, 32GB, 1TB , Win 11, Office, Xám)](laptop/laptop-asus-rog-zephyrus-g16-ga605wvqr146ws-2025/) | Liên Hệ
+- [Laptop Asus ROG Zephyrus G14 GA403WW-QS098WS 2025 (Ryzen AI 9 HX 370,RTX 5080, 14 Inch OLED 3K, 64GB, 2TB, Win11)](laptop/laptop-asus-rog-zephyrus-g14-ga403wwqs098ws/) | Liên Hệ
+- [Laptop Asus Gaming ROG Zephyrus G14 GA403WR-QS103WS 2025 (AMD Ryzen AI 9 HX 370, RTX 5070Ti 12GB, 14 inch 3K OLED 120Hz, 32GB, 1TB, Win 11, Xám)](laptop/laptop-asus-gaming-rog-zephyrus-g14-ga403wrqs103ws/) | Liên Hệ
+- [Laptop ASUS ROG Zephyrus G14 GA403WM-QS019WS 2025 (AMD Ryzen AI 9 HX 370, RTX 5060, 14-inch OLED 3K, 32GB, 1TB, Windows 11, Xám)](laptop/laptop-asus-rog-zephyrus-g14-ga403wmqs019ws/) | Liên Hệ
+- [Laptop Asus Gaming ROG Zephyrus G16 GU605CX-QR083W 2025 (Ultra 9 285H, RTX 5090, 16 inch OLED 2.5K 240Hz, 64GB, 2TB, Win11)](laptop/laptop-asus-gaming-rog-zephyrus-g16-gu605cxqr083w/) | Liên Hệ
+- [Laptop Asus ROG Zephyrus G16 GU605CM-QR078W 2025 (Ultra 9 285H, RTX 5060, 16 inch 2.5K 240Hz, 32GB, 1TB, Win11)](laptop/laptop-asus-rog-zephyrus-g16-gu605cmqr078w/) | Liên Hệ
+- [Laptop ASUS ProArt P16 H7606 (Copilot+ PC, Ryzen AI 9 HX 370, RTX 4060, 32GB, 1TB, 16 inch 4K cảm ứng 60Hz, Win11, H7606WV)](laptop/laptop-asus-proart-p16-h7606/) | Liên Hệ
+- [Laptop Asus Vivobook 16 M1607KA-MB091WS (AMD Ryzen AI 7 350, 16GB, 512GB, AMD Radeon, 16 inch WUXGA, Win 11, Office, Bạc)](laptop/laptop-asus-vivobook-16-m1607kamb091ws/) | 22.990.000đ
+- [Laptop ASUS Vivobook S 14 OLED S5406MA-PP046WS (Intel Core Ultra 5 125H, 16GB, 512GB, Intel Arc, 14 inch 3K OLED 120Hz, Win 11, Office, Xanh)](laptop/laptop-asus-vivobook-s-14-oled-s5406mapp046ws/) | Liên Hệ
+- [Laptop ASUS Vivobook S 14 OLED S5406SA-PP059WS (Intel Core Ultra 7 258V, 32GB, 1TB, Intel Arc, 14 inch 3K OLED, Win 11, Office, Xanh)](laptop/laptop-asus-vivobook-s-14-oled-s5406sapp059ws/) | Liên Hệ
+- [Laptop ASUS Vivobook S 14 OLED S5406SA-PP060WS (Intel Core Ultra 5 226V, 16GB, 512G, Intel Arc, 14 inch 3K OLED, Win 11, Office, Xanh)](laptop/laptop-asus-vivobook-s-14-oled-s5406sapp060ws/) | Liên Hệ
+- [Laptop ASUS Vivobook S 16 S5606CA-RI114WS (U5-225H, 16GB, 512GB PCIE, 16.0 Inch 3K OLED 120HZ, WIN11 + OFFICE, XANH)](laptop/laptop-asus-vivobook-s-16-s5606cari114ws/) | Liên Hệ
+- [Laptop ASUS Vivobook S 16 OLED S5606MA-MX051W (Intel Core Ultra 7 155H, 16GB, 512GB, Intel Arc, 16 inch 3.2K, Win 11, Xanh)](laptop/laptop-asus-vivobook-s-16-oled-s5606mamx051w/) | Liên Hệ
+- [Laptop AI ASUS Vivobook S14 OLED M5406KA-PP134WS (Ryzen AI 7 350, 24GB, 512GB, 14 inch OLED 3K, Win11, đen)](laptop/laptop-ai-asus-vivobook-s14-oled-m5406kapp134ws/) | Liên Hệ
+- [Laptop ASUS Vivobook S 16 OLED M5606KA-RI016WS (Ryzen AI 7 350, AMD Radeon, 16 inch 3K OLED, 24GB LPDDR5X, 512GB, Windows 11 Home, Office, Đen)](laptop/laptop-asus-vivobook-s-16-oled-m5606kari016ws/) | Liên Hệ
+- [Laptop Asus Vivobook S14 S3407VA-LY046W (i5-13420H, AI, Ram 16GB, SSD 512GB, Windows 11 Home, 2Y, Bạc)](laptop/laptop-asus-vivobook-s14-s3407valy046w/) | Liên Hệ
+- [Laptop ASUS Vivobook S14 S3407CA-LY096WS (Ultra 7 255H, 16GB, 512GB, Intel UHD, 14 inch WUXGA IPS, Win 11, Office, Xám)](laptop/laptop-asus-vivobook-s14-s3407caly096ws/) | 25.990.000đ
+- [Laptop Asus Vivobook S14 S3407CA-LY095WS (Ultra 5-225H, AI, 16GB, 512GB, 14 Inch WUXGA, Win11, Office HS24, OS365)](laptop/laptop-asus-vivobook-s14-s3407caly095ws/) | Liên Hệ
+- [Laptop Lenovo V14 G4 83A000FNVN (i5-13420H, 16GB Ram, 512GB, 14 inch FHD, Intel UHD, NoOS, Xám)](laptop/laptop-lenovo-v14-g4-83a000fnvn/) | 14.490.000đ
+- [Laptop Asus ExpertBook P1403CVA-i5SE16-50W (i5-13500H, Ram 16GB, SSD 512GB, Windows 11 Home, 2Y, Xám)](laptop/laptop-asus-expertbook-p1403cvai5se1650w/) | Liên Hệ
+- [Laptop MSI Crosshair 16 HX AI D2XWFKG-078VN (Ultra 7 255HX, RTX 5060, 16 inch QHD 240Hz, 32GB, 1TB, Win 11, Xám)](laptop/laptop-msi-crosshair-16-hx-ai-d2xwfkg078vn/) | Liên Hệ
+- [Laptop ASUS Gaming V16 V3607VM-RP044W (I7-240H, RTX 5060 8GB, 16 inch WUXGA 144Hz, 16GB, 1TB, Win 11, Đen)](laptop/laptop-asus-gaming-v16-v3607vmrp044w/) | Liên Hệ
+- [Laptop MSI Vector 16 HX AI A2XWHG 010VN (Ultra 7 255HX, RTX 5070 Ti, 16 inch QHD + 240Hz, 16GB, 512GB, Win, Đen)](laptop/laptop-msi-vector-16-hx-ai-a2xwhg-010vn-ultra-7-255hx-rtx-5070-ti-16-inch-qhd-240hz-16gb-512gb-win-den/) | 64.950.000đ
+- [Laptop Acer Swift Edge SFA16 41 R3L6 (Ryzen 7 6800U, 16GB RAM, 1TB SSD, 16 inch WQUXGA, Win11)](laptop/laptop-acer-swift-edge-sfa16-41-r3l6-ryzen-7-6800u-16gb-ram-1tb-ssd-16-inchwquxga-win11/) | Liên Hệ
+- [Laptop Gaming Acer Nitro V 15 ProPanel ANV15-41-R7AP (R5-7535HS, 16GB, 512GB PCIE, VGA 4GB RTX2050, 15.6 FHD 180HZ, WIN11)](laptop/laptop-gaming-acer-nitro-v-15-propanel-anv1541r7ap/) | Liên Hệ
+- [Laptop Asus Gaming ROG Strix Scar 18 G835LX-SA193W (Ultra 9-275HX, AI, 64GB, 4TB, 18 Inch 240Hz, RTX 5090 24GB, Win11)](laptop/laptop-asus-gaming-rog-strix-scar-18-g835lxsa193w/) | Liên Hệ
+- [Laptop Lenovo Legion Y7000 2025 (Core i7-14650HX, 24GB, 512GB, RTX 5060 8GB, 15.3 Inch 2K+ 180Hz)](laptop/laptop-lenovo-legion-y7000-2025/) | Liên Hệ
+- [Laptop Gigabyte Gaming A16 CMHH2VN893SH (i5-13420H, Ram 16GB, SSD 512GB, RTX 4050 6GB, Windows 11 Home, 2Y, Đen)](laptop/laptop-gigabyte-gaming-a16-cmhh2vn893sh/) | Liên Hệ
+- [Laptop Gigabyte G5 MF5 2024 RC555 9RC55MF5FJIINIVN000 (i7-13620H, Ram 16GB, SSD 512GB, RTX 4050 6GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-gigabyte-g5-mf5-2024-rc555-9rc55mf5fjiinivn000/) | 23.190.000đ
+- [Laptop Acer Predator Helios 18 PH18-71-94SJ NH.QKRSV.002 (i9-13900HX, 32GB, 2TB, RTX 4080 12GB, 18 inch WQXGA, Win 11, Abyssal Black)](laptop/laptop-acer-predator-helios-18-ph187194sj-nhqkrsv002/) | Liên Hệ
+- [Laptop Lenovo Yoga Slim 9 14ILL10 83CX001AVN (Intel Core Ultra 7 258V, 1TB, 32GB, Intel Arc, 14 inch 4K 120Hz, Win 11, Office, Xanh)](laptop/laptop-lenovo-yoga-slim-9-14ill10-83cx001avn/) | Liên Hệ
+- [Laptop MSI Modern 15 F13MG-082VN (i5-1335U, Onboard graphics, 16GB, 512GB, Windows 11)](laptop/laptop-msi-modern-15-f13mg082vn-i51335u-onboard-graphics-16gb-512gb-windows-11/) | Liên Hệ
+- [Laptop MSI Prestige 14 AI Studio C1UDXG 058VN (Ultra 7 155H, 16GB, 1TB SSD, RTX 3050, 14 inch FHD 144Hz, Win11)](laptop/laptop-msi-prestige-14-ai-studio-c1udxg-058vn/) | Liên Hệ
+- [Laptop ASUS Zenbook A14 UX3407QA-QD299WS (COPILOT+ X PLUS X1P,16GB, 512GB PCIE, 14.0 WUXGA OLED, WIN11 + OFFICE, BE)](laptop/laptop-asus-zenbook-a14-ux3407qaqd299ws/) | 28.490.000đ
+- [Laptop Acer Aspire 14 AI A14-52M-71YQ (Ultra 7-256V, Onboard graphics, 16GB, 1TB, Windows 11)](laptop/laptop-acer-aspire-14-ai-a1452m71yq-ultra-7256v-onboard-graphics-16gb-1tb-windows-11/) | 27.010.000đ
+- [Laptop Lenovo ThinkPad P16s Gen3 21KS003HVA (ULTRA 7 155H, 32GB, 512GB SSD, NVIDIA RTX500ADA 4GB, 16 Inch WUXGA_300N, NO OS)](laptop/laptop-lenovo-thinkpad-p16s-gen3-21ks003hva/) | Liên Hệ
+- [Laptop Dell G15 5530 71059085 (i7-13650HX, Ram 16GB, SSD 1TB, RTX 4060 8GB, Windows 11 Home, Office, 1Y, Xám)](laptop/laptop-dell-g15-5530-71059085/) | Liên Hệ
+- [Laptop Dell Gaming G15 5530 71053700 (i7-13650HX, Ram 16GB, SSD 512GB, RTX3050 6GB, Windows 11 Home, Office Home 24, 1Y, Xám)](laptop/laptop-dell-gaming-g15-5530-71053700/) | 35.590.000đ
+- [Laptop Lenovo LOQ 15IAX9E 83LK0079VN (i5-12450HX, Ram 16GB, SSD 512GB, RTX 3050 6GB, Windows 11 Home, 2Y, Xám)](laptop/laptop-lenovo-loq-15iax9e-83lk0079vn/) | 21.950.000đ
+- [Laptop Lenovo LOQ 15IAX9 83GS001QVN (i5 12450HX, Ram 12GB, SSD 512GB, RTX4050 6GB, Windows 11, 2Y, Xám)](laptop/laptop-lenovo-loq-15iax9-83gs001qvn/) | Liên Hệ
+- [Laptop Lenovo LOQ 15ARP9 83JC003VVN (AMD Ryzen 7 7435HS, RTX 4050,12GB, 512GB, 15.6 inch FHD, Win 11, Xám)](laptop/laptop-lenovo-loq-15arp9-83jc003vvn/) | Liên Hệ
+- [Laptop MSI Katana 15 B13UDXK-2269VN (Intel Core i7-13620H. RTX 3050 6GB. 15.6 inch FHD. 8GB. 1TB. Win 11 Home. Đen)](laptop/laptop-msi-katana-15-b13udxk2269vn/) | Liên Hệ
+- [Laptop MSI Thin 15 B13UC-1411VN (i7-13620H, 8GB, 512GB, RTX 3050 4GB, 15.6 inch FHD 144Hz, Win 11, Xám)](laptop/laptop-msi-thin-15-b13uc1411vn/) | Liên Hệ
+- [Laptop MSI Cyborg 14 A13UDX-099VN (i7-13620H, Ram 16GB, SSD 512GB, RTX 3050 6GB, Windows 11 Home, 2Y, Đen)](laptop/laptop-msi-cyborg-14-a13udx099vn/) | Liên Hệ
+- [Laptop MSI Gaming Thin 15 B12UC-1416VN (i5 12450H, 8GB, 512GB SSD, RTX 3050 4GB, 15.6 inch FHD 144Hz, Win11, Gray, 2Y, Balo)](laptop/laptop-msi-gaming-thin-15-b12uc1416vn/) | 19.850.000đ
+- [Laptop HP OMEN 14-fb0134TX AY8V0PA (Ultra 9-185H, RTX 4060 8GB, 32GB, 1TB, Windows 11 + Office)](laptop/laptop-hp-omen-14fb0134tx-ay8v0pa/) | Liên Hệ
+- [Laptop HP OMEN 16-wf1137TX A2NR9PA (i9-14900HX, Ram 32GB, SSD 1TB, RTX4070 8GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-omen-16wf1137tx-a2nr9pa/) | Liên Hệ
+- [Laptop HP OMEN 16-wf1139TX A2NS1PA (i7-14700HX, Ram 32GB, SSD 1TB, RTX4060 8GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-omen-16wf1139tx-a2ns1pa/) | Liên Hệ
+- [Laptop HP OMEN 16-wf0130TX 8W944PA (i7-13700HX, 32GB, 1TB, RTX 4070, 16.1 inch QHD 240Hz, Win 11, Đen)](laptop/laptop-hp-omen-16wf0130tx-8w944pa/) | Liên Hệ
+- [Laptop HP OMEN 16-wf0129TX 8W943PA (Intel Core i9-13900HX, 32GB RAM, 1TB, RTX 4070, 16.1 inch QHD 240Hz, Win 11, Đen)](laptop/laptop-hp-omen-16wf0129tx-8w943pa/) | Liên Hệ
+- [Laptop HP Gaming Victus 15-fa0110TX 7C0R3PA (Core i7 12700H, 8GB, 512GB SSD, Nvidia GeForce RTX 3050 4Gb GDDR6, 15.6inch Full HD, Windows 11 Home,  Black)](laptop/laptop-hp-gaming-victus-15fa0110tx-7c0r3pa/) | 30.450.000đ
+- [Laptop HP Victus 15-fa1087TX 8C5M4PA (i7 13620H, Ram 16GB, SSD 512GB, RTX3050 6GB, Windows 11)](laptop/laptop-hp-victus-15fa1087tx-8c5m4pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0358TX AY8X4PA (i7-13700HX, Ram 32GB, SSD 512GB, RTX 4070 8GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-victus-16r0358tx-ay8x4pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0365TX AY8X8PA (i7-13700HX, Ram 32GB, SSD 512GB, RTX 4060 8GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-victus-16r0365tx-ay8x8pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0366TX AY8X9PA (i7-13700HX, Ram 16GB, SSD 512GB, RTX 4060 8GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-victus-16r0366tx-ay8x9pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0367TX AY8Y0PA (i7-13700H, Ram 32GB, SSD 512GB, RTX 4050 6GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-victus-16r0367tx-ay8y0pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0296TX AE0N3PA (i7-13700HX. Ram 16GB. SSD 512GB. RTX 4050 6GB. Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-victus-16r0296tx-ae0n3pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0369TX AY8Y2PA (i7-13700HX, Ram 16GB, SSD 512GB, RTX 4050 6GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-victus-16r0369tx-ay8y2pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0376TX AY8Z2PA (i7-13700HX, 16GB, 512GB SSD, RTX 3050 6GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-victus-16r0376tx-ay8z2pa/) | Liên Hệ
+- [Laptop HP Victus 16-r1176TX A2NN0PA (i7 14650HX, Ram 32GB, SSD 1TB, RTX 4050 6GB, Windows 11, 1Y)](laptop/laptop-hp-victus-16r1176tx-a2nn0pa/) | Liên Hệ
+- [Laptop HP Victus 16-r1173TX A2NS5PA (i7 14650HX, Ram 32GB, SSD 1TB, RTX 4070 8GB, Windows 11, 1Y)](laptop/laptop-hp-victus-16r1173tx-a2ns5pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0230TX 9Q981PA (i7 13700H, Ram 32GB, SSD 512GB, RTX 3050 6GB, Windows 11, 1Y, Xanh)](laptop/laptop-hp-victus-16r0230tx-9q981pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0215TX 9Q9B8PA (i7 13700H, Ram 32GB, SSD 512GB, RTX 3050 6GB, Windows 11, 1Y)](laptop/laptop-hp-victus-16r0215tx-9q9b8pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0226TX 9Q977PA (i7 13700H, Ram 32GB, SSD 512GB, RTX 4050 6GB, Windows 11, 1Y, Xanh)](laptop/laptop-hp-victus-16r0226tx-9q977pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0225TX 9Q976PA (i7 13700H, Ram 32GB, SSD 512GB, RTX 4050 6GB, Windows 11, 1Y)](laptop/laptop-hp-victus-16r0225tx-9q976pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0224TX 9Q975PA (i7 13700H, Ram 32GB, SSD 512GB, RTX 4060 8GB, Windows 11, 1Y)](laptop/laptop-hp-victus-16r0224tx-9q975pa/) | Liên Hệ
+- [Laptop HP Victus 16-r0223TX 9Q974PA (i7 13700H, Ram 32GB, SSD 512GB, RTX 4070 8GB, Windows 11, 1Y)](laptop/laptop-hp-victus-16r0223tx-9q974pa/) | Liên Hệ
+- [Laptop HP Victus 16-s1146AX AZ0D1PA (R5 8645HS, Ram 16GB, SSD 512GB, RTX 4060 8GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-victus-16s1146ax-az0d1pa/) | Liên Hệ
+- [Laptop HP Victus 16-s1148AX AZ0D3PA (R5 8645HS, Ram 16GB, SSD 512GB, RTX 4050 6GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-victus-16s1148ax-az0d3pa/) | Liên Hệ
+- [Laptop HP Victus 16-s1149AX AZ0D4PA (R5 8645HS, Ram 16GB, SSD 512GB, RTX 3050 6GB, Windows 11 Home, 1Y, Đen)](laptop/laptop-hp-victus-16s1149ax-az0d4pa/) | 27.990.000đ
+- [Laptop HP Victus 16 s0173AX A9LG9PA (Ryzen 5 7640HS, Ram 16GB, SSD 512GB, RTX 3050 6GB, Windows 11, 1Y, Đen)](laptop/laptop-hp-victus-16-s0173ax-a9lg9pa/) | Liên Hệ
+- [Laptop HP Victus 16-s0146AX 9Q993PA (R5 7640HS, Ram 32GB, 512GB, RTX 3050 6GB, Windows 11, 1Y, Xanh)](laptop/laptop-hp-victus-16s0146ax-9q993pa/) | Liên Hệ
+- [Laptop HP Victus 16-s0136AX 9Q984PA (R5 7640HS, Ram 32GB, SSD 512GB, RTX 3050 6GB, Windows 11, 1Y)](laptop/laptop-hp-victus-16s0136ax-9q984pa/) | Liên Hệ
+- [Laptop HP Victus 16-s0144AX 9Q991PA (R5 7640HS, Ram 32GB, SSD 512GB, RTX 4050 6GB, Windows 11, 1Y, Xanh)](laptop/laptop-hp-victus-16s0144ax-9q991pa/) | Liên Hệ
+- [Laptop HP Victus 16-s0143AX 9Q990PA (R5 7640HS, Ram 32GB, SSD 512GB, RTX 4050 6GB, Windows 11, 1Y)](laptop/laptop-hp-victus-16s0143ax-9q990pa/) | Liên Hệ
+- [Laptop HP Victus 16-s0142AX 9Q989PA (R5 7640HS, Ram 32GB, SSD 512GB, RTX 4060 8GB, Windows 11, 1Y)](laptop/laptop-hp-victus-16s0142ax-9q989pa/) | Liên Hệ
+- [Laptop HP Envy X360 14 fa0092AU AY8U2PA (R7 8840HS, Ram 32GB, SSD 1TB, Touch, Windows 11, Office, 1Y, Bạc)](laptop/laptop-hp-envy-x360-14-fa0092au-ay8u2pa/) | Liên Hệ
+- [Laptop HP Envy X360 14 fa0093AU AY8U3PA (R7 8840HS, Ram 32GB, SSD 512GB, Touch, Windows 11, 1Y, Bạc)](laptop/laptop-hp-envy-x360-14-fa0093au-ay8u3pa/) | Liên Hệ
+- [Laptop HP Envy X360 14-fa0045AU A19BMPA (R7 8840HS, Ram 32GB, SSD 1TB, Touch, Win11 Home 64, 1Y, Bạc)](laptop/laptop-hp-envy-x360-14fa0045au-a19bmpa/) | Liên Hệ
+- [Laptop HP Envy X360 14-fa0046AU A19BNPA (R7 8840HS, Ram 32GB, SSD 512GB, Touch, Windows 11, 1Y, Bạc)](laptop/laptop-hp-envy-x360-14fa0046au-a19bnpa/) | Liên Hệ
+- [Laptop HP Envy X360 14 fa0096AU AY8U6PA (R5 8640HS, Ram 16GB, SSD 1TB, Touch, Windows 11, 1Y, Bạc)](laptop/laptop-hp-envy-x360-14-fa0096au-ay8u6pa/) | Liên Hệ
+- [Laptop HP Envy X360 14-fa0049AU A19BRPA (R5 8640HS, Ram 16GB, SSD 1TB, Windows 11, 1Y, Bạc)](laptop/laptop-hp-envy-x360-14fa0049au-a19brpa/) | Liên Hệ
+- [Laptop HP Envy X360 14 fc0156TU AY8W4PA (Ultra 7 155U, Ram 16GB, SSD 1TB, Touch, Windows 11, 1Y, Bạc)](laptop/laptop-hp-envy-x360-14-fc0156tu-ay8w4pa/) | Liên Hệ
+- [Laptop HP Envy X360 14 fc0155TU AY8W3PA (Ultra 7 155U, Ram 16GB, SSD 1TB, Touch, Windows 11, 1Y, Xanh)](laptop/laptop-hp-envy-x360-14-fc0155tu-ay8w3pa/) | Liên Hệ
+- [Laptop HP Envy X360 14-fc0087TU A19BXPA (Ultra 7 155U, Ram 16GB, SSD 1TB, Windows 11, 1Y, Xanh)](laptop/laptop-hp-envy-x360-14fc0087tu-a19bxpa/) | Liên Hệ
+- [Laptop HP Envy X360 14-fc0088TU A19BYPA (Ultra 7 155U, Ram 16GB, SSD 1TB, Touch, Windows 11, 1Y, Bạc)](laptop/laptop-hp-envy-x360-14fc0088tu-a19bypa/) | Liên Hệ
+- [Laptop HP Envy X360 14-fc0089TU A19BZPA (Ultra 7 155U, Ram 16GB, SSD 512GB, Windows 11, 1Y, Xanh)](laptop/laptop-hp-envy-x360-14fc0089tu-a19bzpa/) | Liên Hệ
+- [Laptop HP Envy X360 14 fc0158TU AY8W6PA (Ultra 7 155U, Ram 16GB, SSD 512GB, Touch, Windows 11 Home, Office Home 2021, 1Y, Bạc)](laptop/laptop-hp-envy-x360-14-fc0158tu-ay8w6pa/) | Liên Hệ
+- [Laptop HP Envy X360 14-fc0090TU A19C0PA (Ultra 7 155U, Ram 16GB, SSD 512GB, Win11 Home 64, 1Y, Bạc)](laptop/laptop-hp-envy-x360-14fc0090tu-a19c0pa/) | Liên Hệ
+- [Laptop HP Envy X360 14 fc0161TU AY8X0PA (Ultra 5 125U, Ram 16GB, SSD 512GB, Touch, Windows 11, 1Y, Xanh)](laptop/laptop-hp-envy-x360-14-fc0161tu-ay8x0pa/) | Liên Hệ
+- [Laptop HP Envy X360 14 fc0162TU AY8X1PA (Ultra 5 125U, Ram 16GB, SSD 512GB, Touch, Windows 11 Home, Office Home 2021, 1Y, Bạc)](laptop/laptop-hp-envy-x360-14-fc0162tu-ay8x1pa/) | Liên Hệ
+- [Laptop MSI Modern 15 H AI C2HMG 220VN (U7-255H, 16G, 512G, 15.6 FHD, W11SL, 2Y)](laptop/laptop-msi-modern-15-h-ai-c2hmg-220vn/) | 24.450.000đ
+- [Laptop HP Pavilion Aero 13-be0229AU 64U91PA (Ryzen 7-5800U, 8GB, 512GB, AMD Radeon, 13.3 inch WUXGA, Win 11, Natural Silver)](laptop/laptop-hp-pavilion-aero-13be0229au-64u91pa/) | Liên Hệ
+- [Laptop HP Pavilion 14-dv2032TU 6K768PA (Core i7 1255U, 8GB RAM, 512GB SSD, Intel Iris Xe Graphics, 14.0 inch Full HD, Windows 11 Home, Gold)](laptop/laptop-hp-pavilion-14dv2032tu-6k768pa/) | Liên Hệ
+- [Laptop HP Pavilion 14-dv2072TU 7C0W1PA (i7 1255U, 8GB RAM, 512GB SSD, 14 inch FHD, Win11, Gold, Vỏ nhôm)](laptop/laptop-hp-pavilion-14dv2072tu-7c0w1pa/) | Liên Hệ
+- [Laptop HP Pavilion 14-dv2071TU 7C0W0PA (I7-1255U, 16GB, 512GB SSD, 14 INCH FHD, WIN 11)](laptop/laptop-hp-pavilion-14dv2071tu-7c0w0pa/) | Liên Hệ
+- [Laptop HP Pavilion 14-dv2035TU 6K771PA (i5 1235U, 8GB RAM, 256GB SSD, Intel Iris Xe Graphics, 14.0inch Full HD, Windows 11 Home, Gold, Hợp kim nhôm)](laptop/laptop-hp-pavilion-14dv2035tu-6k771pa/) | Liên Hệ
+- [Laptop HP Pavilion 14-dv2074TU 7C0P3PA (i5 1235U, 8GB RAM, 512GB SSD, Intel Iris Xe Graphics, 14.0 inch Full HD, Windows 11 Home, Gold)](laptop/laptop-hp-pavilion-14dv2074tu-7c0p3pa/) | Liên Hệ
+- [Laptop HP Pavilion 14-dv2073TU 7C0P2PA (i5 1235U, 16GB,  512GB SSD, 14 inch FHD, Win11, Vỏ nhôm)](laptop/laptop-hp-pavilion-14dv2073tu-7c0p2pa/) | Liên Hệ
+- [Laptop HP 15-fd1037TU 9Z2W5PA (I7-150U, Ram 16GB, SSD 1TB, Windows 11, 1Y, Bạc)](laptop/laptop-hp-15fd1037tu-9z2w5pa/) | Liên Hệ
+- [Laptop HP 15s fq5163TU 7C135PA (i5 1235U, 8GB Ram, 256GB SSD, Intel Iris Xe Graphics, 15.6 inch FHD, Windows 11 Home, Silver)](laptop/laptop-hp-15s-fq5163tu-7c135pa/) | Liên Hệ
+- [Laptop HP 15-fd1063TU 9Z2Y1PA (Ultra 5 125H, Ram 16GB, SSD 512GB, Windows 11 Home, 1Y)](laptop/laptop-hp-15fd1063tu-9z2y1pa/) | Liên Hệ
+- [Laptop HP 15-fd0306TU A2NL7PA (i3 1315U, Ram 8GB, SSD 256GB, Windows 11, 1Y, Bạc)](laptop/laptop-hp-15fd0306tu-a2nl7pa/) | Liên Hệ
+- [Laptop HP 15 fd0305TU A2NL6PA (i3-1315U, 8GB Ram, 256GB SSD, 15.6 inch FHD, Win11, Gold)](laptop/laptop-hp-15-fd0305tu-a2nl6pa/) | Liên Hệ
+- [Laptop HP Elitebook 640 G11 A7LB1PT (Core Ultra 5-125U, 16GB RAM, 512GB SSD, Intel Graphics,14 Inch WUXGA, Webcam, 3 Cell, Win11)](laptop/laptop-hp-elitebook-640-g11-a7lb1pt/) | Liên Hệ
+- [Laptop Dell Latitude 3540 ADL XCTO 42LT354001 (Intel Core i5-1235U, 8GB, 512GB, Intel UHD, 15.6 inch FHD, Win 11, Đen)](laptop/laptop-dell-latitude-3540-adl-xcto-42lt354001/) | Liên Hệ
+- [Laptop Dell Latitude 5450 BTX Base 42LT545001 (Intel Core Ultra 7 155U, 16GB, 512GB, 14 inch FHD, Win 11, Xám)](laptop/laptop-dell-latitude-5450-btx-base-42lt545001/) | Liên Hệ
+- [Laptop Dell Latitude 3550 42LT355001 (Intel i5-1335U, 8GB, 512GB, 15.6 inch FHD, Win 11, Đen)](laptop/laptop-dell-latitude-3550-42lt355001/) | Liên Hệ
+- [Laptop ASUS ProArt Studiobook Pro 16 OLED W7600Z3A-L2048W (i9-12900H, 32GB DDR5, 1TB SSD, NVIDIA RTX A3000 12GB GDDR6, Win 11)](laptop/laptop-asus-proart-studiobook-pro-16-oled-w7600z3al2048w/) | Liên Hệ
+- [Laptop ASUS Gaming ROG Zephyrus G14 GA401QC-K2199W (Ryzen 7 5800H, 8GB RAM, 512GB SSD, Nvidia GeForce RTX 3050 4Gb GDDR6, 14.0inch 2K, 120Hz, Windows 11 Home, Grey)](laptop/laptop-asus-gaming-rog-zephyrus-g14-ga401qck2199w/) | Liên Hệ
+- [Laptop Gaming Acer Nitro V ANV16-41-R6NA NH.QP0SV.001 (Ryzen 7 8845HS, 16 GB DDR5, 512 GB SSD, 16 Inch WUXGA, NVIDIA GeForce RTX 4060 8GB GDDR6)](laptop/laptop-gaming-acer-nitro-v-anv1641r6na-nhqp0sv001/) | Liên Hệ
+- [Laptop MSI Stealth 14 AI Studio A1VFG 050VN (Ultra 7-155H, 32GB DDR5, SSD 1TB, RTX 4060 8GB GDDR6, 14.0-inch QHD+, Win11)](laptop/laptop-msi-stealth-14-ai-studio-a1vfg-050vn/) | Liên Hệ
+- [Laptop MSI Cyborg 15 AI - A1VE 053VN (Intel Ultra Core 7-155H, 16GB DDR5, SSD 512GB, RTX 4050 6GB GDDR6, 15.6 inch FHD, Win 11)](laptop/laptop-msi-cyborg-15-ai-a1ve-053vn/) | Liên Hệ
+- [Laptop ASUS Vivobook S 15 S5507QA-MA090WS (Snapdragon X Elite, Qualcomm Adreno GPU, 32GB LPDDR5X, 1TB SSD, 15.6-inch OLED 3K)](laptop/laptop-asus-vivobook-s-15-s5507qama090ws/) | Liên Hệ
+- [Laptop ACER Swift Go AI 2024 Gen 2 SFG14-73-71ZX NX.KSLSV.002 (Ultra 7-155H, 16GB RAM, 512GB SSD, 14 inch 2.8K, Windows 11)](laptop/laptop-acer-swift-go-ai-2024-gen-2-sfg147371zx-nxkslsv002-ultra-7155h-16gb-ram-512gb-ssd-14-inch-28k-windows-11/) | Liên Hệ
+- [Laptop ACER Swift Go AI 2024 Gen 2 SFG14-73-75YM NX.KSGSV.002 (Ultra 7-155H, 16GB RAM, 512GB SSD, 14 Inch OLED 2.8K, Win 11)](laptop/laptop-acer-swift-go-ai-2024-gen-2-sfg147375ym-nxksgsv002/) | 29.990.000đ
+- [Laptop Acer Gaming Aspire 7 A715-76G-59MW (i5 12450H, RAM 8GB,512GB SSD, 4GB RTX2050, 15.6 Inch FHD 144Hz, Win11)](laptop/laptop-acer-gaming-aspire-7-a71576g59mw/) | Liên Hệ
+- [Laptop Asus TUF Gaming A15 FA507NU-LP105W (R5 7535HS, 16GB RAM, 512GB, 6GB RTX4050, 15.6 Inch FHD 144Hz, Win11, Jaeger Gray)](laptop/laptop-asus-tuf-gaming-a15-fa507nu-lp105w/) | Liên Hệ
+- [Laptop ASUS FX517ZC-HN077W (Core i5-12450H, 8GB RAM, 512GB SSD, RTX3050 4GB, 15.6 Inch FHD IPS 144Hz, Win 11, RGB KB, Black)](laptop/laptop-asus-fx517zc-hn077w/) | Liên Hệ
+- [Laptop Asus TUF Gaming A15 FA506NF HN012W (R5 7535HS, 16GB RAM, 512GB SSD, 4GB RTX2050, 15.6 Inch FHD 144Hz, Win11)](laptop/laptop-asus-tuf-gaming-a15-fa506nf-hn012w/) | Liên Hệ
+- [Laptop MSI Cyborg 15 A12VF-043US (Core i7-12650H, 8GB RAM, 512GB SSD, RTX 4060 8GB, 15.6 Inch FHD 144Hz IPS, Đen)](laptop/laptop-msi-cyborg-15-a12vf-043us/) | Liên Hệ
+- [Laptop MSI Katana GF66 12UCK-804VN (Core i7-12650H, 8GB RAM, 512GB SSD, RTX3050 4GB, 15.6 Inch FHD 144Hz, Win 11)](laptop/laptop-msi-katana-gf66-12uck-804vn/) | 27.450.000đ
+- [Laptop Dell Inspiron 16 Plus 7620 (Core i7-12700H, 16GB DDR5, 512GB SSD, RTX 3060 6GB, 16 Inch 3K, Win 11 + Office HS21, Grey)](laptop/laptop-dell-inspiron-16-plus-7620-core-i712700h-16gb-ddr5-512gb-ssd-rtx-3060-6gb/) | Liên Hệ
+- [Laptop Dell Inspiron 5630 (Core i7-1360P, 16GB RAM, 1T SSD, 16 Inch FHD+ Touch, Win11, KB-Led, Platinum Silver)](laptop/laptop-dell-inspiron-5630-core-i71360p-16gb-ram-1t-ssd/) | Liên Hệ
+- [Laptop Dell Latitude 5540 (Core i5-1335U, 16GB RAM, 256GB SSD, 15.6 Inch FHD, Win10 Pro, KB-Led, Grey)](laptop/laptop-dell-latitude-5540-core-i51335u-16gb-ram-256gb-ssd-156-inch-fhd-win10-pro-kbled-grey/) | Liên Hệ
+- [Laptop Dell Inspiron 15 3520 (Core i5-1235U, 16GB RAM, 512GB SSD, 15.6 Inch FHD Touch, Win11S, Black)](laptop/laptop-dell-inspiron-15-3520-core-i51235u-16gb-ram-512gb-ssd/) | Liên Hệ
+- [Laptop Dell Latitude 5440 (Core i7-1365U, 16GB RAM, 512GB SSD, 15.6 Inch FHD, Win11, KB-Led, Grey)](laptop/laptop-dell-latitude-5440-core-i71365u-16gb-ram-512gb-ssd/) | 20.989.000đ
+- [Laptop Dell Latitude 5450 (Ultra 5 135U, 16G DDR5, 512GB SSD, 14 Inch FHD, KB-Led, Finger)](laptop/laptop-dell-latitude-5450-ultra-5-135u-16g-ddr5-512gb-ssd/) | Liên Hệ
+- [Laptop Dell Latitude 5440 (Core i5-1350P, 16GB RAM, 256GB SSD, 14 Inch FHD, Win10 Pro, KB-Led, Grey)](laptop/laptop-dell-latitude-5440-core-i51350p-16gb-ram-256gb-ssd/) | Liên Hệ
+- [Laptop Dell Latitude 5440 (Core i5-1345U, 16GB RAM, 256GB SSD, 14 Inch FHD touch, Win10 Pro, Grey)](laptop/laptop-dell-latitude-5440-core-i51345u-16gb-ram-256gb-ssd/) | Liên Hệ
+- [Laptop Dell Latitude 5440 (Core i5-1335U, 16GB RAM, 256GB SSD, 14 Inch FHD Win10 Pro, Grey)](laptop/laptop-dell-latitude-5440-core-i51335u-16gb-ram-256gb-ssd/) | Liên Hệ
+- [Laptop Dell Inspiron 7440 2in1 (Core 5 120U, Ram 16GB, SSD 512GB, Intel® Graphics, 14 inch FHD+, Win 11)](laptop/laptop-dell-inspiron-7440-2in1-core-5-120u-ram-8gb-ssd-512gb/) | Liên Hệ
+- [Laptop HP 15 fd0234TU 9Q969PA (Core i5-1334U, 16GB RAM, 512GB SSD, 15.6 Inch FHD, Win11)](laptop/laptop-hp-15-fd0234tu-9q969pa/) | Liên Hệ
+- [Laptop HP 14s-dq5102TU 7C0Q1PA (Core i7-1255U, 8GB RAM, 512GB SSD, 14 Inch FHD, Win 11, Bạc)](laptop/laptop-hp-14sdq5102tu-7c0q1pa/) | Liên Hệ
+- [Laptop HP Envy X360 2 in 1 14-es1023dx (Core 7 150U, 16GB RAM, 512GB SSD, Iris Xe Graphics, 14 Inch FHD Touch-Meteor, Silver)](laptop/laptop-hp-envy-x360-2-in-1-14es1023dx/) | Liên Hệ
+- [Laptop HP ENVY x360 Convertible 15-es2508dx (Core i7 1260P, RAM 16GB, SSD 512GB, 15.6 Inch FHD IPS Touch, Finger, Silver)](laptop/laptop-hp-envy-x360-convertible-15-es2508dx/) | Liên Hệ
+- [Laptop HP Envy x360 2-in-1 (i7-1355U, RAM 16GB, SSD 1TB, 14 Inch FHD Touch, silver W11)](laptop/laptop-hp-envy-x360-2in1-i71355u-ram-16gb-ssd-1tb/) | Liên Hệ
+- [Laptop Dell Vostro 3520 (Core i5-1235U, 8GB RAM, 512GB SSD, 15.6 Inch FHD 120Hz, Ubuntu, Carbon Black)](laptop/laptop-dell-vostro-3520-core-i51235u-8gb-ram-512gb-ssd/) | Liên Hệ
+- [Laptop Dell Inspiron 5630 (Core i5 1340P, 16GB DDR5 Onboard, 512GB SSD, 16 Inch FHD+, Win11 + OfficeHS, KB-Led, Titan Silver)](laptop/laptop-dell-inspiron-5630-core-i5-1340p-16gb-ddr5-onboard-512gb-ssd/) | Liên Hệ
+- [Laptop Dell Inspiron 15 3530 (Core i5-1335U, 8GB RAM, 512GB SSD, 15.6 Inch FHD Touch, Win11, Black Carbon)](laptop/laptop-dell-inspiron-15-3530-core-i51335u-16gb-ram-512gb-ssd/) | Liên Hệ
+- [Laptop LG GRAM 2023 14ZD90R-G.AX52A5 (CORE I5 1340P, 8GB RAM, 256GB SSD, INTEL IRIS XE GRAPHICS, 14.0INCH WUXGA, NON-OS)](laptop/laptop-lg-gram-2023-14zd90r-gax52a5/) | 16.500.000đ
+- [Laptop MSI GF63 12VE-460VN (I5-12450H, 8GB RAM, 512GB SSD, RTX 4050 6GB, 15.6 INCH FHD 144HZ, WIN11, BLACK)](laptop/laptop-msi-gf63-12ve460vn-i512450h-8gb-ram-512gb-ssd-rtx-4050-6gb-156-inch-fhd-144hz-win11-black/) | 22.450.000đ
+- [Laptop HP 250 G10 (i3-1315U, 8GB RAM, 256GB SSD, 15.6 Inch FHD, WL, BT, 3C, W11H, Bạc)](laptop/laptop-hp-250-g10-i31315u-8gb-ram-256gb-ssd/) | Liên Hệ
+- [Laptop MSI CYBORG 15 A12UCX-281VN (I5-12450H, 8GB RAM, 512GB SSD, RTX 2050 4GB, 15.6 INCH FHD, WIN11)](laptop/laptop-msi-cyborg-15-a12ucx-281vn/) | Liên Hệ
+- [Laptop ASUS B5402CVA-KI0123W (I5-1340P,16GB DDDR5, 512GB SSD, 14.0 Inch FHD, FP, WIFI6E, LAN, 3C63WH, W11H)](laptop/laptop-asus-b5402cva-ki0123w/) | Liên Hệ
+- [Laptop ASUS B1502CVA-NJ0050W (I5-1335U, 8GB DDR4, 512GB SSD, TPM, 15.6 Inch FHD, FP, WIFI6, BT5, 3C42WHR, W11H)](laptop/laptop-asus-b1502cva-nj0050w/) | Liên Hệ
+- [Laptop Dell Inspiron 14 7430 2in1 (Core i7-1355U, 16GB LPDDR5, 1T SSD, 14 Inch FHD+ Touch, KBLED, Win11, Silver)](laptop/laptop-dell-inspiron-14-7430-2in1-core-i71355u-16gb-lpddr5-1t-ssd/) | Liên Hệ
+- [Laptop Dell Inspiron 13 5330 (Core i5-1340P, 16GB DDR5 Onboard, 512GB SSD, 13.3 Inch QHD+, Win 11, Ledkey, Silver)](laptop/laptop-dell-inspiron-13-5330-core-i51340p-16gb-ddr5-onboard-512gb-ssd/) | Liên Hệ
+- [Laptop Dell Latitude 7340 (Core i5-1335U, 16GB DDR5 Onboard, 256GB SSD, 13.3 Inch FHD+, Win 11, KB-Led)](laptop/laptop-dell-latitude-7340-core-i51335u-16gb-ddr5-onboard-256gb-ssd/) | Liên Hệ
+- [Laptop Dell Latitude 3340 (Core i5-1345U, 16GB DDRR5 OnBoard, 512GB SSD, 13.3 Inch FHD, Touch X360, Win 10 Pro)](laptop/laptop-dell-latitude-3340/) | Liên Hệ
+- [Laptop ASUS B1402CVA-NK0157W (I7-1355U, 8GB RAM, 512GB SSD, UMA, 14 INCH FHD, AX+BT, FP, WIN 11 HOME)](laptop/laptop-asus-b1402cva-nk0157w/) | Liên Hệ
+- [Laptop ASUS B1402CVA-NK0062W (14 INCH FHD 250NITS, I5-1335U, 8GB RAM, 512GB SSD, FP, WIN 11, 2Y PUR)](laptop/laptop-asus-b1402cva-nk0062w/) | Liên Hệ
+- [Laptop LENOVO THINKPAD T14 GEN 4 21HESFF000 (I7-1355U, 16GB RAM, 512GB SSD, INTEL IRIS XE, 14INCH WUXGA IPS, 3C 39.3WH, AX+BT, FP, NO-OS)](laptop/laptop-lenovo-thinkpad-t14-gen-4-21hesff000/) | Liên Hệ
+- [Laptop LENOVO THINKPAD T14 GEN 3 21AH00NYVN (I7-1265U, 16GB RAM, 512GB SSD, WF&BT, FINGER PRINT, 14INCH WUXGA 300N, WIN11 PRO)](laptop/laptop-lenovo-thinkpad-t14-gen-3-21ah00nyvn/) | Liên Hệ
+- [Laptop LENOVO THINKPAD T14 GEN 3 21AH00NXVA (I7-1265U,16GB RAM, 512GB SSD, WF&BT, FINGER PRINT, 14 INCH WUXGA 300N, NO OS)](laptop/laptop-lenovo-thinkpad-t14-gen-3-21ah00nxva/) | Liên Hệ
+- [Laptop LENOVO THINKPAD P16S GEN 2 21HK004VVA (I7-1360P, 32GB RAM, 512GB SSD, WIFI & BL, NVIDIA RTX A500 4GB, 16 Inch WUXGA, NOS)](laptop/laptop-lenovo-thinkpad-p16s-gen-2-21hk004vva/) | Liên Hệ
+- [Laptop LENOVO THINKPAD E14 GEN 5 21JK00H3VA (INTEL CORE I5-13420H, 8GB RAM, 512GB SSD, WF & BT, 14INCH WUXGA, NO OS)](laptop/laptop-lenovo-thinkpad-e14-gen-5-21jk00h3va/) | Liên Hệ
+- [Laptop DELL XPS 13 9340 XPSU5002W1 (ULTRA5 125H, 13.4 INCH FHD+, 16GB RAM, 2TB SSD, 3 CELL 55WHR, WIN 11, OFFICE H&S 2021)](laptop/laptop-dell-xps-13-9340-xpsu5002w1/) | Liên Hệ
+- [Laptop DELL XPS 13 9340 71034922 (ULTRA 5-125H, 16GB RAM, 1TB SSD, INTEL ARC GRAPHICS, 13.4 INCH FHD+, 3C 55WH, BE+BT, OFFICEHS21, MCAFEE PP, WIN 11HOME, BẠC)](laptop/laptop-dell-xps-13-9340-71034922/) | Liên Hệ
+- [Laptop DELL INSPIRON 16 5640 N6I7512W1 (CORE 7 150U, 16.0 INCH 2.5K, 16GB RAM, 1TB SSD, NVIDIA(R) GEFORCE(R) MX570A WITH 2GB GDDR6, 4 CELL-54WHR, WIN 11, OFFICE H&S 2021)](laptop/laptop-dell-inspiron-16-5640-n6i7512w1/) | Liên Hệ
+- [Laptop DELL INSPIRON 16 5640 71035923 (CORE 5-120U, 16GB RAM, 1TB SSD, INTEL GRAPHICS, 16 INCH FHD+, 4C 54WH, AX+BT, FP, OFFICEHS21, MCAFEE LS, WIN 11 HOME, XANH)](laptop/laptop-dell-inspiron-16-5640-71035923/) | Liên Hệ
+- [Laptop DELL INS16 5630 H6KRV (I5-1340P, 16GB DDR5, 512GB SSD, 16 Inch FHD+, ALU, FP, 54W, W11SL+OFFICE, 4GD6_RTX2050, PRE)](laptop/laptop-dell-ins16-5630-h6krv/) | Liên Hệ
+- [Laptop DELL INS14 5440 NDY5V1 (I5-1334U, 16GB DDR5, 512GB SSD, 14.0 Inch FHD+, FP, 3C41W, W11SL+OFFICE, LED_KB, PRES)](laptop/laptop-dell-ins14-5440-ndy5v1/) | Liên Hệ
+- [Laptop DELL INSPIRON 14 5440 N4I7204W1 (I7-150U, 14.0 INCH FHD+, 16GB RAM, 512GB SSD, 4 CELL-54WHR, WIN 11, OFFICE H&S 2021)](laptop/laptop-dell-inspiron-14-5440-n4i7204w1/) | 27.950.000đ
+- [Laptop DELL INSPIRON 14 5440 N4I5211W1 (I5 120U, 14.0 INCH FHD+, 16GB RAM, 512GB SSD, 4 CELL-54WHR, WIN 11, OFFICE H&S 2021)](laptop/laptop-dell-inspiron-14-5440-n4i5211w1/) | Liên Hệ
+- [Laptop DELL INS14 5440 7FN5J (I7-150U, 16GB DDR5, 1TB SSD, 14.0 Inch FHD+, FP, 4C54W, W11SL+OFFICE, LED_KB, PRES)](laptop/laptop-dell-ins14-5440-7fn5j/) | Liên Hệ
+- [Laptop DELL LATITUDE 5440 L5440-I51335U-16512GW (I5-1335U, 16GB RAM, 512GB SSD, 14 INCH FHD, 3 CELLS, WIN 11)](laptop/laptop-dell-latitude-5440-l5440i51335u16512gw/) | Liên Hệ
+- [Laptop DELL INSPIRON 14 5440 71034769 (I5-120U, 16GB RAM, 1TB SSD, INTEL GRAPHICS, 14 INCH FHD+, 4C 54WH, AX+BT, FP, OFFICEHS21, MCAFEE LS, WIN 11 HOME, XANH)](laptop/laptop-dell-inspiron-14-5440-71034769/) | Liên Hệ
+- [Laptop DELL LATITUDE 3540 71038102 (I7-1355U, 16GB RAM, 512GB SSD, INTEL IRIS XE GRAPHICS, 15.6 INCH FHD, 3C 42WH, AX+BT, WIN 11 HOME)](laptop/laptop-dell-latitude-3540-71038102/) | Liên Hệ
+- [Laptop DELL VOSTRO 3530 V5I3465W1 (I3-1305U, 15.6 INCH FHD, 8GB RAM, 512GB SSD, 3 CELL 41WHR, WIN 11, OFFICE H&S 2021, GRAY)](laptop/laptop-dell-vostro-3530-v5i3465w1/) | 12.700.000đ
+- [Laptop DELL INSPIRON 15 3530 71026454 (I7-1355U, 16GB RAM, 512GB SSD, INTEL IRIS XE GRAPHICS, 15.6 Inch FHD, 4C 54WH, AX+BT, OFFICEHS21, MCAFEEMDS, WIN 11 HOME, ĐEN)](laptop/laptop-dell-inspiron-15-3530-71026454/) | Liên Hệ
+- [Laptop DELL INS15 3520 25P2312 (I5-1235U, 16GB DDR4, 512GB SSD, 15.6 Inch FHD, 3C41WHR, W11SL+OFFICEHOME_ST, PROSUP, BẠC)](laptop/laptop-dell-ins15-3520-25p2312/) | Liên Hệ
+- [Laptop DELL INSPIRON 15 3520 71027003 (I5-1235U, 8GB RAM, 512GB SSD, KYHD, INTEL IRIS XE GRAPHICS, 15.6 INCH FHD, 3C 41WH, AX+BT, OFFICEHS21, MCAFEEMDS, WIN 11 HOME, ĐEN)](laptop/laptop-dell-inspiron-15-3520-71027003/) | Liên Hệ
+- [Laptop DELL LATITUDE 3440 NBDE_3440_I7_8GB_256GB (XCTO CORE I7-1355U, 14.0 INCH, 8GB RAM, 256GB SSD, WEBCAM-WIRELESS-BLUETOOTH, 3CELL 42WHR-1YR-65W, ADPT)](laptop/laptop-dell-latitude-3440-nbde-3440-i7-8gb-256gb/) | Liên Hệ
+- [Laptop Dell Latitude 3440 L3440-i51335U-16512GW (i5-1335U, 16GB RAM, 512GB SSD, 14 Inch FHD, 3 Cells, Win 11)](laptop/laptop-dell-latitude-3440-L3440-i51335U-16512GW/) | Liên Hệ
+- [Laptop DELL VOSTRO 3430 V4I5611W1 (I5-1335U, 14.0 INCH FHD, 8GB RAM, 512GB SSD, 4 CELL 41WHR, UBUNTU)](laptop/laptop-dell-vostro-3430-v4i5611w1/) | 15.800.000đ
+- [Laptop DELL LATITUDE 3430 L3430I58G256SSD (I5-1235U, 14 INCH FHD, RAM 8GB, 256GB SSD, INTEL IRIS XE GRAPHICS, UBUNTU)](laptop/laptop-dell-latitude-3430-l3430i58g256ssd/) | Liên Hệ
+- [Laptop DELL VOS 14 3430 60YGM (I5-1335U, 8GB DDR4, 512GB SSD, 14.0 Inch FHD, 3C41WHR, W11SL + OFFICE HOME_ST, 2GD6_MX550, PROS)](laptop/laptop-dell-vos-14-3430-60ygm/) | Liên Hệ
+- [Laptop Dell Latitude 3430 42LT343001 (Core i7-1255U, 14.0 Inch, 8GB RAM, 256GB SSD, Webcam + bluetooth, 3cell 42Whr, 65W adpt)](laptop/laptop-dell-latitude-3430-42lt343001/) | Liên Hệ
+- [Laptop DELL VOSTRO 3420 71003348 (I5-1235U, 8GB RAM, 512GB SSD, INTEL IRIS XE GRAPHICS, 14 INCH FHD, 3C 41WH, AC+BT, OFFICEHS21, WIN 11 HOME, XÁM)](laptop/laptop-dell-vostro-3420-71003348/) | Liên Hệ
+- [Máy Tính Để Bàn HP EliteOne 840 G9 AIO 76N56PA (i5-12500, 8GB RAM, 512GB SSD, 23.8 Inch FHDT, FP, WLax, BT, WL_KB&M, W11Pro, 3Yonsite, BẠC)](laptop/may-tinh-de-ban-hp-eliteone-840-g9-aio-76n56pa/) | Liên Hệ
+- [Laptop HP AIO 22-dd2043d 9A8J8PA (i5-1235U, 8GB RAM, 512GB SSD, 21.5 Inch FHD, WL, BT, KB, M, W11SL, TRẮNG)](laptop/laptop-hp-aio-22dd2043d-9a8j8pa/) | Liên Hệ
+- [PC HP AIO 22-dd2024d 9A8J7PA (i5-1235U, 16GB RAM, 512GB SSD, 21.5 Inch FHD, WL, BT, KB, M, WIN11SL, TRẮNG)](laptop/laptop-hp-aio-22dd2024d-9a8j7pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2083TU 7C0W9PA (i5-1240P, 8GB DDR4, 512GB SSD, 15.6 Inch FHD, Wlac, BT5, 3C41WHr, ALUp, W11SL, BẠC)](laptop/laptop-hp-pavilion-15eg2083tu-7c0w9pa/) | Liên Hệ
+- [Laptop HP ProBook 440 G10 9H8U9PT (i7-1355U,16GB RAM, 512GB SSD, Intel Graphics,14Inch FHD, Win11 Home 64)](laptop/laptop-hp-probook-440-g10-9h8u9pt/) | 23.500.000đ
+- [Laptop HP ProBook 440 G10 9H8U6PT (i5-1335U, 16GB RAM, 512 GB SSD, Intel Graphics, 14 Inch FHD, Webcam, 3 Cell, Wlan ax+BT, Fingerprin, Win11 Home 64, Silver)](laptop/laptop-hp-probook-440-g10-9h8u6pt/) | Liên Hệ
+- [Laptop HP ProBook 450 G10 9H8W0PT (Intel i7-1360P, RAM 16GB, 512GB SSD, Intel Iris Xe Graphics, 15.6 inch FHD Touch, 3 Cell, Win 11 Home)](laptop/laptop-hp-probook-450-g10-9h8w0pt/) | Liên Hệ
+- [Laptop HP Probook 450 G10 9H8H1PT (i7-1355U, 16GB RAM, 512GB SSD, 15.6 Inch FHD, WL, BT, FP, 3C, ALU, W11SL, LED_KB, BẠC)](laptop/laptop-hp-probook-450-g10-9h8h1pt/) | Liên Hệ
+- [Laptop HP Probook 450 G10 9H1N5PT (i5-1335U, 16GB RAM, 512GB SSD, 15.6 Inch FHD, WL, BT, FP, 3C, ALU, W11SL, LED_KB, BẠC)](laptop/laptop-hp-probook-450-g10-9h1n5pt/) | Liên Hệ
+- [Laptop HP Elitebook 630 G10 9H1N9PT (i7-1355U, 16GB RAM, 512GB SSD, 13.3 Inch FHD, FP, WL, BT, 3C42WHr, ALU, W11SL, LED_KB, BẠC)](laptop/laptop-hp-elitebook-630-g10-9h1n9pt/) | Liên Hệ
+- [Laptop HP Envy x360 14-fc0094TU A19C4PA (Ultra 5 125U, 16GB RAM, 512GB SSD, 14.0 Inch OLED Touch, Pen, Win11)](laptop/laptop-hp-envy-x360-14-fc0094tu-a19c4pa/) | Liên Hệ
+- [Laptop LG Gram 14Z90R-G.AH75A5 (I7-1360P, 16GB LPDDR5, 512GB SSD, 14 Inch WUXGA IPS, Intel Iris Xe Graphics, 72Wh, W11H, Đen)](laptop/laptop-lg-gram-14z90r-gah75a5/) | Liên Hệ
+- [Laptop LG Gram 16Z90R-E.AH75A5 (Core I7-1360P, 16GB LPDDR5, 512GB SSD, Nvidia RTX3050 4GB, 16 Inch WQXGA IPS, Intel Iris Xe Graphics, 90Wh, 1.299 Gram, W11H)](laptop/laptop-lg-gram-16z90r-eah75a5/) | Liên Hệ
+- [Laptop LG Gram 17Z90R-G.AH78A5 (I7-1360P, 16GB LPDDR5, 1TB M2 PCIe NVMe, 17 Inch WQXGA IPS, Intel Iris Xe Graphics, 80Wh, 1.350 Gram, W11H, Đen)](laptop/laptop-lg-gram-17z90r-gah78a5/) | Liên Hệ
+- [Laptop LG Gram 16Z90R-G.AH76A5 (Core I7-1360P, 16GB LPDDR5, 512GB SSD, 16 Inch WQXGA IPS, Intel Iris Xe Graphics, 80Wh, 1.199 Gram, W11H, Xám)](laptop/laptop-lg-gram-16z90r-gah76a5/) | Liên Hệ
+- [Laptop ACER Aspire 7 A715-76-53PJ (i5-12450H, 16GB DDR4, 512GB SSD, 15.6 Inch FHD, FP, IPS, 4C, W11SL)](laptop/laptop-acer-aspire-7-a71576-53pj/) | Liên Hệ
+- [Laptop ACER AS A15-51P-53T8 (i5-120U, 16GB DDR5, 512GB SSD) 15.6 inch FHD, BT5, W11SL)](laptop/laptop-acer-as-a1551p-53t8/) | Liên Hệ
+- [Laptop ACER Aspire 5 A515-58P-56RP (i5-1335U, 16GB DDR5, 512GB SSD, 15.6 Inch FHD, 3C, W11SL)](laptop/laptop-acer-aspire-5-a51558p-56rp/) | Liên Hệ
+- [Laptop ACER AS AL14-51M-59BN (i5-1235U, 16GB DDR4, 512GB SSD, 14.0 Inch FHD, BT5, W11SL)](laptop/laptop-acer-as-al1451m-59bn/) | Liên Hệ
+- [Laptop ACER AS A514-55-5954 (i5-1235U, 8GB DDR4, 512GB SSD, 14.0 Inch FHD, BT5, 3C, ALUp, W11SL, LED_KB)](laptop/laptop-acer-as-a514555954/) | Liên Hệ
+- [Laptop ACER A514-56P-55K5 (i5-1335U, 16GB DDR5, 512GB SSD, 14 Inch FHD, 3C, W11SL)](laptop/laptop-acer-a514-56p-55k5/) | Liên Hệ
+- [Laptop Lenovo IdeaPad Slim 3 14IAH8 83EQ0005VN (i5-12450H, 16GB RAM, 512GB SSD, Intel UHD Graphics, 14 inch FHD, 3C 47Wh, AX+BT, FP, W11H 64)](laptop/laptop-lenovo-ideapad-slim-3-14iah8-83eq0005vn/) | Liên Hệ
+- [Laptop Lenovo Legion Pro 5 16IRX9 83DF0046VN (i9-14900HX, 32GB RAM, 1TB SSD, RTX4070 8GB, 16 Inch WQXGA, 4C 80Wh, AX+BT, 4z RGB, W11H)](laptop/laptop-lenovo-legion-pro-5-16irx9-83df0046vn/) | Liên Hệ
+- [Laptop Lenovo LOQ 15ARP9 83JC007JVN (R5 7235HS, 24GB RAM, 512GB SSD, RTX3050 6GB, 15.6 inch FHD, 4C 60Wh, AX+BT, W11H)](laptop/laptop-lenovo-loq-15arp9-83jc007jvn/) | Liên Hệ
+- [Laptop Lenovo LOQ 15ARP9 83JC003YVN (R7-7435HS, 24GB RAM, 512GB SSD, RTX4060 8GB, 15.6 Inch FHD, 4C 60Wh, AX+BT, W11H)](laptop/laptop-lenovo-loq-15arp9-83jc003yvn/) | Liên Hệ
+- [Laptop Lenovo LOQ 15IAX9 83GS001RVN (i5-12450HX, 12GB RAM, 512GB SSD, RTX3050 6GB, 15.6 Inch FHD, 4C 60Wh, AX+BT, W11H 64)](laptop/laptop-lenovo-loq-15IAX9-83gs001rvn/) | Liên Hệ
+- [Laptop Lenovo LOQ 15IAX9 83GS001SVN (15.6 Inch FHD 144Hz, CORE i5-12450HX, 12GB DDR5, SSD 512GB, NVIDIA GeForce RTX 2050 4GB GDDR6, Win 11)](laptop/laptop-lenovo-loq-15iax9-83gs001svn-156-inch-fhd-144hz-core-i512450hx-12gb-ddr5-ssd-512gb-nvidia-geforce-rtx-2050-4gb-gddr6-win-11/) | Liên Hệ
+- [Laptop Lenovo ThinkPad P16s Gen 2 21HK004XVA (I7-1360P, 32GB RAM, 1TB SSD, RTX A500-4GB, Wifi, BT, Finger Print, 16 inch WUXGA 300N, NO OS)](laptop/laptop-lenovo-thinkpad-p16s-gen-2-21hk004xva/) | 38.200.000đ
+- [Laptop Lenovo ThinkBook 14 G6 IRL 21KG00QMVN (i5-13500H,16GB DDR5, 512GB SSD, 14 Inch WUXGA, FP, Wifi-6, BT5.3, 4C60, NoOS, LEDKB)](laptop/laptop-lenovo-thinkbook-14-g6-irl-21kg00qmvn/) | Liên Hệ
+- [Laptop Lenovo ThinkBook 16 G6 IRL 21KH00Q1VN (i5-13420H,16GB DDR5, 512GB SSD,16.0 Inch WUXGA, Wifi 6, BT5.3, 4C71, NoOS)](laptop/laptop-lenovo-thinkbook-16-g6-irl-21kh00q1vn/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E16 Gen 1 21JN006AVA (i7-1355U, 16GB RAM, 512GB SSD, BT, Finger Print - 16 inch WUXGA 300N - NO OS)](laptop/laptop-lenovo-thinkpad-e16-gen-1-21jn006ava/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E16 Gen 1 21JN005KVA (I5-1335U, 16GB RAM, 512GB SSD, BT, Finger Print - 16 inch WUXGA 300N -  NO OS)](laptop/laptop-lenovo-thinkpad-e16-gen-1-21jn005kva/) | Liên Hệ
+- [Laptop Lenovo ThinkPad E14 Gen 4 21E300DSVA (i7-1255U, 8GB DDR4, 512GB SSD, 14 Inch FHD, FP, WL, BT, 3C45/NoOS)](laptop/laptop-lenovo-thinkpad-e14-gen-4-21e300dsva/) | Liên Hệ
+- [Laptop Lenovo S14 G3 IAP 82TW002EVN (I7-1255U, 8GB RAM, 512GB SSD,  WF+BL, FP, 14 inch FHD, No OS)](laptop/laptop-lenovo-s14-g3-iap-82tw002evn/) | Liên Hệ
+- [Laptop Lenovo V14 Gen 4 IRU 83A000BGVN (14.0 Inch FHD IPS, CORE I5-13420H, 16GB RAM, 512GB SSD, Intel® UHD Graphics)](laptop/laptop-lenovo-v14-gen-4-iru-83a000bgvn/) | Liên Hệ
+- [Laptop Lenovo V14 G3 IAP 82TS005YVN (i5-1235U, 8GB DDR4, 512GB SSD, 14 inch FHD, WL, BT, 2C38, NoOS)](laptop/laptop-lenovo-v14-g3-iap-82ts005yvn/) | Liên Hệ
+- [Laptop Lenovo V14-IIL 82C400T1VN ( i3-1005G1, 8GB RAM, SSD 256GB, Intel UHD Graphics, 14.0 inch HD)](laptop/laptop-lenovo-v14iil-82c400t1vn-i31005g1-4gb-ram-ssd-256gb-intel-uhd-graphics-140-inch-hd/) | Liên Hệ
+- [Laptop Dell Gaming G15 5520 (i7-12700H, Ram 16GB, SSD 512GB, 15.6 inch FHD, GTX 3060 6GB, Win 11)](laptop/laptop-dell-gaming-g15-5520-i712700h-ram-16gb-ssd-512gb-156-inch-fhd-gtx-3060-6gb-win-11/) | 28.500.000đ
+- [Laptop HP OMEN 16-b0177TX 5Z9Q8PA (i5-11400H, 16GB RAM, 1TB SSD, RTX 3060 6GB, 16.1 Inch FHD, Win11 Home 64)](laptop/laptop-hp-omen-16-b0177tx-5z9q8pa/) | Liên Hệ
+- [Laptop HP OMEN 16-b0123TX 4Y0W6PA (i7-11800H, 32GB RAM, 512GB SSD + 512GB SSD, RTX 3070 8GB , 16.1 Inch QHD,Win 10 Home 64)](laptop/laptop-hp-omen-16-b0123tx-4y0w6pa/) | Liên Hệ
+- [Laptop HP OMEN 16-b0178TX 5Z9Q9PA (i5-11400H, 16GB RAM, 1TB SSD, RTX 3050Ti 4GB, 16.1 Inch FHD, Win11 Home 64)](laptop/laptop-hp-omen-16-b0178tx-5z9q9pa/) | Liên Hệ
+- [Laptop HP VICTUS 15-fa1089TX 8C5M6PA (i7-13620H, 8GB RAM, 512GB SSD, RTX 3050 6GB, 15.6 Inch FHD, Win11 Home 64)](laptop/laptop-hp-victus-15-fa1089tx-8c5m6pa/) | Liên Hệ
+- [Laptop HP VICTUS 15-fa1085TX 8C5M2PA (i7-13700H, 16GB RAM, 512GB SSD, RTX 4050 6GB, 15.6 Inch FHD, Win 11 Home 64)](laptop/laptop-hp-victus-15-fa1085tx-8c5m2pa/) | Liên Hệ
+- [Laptop HP VICTUS 15-fa0108TX 7C0X0PA (i7-12700H, 16GB RAM, 512GB SSD, RTX 3050ti 4GB, 15.6 Inch FHD, Win 11 Home 64)](laptop/laptop-hp-victus-15-fa0108tx-7c0x0pa/) | Liên Hệ
+- [Laptop HP VICTUS 16-r0129TX 8C5N4PA (i7-13700H, 16GB RAM, 512GB SSD, RTX 3050 6GB, 16.1 inch FHD, Win 11 Home 64)](laptop/laptop-hp-victus-16-r0129tx-8c5n4pa/) | Liên Hệ
+- [Laptop HP VICTUS 16-d1185TX 7C0S3PA (i7-12700H, 16GB RAM, 512GB SSD, RTX 3060 6GB, 16.1 Inch FHD,Win 11 Home 64)](laptop/laptop-hp-victus-16-d1185tx-7c0s3pa/) | Liên Hệ
+- [Laptop HP VICTUS 16-d1187TX 7C0S4PA (i7-12700H, 8GB RAM, 512GB SSD, RTX 3050ti 4GB,16.1 Inch FHD, Win 11 Home 64)](laptop/laptop-hp-victus-16-d1187tx-7c0s4pa/) | Liên Hệ
+- [Laptop HP VICTUS 16-e1107AX 7C140PA (Ryzen 5-6600H, 8GB RAM, 512GB SSD, RTX 3050 4GB, 16.1 Inch FHD 144hz, Win 11 Home 64)](laptop/laptop-hp-victus-16-e1107ax-7c140pa/) | Liên Hệ
+- [Laptop HP VICTUS 16-e1106AX 7C0T1PA (Ryzen 5-6600H, 8GB RAM, 512GB SSD, RTX 3050ti 4GB, 16.1 Inch FHD, Win 11 Home 64)](laptop/laptop-hp-victus-16-e1106ax-7c0t1pa/) | Liên Hệ
+- [Laptop HP VICTUS 16-s0078AX 8C5N7PA (Ryzen 5-7640HS,16GB RAM, 512GB SSD, RTX 3050 6GB, 16.1 Inch FHD, Win 11 Home 64)](laptop/laptop-hp-victus-16-s0078ax-8c5n7pa/) | Liên Hệ
+- [Laptop HP VICTUS 16-e1105AX 7C0T0PA (Ryzen 5-6600H,16GB RAM, 512GB SSD, RTX 3050ti 4GB, 16.1 Inch FHD 144hz, Win 11 Home 64)](laptop/laptop-hp-victus-16-e1105ax-7c0t0pa/) | Liên Hệ
+- [Laptop DELL LATITUDE 3540 71021489 (I7-1355U, 16GB RAM, 512GB SSD, INTEL IRIS XE GRAPHICS, 15.6 INCH FHD, FEDORA)](laptop/laptop-dell-latitude-3540-71021489/) | Liên Hệ
+- [Laptop Dell Latitude 3540 71021488 (I7-1355U, 8GB RAM, 512GB SSD, INTEL IRIS XE GRAPHICS, 15.6 INCH FHD, FEDORA)](laptop/laptop-dell-latitude-3540-71021488/) | Liên Hệ
+- [Laptop DELL LATITUDE 3540 71021487 (I5-1335U, 8GB RAM, 256GB SSD, INTEL IRIS XE GRAPHICS, 15.6 INCH FHD, FEDORA)](laptop/laptop-dell-latitude-3540-71021487/) | Liên Hệ
+- [Laptop DELL LATITUDE 5440 71021492 (I7-1355U, 16GB RAM, 512GB SSD, INTEL IRIS XE GRAPHICS, 14 INCH FHD, FEDORA)](laptop/laptop-dell-latitude-5440-71021492/) | Liên Hệ
+- [Laptop DELL LATITUDE 3420 L3420I5SSDF512B (I5-1135G7, RAM 8GB, 512GB SSD, 14 INCH FHD 1920 X 1080, INTEL IRIS XE GRAPHICS, UBUNTU)](laptop/laptop-dell-latitude-3420-l3420i5ssdf512b/) | Liên Hệ
+- [Laptop DELL INSPIRON 14 5430 71015633 (I7-1360P, 16GB RAM, 1TB SSD, RTX2050 4GB, 14INCH 2,5K, WIN 11 HOME)](laptop/laptop-dell-inspiron-14-5430-71015633/) | Liên Hệ
+- [Laptop DELL INSPIRON 15 3530 N5I5791W1 (I5-1335U, 16GB RAM, 512GB SSD, 15.6 INCH FHD, WINDOWS 11)](laptop/laptop-dell-inspiron-15-3530-n5i5791w1/) | Liên Hệ
+- [Laptop DELL INSPIRON 15 3530 71014840 (I5-1335U, 8GB RAM, 512GB SSD, MX550 2GB, 15.6INCH FHD, WIN 11 HOME)](laptop/laptop-dell-inspiron-15-3530-71014840/) | Liên Hệ
+- [Laptop DELL VOSTRO 3530 V5I5267W1 (I5-1335U, 8GB RAM, 256GB SSD, 15.6INCH FHD, WIN 11 + OFFICE H&S 2021)](laptop/laptop-dell-vostro-3530-v5i5267w1/) | 16.850.000đ
+- [Laptop DELL VOSTRO 3430 V3430-I7U165W11GRD2 (I7-1355U, 16GB RAM, 512GB SSD, 14.0 inch FHD, NV-MX550 2GB, WIN11, OFFICE HS 21)](laptop/laptop-dell-vostro-3430-v3430-i7u165w11grd2/) | Liên Hệ
+- [Laptop Dell Inspiron 3530 N3530I716W1 (I7-1355U, 16GB RAM, 512GB SSD, 15.6 inch FHD, 2G-MX550, WIN 11 + OFFICE)](laptop/laptop-dell-inspiron-3530-n3530i716w1/) | Liên Hệ
+- [Laptop Dell Vostro V5630 i5U165W11GRU (i5-1335U, 16GB RAM, 512GB SSD, Intel Iris Xe, 16.0 inch FHD+, Win 11, Office)](laptop/laptop-dell-vostro-v5630-i5u165w11gru/) | Liên Hệ
+- [Laptop Dell Inspiron 5620 (i5-1240P, 16GB RAM, 512GB SSD, 16 Inch FHD+, Intel Graphics, Windows 11)](laptop/laptop-dell-inspiron-5620/) | Liên Hệ
+- [Laptop Dell Vostro 5630 (i5-1340P, 16GB RAM, 512GB SSD, 16 Inch FHD+, Intel Iris Xe Graphics, Win11 + OfficeHS)](laptop/laptop-dell-vostro-5630/) | Liên Hệ
+- [Laptop Dell Latitude 5530 (i5-1235U, 16GB RAM, 256GB SSD, 15.6 Inch FHD, Intel Iris Xe Graphics, Win 10 PRO)](laptop/laptop-dell-latitude-5530-i5-1235u/) | Liên Hệ
+- [Laptop Dell Latitude 5530 (i7-1265U, 16GB RAM, 512GB SSD, 15.6 Inch FHD, Intel Iris Xe Graphics, Win10 PRO)](laptop/laptop-dell-latitude-5530/) | Liên Hệ
+- [Laptop Dell Precision 3570 (i7-1255U, 16GB RAM, 512GB SSD, 15.6 Inch FHD, T550 4GB, Win 11)](laptop/laptop-laptop-dell-precision-3570/) | Liên Hệ
+- [Laptop Dell Inspiron 15 3520 (i7-1255U, 16GB RAM, 1TB SSD, Intel Iris Xe Graphics, 15.6 Inch FHD, Win11)](laptop/laptop-dell-inspiron-15-3520-i7-1255u/) | Liên Hệ
+- [Laptop Dell Latitude 5430 (i5-1235U, 16GB RAM, 256GB SSD, 14 Inch FHD, Intel Iris Xe Graphics, Windows 10)](laptop/laptop-dell-latitude-5430-i5-1235u-16gb-ram/) | Liên Hệ
+- [Laptop DELL LATITUDE 5430 (I5-1235U, 8GB RAM, 256GB SSD, 14.0 INCH FHD, Intel Iris Xe Graphics, Windows 11)](laptop/laptop-dell-latitude-5430/) | Liên Hệ
+- [Laptop Dell Vostro 16 5630 (I7-1360P, 16GB RAM, 512GB SSD, 16 Inch FHD+, 4GD6-RTX2050, W11SL+OFFICE)](laptop/laptop-dell-vos16-5630-i7-1360p/) | 29.700.000đ
+- [Laptop HP 15-FD0081TU 8D734PA (I5-1335U, 8GB RAM, 512GB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WIN 11 HOME 64)](laptop/laptop-hp-15-fd0081tu-8d734pa/) | Liên Hệ
+- [Laptop HP 15-FD0084TU 8D736PA (I7-1355U, 16GB RAM, 512GB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WIN11 HOME 64)](laptop/laptop-hp-15-fd0084tu-8d736pa/) | Liên Hệ
+- [Laptop HP 15-FD0084TU 8D737PA (I7-1355U, 8GB RAM, 512GB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WEBCAM, WIN11 HOME 64)](laptop/laptop-hp-15-fd0084tu-8d737pa/) | Liên Hệ
+- [Laptop HP PAVILION 14-DV2077TU 7C0W3PA (I5-1235U, 8GB RAM, 256GB SSD, INTEL GRAPHICS, 14INCH FHD, WIN11 HOME 64)](laptop/laptop-hp-pavilion-14-dv2077tu-7c0w3pa/) | Liên Hệ
+- [Laptop HP 240 G9 6L1Y4PA (I7-1255U, 8GB RAM, 256GB SSD, 14.0 Inch FHD, Windows 11 Home SL)](laptop/laptop-hp-240-g9-6l1y4pa/) | Liên Hệ
+- [Laptop HP PROBOOK 450 G10 873J6PA (I5-1340P, 8GB RAM, 512GB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WIN11 HOME 64)](laptop/laptop-hp-probook-450-g10-873j6pa/) | Liên Hệ
+- [Laptop HP PROBOOK 450 G9 6M0Z5PA (I5-1240P, 8GB RAM, 512GB SSD, INTEL GRAPHICS, 15.6 INCH FHD, WIN11 HOME 64)](laptop/laptop-hp-probook-450-g9-6m0z5pa/) | Liên Hệ
+- [Laptop HP PROBOOK 450 G9 6M0Z8PA (I7-1255U, 8GB RAM, 512GB SSD, 15.6 Inch FHD, Intel Iris Xe Graphics, Win 11 SL)](laptop/laptop-hp-probook-450-g9-6m0z8pa/) | 22.200.000đ
+- [Laptop ASUS B1400CBA-EB0641W (I5-1235U, 8GB RAM, 512GB SSD, Intel Iris Xe Graphics, 14.0 Inch FHD, Win 11 Home)](laptop/laptop-asus-b1400cba-eb0641w/) | Liên Hệ
+- [Laptop ASUS B1402CBA-EK0454W (I3-1215U, 8GB RAM, 256GB SSD, 14INCH FHD, Intel UHD, 2Y, WIN11)](laptop/laptop-asus-b1402cba-ek0454w/) | Liên Hệ
+- [Laptop ASUS B1402CBA-EK0648W (I5-1235U, 8GB RAM, 256GB SSD, 14INCH FHD, Intel UHD, WIN11)](laptop/laptop-asus-b1402cba-ek0648w/) | Liên Hệ
+- [Laptop ASUS B1402CBA-EK0725W (I3-1215U, 8GB RAM, 256GB SSD, INTEL UHD, 14INCH FHD, WIN11 HOME, 90NX05V1-M00US0)](laptop/laptop-asus-b1402cba-ek0725w/) | Liên Hệ
+- [Laptop LENOVO THINKPAD P16S GEN 1 21BT0064VN (I7-1260P, 16GB RAM. 512GB SSD, T550 4GB, 16INCH WUXGA, WIN11 PRO)](laptop/laptop-lenovo-thinkpad-p16s-gen-1-21bt0064vn/) | Liên Hệ
+- [Laptop LENOVO S14 GEN 3 IAP 82TW000LVN (I5-1235U, 8GB RAM, 256GB SSD,14INCH FHD, WIN11 HOME)](laptop/laptop-lenovo-s14-gen-3-iap-82tw000lvn/) | Liên Hệ
+- [Laptop MSI CYBORG 15 A12VE-412VN (I5-12450H, 512GB SSD, 8GB RAM, RTX 4050 GDDR6 6GB, 15.6 inch FHD, WIN11)](laptop/laptop-msi-cyborg-15-a12ve-412vn/) | Liên Hệ
+- [Laptop MSI GF63 12VE 460VN (I5-12450H, 8GB RAM, 512GB SSD, RTX 4050 6GB, 15.6 INCH FHD, WIN11)](laptop/laptop-msi-gf63-12ve-460vn/) | 23.050.000đ
+- [Laptop MSI GF66 12UCK 805VN (I7-12650H, 8GB RAM, 512GB SSD, RTX 3050 4GB, 15.6inch FHD, WIN11)](laptop/laptop-msi-gf66-12uck-805vn/) | 27.450.000đ
+- [Laptop Dell Inspiron 14 5420 (i5-1240P, 16GB RAM, 512GB SSD, Intel UHD Graphics, 14 Inch 2.2K (2240 x 1400), Win11 + Office HS)](laptop/laptop-dell-inspiron-14-5420/) | Liên Hệ
+- [Laptop Dell Latitude 3440 (i5-1335U, 16GB RAM, 256GB SSD, Integrated Intel® Iris® Xe, 14 Inch HD,  Win 11 pro)](laptop/laptop-dell-latitude-3440/) | Liên Hệ
+- [Laptop HP 15s-FQ5161TU 7C0S2PA (i5-1235U, 8GB RAM, 512GB SSD, Intel Iris Xe Graphics, 15.6 Inch FHD IPS, Windows 11 Home)](laptop/laptop-hp-15s-fq5161tu-7c0s2pa/) | Liên Hệ
+- [Laptop Dell Inspiron 15 3530 I3U085W11BLU (i3-1305U, 8GB RAM, 512GB SSD, Intel UHD Graphics, 15.6 Inch FHD, Windows 11)](laptop/laptop-dell-inspiron-15-3530-i3u085w11blu/) | Liên Hệ
+- [Laptop DELL INSPIRON 3520 71003262 (I7-1255U, 8GB RAM, 512GB SSD, 15.6 Inch FHD, Intel Iris Xe Graphics, Windows 11 Home)](laptop/laptop-dell-inspiron-3520-71003262/) | Liên Hệ
+- [Laptop Dell Vostro 3420 (I5-1235U, 8GB RAM, 512GB SSD, Intel Iris Xe Graphics, 14 INCH FHD, Windows 11 Home)](laptop/laptop-dell-vostro-3420/) | Liên Hệ
+- [Laptop HP 240 G9 6L1X5PA (i3-1215U, 4GB RAM, 256GB SSD, Intel Iris X Graphics, 14 Inch FHD+, Windows 11 Home)](laptop/laptop-hp-240-g9-6l1x5pa/) | Liên Hệ
+- [Laptop Dell Inspiron 14 5430 20DY31 (i7-1360P, 16GB RAM, 1TB SSD, Intel Iris Xe Graphics, 14 Inch FHD+, Windows 11 SL + OFFICE, BẠC)](laptop/laptop-dell-inspiron-14-5430-20dy31/) | Liên Hệ
+- [Laptop Dell Inspiron 15 3530 71011775 (i7-1355U, 8GB RAM, 512GB SSD, Intel Iris Xe Graphics, 15.6 Inch FHD, Windows 11)](laptop/laptop-dell-inspiron-15-3530-71011775/) | Liên Hệ
+- [Laptop Dell Vostro 3430 71011900 (i5-1335U, 8GB RAM, 512GB SSD, Intel Iris Xe Graphics, 14 Inch FHD IPS, Windows 11)](laptop/laptop-dell-vostro-3430-71011900/) | 17.939.000đ
+- [Laptop Dell Vostro 3430 71015715 (I3-1305U, 8GB RAM, 256GB SSD, Intel UHD Graphics, 14 Inch FHD IPS, Windows 11 Home)](laptop/laptop-dell-vostro-3430-71015715/) | 13.439.000đ
+- [Laptop LENOVO THINKPAD P14S GEN 3 21AK006WVA (I7-1260P, 16GB RAM, 512GB SSD, T550 4GB, 14 INCH 2.2K, Free DOS, Đen)](laptop/laptop-lenovo-thinkpad-p14s-gen-3-21ak006wva/) | Liên Hệ
+- [Laptop LENOVO S14 GEN 3 82TW0028VN (I7-1255U, 8GB RAM, 512GB SSD, 14 Inch FHD 1920x1080, Intel Iris Xe Graphics, WLAN + BT, No OS, 45WH)](laptop/laptop-lenovo-s14-gen-3-82tw0028vn/) | Liên Hệ
+- [Laptop LENOVO S14 GEN 3 82TW002CVN (i5-1235U, 8GB RAM, 512GB SSD, 14 Inch FHD 1920x1080, Intel Iris Xe Graphics, WLAN + BT, No OS, 45WH)](laptop/laptop-lenovo-s14-gen-3-82tw002cvn/) | Liên Hệ
+- [Laptop LENOVO S14 GEN 3 82TW0029VN (i5-1235U, 8GB RAM, 256GB SSD, 14 Inch FHD 1920x1080, Intel Iris Xe Graphics, WLAN + BT, No OS, 45WH)](laptop/laptop-lenovo-s14-gen-3-82tw0029vn/) | Liên Hệ
+- [Laptop LENOVO V14 GEN 3 82TS0060VN (i3-1215U, 8GB RAM, 256GB SSD, 14 INCH FHD 1920x1080, Intel UHD Graphics, WLAN+BLUETOOTH, 38Whr, NoOS)](laptop/laptop-lenovo-v14-gen-3-82ts0060vn/) | Liên Hệ
+- [Laptop LENOVO ThinkPad Gen 5 E14 21JK006QVA (I5-1335U, 8GB RAM, 512GB SSD, 14 Inch FHD 1920x1080, Intel Iris Xe Graphics, NO OS)](laptop/laptop-lenovo-thinkpad-gen-5-e14-21jk006qva/) | Liên Hệ
+- [Laptop LENOVO ThinkPad Gen 4 E14 21E300DPVA (i5-1235U,8GB RAM, 512GB SSD, 14 INCH FHD 1920x1080, Intel Iris Xe Graphics, NO OS)](laptop/laptop-lenovo-thinkpad-gen-4-e14-21e300dpva/) | Liên Hệ
+- [Laptop HP SPECTRE X360 14-ea0030TU 6K773PA (i7-1255U, 16 GB RAM, 1T GB SSD, 13.5inch 3K2K - Touch, Intel Iris Xe Graphics, Win 11 Home)](laptop/laptop-hp-spectre-x360-14-ea0030tu-6k773pa/) | Liên Hệ
+- [Laptop HP Elite Dragonfly G3 6Z979PA (I7-1255U, 16GB RAM, 512GB SSD, INTEL GRAPHICS, 13.5inch WUXGA TOUCH, WIN11 PRO 64)](laptop/laptop-hp-elite-dragonfly-g3-6z979pa/) | Liên Hệ
+- [Laptop HP Elitebook 840 G9 6Z965PA (i5-1235U, 8 GB RAM, 256 GB SSD, 14 inch WUXGA FHD 1920x1080, Intel Iris Xe Graphics, Win 11 Pro 64)](laptop/laptop-hp-elitebook-840-g9-6z965pa/) | Liên Hệ
+- [Laptop HP Elitebook 830 G9 6Z971PA (i5-1235U, 8 GB RAM, 256 GB SSD, 13.3 inch WUXGA FHD 1920x1080, Intel Iris Xe Graphics, Webcam, 3cell 51Wh, Win 11 Pro 64)](laptop/laptop-hp-elitebook-830-g9-6z971pa/) | Liên Hệ
+- [Laptop HP Elitebook 630 G9 6M158PA (i7-1255U, 16GB RAM, 512GB SSD, Intel Iris Xe Graphics, 13.3 INCH FHD, WLAN + BT, 3 Cell 42 Wh, Windows 11 Home)](laptop/laptop-hp-elitebook-630-g9-6m158pa/) | Liên Hệ
+- [Laptop HP Elitebook 630 G9 7K9H3PA (i5-1235U, 16GB RAM, 512GB SSD, Intel Iris Xe Graphics, 13.3 INCH FHD, WLAN + BT, 3 Cell 42 Wh, Windows 11 Home)](laptop/laptop-hp-elitebook-630-g9-7k9h3pa/) | Liên Hệ
+- [Laptop HP Probook 450 G9 6M0Y8PA (i5-1235U, 8GB RAM, 256GB SSD, 15.6 Inch FHD 1920 x 1080, Intel Iris Xe Graphics, Windows 11 Home)](laptop/laptop-hp-probook-450-g9-6m0y8pa/) | 18.290.000đ
+- [Laptop HP ENVY x360 2-in-1 13-bf0094TU 76B14PA (i5-1230U,16GB RAM, 512GB SSD, 13.3 Inch 2880 x 1800 cảm ứng, Intel Iris Xe Graphics, WiFi, HD Webcam, 4cell 66W, Windows 11 Home)](laptop/laptop-hp-envy-x360-2-in-1-13-bf0094tu-76b14pa/) | Liên Hệ
+- [Laptop HP PAVILION X360 2-in-1 14-EK1049TU 80R27PA (i5-1235U, 16GB RAM, 512GB SSD, 14 INCH 2880 x 1800, Intel Iris Xe Graphics, WiFi, HD Webcam, 3cell 43W, Windows 11 Home)](laptop/laptop-hp-pavilion-x360-2-in-1-14-ek1049tu-80r27pa/) | Liên Hệ
+- [Laptop HP Pavilion X360 14-EK0135TU 7C0W5PA (i5-1235U, 8GB RAM, 512GB SSD, 14 INCH, Windows 11 Home)](laptop/laptop-hp-pavilion-x360-2-in-1-14-ek0135tu-7c0w5pa/) | Liên Hệ
+- [Laptop HP PAVILION 15-EG2087TU 7C0Q9PA (i3-1215U, 8GB RAM, 256GB SSD, 15.6 Inch FHD 1920 x 1080, Intel UHD Graphics, 3 cell 41 Wh, Windows 11 Home SL)](laptop/laptop-hp-pavilion-15-eg2087tu-7c0q9pa/) | Liên Hệ
+- [Laptop HP PAVILION 14-DV2069TU 7C0P1PA (i3-1215U, 8GB RAM, 256GB SSD, 14 Inch FHD 1920 x 1080, Intel UHD Graphics, WiFi+Bluetooth, 3 cell 41 Wh, Windows 11 Home SL)](laptop/laptop-hp-pavilion-14-dv2069tu-7c0p1pa/) | Liên Hệ
+- [Laptop Notetbook HP 240 G9 6L1Y5PA (i5-1235U, 8GB RAM, 512GB SSD, Intel Iris X Graphics, 14 Inch FHD, Windows 11 Home)](laptop/laptop-notetbook-hp-240-g9-6l1y5pa/) | Liên Hệ
+- [Laptop Notetbook HP 240 G9 6L1Y3PA (i5-1235U, 8GB RAM, 512GB SSD, Intel Iris X Graphics, 14 Inch FHD, Windows 11 Home)](laptop/laptop-notetbook-hp-240-g9-6l1y3pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2055TU 6K785PA (i7-1260P, 8GB RAM, 512GB SSD,15.6 INCH FHD, WLAN + BT, 3 Cell 42 Wh, Windows 11 Home)](laptop/laptop-hp-pavilion-15-eg2055tu-6k785pa/) | Liên Hệ
+- [Laptop HP 15s-FQ5159TU 7C0S0PA (i7-1255U, 8GB RAM, 256GB SSD,15.6 Inch FHD, Intel Iris Xe Graphics, 3 cell 41 Wh, Windows 11 Home)](laptop/laptop-hp-15s-fq5159tu-7c0s0pa/) | Liên Hệ
+- [Laptop HP 15s-FQ5160TU 7C0S1PA (i5-1235U, 16GB RAM, 512GB SSD,15.6 Inch FHD, Intel Iris Xe Graphics, 3 cell 41 Wh, Windows 11 Home)](laptop/laptop-hp-15s-fq5160tu-7c0s1pa/) | Liên Hệ
+- [Laptop DELL Latitude 5430 L5430I714U 1Y (i7-1255U, 8GB RAM, 256GB SSD, 14 INCH FHD, Intel Iris Xe Graphics, Ubuntu)](laptop/laptop-dell-latitude-5430-l5430i714u-1y/) | Liên Hệ
+- [Laptop DELL Latitude 5430 71004115 3Y (i5-1235U, 8GB RAM, 256GB SSD, 14 INCH FHD, Intel Iris Xe Graphics, Ubuntu)](laptop/laptop-dell-latitude-5430-71004115-3y/) | Liên Hệ
+- [Laptop DELL Latitude 5430 71004111 1Y (i5-1235U, 8GB RAM, 256GB SSD, 14 INCH FHD, Intel Iris Xe Graphics, Ubuntu)](laptop/laptop-dell-latitude-5430-71004111-1y/) | Liên Hệ
+- [Laptop DELL Latitude 5430 1Y (i5-1235U, 8GB RAM, 256GB SSD, 14 INCH FHD, Intel Iris Xe Graphics, WLAN + BL, 3 Cell 41Wh, ubuntu)](laptop/laptop-dell-latitude-5430-1y/) | Liên Hệ
+- [Laptop DELL Latitude 3420 L3420I5SSDFB (i5-1135G7, 8GB RAM, 256GB SSD, Intel Iris Xe Graphics, 14 INCH FHD, 3 Cell 41Wh, Ubuntu)](laptop/laptopdell-latitude-3420-l3420i5ssdfb/) | Liên Hệ
+- [Laptop DELL INSPIRON 7430 I7U165W11SLU (i7-1355U, 16GB RAM, 512GB SSD, 14 INCH Full HD+, Intel Iris Xe Graphics, Windows 11 Home)](laptop/laptop-dell-inspiron-7430-i7u165w11slu/) | Liên Hệ
+- [Laptop DELL INSPIRON 7430 N7430I58W1 (i5-1335U, 8GB RAM, 512GB SSD, 14 INCH FHD+, Intel Iris Xe Graphics, WLAN + BL, Windows 11 Home)](laptop/laptop-dell-inspiron-7430-n7430i58w1/) | Liên Hệ
+- [Máy Tính Xách Tay HP ProBook 440 G10 873B1PA (i5-1340P, 8GB RAM, 512GB SSD, Intel UHD Graphics, 14 Inch FHD, Wlan ac+BT, Win 11 Home)](laptop/may-tinh-xach-tay-hp-probook-440-g10-873b1pa/) | Liên Hệ
+- [Máy Tính Xách Tay HP ProBook 440 G10 873A8PA (i5-1335U, 8GB RAM, 512GB SSD, Intel UHD Graphics, 14 Inch FHD, Wlan ac+BT, Win 11 Home)](laptop/may-tinh-xach-tay-hp-probook-440-g10-873a8pa/) | Liên Hệ
+- [Máy Tính Xách Tay HP ProBook 440 G10 873A2PA (i3-1315U, 8GB RAM, 256GB SSD, Intel UHD Graphics, 14 Inch FHD, Wlan ac+BT, Win 11 Home)](laptop/may-tinh-xach-tay-hp-probook-440-g10-873a2pa/) | Liên Hệ
+- [Máy Tính Xách Tay HP 15 fd0079TU 8D732PA (i5-1335U,16GB RAM, 512GB SSD, Intel Iris Xe Graphics, 15.6 inch FHD, Wlan ac+BT, Win11 Home)](laptop/may-tinh-xach-tay-hp-15-fd0079tu-8d732pa/) | Liên Hệ
+- [Laptop Dell Vostro 5630 I5P085W11GRU (i5-1340P, 8GB RAM, 512GB SSD, 16Inch FHD, Windows 11 Home)](laptop/laptop-dell-5630-i5p085w11gru/) | 17.290.000đ
+- [Laptop DELL VOSTRO 3520 5M2TT2 (I5-1235U, 8GB RAM, 256GB SSD, 15.6 Inch FHD 120 Hz, Intel Iris Xe Graphics, WLan + Bluetooth, Windows 11 Home)](laptop/laptop-dell-vostro-3520-5m2tt2/) | Liên Hệ
+- [Laptop DELL INSPIRON 3520 N5I5122W1(I5-1235U, 8GB RAM, 256GB SSD, 15.6 Inch FHD, Intel Iris Xe Graphics, Windows 11 Home)](laptop/laptop-dell-inspiron-3520-n5i5122w1/) | Liên Hệ
+- [Laptop DELL VOSTRO 3420 512GB 3Y (I5-1235U, 8GB RAM, 512GB SSD, INTEL Iris Xe GRAPHICS, 14 INCH FHD, WIN 11 HOME)](laptop/laptop-dell-vostro-3420-512gb-3y/) | Liên Hệ
+- [Laptop DELL VOSTRO 3430 V4I3001UB (I3-1305U, 8GB RAM, 256GB SSD, INTEL UHD GRAPHICS, 14INCH FHD, UBUNTU)](laptop/laptop-dell-vostro-3430-v4i3001ub/) | 12.600.000đ
+- [Laptop Lenovo ThinkPad E14 Gen 4 21E300DQVA (Core i5-1235U, RAM 8GB, SSD 256GB, 14 inch FHD)](laptop/laptop-lenovo-thinkpad-e14-gen-4-21e300dqva-core-i51235u-ram-8gb-ssd-256gb-14-inch-fhd/) | Liên Hệ
+- [Laptop Lenovo Ideapad 3 15ITL6 82H800M4VN (i3-1115G4, 8GB, 256GB SSD, 15.6inch)](laptop/laptop-lenovo-ideapad-3-15itl6-82h800m4vn/) | Liên Hệ
+- [Máy Tính Xách Tay Dell Vostro 3430 71012103 (I5-1335U, 8GB, 512GB SSD, INTEL IRIS XE GRAPHICS, 14INCH FHD, UBUNTU - 01Y )](laptop/may-tinh-xach-tay-dell-vostro-3430/) | 17.779.000đ
+- [Laptop Dell Vostro 3520 5M2TT3 (i7-1255U, 15.6 inch IPS 1920x1080,  2x8GB, 512GB SSD, Win11Home)](laptop/laptop-dell-vostro-3520-5m2tt3/) | 23.490.000đ
+- [Laptop Lenovo ThinkPad E14 Gen 4 21E3S05K00 (Core i5-1235U, RAM 8GB, SSD 256GB, 14 inch FHD)](laptop/laptop-lenovo-thinkpad-e14-gen-4-21e300dqva/) | Liên Hệ
+- [Laptop Lenovo Thinkpad T14 Gen 3 21AHS02T00 (i7 1265U/ 16GB/ 512GB SSD/ 14 inch FHD/ WIndows 10 Pro)](laptop/laptop-lenovo-thinkpad-t14-gen-3-21ahs02t00/) | Liên Hệ
+- [Laptop Lenovo IdeaPad 1 15AMN7 82VG0022VN (R5 7520U/ 8GB/ 512GB SSD/ AMD Radeon 610M/ 15.6 inch FHD/ W11H)](laptop/laptop-lenovo-ideapad-1-15amn7-82vg0022vn/) | Liên Hệ
+- [Laptop Lenovo Yoga 6 13ALC7 82UD000TVN (R5 5500U, 8GB, 512GB SSD, AMD Radeon Graphics, 13.3 WUXGA MT, W11H)](laptop/laptop-lenovo-yoga-6-13alc7-82ud000tvn/) | Liên Hệ
+- [Laptop HP ProBook 440 G9 6M0X8PA ( i7-1255U/ 16GB RAM/ 512GB SSD/ 14 inch FHD/ Win11)](laptop/laptop-hp-probook-440-g9-6m0x8pa/) | Liên Hệ
+- [Laptop Lenovo Thinkpad T14 Gen 3 (i7 1265U/ 16GB/ 512GB SSD/ 14 inch FHD/ WIndows 10 Pro)](laptop/laptop-lenovo-thinkpad-t14-gen-3-i7-1265u/) | Liên Hệ
+- [Laptop Dell Gaming G15 5520 i7H165W11GR3050Ti (Core i7-12700H | 16GB | 512GB | RTX 3050 Ti 4GB | 15.6 Inch FHD 165Hz | Win 11 | Office | Xám)](laptop/laptop-dell-gaming-g15-5520-i7h165w11gr3050ti/) | Liên Hệ
+- [Laptop MSI Modern 15 A5M 234VN (R5 5500U/ 8GB/ 512GB/ 15.6inch/ Win11)](laptop/laptop-msi-modern-15-a5m-234vn/) | 14.790.000đ
+- [Laptop Dell Inspiron 15 3511 70270652 (i7 1165G7/ 8GB/ 512GB/ 2GB MX350/ Office H&S/ Win11)](laptop/laptop-dell-inspiron-15-3511-70270652-i7-1165g7/) | Liên Hệ
+- [Laptop Dell Inspiron 5620 I5p165w11slu (I5-1240P/ 16GB/ 512GB SSD/ 16.0inch FHD/ Win11+ Office 2021)](laptop/laptop-dell-inspiron-5620-i5p165w11slu/) | Liên Hệ
+- [Laptop Dell Inspiron 5420 70295791 (I7-1255U/ 16GB/ 1TB SSD/ MX570 2GB/ Win 11 Home/ 14inch FHD)](laptop/laptop-dell-inspiron-5420-70295791/) | Liên Hệ
+- [Laptop Dell Inspiron 5420 I5u085w11slu (I5-1235U/ 8GB/ 512GB SSD/ Win11 Home/ 14.0inch FHD)](laptop/laptop-dell-inspiron-5420-i5u085w11slu/) | Liên Hệ
+- [Laptop Dell Inspiron 5420 P157G001ASL (I5-1235U/ 8GB/ 256GB SSD/ Win11 Home/ 14.0inch FHD)](laptop/laptop-dell-inspiron-5420-p157g001asl/) | Liên Hệ
+- [Laptop Dell Inspiron 3520 70298438 (I7-1255U/ 8GB/ 512GB SSD/ OfficeHS21 +  Win 11 Home)](laptop/laptop-dell-inspiron-3520-70298438/) | Liên Hệ
+- [Laptop Dell Inspiron 3520 i3U082W11BLU (I3-1215U/ 8GB/ 256GB SSD/ 15.6inch FHD / Win11)](laptop/laptop-dell-inspiron-3520-i3u082w11blu/) | Liên Hệ
+- [Laptop Dell Vostro 5620 70296963 (I5-1240P/ 8GB/ 512GB SSD/ MX570 2GB/ Win 11 Home/ 16inch FHD)](laptop/laptop-dell-vostro-5620-70296963/) | Liên Hệ
+- [Laptop ASUS Vivobook 15 X1502ZA-EJ120W (i5-1240P/ Ram 8GB/ SSD 512GB/ 15.6 inch FHD/ Windows 11)](laptop/laptop-asus-vivobook-15-x1502zaej120w/) | Liên Hệ
+- [Laptop Dell Inspiron 3520 70296960 (i5-1235U/ 8GB/ 512GB SSD/ MX550 2GB/ Win 11 Home/ 15.6inch FHD)](laptop/laptop-dell-inspiron-3520-70296960/) | Liên Hệ
+- [Laptop HP Pavilion X360 14-ek0059TU 6K7E1PA (i3-1215U/ RAM 8GB/ 256G SSD/ 14.0inch FHD)](laptop/laptop-hp-pavilion-x360-14ek0059tu-6k7e1pa/) | Liên Hệ
+- [Laptop HP 15s-fq5145TU 76B24PA (I7-1255U/ RAM 8GB/ 256GB SSD/ Win11 Home/ 15.6inch FHD)](laptop/laptop-hp-15sfq5145tu-76b24pa/) | Liên Hệ
+- [Laptop HP 15s-fq5080TU 6K7A0PA (I5-1235U/ RAM 8GB/ 256GB SSD/ Win11 Home/ 15.6inch FHD)](laptop/laptop-hp-15sfq5080tu-6k7a0pa/) | Liên Hệ
+- [Laptop HP 14s-dq5053TU 6R9M6PA (I5-1235U/ 8GB DDR4/ SSD 512Gb/ 14 Inch HD/ Win 11 Home)](laptop/laptop-hp-14sdq5053tu-6r9m6pa/) | Liên Hệ
+- [Laptop HP 14s-dq5054TU 6R9M7PA (I5 1235U/ 8GB DDR4/ SSD 256GB/ 14 Inch HD/ Win 11 Home)](laptop/laptop-hp-14sdq5054tu-6r9m7pa/) | Liên Hệ
+- [Laptop Dell Inspiron 15 3511 P112F001CBL (i3-1115G4, 8GB Ram, 256GB Ssd, 15.6 FHD/ Win 11)](laptop/laptop-dell-inspiron-15-3511-p112f001cbl/) | Liên Hệ
+- [Laptop Dell Vostro 5320 V3I7005W (i7 1260P/ 16G RAM/ 512Gb SSD/ 13.3inch FHD/ Windows 11)](laptop/laptop-dell-vostro-5320-v3i7005w/) | Liên Hệ
+- [Laptop Dell Vostro13 5320 M32DH1 (i5 1240P/ 8GB RAM/ 256GB SSD/ 13.3 FHD/ Win 11)](laptop/laptop-dell-vostro13-5320-m32dh1/) | Liên Hệ
+- [Laptop Dell Inspiron T7420 N4I5021W (i5 1235U/ 8G RAM/ 512Gb SSD/ 14inch FHD/ Windows 11)](laptop/laptop-dell-inspiron-t7420-n4i5021w/) | Liên Hệ
+- [Laptop Dell INS14 5420 DGDCG1 (i5 1235U/ 16GB RAM /512GB SSD/ 14.0 FHD / Win 11)](laptop/laptop-dell-ins14-5420-dgdcg1/) | Liên Hệ
+- [Laptop Dell Inspiron 5620 N6I7004W1 (i7 1255/ 2 x 8G RAM/ 512Gb SSD/ VGA 2Gb MX570/ 16inch FHD/ Windows 11)](laptop/laptop-dell-inspiron-5620-n6i7004w1/) | Liên Hệ
+- [Laptop Dell Inspiron 5620 N6I5003W1 (i5 1240P/ 2 x 8G RAM/ 512Gb SSD/ 16inch FHD/ MX570 DDR6/ Windows 11)](laptop/laptop-dell-inspiron-5620-n6i5003w1/) | Liên Hệ
+- [Laptop Dell G15 5515 70283446 (R7 5800H/ 16GB/ 512GB/ RTX 3060 6GB/ 15.6inch FHD/ Win11)](laptop/laptop-dell-g15-5515-70283446/) | Liên Hệ
+- [Laptop Dell Inspiron 15 3520 i5U085W11BLU (i5-1235U/ 8GB RAM/ 512GB SSD/ 15.6inch FHD/ Win11 Home)](laptop/laptop-dell-inspiron-15-3520-n3520i5u085w11blu/) | Liên Hệ
+- [Laptop Dell Vostro 5620 P117F001AGR (i7-1260P/ 16GB RAM/ 512GB SSD/ 16inch FHD/ Win11 Home)](laptop/laptop-dell-vostro-5620-p117f001agr/) | Liên Hệ
+- [Laptop Dell Vostro 3500 V5I3001W (I3 1115G4/ RAM 8G/ SSD 256G/ 15.6 inch / Win 10)](laptop/may-tinh-xach-tay-dell-vostro-3500-v5i3001w-i3-1115g4-ram-8g-ssd-256g-156-win-10/) | 11.690.000đ
+- [Laptop HP Pavilion 15-eg2063TU 6K791PA (i3-1215U/ 8GD4/ 256GSSD/ 15.6FHD/ Wlax/ BT5/ 3C41WHr/ ALUp/ W11SL/ BẠC)](laptop/laptop-hp-pavilion-15eg2063tu-6k791pa/) | Liên Hệ
+- [Laptop Dell Vostro 5320 P156G001AGR (I5-1240P/ 8GB/ 256GB SSD/ 13.0inch FHD+/ Finger Print/ Win11+ Microsoft(R)Office Home 2021/ 1Y)](laptop/laptop-dell-vostro-5320-p156g001agr/) | Liên Hệ
+- [Laptop Dell Ins 5620 N6I7000W1-Silver (I7- 1260P / 16GB/ 512GSSD/  VGA 2Gb MX570 DDR6/ FP/ Windows 11+ Microsoft Office Home/ 16inch / FHD)](laptop/laptop-dell-ins-5620-n6i7000w1silver/) | Liên Hệ
+- [Laptop HP Pavilion X360 14-ek0057TU 6K7E0PA (i5-1235U/ 8GB RAM/ 512GB SSD/ 14.0inch FHD)](laptop/laptop-hp-pavilion-x360-14ek0057tu-6k7e0pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2034TX 6K780PA (i7-1255U/ 8GB RAM/ 512GB SSD/ 15.6inch FHD)](laptop/laptop-hp-pavilion-15eg2034tx-6k780pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2066TU 6K7E2PA (i7-1260P/ 16GB RAM/ 512GB SSD/ 15.6inch FHD)](laptop/laptop-hp-pavilion-15eg2066tu-6k7e2pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2055TU 6K785PA (i7-1260P/ 8GB RAM/ 512GB SSD/ 15.6inch FHD)](laptop/laptop-hp-pavilion-15eg2055tu-6k785pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2036TX 6K782PA (i5-1235U/ 8GB RAM/ 512GB SSD/ 15.6FHD)](laptop/laptop-hp-pavilion-15eg2036tx-6k782pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2035TX 6K781PA (i5-1235U/ 8GB RAM/ 512GB SSD/ 15.6inch FHD/)](laptop/laptop-hp-pavilion-15eg2035tx-6k781pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2038TX 6K784PA (i5-1235U/ 8GB RAM/ 256GB SSD/ 15.6inch FHD)](laptop/laptop-hp-pavilion-15eg2038tx-6k784pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2037TX 6K783PA (i5-1235U/ 8GB RAM/ 256GB SSD/ 15.6inch FHD)](laptop/laptop-hp-pavilion-15eg2037tx-6k783pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2056TU 6K786PA (i5-1240P/ 8GB RAM/ 512GB SSD/ 15.6 inch FHD)](laptop/laptop-hp-pavilion-15eg2056tu-6k786pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2057TU 6K787PA (i5-1240P/ 8GB Ram/ 512GB SSD/ 15.6inch FHD)](laptop/laptop-hp-pavilion-15eg2057tu-6k787pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2059TU 6K789PA (i5-1240P/ 8GD4/ 256GSSD/ 15.6inch FHD)](laptop/laptop-hp-pavilion-15eg2059tu-6k789pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg2058TU 6K788PA (i5-1240P/ 8GD4/ 256GSSD/ 15.6inch FHD)](laptop/laptop-hp-pavilion-15eg2058tu-6k788pa/) | Liên Hệ
+- [Laptop HP Probook 450 G96M0Z9PA (i7-1255U/ RAM 16GD4/ 512GB SSD/ 15.6FHD/ Win 11S)](laptop/laptop-hp-probook-450-g96m0z9pa/) | Liên Hệ
+- [Laptop HP Probook 450 G9 6M0Y9PA (i5-1235U/ RAM 8GD4/ 512GB SSD/ 15.6FHD/ Win 11)](laptop/laptop-hp-probook-450-g9-6m0y9pa/) | Liên Hệ
+- [Laptop HP Elitebook 630 G9 6M146PA (i7-1255U/ RAM 16GD4/ 512GB SSD/ 13.3FHD/Win 11)](laptop/laptop-hp-elitebook-630-g9-6m146pa/) | Liên Hệ
+- [Laptop HP Elitebook 630 G9 6M142PA (i5-1235U/ RAM 8GD4/ 256G SSD/ 13.3inch FHD/ Win 11)](laptop/laptop-hp-elitebook-630-g9-6m142pa/) | Liên Hệ
+- [Laptop Lenovo V14 G2 ITL 82KA00RTVN (i3-1115G4/ RAM 4GB/ 512GB SSD/ Intel UHD Graphics/ 14 inch FHD)](laptop/laptop-lenovo-v14-g2-itl-82ka00rtvn-i3-1115g4/) | Liên Hệ
+- [Laptop HP 15s-fq5104TU 6K7E4PA (Core i7-1255U/ 8GB RAM/ 512GB SSD/ Intel Graphics/ 15.6 inch HD/ Win11 Home 64)](laptop/laptop-hp-15sfq5104tu-6k7e4pa-i7-1255u/) | Liên Hệ
+- [Laptop HP ProBook 440 G8 614F9PA (i7 1165G7/ 8GB RAM/ 512GB SSD/ 14 inch FHD/ Win11 Home 64)](laptop/laptop-hp-probook-440-g8-614f9pa-i7-1165g7/) | Liên Hệ
+- [Laptop HP ProBook 440 G8 614F2PA (i5 1135G/ 4GB RAM/ 256GB SSD/ Intel Graphics/ 14 inch FHD/ Win 11 Home 64)](laptop/laptop-hp-probook-440-g8-614f2pa-i5-1135g/) | Liên Hệ
+- [Laptop Dell Vostro 5620 70282719 (i5-1240P/ RAM 16GB/ SSD 512GB/ Intel Iris Xe Graphics/ 16 inch FHD/ Win 11 Home)](laptop/laptop-dell-vostro-5620-70282719-i51240p/) | Liên Hệ
+- [Laptop HP 15s fq2558TU 46M26PA (i7 1165G7/ RAM 8GB/ 512GB SSD /Win10) Chính Hãng](laptop/laptop-hp-15s-fq2558tu-46m26pa/) | Liên Hệ
+- [Laptop HP 240 G8 518V6PA (i5 1135G7/ 8GB GBDDR4/ 256GB SSD/ 14.0 FHD/ Win 10) Chính Hãng](laptop/laptop-hp-240-g8-518v6pa/) | Liên Hệ
+- [Laptop HP Pavilion 15-eg0542TU 4P5G9PA (i3 1125G4/ 8GB/ 256GB SSD/ 15.6inch FHD/ Windows 11)](laptop/laptop-hp-pavilion-15eg0542tu-4p5g9pa-i3-1125g4-8gb-256gb-ssd-156-inch-full-hd-windows-11-home-sl/) | Liên Hệ
+- [Laptop Dell Vostro 3400 70253900 (i5-1135G7/ 8GB RAM/ 256GB SSD/ 14.0)](laptop/laptop-dell-vostro-3400-70253900/) | Liên Hệ
+- [Laptop Asus ExpertBook P2451FA EK2713 (i3-10110U / RAM 8GB/ 256GB SSD/ 14inch FHD)](laptop/laptop-asus-expertbook-p2451fa-ek2713/) | Liên Hệ
+- [Laptop Dell Latitude 3410 L3410I5SSD (i5 10210U/ 8GB RAM/ 256GB SSD/ 14inch HD)](laptop/laptop-dell-latitude-3410-l3410i5ssd/) | Liên Hệ

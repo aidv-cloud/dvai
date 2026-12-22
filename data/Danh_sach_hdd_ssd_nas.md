@@ -1,0 +1,211 @@
+# Danh sách sản phẩm: HDD - SSD - NAS
+
+- **Danh mục gốc:** https://www.dinhvangcomputer.vn/hdd-ssd-nas/
+- **Tổng số sản phẩm trên web:** 202
+- **Số sản phẩm thu thập thực tế:** 202
+- **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
+
+> Base URL: `https://www.dinhvangcomputer.vn/hdd-ssd-nas/` | Mặc định: BH 12T | Còn hàng
+
+- [Ổ cứng SSD GIGABYTE 2500E 500GB M2 2280 NVMe gen3x4 G325E500G](hdd-ssd-nas/o-cung-ssd-gigabyte-2500e-500gb-m2-2280-nvme-gen3x4-g325e500g/) | Liên Hệ
+- [Ổ cứng SSD GIGABYTE 512GB M2 2280 NVMe PCI-Express 3.0 x4 G3NVME512G](hdd-ssd-nas/o-cung-ssd-gigabyte-512gb-m2-2280-nvme-pciexpress-30-x4-g3nvme512g/) | Liên Hệ
+- [Ổ cứng SSD Samsung 500GB 870EVO](hdd-ssd-nas/o-cung-ssd-samsung-500gb-870evo/) | 6.500.000đ
+- [Thiết bị lưu trữ NAS Synology DS220J (Realtek 4-core/ 32 TB/ 512MB Ram/ LAN) Chính Hãng](hdd-ssd-nas/thiet-bi-luu-tru-nas-synology-ds220j/) | 48.390.000đ
+- [Thiết bị lưu trữ NAS Synology DS220+ (Celeron J4025/ 2GB Ram/ 32TB/ LAN) Chính Hãng](hdd-ssd-nas/thiet-bi-luu-tru-nas-synology-ds220/) | 8.850.000đ
+- [Thiết bị lưu trữ NAS Synology DS720+ (Celeron J4125/ 2GB Ram/ 2048 User) Chính Hãng](hdd-ssd-nas/thiet-bi-luu-tru-nas-synology-ds720/) | 12.390.000đ
+- [Thiết bị lưu trữ NAS Synology DS920+ (Celeron J4125/ 4GB Ram/ 144TB) Chính Hãng](hdd-ssd-nas/thiet-bi-luu-tru-nas-synology-ds920/) | 14.590.000đ
+- [Thiết Bị Lưu Trữ Nas Synology DS420+ (Celeron J4025/ 2GB Ram/ RJ45 Gigabit) Chính Hãng](hdd-ssd-nas/thiet-bi-luu-tru-nas-synology-ds420/) | 12.590.000đ
+- [Thiết bị lưu trữ NAS Synology RS822+ ( R1500B 4/ 2GB Ram/ 2048 User) Chính Hãng](hdd-ssd-nas/thiet-bi-luu-tru-nas-synology-rs822/) | 30.479.000đ
+- [Thiết bị lưu trữ NAS Synology DS1522+ (AMD Ryzen R1600/ 8GB RAM/ RJ-45) Chính Hãng](hdd-ssd-nas/thiet-bi-luu-tru-nas-synology-ds1522/) | 19.950.000đ
+- [Thiết bị lưu trữ NAS Synology DS1621+ (AMD RyzenTM V1500B/ 4GB Ram) Chính Hãng](hdd-ssd-nas/thiet-bi-luu-tru-nas-synology-ds1621/) | 26.500.000đ
+- [Thiết bị lưu trữ NAS Synology DS1821+ (AMD RyzenTM V1500B/ 4 GB Ram) Chính Hãng](hdd-ssd-nas/thiet-bi-luu-tru-nas-synology-ds1821/) | 27.450.000đ
+- [Thiết bị lưu trữ NAS Synology RS1221+ (AMD Ryzen V1500B/ 4GB/ 2048 User) Chính Hãng](hdd-ssd-nas/thiet-bi-luu-tru-nas-synology-rs1221/) | 35.650.000đ
+- [Ổ Cứng SSD WD 250G Green Sata](hdd-ssd-nas/o-cung-ssd-wd-250g-green-sata/) | 1.450.000đ
+- [Thiết bị lưu trữ mạng NAS Synology DS923+](hdd-ssd-nas/thiet-bi-luu-tru-mang-nas-synology-ds923/) | 15.090.000đ
+- [Ổ cứng HDD WD 6TB Red Plus WD60EFZX (3.5 inch/ 5640RPM/ SATA/ 128MB Cache)](hdd-ssd-nas/o-cung-hdd-wd-6tb-red-plus-wd60efzx/) | Liên Hệ
+- [Ổ CỨNG HDD DI ĐỘNG ADATA HV320 2TB BLACK/ 1TB (AHV320-2TU31-CBK)](hdd-ssd-nas/o-cung-hdd-di-dong-adata-hv320-2tb-black-ahv3202tu31cbk/) | 2.600.000đ
+- [Ổ cứng HDD WD 4Tb BLUE](hdd-ssd-nas/o-cung-hdd-wd-4tb-blue/) | 2.690.000đ
+- [Ổ cứng HDD Western Digital Blue 1TB 3.5inch SATA 3 WD10EZEX](hdd-ssd-nas/o-cung-hdd-western-digital-blue-1tb-35inch-sata-3-wd10ezex/) | 3.450.000đ
+- [Ổ cứng HDD WD 4Tb Purple](hdd-ssd-nas/o-cung-hdd-wd-4tb-purple/) | 2.439.000đ
+- [Ổ cứng HDD WD 2Tb Purple](hdd-ssd-nas/o-cung-hdd-wd-2tb-purple/) | 3.990.000đ
+- [Ổ cứng HDD Seagate 4Tb Skyhawk](hdd-ssd-nas/o-cung-hdd-seagate-4tb-skyhawk/) | 5.990.000đ
+- [Ổ cứng HDD Seagate 2Tb](hdd-ssd-nas/o-cung-hdd-seagate-2tb/) | 3.950.000đ
+- [Ổ cứng Western Digital Caviar Blue 6TB (64MB Cache – 5400 Vòng – Sata 3)](hdd-ssd-nas/o-cung-western-digital-caviar-blue-6tb/) | Liên Hệ
+- [Ổ cứng Western 4TB Purz](hdd-ssd-nas/o-cung-western-4tb-purz/) | 4.400.000đ
+- [Ổ cứng Western 2TB sata](hdd-ssd-nas/o-cung-western-2tb-sata/) | 3.350.000đ
+- [Ổ cứng WD Caviar Blue 1TB 64MB Cache 5400 RPM WD10EARZ](hdd-ssd-nas/o-cung-western-1tb-sata/) | 3.489.000đ
+- [Ổ cứng Synology 8TB 3.5” Plus Series HDD SATA HDD, 3Y WTY HAT3320-8T](hdd-ssd-nas/o-cung-synology-8tb-35-plus-series-hdd-sata-hdd-3y-wty-hat33208t/) | 12.699.000đ
+- [Thiết bị lưu trữ mạng Synology DS225+ (Chỉ tương thích ổ Synology, Chưa có ổ cứng)](hdd-ssd-nas/thiet-bi-luu-tru-mang-synology-ds225/) | 11.435.000đ
+- [Khóa khay ổ cứng NAS ASUSTOR AS-Traylock](hdd-ssd-nas/khoa-khay-o-cung-nas-asustor-astraylock/) | 400.000đ
+- [Thiết bị mở rộng lưu trữ NAS ASUSTOR XPANSTOR 12R AX7012R](hdd-ssd-nas/thiet-bi-mo-rong-luu-tru-nas-asustor-xpanstor/) | 79.300.000đ
+- [Thiết bị mở rộng lưu trữ NAS ASUSTOR AS5004U](hdd-ssd-nas/thiet-bi-mo-rong-luu-tru-nas-asustor-as5004u/) | 8.400.000đ
+- [Thiết Bị Lưu Trữ NAS ASUSTOR FS6712X](hdd-ssd-nas/thiet-bi-luu-tru-nas-asustor-fs6712x/) | 24.900.000đ
+- [Thiết bị lưu trữ NAS Asustor FLASHSTOR 6 FS6706T](hdd-ssd-nas/thiet-bi-luu-tru-nas-asustor-flashstor-6-fs6706t/) | 22.990.000đ
+- [Thiết bị lưu trữ NAS ASUSTOR DRIVESTOR 2 Pro Gen 2 AS3304T v2](hdd-ssd-nas/thiet-bi-luu-tru-nas-asustor-drivestor-2-pro-gen-2-as3304t-v2-2bay-tower-up-to-14-bay/) | 10.200.000đ
+- [Thiết bị lưu trữ NAS ASUSTOR DRIVESTOR 2 Pro Gen 2 AS3302T v2 2-bay Tower (up to 14 bay)](hdd-ssd-nas/thiet-bi-luu-tru-nas-asustor-drivestor-2-pro-gen-2-as3302t-v2/) | 7.900.000đ
+- [Thiết bị lưu trữ NAS Asustor DRIVESTOR 2 Lite AS1102TL](hdd-ssd-nas/thiet-bi-luu-tru-nas-asustor-drivestor-2-lite-as1102tl/) | 5.490.000đ
+- [Ổ cứng camera Toshiba S300 HDWT860UZSVA 6TB](hdd-ssd-nas/o-cung-camera-toshiba-s300-hdwt860uzsva-6tb/) | 5.750.000đ
+- [Ổ cứng camera Toshiba S300 HDWT720UZSVA 2TB](hdd-ssd-nas/o-cung-toshiba-s300-hdwt720uzsva-2tb/) | 3.200.000đ
+- [Ổ cứng SSD Kingston NV3 500GB PCIe 4.0 x4 M.2 NVMe SNV3S/500G](hdd-ssd-nas/o-cung-ssd-kingston-nv3-500gb-pcie-40-x4-m2-nvme-snv3s500g/) | 3.100.000đ
+- [Ổ cứng SSD GIGABYTE 256GB M.2 2280 PCIe Gen 3x4 G3NVMEV2256G (Đọc 3200MB/s, Ghi 1200MB/s)](hdd-ssd-nas/o-cung-ssd-gigabyte-256gb-m2-2280-pcie-gen-3x4-g3nvmev2256g/) | 1.590.000đ
+- [Ổ cứng SSD KINGMAX Zeus 512GB PQ3480 NVMe M.2 2280 PCIe Gen 3.0 x4](hdd-ssd-nas/o-cung-ssd-kingmax-zeus-512gb-pq3480-nvme-m2-2280-pcie-gen-30-x4/) | Liên Hệ
+- [2TB 7.2K RPM NLSAS 12Gbps 512n 3.5in Hot-Plug Hard Drive, CK For R240/ R340/ R440/ R540/ R640/ R740/ R740xd/ T350/ T550/ R250/ R350/ R450/ R550/ R650/ R650xs/ R750/ R750xs](hdd-ssd-nas/2tb-72k-rpm-nlsas-12gbps-512n-35in-hotplug-hard-drive/) | Liên Hệ
+- [1.2TB 10K RPM SAS 12Gbps 512n 2.5in Hot-plug Hard Drive, CK For R340/ R440/ R640/ R740/ R740XD/T350/ T550/ R250/ R350/ R450/ R550/ R650/ R650xs/ R750/ R750xs](hdd-ssd-nas/12tb-10k-rpm-sas-12gbps-512n-25in-hotplug-hard-drive/) | 4.158.000đ
+- [Ổ cứng Dell 1TB 7.2K RPM SAS 3.5 INCH HARD DRIVE HOTPLUG For 11G/12G/13G/14G/15G](hdd-ssd-nas/o-cung-dell-1tb-72k-rpm-sas-35-inch-hard-drive-hotplug-for-11g12g13g14g15g/) | 2.160.000đ
+- [600GB Hard Drive SAS 12Gbps 10k 512n 2.5in  For R240/ R440/ R640/ R740/ R740xs/ T350/ T550/ R250/ R350/ R450/ R550/ R650/ R650xs/ R750/ R750xs](hdd-ssd-nas/600gb-hard-drive-sas-12gbps-10k-512n-25in/) | 3.743.280đ
+- [600GB 15K RPM SAS 12Gbps 512n 2.5in Hot-plug Hard Drive, CK For R340/ R440/ R640/ R740/ R740xd/ T550/ R450/ R550/ R650/ R650xs/ R750/ R750xs](hdd-ssd-nas/600gb-15k-rpm-sas-12gbps-512n-25in-hotplug-hard-drive-ck-for-r340-r440-r640-r740-r740xd-t550-r450-r550-r650-r650xs-r750-r750xs/) | 3.402.000đ
+- [4TB Hard Drive NLSAS 12Gbps 7K 512n 3.5in Hot-Plug, CUS Kit For R240/ R340/ R440/ R540/ R640/ R740/ R740xd/ T350/ T550/ R250/ R350/ R450/ R550/ R650/ R650xs/ R750/ R750xs](hdd-ssd-nas/4tb-hard-drive-nlsas-12gbps-7k-512n-35in-hotplug/) | 5.184.000đ
+- [Ổ Cứng SSD Samsung PM893 7.68TB 2.5inch SATA 6Gb/s + Tray + Converter](hdd-ssd-nas/o-cung-ssd-samsung-pm893-768tb-25inch-sata-6gbs-tray-converter/) | 32.076.000đ
+- [Ổ Cứng SSD Samsung PM893 3.84TB 2.5inch SATA 6Gb/s  + Tray + Converter](hdd-ssd-nas/o-cung-ssd-samsung-pm893-384tb-25inch-sata-6gbs--tray-converter/) | Liên Hệ
+- [Ổ Cứng SSD Samsung PM893 1.92TB 2.5inch SATA 6Gb/s  + Tray + Converter](hdd-ssd-nas/o-cung-ssd-samsung-pm893-192tb-25inch-sata-6gbs--tray-converter/) | 8.262.000đ
+- [Ổ Cứng SSD Samsung PM893 960GB 2.5inch SATA 6Gb/s + Tray + Converter](hdd-ssd-nas/o-cung-ssd-samsung-pm893-960gb-25inch-sata-6gbs-tray-converter/) | 5.184.000đ
+- [Ổ Cứng SSD Samsung PM893 480GB 2.5inch SATA 6Gb/s + Tray + Converter](hdd-ssd-nas/o-cung-ssd-samsung-pm893-480gb-25inch-sata-6gbs-tray-converter/) | 3.175.200đ
+- [Ổ Cứng SSD Samsung PM893 7.68TB 2.5inch SATA 6Gb/s](hdd-ssd-nas/o-cung-ssd-samsung-pm893-768tb-25inch-sata-6gbs/) | 31.752.000đ
+- [Ổ Cứng SSD Samsung PM893 3.84TB 2.5inch SATA 6Gb/s](hdd-ssd-nas/o-cung-ssd-samsung-pm893-384tb-25inch-sata-6gbs/) | Liên Hệ
+- [Ổ Cứng SSD Samsung PM893 1.92TB 2.5inch SATA 6Gb/s](hdd-ssd-nas/o-cung-ssd-samsung-pm893-192tb-25inch-sata-6gbs/) | 7.938.000đ
+- [Ổ Cứng SSD Samsung PM893 960GB 2.5inch SATA 6Gb/s](hdd-ssd-nas/o-cung-ssd-samsung-pm893-960gb-25inch-sata-6gbs/) | 4.860.000đ
+- [Ổ Cứng SSD Samsung PM893 480GB 2.5inch SATA 6Gb/s](hdd-ssd-nas/o-cung-ssd-samsung-pm893-480gb-25inch-sata-6gbs/) | 2.851.200đ
+- [Ổ cứng Sever/Nas Western Digital Ultrastar 4TB DC HC310 (3.5inch/ SATA/ 7200rpm/ 256MB)](hdd-ssd-nas/o-cung-severnas-western-digital-ultrastar-4tb-dc-hc310/) | Liên Hệ
+- [Ổ cứng HDD WD Enterprise Ultrastar 2TB SATA 512N SE 7K2 (3.5 inch, 128MB, 7200 RPM)](hdd-ssd-nas/o-cung-hdd-wd-enterprise-ultrastar-2tb-sata-512n-se-7k2/) | Liên Hệ
+- [Ổ cứng Sever/Nas Western Digital Ultrastar 1TB DC HA210 (3.5inch/ SATA/ 7200rpm/ 128MB)](hdd-ssd-nas/o-cung-severnas-western-digital-ultrastar-1tb-dc-ha210/) | Liên Hệ
+- [Ổ cứng Seagate BarraCuda 2TB - ST2000DM008 (3.5Inch/ 7200rpm/ 256MB/ SATA3)](hdd-ssd-nas/o-cung-seagate-barracuda-2tb-st2000dm008/) | Liên Hệ
+- [HPE ML30Gen10 Plus DL20Gen10 Plus 4TB SATA 7.2K LFF LP MV HDD - 861683-B21 (4tb, sata, 7.2k, lff, lp, mv, hdd)](hdd-ssd-nas/hpe-ml30gen10-plus-dl20gen10-plus-4tb-sata-72k-lff-lp-mv-hdd-861683b21/) | 6.296.400đ
+- [HPE ML30Gen10 Plus DL20Gen10 Plus 2TB SATA 6G Midline 7.2K LFF LP DS - 861681-B21 (2tb, sata, 6g, midline, 7.2k, lff, 3.5in, lp, ds)](hdd-ssd-nas/hpe-ml30gen10-plus-dl20gen10-plus-2tb-sata-6g-midline-72k-lff-lp-ds-861681b21/) | 4.989.600đ
+- [HPE ML30Gen10 Plus DL20Gen10 Plus 4TB SATA 7.2K LFF RW HDD - 801888-B21 (4tb, sata, 7.2k, lff, rw, hdd)](hdd-ssd-nas/hpe-ml30gen10-plus-dl20gen10-plus-4tb-sata-72k-lff-rw-hdd-801888b21/) | 5.270.400đ
+- [HPE ML30Gen10 Plus DL20Gen10 Plus 1TB SATA 7.2K LFF RW HDD - 801882-B21 (1tb, sata, 7.2k, lff, rw, hdd)](hdd-ssd-nas/hpe-ml30gen10-plus-dl20gen10-plus-1tb-sata-72k-lff-rw-hdd-801882b21/) | 3.564.000đ
+- [Ổ cứng HPE SATA 7.2K LFF RW HDD - 843266-B21 (1tb, for ml30 gen10 plus, dl20 gen10 plus)](hdd-ssd-nas/o-cung-hpe-sata-72k-lff-rw-hdd-843266b21/) | 1.944.000đ
+- [Ổ cứng HPE SAS 12G midline 7.2K LFF SC DS for Gen8/9/10 - 846514-B21 (6tb)](hdd-ssd-nas/o-cung-hpe-sas-12g-midline-72k-lff-sc-ds-for-gen8910-846514b21-6tb/) | 7.776.000đ
+- [Ổ cứng HPE SAS 6G 7.2K LFF SC midline for Gen8/9/10 - 652753-B21 (1tb)](hdd-ssd-nas/o-cung-hpe-sas-6g-72k-lff-sc-midline-for-gen8910-652753b21-1tb/) | 3.780.000đ
+- [Ổ cứng HPE 3PAR StoreServ M6710 SAS SFF solid state drive - E7W24B (920gb, for storeserv 7000 storage, storeserv 7450 storage)](hdd-ssd-nas/o-cung-hpe-3par-storeserv-m6710-sas-sff-solid-state-drive-e7w24b/) | 7.560.000đ
+- [Ổ cứng HP SAS 12G enterprise 15K LFF SC converter for Gen8/9/10 - 737261-B21 (300gb)](hdd-ssd-nas/o-cung-hp-sas-12g-enterprise-15k-lff-sc-converter-for-gen8910-737261b21-300gb/) | 5.400.000đ
+- [Ổ cứng HPE SAS 12G mission critical 10K SFF BC multi vendor HDD - P40430-B21 (300gb)](hdd-ssd-nas/o-cung-hpe-sas-12g-mission-critical-10k-sff-bc-multi-vendor-hdd-p40430b21-300gb/) | 4.557.600đ
+- [Ổ cứng HPE SAS 12G mission critical 10K SFF BC multi vendor HDD - P53561-B21 (600gb)](hdd-ssd-nas/o-cung-hpe-sas-12g-mission-critical-10k-sff-bc-multi-vendor-hdd-p53561b21-600gb/) | 5.616.000đ
+- [Ổ cứng HPE SAS 12G mission critical 15K SFF BC - P40432-B21 (900gb)](hdd-ssd-nas/o-cung-hpe-sas-12g-mission-critical-15k-sff-bc-p40432b21-900gb/) | 10.000.800đ
+- [Ổ cứng HPE SAS 10K SFF SC 512e DS HDD - 872481-B21 (1.8tb)](hdd-ssd-nas/o-cung-hpe-sas-10k-sff-sc-512e-ds-hdd-872481b21-18tb/) | Liên Hệ
+- [Ổ cứng HPE SAS 12G mission critical 10K SFF BC - P28586-B21 (1.2tb)](hdd-ssd-nas/o-cung-hpe-sas-12g-mission-critical-10k-sff-bc-p28586b21-12tb/) | 7.970.400đ
+- [Ổ cứng HPE SAS 10K SFF BC 512e MV HDD - P28352-B21 (2.4tb)](hdd-ssd-nas/o-cung-hpe-sas-10k-sff-bc-512e-mv-hdd-p28352b21-24tb/) | 11.944.800đ
+- [Ổ cứng HPE SATA 6G read intensive SFF BC multi vendor SSD - P40499-B21 (1.92tb, for gen10, gen10 plus)](hdd-ssd-nas/o-cung-hpe-sata-6g-read-intensive-sff-bc-multi-vendor-ssd-p40499b21-192tb-for-gen10-gen10-plus/) | 14.364.000đ
+- [Ổ cứng HPE SATA 6G read intensive SFF BC multi vendor SSD - P40498-B21 (960gb)](hdd-ssd-nas/o-cung-hpe-sata-6g-read-intensive-sff-bc-multi-vendor-ssd-p40498b21-960gb/) | 17.350.000đ
+- [Ổ cứng HPE SATA 6G read intensive SFF BC multi vendor SSD - P40497-B21 (480gb)](hdd-ssd-nas/o-cung-hpe-sata-6g-read-intensive-sff-bc-multi-vendor-ssd-p40497b21/) | 7.398.000đ
+- [Ổ cứng HPE SATA RI SFF SC PM883 SSD - P04556-B21 (240gb, for dl20g10, dl160g10, dl180g10, dl3xxg10, dl5xxg10, ml30g10, ml110g10, ml350g10)](hdd-ssd-nas/o-cung-hpe-sata-ri-sff-sc-pm883-ssd-p04556b21/) | 4.590.000đ
+- [Ổ cứng SSD Gigabyte G440E500G SSD 9JS19N500-00-G11 (500GB, PCIe4.0x4, NVMe, M2.2280)](hdd-ssd-nas/o-cung-ssd-gigabyte-g440e500g-ssd-9js19n50000g11/) | 2.750.000đ
+- [Ổ cứng SSD Gigabyte G440E500G SSD 9JS19N500-00-G10 (500GB, PCIe 4.0x4, NVMe, M2.2280)](hdd-ssd-nas/o-cung-ssd-gigabyte-g440e500g-ssd-9js19n50000g10/) | 2.650.000đ
+- [Ổ cứng SSD Gigabyte GP-GSTFS31256GTND SSD 9JSS1S256-00-G12 (256GB, 3D TLC, 2.5, SATA3-6.0Gb/s)](hdd-ssd-nas/o-cung-ssd-gigabyte-gpgstfs31256gtnd-ssd-9jss1s25600g12/) | Liên Hệ
+- [UniFi Cloud Key Gen2 Plus SSD UCK-G2-SSD (Chưa nguồn)](hdd-ssd-nas/unifi-cloud-key-gen2-plus-ssd-uckg2ssd-chua-nguon/) | 8.558.000đ
+- [UniFi Cloud Key Gen2 Plus UCK-G2-PLUS (Chưa nguồn)](hdd-ssd-nas/unifi-cloud-key-gen2-plus-uckg2plus-chua-nguon/) | 6.897.000đ
+- [Ổ SSD Gigabyte G440E1TB (1TB, PCIe 4.0x4, NVMe, M2.2280)](hdd-ssd-nas/o-ssd-gigabyte-g440e1tb/) | Liên Hệ
+- [Ổ SSD Gigabyte G440E500G (500GB, NVMe PCIe, Gen4x4 M2.2280, 3600MBpsm 3000MB/s)](hdd-ssd-nas/o-ssd-gigabyte-g440e500g/) | Liên Hệ
+- [Ổ SSD Gigabyte GP-GSM2NE3512GNTD 512Gb (NVMe PCIe, Gen3x4 M2.2280, 1700MB/s, 1550MB/s)](hdd-ssd-nas/o-ssd-gigabyte-gpgsm2ne3512gntd/) | Liên Hệ
+- [Ổ SSD Gigabyte GP-GSTFS31480GNTD (2.5-Inch SATA III, 480GB, 6Gb/s)](hdd-ssd-nas/ssd-gigabyte-gpgstfs31480gntd/) | Liên Hệ
+- [Ổ SSD Gigabyte GP-GSTFS31256GTND (256Gb SATA3, 2.5 Inch, 520MB/s, 500MB/s)](hdd-ssd-nas/o-ssd-gigabyte-gpgstfs31256gtnd-256gb/) | Liên Hệ
+- [Ổ Cứng SSD Kingston NV2 1TB PCIe 4.0 x4 NVMe M.2 (SNV2S/1000G)](hdd-ssd-nas/o-cung-ssd-kingston-nv2-1tb-pcie-40-x4-nvme-m2-snv2s1000g/) | Liên Hệ
+- [Ổ Cứng HDD Synology Plus HAT3300 4TB (3.5 inch, 5400rpm, SATA 6Gb/s)](hdd-ssd-nas/o-cung-hdd-synology-plus-hat3300-4tb/) | 3.290.000đ
+- [Thiết Bị Lưu Trữ Mạng NAS Synology DS224+](hdd-ssd-nas/thiet-bi-luu-tru-mang-nas-synology-ds224/) | 8.890.000đ
+- [Ổ Cứng SSD Samsung 990 MZ-V9S2T0BW 2Tb (M.2 2280, PCIe 4.0 x4, 7250 MB/s, 6300 MB/s)](hdd-ssd-nas/o-cung-ssd-samsung-990-mzv9s2t0bw-2tb/) | 5.550.000đ
+- [Ổ Cứng SSD Samsung 990 MZ-V9S1T0BW 1Tb (M.2 2280, PCIe 4.0 x4, 7,150 MB/s, 6,300 MB/s)](hdd-ssd-nas/o-cung-ssd-samsung-990-mzv9s1t0bw-1tb/) | 3.400.000đ
+- [Ổ Cứng SSD Samsung 980 MZ-V8P2T0BW 2Tb (NVMe PCIe, Gen3x4 M2.2280, 7.000MB/s, 5.100MB/s)](hdd-ssd-nas/o-cung-ssd-samsung-980-mzv8p2t0bw-2tb/) | 5.039.000đ
+- [Ổ Cứng SSD Samsung 980 MZ-V8V1T0BW 1Tb (NVMe PCIe, Gen3x4 M2.2280, 3,500MB/s, 3,000 MB/s)](hdd-ssd-nas/o-cung-ssd-samsung-980-mzv8v1t0bw-1tb/) | Liên Hệ
+- [Ổ Cứng SSD Samsung 980 MZ-V8V500BW 500Gb (NVMe PCIe, Gen3x4 M2.2280, 3100MB/s, 2600MB/s)](hdd-ssd-nas/o-cung-ssd-samsung-980-mzv8v500bw-500gb/) | Liên Hệ
+- [Ổ Cứng SSD Samsung 980 MZ-V8V250BW 250Gb (NVMe PCIe, Gen3x4 M2.2280, 2900MB/s, 1300MB/s)](hdd-ssd-nas/o-cung-ssd-samsung-980-mzv8v250bw-250gb/) | 1.200.000đ
+- [Ổ Cứng Gateway 1TB Ruijie Reyee RG-Gateway-HDD-1T](hdd-ssd-nas/o-cung-gateway-1tb-ruijie-reyee-rggatewayhdd1t/) | 3.384.000đ
+- [Thiết Bị Lưu Trữ NAS ASUSTOR AS5404T (Intel Celeron N5105, 4GB SO-DIMM DDR4, 4x SATA3)](hdd-ssd-nas/thiet-bi-luu-tru-nas-asustor-as5404t/) | 15.979.000đ
+- [Thiết Bị Lưu Trữ NAS ASUSTOR AS5402T (Intel Celeron N5105, 4GB SO-DIMM DDR4, 2x SATA3)](hdd-ssd-nas/thiet-bi-luu-tru-nas-asustor-as5402t/) | Liên Hệ
+- [Ổ cứng Seagate Ironwolf Pro 14TB SATA 7200rpm (ST14000NE0008)](hdd-ssd-nas/o-cung-seagate-ironwolf-pro-14tb-sata-7200rpm-st14000ne0008/) | 13.750.000đ
+- [Ổ cứng HDD 14TB Western Digital Purple Pro WD141PURP 7200Rpm](hdd-ssd-nas/o-cung-hdd-14tb-western-digital-purple-pro-wd141purp-7200rpm/) | 11.990.000đ
+- [Ổ Cứng Mạng Nas Asustor AS7116RDX (16-bay RackStation 3U, Xeon Quad Core 3.4 GHz, 8GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as7116rdx/) | Liên Hệ
+- [Ổ Cứng Mạng Nas Asustor AS6504RS (4-bay Rack, Intel ATOM C3538 Quad-Core 2.1GHz, 8GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as6504rs/) | 32.500.000đ
+- [Ổ Cứng Mạng Nas Asustor AS6604T (4-bay Tower, Quad Core 2.0 GHz, 4GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as6604t/) | Liên Hệ
+- [Ổ Cứng Mạng Nas Asustor AS3304T (4-bay Tower (up to 16 bay), Quad Core 1.4 GHz, 2GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as3304t/) | 9.839.000đ
+- [Ổ Cứng Mạng Nas Asustor AS1104T (4-bay Tower (up to 12 bay), Quad Core 1.4 GHz, 1GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as1104t/) | 8.439.000đ
+- [Ổ Cứng Mạng Nas Asustor AS6510T (10-bay Tower, Quad Core 2.1 GHz , 8GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as6510t/) | Liên Hệ
+- [Ổ Cứng Mạng Nas Asustor AS6504RD (4-bay Rack, Intel ATOM C3538 Quad-Core 2.1GHz, 8GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as6504rd/) | 41.700.000đ
+- [Ổ Cứng Mạng Nas Asustor AS3302T (2-bay Tower (up to 14 bay)/ Quad Core 1.4 GHz/ 2GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as3302t/) | 7.139.000đ
+- [Ổ Cứng Mạng Nas Asustor AS6602T (2-bay Tower, Quad Core 2.0 GHz, 4GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as6602t/) | 11.979.000đ
+- [Ổ Cứng Mạng Nas Asustor AS5304T (4-bay Tower, Quad Core 1.5 GHz, 4GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as5304t/) | Liên Hệ
+- [Ổ Cứng Mạng Nas Asustor AS5202T (2-bay Tower, Dual Core 2.0 GHz, 2GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as5202t-2bay-tower-dual-core-20-ghz-2gb-ram/) | 8.479.000đ
+- [Ổ Cứng Mạng Nas Asustor AS6512RD (12-bay Rack, Intel ATOM C3538 Quad-Core 2.1GHz, 8GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as6512rd/) | 74.100.000đ
+- [Ổ Cứng Mạng Nas Asustor AS6508T (8-bay Tower, Quad Core 2.1 GHz , 8GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as6508t/) | Liên Hệ
+- [Ổ Cứng Mạng Nas Asustor AS6706T (6-bay Tower, Quad Core 2.1 GHz, 8GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as6706t/) | 23.100.000đ
+- [Ổ Cứng Mạng Nas Asustor AS6704T (4-bay Tower, Quad Core 2.1 GHz , 4GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as6704t/) | 17.739.000đ
+- [Ổ Cứng Mạng Nas Asustor AS6702T (2-bay Tower, Quad Core 2.1 GHz , 4GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as6702t/) | 12.839.000đ
+- [Ổ Cứng Mạng Nas Asustor AS7110T (10-bay Tower, Xeon Quad Core 3.4 GHz, 8GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as7110t/) | Liên Hệ
+- [Ổ Cứng Mạng Nas Asustor AS7112RDX (Intel 9th Xeon/ 8 GB DDR4-ECC/ 8GB USB DOM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as7112rdx/) | Liên Hệ
+- [Ổ Cứng Mạng Nas Asustor AS6004U (16MB Flash/ USB 3.0/ 4xSATA3 6Gb/s)](hdd-ssd-nas/o-cung-mang-nas-asustor-as6004u/) | Liên Hệ
+- [Ổ Cứng Mạng Nas Asustor AS1102T (2-bay Tower (up to 10 bay), Quad Core 1.4 GHz, 1GB RAM)](hdd-ssd-nas/o-cung-mang-nas-asustor-as1102t/) | 4.939.000đ
+- [Thiết bị quản lý UniFi Cloud Key Gen2 Plus (No PoE) Chính Hãng](hdd-ssd-nas/thiet-bi-quan-ly-unifi-cloud-key-gen2-plus-no-poe/) | 6.250.000đ
+- [Ổ cứng SSD Gigabyte 256GB M.2 2280 PCIe NVMe Gen 3x4 (Đọc 1700MB/s, Ghi 1100MB/s) - (GP-GSM2NE3256GNTD)](hdd-ssd-nas/o-cung-ssd-gigabyte-256gb-m2-2280-pcie-nvme-gen-3x4/) | Liên Hệ
+- [Ổ Cứng SSD Patriot P210 256Gb (Tốc độ đọc 500MB/s - Tốc độ ghi 400MB/s)](hdd-ssd-nas/o-cung-ssd-patriot-p210-256gb/) | Liên Hệ
+- [Ổ cứng HDD Seagate Barracuda 1TB 3.5 inch 7200RPM, SATA, 64MB Cache (ST1000DM010)](hdd-ssd-nas/o-cung-hdd-seagate-barracuda-1tb-35-inch-7200rpm/) | Liên Hệ
+- [Ổ CỨNG HDD DI ĐỘNG ADATA HM800 6TB (AHM800-6TU32G1-CUSBK)](hdd-ssd-nas/o-cung-hdd-di-dong-adata-hm800-6tb-ahm8006tu32g1cusbk/) | Liên Hệ
+- [Ổ CỨNG HDD DI ĐỘNG ADATA HM800 4TB (AHM800-4TU32G1-CUSBK)](hdd-ssd-nas/o-cung-hdd-di-dong-adata-hm800-4tb-ahm8004tu32g1cusbk/) | Liên Hệ
+- [Ổ cứng SSD ADATA PCIE S40G RGB 512GB (AS40G-512GT-C)](hdd-ssd-nas/o-cung-ssd-adata-pcie-s40g-rgb-512gb-as40g512gtc/) | Liên Hệ
+- [Ổ cứng SSD ADATA PCIE S40G RGB 256GB (AS40G-256GT-C)](hdd-ssd-nas/o-cung-ssd-adata-pcie-s40g-rgb-256gb-as40g256gtc/) | Liên Hệ
+- [Ổ cứng SSD ADATA PCIE SX8100 512GB (ASX8100NP-512GT-C)](hdd-ssd-nas/o-cung-ssd-adata-pcie-sx8100-512gb-asx8100np512gtc/) | Liên Hệ
+- [Ổ cứng SSD ADATA PCIE SX8100 256GB (ASX8100NP-256GT-C)](hdd-ssd-nas/o-cung-ssd-adata-pcie-sx8100-256gb-asx8100np256gtc/) | Liên Hệ
+- [Ổ cứng SSD ADATA PCIE SX6000 512GB (ASX6000LNP-512GT-C / ASX6000PNP-512GT-C)](hdd-ssd-nas/o-cung-ssd-adata-pcie-sx6000-512gb/) | Liên Hệ
+- [Ổ cứng SSD ADATA PCIE SX6000 256GB (ASX6000LNP-256GT-C)](hdd-ssd-nas/o-cung-ssd-adata-pcie-sx6000-256gb-asx6000lnp256gtc/) | Liên Hệ
+- [Ổ cứng SSD ADATA PCIE SX6000 128GB (ASX6000LNP-128GT-C)](hdd-ssd-nas/o-cung-ssd-adata-pcie-sx6000-128gb-asx6000lnp128gtc/) | Liên Hệ
+- [Ổ cứng SSD ADATA SU650 240GB M2 (ASU650NS38-240GT-C)](hdd-ssd-nas/o-cung-ssd-adata-su650-240gb-m2-asu650ns38240gtc/) | Liên Hệ
+- [Ổ cứng SSD ADATA SU670 250GB SATA (ASU670SS-250G-B)](hdd-ssd-nas/o-cung-ssd-adata-su670-250gb-sata-asu670ss250gb/) | Liên Hệ
+- [Ổ cứng SSD ADATA SU650 512GB SATA (ASU650SS-512GT-R)](hdd-ssd-nas/o-cung-ssd-adata-su650-512gb-sata-asu650ss512gtr/) | Liên Hệ
+- [Ổ cứng SSD ADATA SU650 240GB SATA (ASU650SS-240GT-R)](hdd-ssd-nas/o-cung-ssd-adata-su650-240gb-sata-asu650ss240gtr/) | Liên Hệ
+- [Ổ cứng SSD ADATA SU650 120GB SATA (ASU650SS-120GT-R)](hdd-ssd-nas/o-cung-ssd-adata-su650-120gb-sata-asu650ss120gtr/) | Liên Hệ
+- [Ổ cứng SSD Kington 240Gb SA400](hdd-ssd-nas/o-cung-ssd-kington-240gb-sa400/) | Liên Hệ
+- [Ổ cứng SSD Kington 120Gb SA400](hdd-ssd-nas/o-cung-ssd-kington-120gb-sa400/) | Liên Hệ
+- [Ổ cứng HDD WD 6Tb Purple](hdd-ssd-nas/o-cung-hdd-wd-6tb-purple/) | Liên Hệ
+- [Ổ cứng HDD Seagate 2Tb Skyhawk](hdd-ssd-nas/o-cung-hdd-seagate-2tb-skyhawk/) | Liên Hệ
+- [Ổ cứng SSD WD 500Gb SN570 BLUE (M2)](hdd-ssd-nas/o-cung-ssd-wd-500gb-sn570-blue-m2/) | 1.779.000đ
+- [Ổ cứng SSD WD 480Gb GREEN WDS480G3G0A](hdd-ssd-nas/o-cung-ssd-wd-480gb-green-wds480g3g0a/) | Liên Hệ
+- [Ổ cứng SSD WD 240Gb GREEN](hdd-ssd-nas/o-cung-ssd-wd-240gb-green/) | Liên Hệ
+- [Ổ cứng SSD Samsung 500GB 970EVO Plus (M2)](hdd-ssd-nas/o-cung-ssd-samsung-500gb-970evo-plus-m2/) | Liên Hệ
+- [Ổ cứng SSD Samsung 250GB 870EVO](hdd-ssd-nas/o-cung-ssd-samsung-250gb-870evo/) | Liên Hệ
+- [Ổ cứng SSD Lexar 256Gb NS100](hdd-ssd-nas/o-cung-ssd-lexar-256gb-ns100/) | 1.380.000đ
+- [Ổ cứng SSD Lexar 128Gb NS100](hdd-ssd-nas/o-cung-o-cung-ssd-lexar-128gb-ns100/) | Liên Hệ
+- [Ổ Cứng SSD HIKVISION Minder 240GB](hdd-ssd-nas/o-cung-ssd-hikvision-minder-240gb/) | Liên Hệ
+- [SSD Lexar NS100 RB 2.5 SATA3 256GB](hdd-ssd-nas/ssd-lexar-ns100-rb-2-5-sata3-256gb/) | 990.000đ
+- [Ổ cứng di động SSD HIKVISION T100 240GB](hdd-ssd-nas/o-cung-di-dong-ssd-hikvision-t100-240gb/) | 1.650.000đ
+- [Ổ Cứng SSD HIKVISION Minder 120GB 2.5](hdd-ssd-nas/o-cung-ssd-hikvision-minder-120gb-2-5-sata-3/) | Liên Hệ
+- [Box ổ cứng di động SSD M2 Unitek Y-3365](hdd-ssd-nas/box-o-cung-di-dong-ssd-m2-unitek-y-3365/) | 450.000đ
+- [Ổ cứng SSD Colorful SL500 240GB SATA III 6GB/S TLC](hdd-ssd-nas/o-cung-ssd-colorful-sl500-240gb-sata-iii-6gb-s-tlc/) | 980.000đ
+- [Ổ cứng SSD 128G Colorful SL300 Sata III 6Gb/s TLC](hdd-ssd-nas/o-cung-ssd-128g-colorful-sl300/) | Liên Hệ
+- [Ổ cứng di động HDD 1TB tự build WD Black/ Toshiba | Bảo hành 12 tháng](hdd-ssd-nas/o-cung-di-dong-hdd-1tb-tu-build-wd-black-toshiba-bao-hanh-12-thang/) | Liên Hệ
+- [Ổ Cứng Di Động SSD Samsung T7 Touch Portable 500GB 2.5 inch USB 3.2 bạc (Đọc 1050MB/s - Ghi 1000MB/s)( Bạc /Đen/Xám) chính hãng](hdd-ssd-nas/o-cung-di-dong-ssd-samsung-t7-portable-2-5-inch-usb-3-2-doc-1050mb-s-ghi-1000mb-sxam-denchinh-hang/) | 3.250.000đ
+- [Ổ Cứng Di Động SSD Samsung T7 Touch 1TB USB 3.2 Gen 2 (đen/bạc)](hdd-ssd-nas/o-cung-di-dong-ssd-samsung-t7-touch-1tb-usb-3-2-gen-2-den-bac/) | Liên Hệ
+- [Ổ Cứng Di Động SSD Western 1TB My Passport BAGF0010B](hdd-ssd-nas/o-cung-di-dong-ssd-western-1tb-my-passport-bagf0010b/) | 5.620.000đ
+- [Ổ Cứng Di Động Ổ cứng WD My Passport Wireless SSD 500GB](hdd-ssd-nas/o-cung-di-dong-o-cung-wd-my-passport-wireless-ssd-500gb/) | 7.950.000đ
+- [Ổ cứng di động SSD Western Digital My Passport 256GB USB 3.1](hdd-ssd-nas/o-cung-di-dong-ssd-western-digital-my-passport-256gb-usb-3-1/) | 2.450.000đ
+- [Ổ cứng di động HDD WD Elements 1TB 2.5 inch USB 3.0 - WDBUZG0010BBK-WESN (Đen)](hdd-ssd-nas/o-cung-di-dong-hdd-wd-elements-1tb-2-5-inch-usb-3-0-wdbuzg0010bbk-wesn-den/) | 3.190.000đ
+- [Ổ cứng SSD Plextor 128Gb M8VC](hdd-ssd-nas/o-cung-ssd-plextor-128gb-m8vc/) | Liên Hệ
+- [Ổ cứng SSD WD 1TB BLUE](hdd-ssd-nas/o-cung-ssd-wd-1tb-blue/) | 2.889.000đ
+- [Ổ cứng SSD WD 500Gb BLUE](hdd-ssd-nas/o-cung-ssd-wd-500gb-blue/) | 3.650.000đ
+- [Ổ cứng SSD WD 1TB GREEN](hdd-ssd-nas/o-cung-ssd-wd-1tb-green/) | 2.855.000đ
+- [Ổ cứng SSD Kingston 1T KC600](hdd-ssd-nas/o-cung-ssd-kingston-1t-kc600/) | 2.891.000đ
+- [Ổ cứng SSD Kingston 512Gb KC600](hdd-ssd-nas/o-cung-ssd-kingston-512gb-kc600/) | 1.865.000đ
+- [Ổ cứng SSD Kingston 256Gb KC600](hdd-ssd-nas/o-cung-ssd-kingston-256gb-kc600/) | 1.225.000đ
+- [Ổ cứng SSD Kingston 480Gb SA400](hdd-ssd-nas/o-cung-ssd-kingston-480gb-sa400/) | 1.399.000đ
+- [Ổ cứng SSD Samsung 1TB 860EVO](hdd-ssd-nas/o-cung-ssd-samsung-1tb-860evo/) | 4.205.000đ
+- [Ổ cứng SSD Samsung 250GB 860EVO](hdd-ssd-nas/o-cung-ssd-samsung-250gb-860evo/) | 1.370.000đ
+- [Ổ cứng SSD Lexar 1TB NS100](hdd-ssd-nas/o-cung-ssd-lexar-1tb-ns100/) | 3.375.000đ
+- [Ổ cứng SSD Lexar 512Gb NS100](hdd-ssd-nas/o-cung-ssd-lexar-512gb-ns100/) | 2.250.000đ
+- [Ổ cứng SSD 240G Western Digital M2 2280](hdd-ssd-nas/o-cung-ssd-240g-western-digital-m2-2280/) | Liên Hệ
+- [Ổ cứng SSD 120G Western Digital M2 2280](hdd-ssd-nas/o-cung-ssd-120g-western-digital-m2-2280/) | Liên Hệ
+- [Ổ cứng SSD 120G Western Digital Sata 3](hdd-ssd-nas/o-cung-ssd-120g-western-digital-sata-3/) | Liên Hệ
+- [Ổ cứng SSD Kington 240g Sata 3 (SA400S37/240G)](hdd-ssd-nas/o-cung-ssd-kington-240g-sata-3-sa400s37240g/) | Liên Hệ
+- [Ổ cứng SSD Kington 240g M2 2280](hdd-ssd-nas/o-cung-ssd-kington-240g-m2-2280/) | Liên Hệ
+- [Ổ cứng SSD Kingston 120g M2 2280 (Đọc 500MB/s/Ghi 320MB/s)](hdd-ssd-nas/o-cung-ssd-kingston-120g-m2-2280/) | Liên Hệ
+- [Ổ cứng SSD Kingston 120GB Sata3 (SA400S37/120G/Đọc 500MB/s/Ghi 320MB/s)](hdd-ssd-nas/o-cung-ssd-kingston-120gb-sata3-sa400s37-120g-doc-500mb-s-ghi-320mb-s/) | Liên Hệ
+- [Ổ cứng HDD Western Digital 3TB Blue 3.5 WD30EZRZ Series SATA 3](hdd-ssd-nas/hdd-western-digital-3tb-blue-3-5-wd30ezrz-series-sata-3/) | Liên Hệ
+- [Ổ cứng SSD 256GB Lexar NS100 LNS100-256RB](hdd-ssd-nas/o-cung-ssd-256gb-lexar-ns100-lns100-256rb/) | Liên Hệ
+- [Ổ cứng SSD 128GB Lexar NS100 LNS100-128RB](hdd-ssd-nas/o-cung-ssd-128gb-lexar-ns100-lns100-128rb/) | Liên Hệ
+- [Ổ cứng HDD Western Digital Purple 6TB 3.5](hdd-ssd-nas/o-cung-western-6tb-purz/) | Liên Hệ
+- [Ổ cứng Western 3TB Sata](hdd-ssd-nas/o-cung-western-3tb-sata/) | Liên Hệ
+- [Ổ cứng SSD Plextor 256GB-2.5-inch](hdd-ssd-nas/o-cung-ssd-plextor-256gb-2-5-inch/) | Liên Hệ
+- [Ổ cứng SSD Kingmax 128GB M2](hdd-ssd-nas/o-cung-ssd-kingmax-128gb-m2/) | Liên Hệ
+- [Ổ cứng Seagate 1TB Sata](hdd-ssd-nas/o-cung-seagate-1tb-sata/) | Liên Hệ
+- [Ổ cứng SSD Western 480GB G2-2.5-inch](hdd-ssd-nas/o-cung-ssd-western-480gb-g2/) | 1.600.000đ
+- [Ổ cứng SSD Samsung 500GB - 860EVO - 2.5-inch](hdd-ssd-nas/o-cung-ssd-samsung-500gb-860evo/) | 2.530.000đ
+- [Ổ cứng SSD Samsung 250Gb-860 EVO 2.5-inch](hdd-ssd-nas/o-cung-ssd-samsung-250gb860-evo-25inch/) | 1.500.000đ
+- [Ổ cứng SSD Plextor 512GB 2.5-inch](hdd-ssd-nas/o-cung-ssd-plextor-512gb-25inch/) | Liên Hệ
+- [Ổ cứng SSD Plextor 256GB M8V 2.5-inch](hdd-ssd-nas/o-cung-ssd-plextor-256gb-m8v-25inch/) | Liên Hệ
+- [Ổ cứng SSD Western 250GB G2 2.5 inch](hdd-ssd-nas/o-cung-ssd-western-250gb-g2/) | Liên Hệ
+- [Ổ cứng SSD Western 240GB 2.5-inch](hdd-ssd-nas/o-cung-ssd-western-240gb/) | Liên Hệ

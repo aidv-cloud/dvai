@@ -1,0 +1,1990 @@
+# Danh sách sản phẩm: Thiết bị văn phòng
+
+- **Danh mục gốc:** https://www.dinhvangcomputer.vn/thiet-bi-van-phong/
+- **Tổng số sản phẩm trên web:** 1983
+- **Số sản phẩm thu thập thực tế:** 1981
+- **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
+
+> Base URL: `https://www.dinhvangcomputer.vn/thiet-bi-van-phong/` | Mặc định: BH 12T | Còn hàng
+
+- [Máy tính tiền POS COMQ - QPOS1541 Pro](thiet-bi-van-phong/may-tinh-tien-pos-comq-qpos1541-pro/) | Liên Hệ
+- [Máy tính tiền POS ComQ QPOS1619 P58 (Có máy in)](thiet-bi-van-phong/may-tinh-tien-pos-comq-qpos1619-p58-co-may-in/) | Liên Hệ
+- [Máy tính tiền POS Android máy in - QPOS1619 A58](thiet-bi-van-phong/may-tinh-tien-pos-android-may-in-qpos1619-a58/) | Liên Hệ
+- [Máy tính tiền COMQ QPOS1519 Dual Screen](thiet-bi-van-phong/may-tinh-tien-comq-qpos1519-dual-screen/) | Liên Hệ
+- [Máy tính tiền COMQ QPOS1519 - PRO](thiet-bi-van-phong/may-tinh-tien-comq-qpos1519-pro/) | Liên Hệ
+- [Máy tính tiền COMQ QPOS1519 - PERFORMANCE](thiet-bi-van-phong/may-tinh-tien-comq-qpos1519-performance/) | Liên Hệ
+- [Máy tính tiền COMQ QPOS1519 - ADVANCED](thiet-bi-van-phong/may-tinh-tien-comq-qpos1519-advanced/) | Liên Hệ
+- [Máy tính tiền COMQ POS - Qpos 1532 Pro](thiet-bi-van-phong/may-tinh-tien-comq-pos-qpos-1532-pro/) | Liên Hệ
+- [Máy tính tiền 17 inch COMQ QPOS1719 - PRO](thiet-bi-van-phong/may-tinh-tien-17-inch-comq-qpos1719-pro/) | Liên Hệ
+- [Máy tính tiền POS có máy in ComQ QPOS1618 P58](thiet-bi-van-phong/may-tinh-tien-pos-co-may-in-comq-qpos1618-p58/) | Liên Hệ
+- [Máy bán hàng POS cầm tay COMQ QPOS V7-OQD (QP150 Pro)](thiet-bi-van-phong/may-ban-hang-pos-cam-tay-comq-qpos-v7oqd-qp150-pro/) | Liên Hệ
+- [Máy bán hàng POS cầm tay COMQ QPOS QP150 2D](thiet-bi-van-phong/may-ban-hang-pos-cam-tay-comq-qpos-qp150-2d/) | Liên Hệ
+- [Máy bán hàng POS cầm tay COMQ QPOS QP150](thiet-bi-van-phong/may-ban-hang-pos-cam-tay-comq-qpos-qp150/) | Liên Hệ
+- [Loa hội nghị Yealink CP700 (Kèm Micro, USB, Bluetooth, 5W)](thiet-bi-van-phong/loa-hoi-nghi-yealink-cp700/) | Liên Hệ
+- [Loa hội nghị Jabra Speak 510 MS/ UC (10W, USB3.0, Bluetooth, Có Micro)](thiet-bi-van-phong/loa-hoi-nghi-jabra-speak-510ms/) | 3.279.000đ
+- [Loa hội nghị Yealink CP900 (USB, Bluetooth, Kèm Micro, 7W)](thiet-bi-van-phong/loa-hoi-nghi-yealink-cp900/) | 3.850.000đ
+- [Webcam Logitech Brio 4K Ultra HD 960-001196](thiet-bi-van-phong/webcam-logitech-brio-4k-ultra-hd/) | 4.490.000đ
+- [Camera Logitech PTZ PRO 2 Chính Hãng (Full HD 1080p 30fps, Lấy Nét Tự Động, Zoom 10x))](thiet-bi-van-phong/camera-logitech-ptz-pro-2-chinh-hang/) | 13.779.000đ
+- [Camera hội nghị Yealink UVC30 Chính Hãng (4K30FPS, 3x, USB)](thiet-bi-van-phong/camera-yealink-uvc30-room-thiet-bi-hoi-nghi-truyen-hinh/) | Liên Hệ
+- [Máy Chiếu Viewsonic PA503XB (0.55 SVGA, 3,800 Lumens, 22,000:1, 1024x768, Lamp 5.000h, Zoom  1.1x, Loa 2W)](thiet-bi-van-phong/may-chieu-viewsonic-pa503xb/) | Liên Hệ
+- [Máy Chiếu Viewsonic PA503SB (0.55 SVGA, 3,800 Lumens, 22,000:1, 800x600, Lamp 5.000h, Zoom  1.1x, Loa 2W)](thiet-bi-van-phong/may-chieu-viewsonic-pa503sb/) | Liên Hệ
+- [Webcam Logitech C920e 1080p Cho Doanh Nghiệp](thiet-bi-van-phong/webcam-logitech-c920e-1080p-cho-doanh-nghiep/) | 2.090.000đ
+- [Máy chiếu Epson EB-E01 (3LCD, 3.300lm, XGA, Lamp 6,000h, 15,000:1)](thiet-bi-van-phong/may-chieu-epson-eb-e01/) | 11.450.000đ
+- [Webcam Yealink UVC20 Desktop](thiet-bi-van-phong/webcam-yealink-uvc20-desktop/) | 2.190.000đ
+- [Bộ thiết bị hội nghị Yealink MVC300](thiet-bi-van-phong/bo-thiet-bi-hoi-nghi-yealink-mvc300/) | Liên Hệ
+- [Bộ thiết bị hội nghị Yealink MVC400](thiet-bi-van-phong/bo-thiet-bi-hoi-nghi-yealink-mvc400/) | Liên Hệ
+- [Bộ thiết bị hội nghị Yealink MVC300 II](thiet-bi-van-phong/bo-thiet-bi-hoi-nghi-yealink-mvc300-ii/) | Liên Hệ
+- [Thiết bị hội nghị Yealink ZVC300 Zoom Rooms Kit](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-zvc300-zoom-rooms-kit/) | Liên Hệ
+- [Thiết bị hội nghị Yealink ZVC400 Zoom Rooms Kit](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-zvc400-zoom-rooms-kit/) | Liên Hệ
+- [Webcam Logitech C930E (1080p/30fps, Phạm Vi 1m, Lấy Nét Tự Động, 4x, USB-A)](thiet-bi-van-phong/webcam-logitech-c930e/) | 3.000.000đ
+- [Máy Hủy Tài Liệu HP W1508CC (Hủy Sợi, 8 Tờ/lần, A4, A5,15 Lít)](thiet-bi-van-phong/may-huy-tai-lieu-hp-w1508cc/) | 2.990.000đ
+- [Máy Chiếu Optoma X400LVE (DLP, 4000lm, XGA 1024x768, Lamp 6000h, Speaker 10W, 25,000:1)](thiet-bi-van-phong/may-chieu-optoma-x400lve/) | 9.150.000đ
+- [Máy Chiếu Optoma PX390+ (DLP, 4100lm, XGA 1024x768, Lamp 6000h)](thiet-bi-van-phong/may-chieu-optoma-px390-dlp-4100lm-xga-1024x768-lamp-6000h/) | 10.350.000đ
+- [Máy chiếu Epson EB-E500 (3LCD, 3.300lm, XGA, Lamp 6.000h, 15,000:1)](thiet-bi-van-phong/may-chieu-epson-eb-e500/) | 11.390.000đ
+- [Máy chiếu Epson EB-X06 (3LCD, 3.600lm, Lamp 6,000h, 16,000:1)](thiet-bi-van-phong/may-chieu-epson-eb-x06/) | 12.650.000đ
+- [Máy in nhãn Brother PT-E310BTVP](thiet-bi-van-phong/may-in-nhan-brother-pte310btvp/) | 5.100.000đ
+- [Bộ lưu điện UPS Santak Offline TG1250 PRO (1250VA/600W, 3 ổ cắm, 6 phút với 50% tải)](thiet-bi-van-phong/bo-luu-dien-ups-santak-offline-tg1250-pro/) | 3.080.000đ
+- [Bộ lưu điện UPS Santak Offline TG750 PRO (750VA / 300W, 2 ổ cắm, 6 phút với 50% tải)](thiet-bi-van-phong/bo-luu-dienups-santak-offline-tg750-pro/) | 1.549.000đ
+- [Máy đếm tiền Oudis 8899NEW (1100–1200 tờ/phút, USB, RS-232C, Phát hiện tiền VND siêu giả)](thiet-bi-van-phong/may-dem-tien-oudis-8899new/) | 5.690.000đ
+- [Webcam máy tính Razer Kiyo X RZ19-04170100-R3M1](thiet-bi-van-phong/webcam-may-tinh-razer-kiyo-x-rz1904170100r3m1/) | 1.250.000đ
+- [Bút trình chiếu TARGUS P32 AMP32GL-50 (AMP32GL, 2.4GHz, Bluetooth, Laser đỏ, pin AAA)](thiet-bi-van-phong/but-trinh-chieu-targus-p32-amp32gl50/) | 150.000đ
+- [Máy đếm tiền OUDIS 9699NEW (1.100 – 1.200 tờ/phút, USB, RS-232C, VND & 07 loại ngoại tệ)](thiet-bi-van-phong/may-dem-tien-oudis-9699new/) | 7.200.000đ
+- [Camera hội nghị All-in-one Yealink UVC40 E2](thiet-bi-van-phong/camera-hoi-nghi-allinone-yealink-uvc40-e2/) | 20.990.000đ
+- [Máy Chiếu Optoma W400LVe (DLP, 4000lm, WXGA 1280x800, Lamp 6000h, Speaker 10W, 25,000:1)](thiet-bi-van-phong/may-chieu-optoma-w400lve/) | 14.750.000đ
+- [Máy Chiếu Acer Vero PD2325W (DLP, 2200 lm, 1920 x 1200, Zoom 2x, Speaker 5W)](thiet-bi-van-phong/may-chieu-acer-vero-pd2325w/) | 14.990.000đ
+- [Máy Chiếu Acer X1123HP (DLP, 4000 lm, 1920 x 1200, Zoom 2x, Lamp 5000h)](thiet-bi-van-phong/may-chieu-acer-x1123hp/) | 9.439.000đ
+- [Máy Chiếu Viewsonic PA503S-3 (DC3, 4000lm, SVGA 800x600, Lamp 6.000h, 1.1x, 28000:1)](thiet-bi-van-phong/may-chieu-viewsonic-pa503s3/) | 9.490.000đ
+- [Máy huỷ tài liệu Silicon PS-508M (A4, 5x38mm, 8 tờ A4, 16L)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps-508m/) | 2.590.000đ
+- [Máy chiếu Viewsonic SP16 (4.200 Ansi lumen, 30.000:1, 15.000 giờ, 1024x768, Lamp 5000h))](thiet-bi-van-phong/may-chieu-viewsonic-sp16/) | 11.490.000đ
+- [Máy chiếu Full HD Epson CO-FH01 (3LCD, 3000lm, Full HD 1920 × 1080, Lamp 6000h)](thiet-bi-van-phong/may-chieu-full-hd-epson-co-fh01/) | Liên Hệ
+- [Máy chiếu Epson EB-982W (3LCD, 4200lm, 1280 x 800 WXGA, 15,000:1, Speaker 16W, Lamp 6500h)](thiet-bi-van-phong/may-chieu-epson-eb-982w/) | 24.350.000đ
+- [Máy chiếu Epson EB-W51 (3LCD, 4000lm, 1280 x 800 WXGA, 16,000:1, Lamp 6000h)](thiet-bi-van-phong/may-chieu-epson-eb-w51/) | 29.090.000đ
+- [Máy chiếu Panasonic PT-LW336 (LCD, 3,100 lm, 1280 x 800 pixels, 20,000:1, Lamp 10.000h, Speaker 10W)](thiet-bi-van-phong/may-chieu-panasonic-pt-lw336/) | 17.990.000đ
+- [Máy chiếu Epson EB-FH52 (3LCD, 4000lm, Full HD, 16,000:1, Lamp 10.000h, Wifi)](thiet-bi-van-phong/may-chieu-epson-eb-fh52/) | 35.390.000đ
+- [Máy chiếu Epson EB-2155W](thiet-bi-van-phong/may-chieu-epson-eb-2155w/) | 36.490.000đ
+- [Máy chiếu Epson EB-X51 (3LCD, 3800lm, XGA, 16.000:1, Lamp 6.000h)](thiet-bi-van-phong/may-chieu-epson-ebx51/) | 16.990.000đ
+- [Thiết bị hội nghị Yealink VC800](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-vc800/) | Liên Hệ
+- [Bộ thiết bị hội nghị Yealink MVC800](thiet-bi-van-phong/bo-thiet-bi-hoi-nghi-yealink-mvc800/) | Liên Hệ
+- [Bộ thiết bị hội nghị Yealink MVC900](thiet-bi-van-phong/bo-thiet-bi-hoi-nghi-yealink-mvc900/) | Liên Hệ
+- [Bộ thiết bị hội nghị Yealink MVC800 II](thiet-bi-van-phong/bo-thiet-bi-hoi-nghi-yealink-mvc800-ii/) | Liên Hệ
+- [Bộ thiết bị hội nghị Yealink MVC900 II](thiet-bi-van-phong/bo-thiet-bi-hoi-nghi-yealink-mvc900-ii/) | Liên Hệ
+- [Thiết bị văn phòng Yealink ZVC800 Touch Zoom Rooms Kit](thiet-bi-van-phong/thiet-bi-van-phong-yealink-zvc800-touch-zoom-rooms-kit/) | Liên Hệ
+- [Bộ lưu điện UPS PROLINK PRO700SFC (650VA)](thiet-bi-van-phong/bo-luu-dien-ups-prolink-pro700sfc/) | 1.050.000đ
+- [Loa hội nghị Jabra Speak 410 MS (USB, Có Micro)](thiet-bi-van-phong/thiet-bi-hoi-nghi-jabra-speak-410-ms/) | 2.189.000đ
+- [Loa hội nghị Jabra Speak 710 MS UC (10W, USB 2.0 & Bluetooth, Kèm Micro)](thiet-bi-van-phong/thiet-bi-loa-hoi-nghi-jabra-speak-710/) | Liên Hệ
+- [Bộ thiết bị hội nghị Yealink MVC500](thiet-bi-van-phong/bo-thiet-bi-hoi-nghi-yealink-mvc500/) | Liên Hệ
+- [Bộ thiết bị hội nghị Yealink MVC500 II](thiet-bi-van-phong/bo-thiet-bi-hoi-nghi-yealink-mvc500-ii/) | Liên Hệ
+- [Thiết bị văn phòng Yealink ZVC500 Zoom Rooms Kit](thiet-bi-van-phong/thiet-bi-van-phong-yealink-zvc500-zoom-rooms-kit/) | Liên Hệ
+- [Máy scan Canon Lide 300 (A4/ Letter, 2400 x 2400dpi, USB 2.0 High Speed Mini-B)](thiet-bi-van-phong/may-scan-canon-lide-300/) | 1.950.000đ
+- [Máy Scan Canon CanoScan LiDE 400 (A4/ Letter, 4800x4800 dpi, Hỗ Trợ Quét Tài Liệu Ra PDF, USB)](thiet-bi-van-phong/may-scan-canon-lide-400/) | 2.790.000đ
+- [Máy Scan Epson Per V39 II (A4, CIS, 4800 x 9600 dpi, USB 2.0)](thiet-bi-van-phong/may-scan-epson-per-v39-ii/) | 2.490.000đ
+- [Loa hội nghị Jabra Speak 810 MS UC (6W, USB, Bluetooth, 3.5 mm jack, Có Micro)](thiet-bi-van-phong/loa-hoi-nghi-jabra-speak-810-ms-uc/) | Liên Hệ
+- [Máy chiếu Epson EB-2265U (3LCD, 5500lm, WUXGA 1920 x 1200, 15,000:1, Lamp 5.000h, Speaker 16W, LAN, Wifi)](thiet-bi-van-phong/may-chieu-epson-eb-2265u/) | 54.390.000đ
+- [Máy scan HP ScanJet Pro 2600 f1 20G05A (25ppm/ Mặt kính/ ADF 60 tờ/ 2 mặt/ USB)](thiet-bi-van-phong/may-scan-hp-scanjet-pro-2600-f1-20g05a/) | 7.700.000đ
+- [Thiết bị loa hội nghị Jabra Speak 750 (10W, Full Duplex Audio, USB, Bluetooth, Có Micro)](thiet-bi-van-phong/thiet-bi-loa-hoi-nghi-jabra-speak-750-uc/) | 7.990.000đ
+- [Máy scan Epson DS-410 (Quét 2 mặt, ADF 50 tờ, 26ppm, USB 2.0)](thiet-bi-van-phong/may-scan-epson-ds410/) | 7.690.000đ
+- [Máy quét HP scanjet Pro 2500F1 L2747A (Quét 2 mặt, ADF 50 tờ, 20ppm, USB 2.0)](thiet-bi-van-phong/may-quet-hp-scanjet-pro-2500f1/) | 7.390.000đ
+- [Bộ Lưu Điện UPS Santak TG 750 PRO (750VA, 300W, Thay Thế Mã 500VA)](thiet-bi-van-phong/bo-luu-dien-ups-santak-tg-750-pro-750va300w/) | 1.475.000đ
+- [Máy scan Brother ADS-3100 (2 mặt, USB, 40ppm, ADF 60 tờ)](thiet-bi-van-phong/may-scan-brother-ads-3100/) | 8.790.000đ
+- [Máy Scan Phẳng Epson DS-1630 (2 mặt 3-pass, USB, 25ppm, ADF 50 tờ)](thiet-bi-van-phong/may-scan-epson-ds1630/) | 7.990.000đ
+- [Bộ lưu điện UPS Santak TG 1250 PRO 1250VA/600W](thiet-bi-van-phong/bo-luu-dien-ups-santak-tg-1250-pro-1250va600w/) | 3.990.000đ
+- [Bộ lưu điện Santak BLAZER 1200 PRO 1200VA (600W)](thiet-bi-van-phong/bo-luu-dien-santak-blazer-1200-pro-1200va-600w/) | 4.190.000đ
+- [Máy Scan Epson WorkForce DS-530II (Sheet-fed, 2 mặt, 35ppm, ADF 50 tờ, USB)](thiet-bi-van-phong/may-scan-epson-workforce-ds-530ii/) | 8.900.000đ
+- [Máy scan HP ScanJet Pro 2000 s2 6FW06A (2 mặt, 35 ppm, ADF 50 tờ, USB 3.0)](thiet-bi-van-phong/may-quet-scan-hp-scanjet-pro-2000-s2-scanner-6fw06a/) | 7.900.000đ
+- [Máy Scan HP ScanJet Pro 3000 s4 6FW07A (40ppm, 2 mặt, ADF 50 tờ, USB 3.0)](thiet-bi-van-phong/may-scan-hp-pro-3000-s4/) | 9.090.000đ
+- [Máy Scan Epson DS-570WII (Sheet-fed, 2 mặt, 35ppm, ADF 50 tờ, USB & Wifi)](thiet-bi-van-phong/may-scan-epson-ds570w/) | 9.690.000đ
+- [Máy scan Canon DR-F120 (Quét 2 mặt, 20ppm, ADF 50 tờ, USB, 1000 Bản/ Ngày)](thiet-bi-van-phong/may-scan-canon-dr-f120/) | 9.350.000đ
+- [Camera hội nghị Logitech MeetUp 960-001101 (4K Ultra HD, Zoom 5x, Micro 4m, Loa 95 dB SPL)](thiet-bi-van-phong/thiet-bi-hoi-nghi-logitech-meetup-video-conference-cam/) | 16.990.000đ
+- [Bộ thiết bị hội nghị Yealink UVC85-BYOD-200](thiet-bi-van-phong/bo-thiet-bi-hoi-nghi-yealink-uvc85byod200/) | 25.500.000đ
+- [Máy chiếu Epson EH-TW7000 (4K, 3.000 lm, 40 – 500 inch, 2.95 – 4.77 m)](thiet-bi-van-phong/may-chieu-epson-ehtw7000/) | 46.900.000đ
+- [Máy chiếu Epson Home Theatre EH-TW6250 (4K, 40 – 500 inch, 2.800 lm, 2.34 – 3.81 m)](thiet-bi-van-phong/may-chieu-epson-home-theatre-ehtw6250/) | 34.990.000đ
+- [Máy chiếu Epson EpiqVision EH-LS800B (Laser, 4K, 4.000 lm, 20.000 giờ, 32 – 150 inch)](thiet-bi-van-phong/may-chieu-epson-epiqvision-ehls800b/) | 117.990.000đ
+- [Máy in Laser Epson EpiqVision EH-LS650B (4K, 60 – 120 inch, 3600 lm, 20000 giờ)](thiet-bi-van-phong/may-in-laser-epson-epiqvision-ehls650b/) | 87.000.000đ
+- [Máy chiếu Android Epson Mini EF-12 (FHD, Laser, 20 – 150 inch, 1,33 m, .000 lumen)](thiet-bi-van-phong/may-chieu-android-epson-mini-ef12/) | 28.490.000đ
+- [Máy chiếu laser Epson EpiqVision Mini EF-11 (FHD, 20 – 150 inch, 1,33 m, 1000 lumens, 20.000 giờ)](thiet-bi-van-phong/may-chieu-laser-epson-epiqvision-mini-ef11/) | 18.990.000đ
+- [Máy Scan Epson WorkForce DS-790WN (Hai mặt, A4, ADF, USB, LAN, Wi-Fi)](thiet-bi-van-phong/may-scan-epson-workforce-ds790wn/) | 23.603.000đ
+- [Máy Scan Epson WorkForce DS-32000 (Hai mặt, A3, A4, ADF, USB)](thiet-bi-van-phong/may-scan-epson-workforce-ds32000/) | 130.000.000đ
+- [Máy Scan Epson WorkForce DS-730N (Hai mặt, A4, ADF, USB, LAN)](thiet-bi-van-phong/may-scan-epson-workforce-ds730n/) | 18.040.000đ
+- [Máy Scan Epson WorkForce DS-30000 (Quét 2 mặt, A3, A4, ADF, USB)](thiet-bi-van-phong/may-scan-epson-workforce-ds30000/) | 122.900.000đ
+- [Bút trình chiếu Laser Logitech R800](thiet-bi-van-phong/but-trinh-chieu-laser-logitech-r800/) | 1.390.000đ
+- [Máy Chiếu Epson EB-FH54 (3LCD, 4.100 Ansi Lumens, Full HD, WUXGA, WIFI)](thiet-bi-van-phong/may-chieu-epson-ebfh54/) | 35.690.000đ
+- [Bút trình chiếu Logitech Spotlight (Vàng Gold, 910-004864)](thiet-bi-van-phong/but-trinh-chieu-logitech-spotlight-vang-gold-910004864/) | 2.250.000đ
+- [Màn Chiếu Điện Dalite PW96ES (120 Inch, 2m44x1m83, 96 inch x 72 inch, 4:3, Matte white)](thiet-bi-van-phong/man-chieu-dien-dalite-pw96es/) | 1.450.000đ
+- [Máy chiếu Epson EB-E12 (3LCD, 3.600 Ansi Lumens, XGA)](thiet-bi-van-phong/may-chieu-epson-ebe12-3lcd-3600-ansi-lumens-xga/) | 14.990.000đ
+- [Máy chấm công thẻ cảm ứng RFID ZKTeco SC700 (30,000 Thẻ ID, 100,000 Lần Chấm Công, TCP/IP, USB)](thiet-bi-van-phong/may-cham-cong-the-cam-ung-rfid-zkteco-sc700/) | 3.490.000đ
+- [Máy Scan ROWE Scan 450i 36 Inch (A0, USB)](thiet-bi-van-phong/may-scan-rowe-scan-450i-36-inch/) | 260.000.000đ
+- [Máy Hủy Giấy Silicon PS-1005C (5 tờ/lần, 20x10mm, 10 lít, A4/ A5)](thiet-bi-van-phong/may-huy-giay-silicon-ps1005c/) | 2.250.000đ
+- [Máy Hủy Tài Liệu HP W2312CC (Hủy Sợi, 10 Tờ/Lần,  A4, A5, 23 Lít, 220 mm)](thiet-bi-van-phong/may-huy-tai-lieu-hp-w2312cc/) | 4.550.000đ
+- [Máy Scan Epson ES-C320W (A4, A5, Scan 2 Mặt, ADF, USB, Wifi)](thiet-bi-van-phong/may-scan-epson-esc320w/) | 7.190.000đ
+- [Máy chiếu Epson CO-FH02 (3LCD, 3000lm, Full HD, Loa 5W, Không Dây)](thiet-bi-van-phong/may-chieu-epson-cofh02-3lcd-3000lm-full-hd-1920-1080-lamp-6000h-speaker-5w/) | Liên Hệ
+- [Máy Chiếu Optoma PW450+ (DLP, 4100lm, WXGA 1280×800, Zoom 1.1x, 45.000:1, Speaker 10W)](thiet-bi-van-phong/may-chieu-optoma-pw450/) | 17.690.000đ
+- [Bộ lưu điện PROLINK PRO1501SFC (1500VA/ 1050W)](thiet-bi-van-phong/bo-luu-dien-prolink-pro1501sfc/) | 2.990.000đ
+- [Bộ Lưu Điện Santak BLAZER 2200 PRO (2200VA/ 1200W)](thiet-bi-van-phong/bo-luu-dien-may-tinh-santak-blazer-2200-pro/) | 5.100.000đ
+- [Máy huỷ tài liệu Silicon PS-812C (230mm, 3,8x50mm, 8 Tờ A4, 21L)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps-812c/) | 2.400.000đ
+- [Máy scan Canon P-215 II (2 mặt, 15ppm, USB 2.0 & USB 3.0, ADF 20 tờ)](thiet-bi-van-phong/may-scan-canon-p-215-ii/) | 8.890.000đ
+- [Máy In Tem Nhãn XP-D464B (3 phiên bản USB, Bluetooth, Wifi)](thiet-bi-van-phong/may-in-tam-nhan-xp-d464b-usb/) | 1.679.000đ
+- [Màn Hình Asus VA229HR (21.5 inch, IPS, FHD, 75Hz, 5ms, HDMI) Thanh Lý](thiet-bi-van-phong/man-hinh-asus-va229hr/) | 2.490.000đ
+- [Máy Scan Brother ADS-4700W (2 Mặt, 40 ppm, USB, LAN, Wifi, ADF 80 tờ)](thiet-bi-van-phong/may-scan-brother-ads-4700w/) | 13.890.000đ
+- [Thiết bị hội nghị Yealink UVC34 (Camera 4K/30fps, 120 °, 5x, Micro chống ồn, Loa, USB, Wifi, Bluetooth)](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-uvc34/) | Liên Hệ
+- [Máy scan phẳng HP ScanJet Pro N4600 fnw1 20G07A (ADF 100 tờ, 2 mặt, 40ppm, USB, LAN, Wifi, 6000 tờ/ngày)](thiet-bi-van-phong/may-scan-hp-scanjet-pro-n4600-fnw1-20g07a/) | 20.890.000đ
+- [Máy scan HP ScanJet Enterprise Flow 7000 s3 L2757A (ADF 80 tờ, 2 mặt, 75 ppm, USB 2.0, USb 3.0, 7500 tờ/ngày, LCD 2 Line)](thiet-bi-van-phong/may-scan-hp-scanjet-enterprise-flow-7000-s3/) | 22.090.000đ
+- [Máy scan HP ScanJet Pro N4000 snw1 6FW08A (ADF 50 tờ, 2 mặt, 40 ppm, LAN, Wifi)](thiet-bi-van-phong/may-scan-hp-scanjet-pro-n4000-snw1-6fw08a/) | 15.139.000đ
+- [Máy Scan Di Động Brother DS-740D (Quét 2 mặt, USB 3.0)](thiet-bi-van-phong/may-scan-brother-ds-740d/) | 5.489.000đ
+- [Máy Scan Di Động Brother DS-620 (Thiết kế nhỏ gọn, 600 x 600 dpi, Flatbed, 7.5ppm, USB 2.0)](thiet-bi-van-phong/may-scan-brother-ds-620/) | 4.590.000đ
+- [Máy scan HP ScanJet Enterprise Flow 5000 s5 6FW09A (ADF 80 tờ, 2 mặt, 65ppm, USB 3.0, LCD 2 Line, 7500 tờ/ngày)](thiet-bi-van-phong/may-quet-hp-scanjet-enterprise-flow-5000-s5-6fw09a/) | 18.150.000đ
+- [Camera hội nghị Grandstream GUV3100 (USB Webcam 1080P@30fps)](thiet-bi-van-phong/camera-hoi-nghi-grandstream-guv3100-usb-webcam-1080p30fps/) | 2.390.000đ
+- [Thiết bị hội nghị Camera Yealink UVC40](thiet-bi-van-phong/camera-yealink-uvc40/) | 24.350.000đ
+- [Camera hội nghị Yealink UVC84 (4K30FPS, 80 độ, Zoom 36x, USB)](thiet-bi-van-phong/thiet-bi-hoi-nghi-usb-ptz-camera-yealink-uvc84/) | 23.239.000đ
+- [Thiết bị hội nghị Yealink VC500](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-vc500/) | Liên Hệ
+- [Máy scan Canon DR-M260 (Scan 2 mặt, USB, 60ppm, ADF 80 tờ, 7500 tờ/ ngày)](thiet-bi-van-phong/may-scan-canon-dr-m260/) | 41.939.000đ
+- [Máy Scan Phẳng HP ScanJet Pro 4500 Fn1 L2749A (2 mặt, ADF 50 tờ, 30 ppm, USB,  LAN, Wifi)](thiet-bi-van-phong/may-scan-hp-4500-fn1/) | Liên Hệ
+- [Máy scan HP ScanJet Enterprise Flow 5000 s4 L2755A (ADF 80 tờ, 50 ppm, 2 mặt, USB 2.0, USB 3.0, LCD 2 Line, 6000 tờ/ ngày)](thiet-bi-van-phong/may-scan-hp-5000-s4/) | 17.979.000đ
+- [Máy quét mã vạch 2D ZEBRA DS9308 (USB, RS232, IP52)](thiet-bi-van-phong/may-quet-zebra-ds9308/) | 3.290.000đ
+- [Máy scan Epson DS-770II (Sheet-fed, 2 mặt, USB, 45ppm, ADF 100 tờ)](thiet-bi-van-phong/may-scan-epson-ds770/) | 16.739.000đ
+- [Máy scan HP ScanJet Pro 3000 s3 L2753A (Sheet-feed, 35 ppm, ADF 50 tờ)](thiet-bi-van-phong/may-scanjet-pro-3000-s3/) | Liên Hệ
+- [Thiết bị hội nghị Webcam Logitech ConferenceCam Connect P/N 960-001038](thiet-bi-van-phong/webcam-logitech-conferencecam-connect/) | 9.690.000đ
+- [Thiết bị hội nghị Logitech Group (ConferenceCam Live, 1080p, xoay 260 độ, 20 người)](thiet-bi-van-phong/thiet-bi-hoi-nghi-logitech-group/) | 24.490.000đ
+- [Cáp mạng COMMSCOPE AMP CAT6 FTP Chống nhiễu 305M (884024508/10, Trắng)](thiet-bi-van-phong/cap-mang-commscope-amp-cat6-ftp/) | 5.090.000đ
+- [Máy hủy tài liệu MAGITECH DM-120M (Hủy vụn, 8 Tờ/lần, A4, A5, 20lít)](thiet-bi-van-phong/may-huy-tai-lieu-magitech-dm120m/) | 4.090.000đ
+- [Máy Hủy Tài Liệu MAGITECH DM-120C (Hủy Vụn, 10-12 Tờ/lần, A4, A5, 230mm, 20 lít)](thiet-bi-van-phong/may-huy-tai-lieu-magitech-dm120c/) | 3.949.000đ
+- [Máy Hủy Tài Liệu HP W2518CC (Hủy Sợi, A4, A5, 18 Tờ/Lần, 220 mm, 25 Lít)](thiet-bi-van-phong/may-huy-tai-lieu-hp-w2518cc/) | 6.490.000đ
+- [Máy Hủy Giấy Bosser 220CD (220mm, 52dB, 2,9x9mm, 5-6 tờ A4, 21L)](thiet-bi-van-phong/may-huy-giay-bosser-220cd/) | 4.250.000đ
+- [Camera hội nghị Kandao Meeting S 180° (Camera 1920x1080, Micro 5m, Loa 5W, USB, Bluetooth, Wifi)](thiet-bi-van-phong/camera-hoi-nghi-kandao-meeting-s/) | 18.090.000đ
+- [Máy Scan A3 HP ScanJet Enterprise Flow N9120 fn2 (2 mặt, Flatbed, ADF 200 tờ, 120 ppm, USB, Lan)](thiet-bi-van-phong/may-scan-hp-n9120-fn2/) | 74.090.000đ
+- [Máy Hủy Giấy Bingo C42CD (Hủy Vụn, 240 mm, 3 x 20 mm, 3.0 m/phút, 25 Lít)](thiet-bi-van-phong/may-huy-giay-bingo-c42cd-huy-vun-240-mm-3-x-20-mm-30-mphut-25-lit/) | 7.650.000đ
+- [Máy Scan Ricoh fi-7800 (Hai Mặt, A3, A4, ADF, USB, Thay Dòng FI 6400)](thiet-bi-van-phong/may-quet-ricoh-fi7800-thay-dong-fi-6400/) | 450.000.000đ
+- [Máy Scan Ricoh fi-7700S (A3, A4, ADF, USB)](thiet-bi-van-phong/may-scan-ricoh-fi7700s/) | 180.000.000đ
+- [Máy Scan Ricoh fi-7600 (Hai Mặt, A4, A5, ADF, USB)](thiet-bi-van-phong/may-scan-ricoh-fi7600/) | 220.000.000đ
+- [Máy Scan Ricoh fi-7460 (Hai Mặt, A3, A4, ADF, USB)](thiet-bi-van-phong/may-scan-ricoh-fi7460/) | 98.000.000đ
+- [Máy Scan Ricoh fi-8040 (Hai Mặt, A3, A4, ADF, USB, LAN)](thiet-bi-van-phong/may-scan-ricoh-fi8040/) | 22.000.000đ
+- [Máy Scan Ricoh fi-8290 (Hai Mặt, A4, A5, ADF, USB, LAN)](thiet-bi-van-phong/may-scan-ricoh-fi8290/) | 82.500.000đ
+- [Máy Scan Ricoh fi-8270 (Hai Mặt, A4, A5, ADF, USB, LAN)](thiet-bi-van-phong/may-scan-ricoh-fi8270/) | 60.500.000đ
+- [Máy Scan Ricoh fi-8250 (Đảo Mặt, A4, A5, ADF, USB, LAN)](thiet-bi-van-phong/may-scan-ricoh-fi8250/) | 49.500.000đ
+- [Máy Scan Ricoh fi-8250U (Hai Mặt, A4, A5, ADF, USB)](thiet-bi-van-phong/may-scan-ricoh-fi8250u/) | 38.300.000đ
+- [Máy Scan Ricoh fi-8190 (Hai Mặt, A4, A5, ADF, USB, LAN)](thiet-bi-van-phong/may-scan-ricoh-fi8190/) | 55.000.000đ
+- [Máy Scan Ricoh fi-8170 (Hai Mặt, ADF, A4, A5, USB, LAN)](thiet-bi-van-phong/may-scan-ricoh-fi8170-hai-mat-adf-a4-a5-usb-lan/) | 32.000.000đ
+- [Máy Scan Ricoh Fi-8150 (Hai Mặt, A4, A5, ADF, USB, LAN)](thiet-bi-van-phong/may-scan-ricoh-fi8150/) | 25.000.000đ
+- [Máy Scan Ricoh fi-8150U (Hai Mặt, A4, A5, ADF, USB)](thiet-bi-van-phong/may-scan-ricoh-fi8150u/) | 19.000.000đ
+- [Máy Scan Ricoh Fi-800R (Hai Mặt, A4, A5, ADF, USB)](thiet-bi-van-phong/may-scan-ricoh-fi800r/) | 20.000.000đ
+- [Máy Scan Ricoh SV600 (A3, A4, USB)](thiet-bi-van-phong/may-scan-ricoh-sv600-a3-a4-usb/) | 24.200.000đ
+- [Máy Scan Ricoh IX2500 (Hai Mặt, A4, A5, ADF, USB, WIFI)](thiet-bi-van-phong/may-scan-ricoh-ix2500/) | 22.000.000đ
+- [Máy Scan Ricoh SP1130N (A4, A5, Đảo Mặt, ADF, USB, LAN)](thiet-bi-van-phong/may-scan-ricoh-sp1130n-a4-a5-dao-mat-adf-usb-lan/) | 11.800.000đ
+- [Máy Scan Ricoh SP-1425 (A4, A5, Đảo Mặt, ADF, USB)](thiet-bi-van-phong/may-scan-ricoh-sp1425/) | 14.000.000đ
+- [Máy Scan Ricoh SP1125N (A4, A5, Đảo mặt, ADF, USB, LAN)](thiet-bi-van-phong/may-scan-ricoh-sp1125n/) | 10.200.000đ
+- [Máy Scan Plustek SecureScan X150 (A6, USB)](thiet-bi-van-phong/may-scan-plustek-securescan-x150/) | 26.000.000đ
+- [Máy Scan Plustek SecureScan X-Mini (A6, USB)](thiet-bi-van-phong/may-scan-plustek-securescan-xmini/) | 17.000.000đ
+- [Máy Scan Plustek SecureScan X50 (A6, USB)](thiet-bi-van-phong/may-scan-plustek-securescan-x50/) | 13.000.000đ
+- [Máy Scan Plustek A300 Plus (A3, A4, USB)](thiet-bi-van-phong/may-scan-plustek-a300-plus/) | 32.000.000đ
+- [Máy Scan Plustek OB4800 (A4, A5, USB)](thiet-bi-van-phong/may-scan-plustek-ob4800-a4-a5-usb/) | 16.000.000đ
+- [Máy Scan Plustek MobileOffice D600 Plus (Hai Mặt, A6, USB)](thiet-bi-van-phong/may-scan-plustek-mobileoffice-d600-plus/) | 5.800.000đ
+- [Máy Scan Plustek S410 plus (A4, A5, USB)](thiet-bi-van-phong/may-scan-plustek-s410-plus-a4-a5-usb/) | 2.590.000đ
+- [Máy Scan Plustek OpticSlim OS2610 Pro (A4, A5, USB)](thiet-bi-van-phong/may-scan-plustek-opticslim-os2610-pro/) | 2.600.000đ
+- [Máy Scan Plustek OS550 Plus (A5, USB)](thiet-bi-van-phong/may-scan-plustek-os550-plus/) | 8.000.000đ
+- [Máy Scan Plustek Optic Pro A360 Plus (A3, A4, USB)](thiet-bi-van-phong/may-scan-plustek-optic-pro-a360-plus-a3-a4-usb/) | 29.000.000đ
+- [Máy Scan Plustek OpticPro A320E (A3, A4, USB)](thiet-bi-van-phong/may-scan-plustek-opticpro-a320e-a3-a4-usb/) | 16.900.000đ
+- [Máy Scan Plustek OS1180 (A3, A4, USB)](thiet-bi-van-phong/may-scan-plustek-os1180-a3-usb/) | 11.000.000đ
+- [Máy Scan Plustek Escan A350 (Hai Mặt, ADF, A4, A5, LAN, WIFI)](thiet-bi-van-phong/may-scan-plustek-escan-a350/) | 26.000.000đ
+- [Máy Scan Plustek SmartOffice PS3150U (Hai Mặt, A4, A5, ADF, USB)](thiet-bi-van-phong/may-scan-plustek-smartoffice-ps3150u-hai-mat-a4-a5-adf-usb/) | 18.000.000đ
+- [Máy Scan Plustek SmartOffice PS406U Plus (Hai Mặt, A4, A5, ADF, USB)](thiet-bi-van-phong/may-scan-plustek-smartoffice-ps406u-plus/) | 12.000.000đ
+- [Máy Scan Plustek SmartOffice PS388U (Hai Mặt, ADF, A4, A5, USB 2.0)](thiet-bi-van-phong/may-scan-plustek-smartoffice-ps388u/) | 12.000.000đ
+- [Máy Scan Plustek PN2040 (A4, A5, Đảo mặt, ADF, USB)](thiet-bi-van-phong/may-scan-plustek-pn2040-a4-a5-dao-mat-adf-usb/) | 9.000.000đ
+- [Máy Scan Plustek SN8016U (Đảo Mặt, A3, A4, ADF, USB)](thiet-bi-van-phong/may-scan-plustek-sn8016u-dao-mat-a3-a4-adf-usb/) | Liên Hệ
+- [Máy Scan Plustek SmartOffice PT400 (Hai Mặt, ADF, USB, A4, A5)](thiet-bi-van-phong/may-scan-plustek-smartoffice-pt400/) | Liên Hệ
+- [Máy đếm tiền Silicon MC-2300](thiet-bi-van-phong/may-dem-tien-silicon-mc2300/) | 2.959.000đ
+- [Máy đếm tiền Silicon MC-2900](thiet-bi-van-phong/may-dem-tien-silicon-mc2900/) | 2.960.000đ
+- [Máy đếm tiền Silicon MC-3600](thiet-bi-van-phong/may-dem-tien-silicon-mc3600/) | 2.860.000đ
+- [Máy đếm tiền Silicon MC-2550](thiet-bi-van-phong/may-dem-tien-silicon-mc2550/) | 2.670.000đ
+- [Máy Scan Plustek SmartOffice PS187 (Scan Hai Mặt, 600 dpi, ADF, A4, A5, USB 2.0)](thiet-bi-van-phong/may-scan-plustek-smartoffice-ps187/) | 6.990.000đ
+- [Máy in mã vạch Xprinter XP-D465B (USB, Bluetooth, Wifi)](thiet-bi-van-phong/may-in-ma-vach-xprinter-xpd465b-usbwifi/) | 1.490.000đ
+- [Máy hủy tài liệu Magitech OM–16XC (Vụn 4x35mm, 16 tờ/lần, 3m/phút, 25.5L)](thiet-bi-van-phong/may-huy-tai-lieu-magitech-om16xc/) | 4.990.000đ
+- [Máy hủy tài liệu Magitech DM-220M (Siêu Vụn 2x10mm, 10 tờ/lần, Khe Nạp 230mm A4, 30 Lít, 55dB)](thiet-bi-van-phong/may-huy-tai-lieu-magitech-dm-220m/) | 5.350.000đ
+- [Bộ lưu điện Masu offline line interactive  MS-2200VA](thiet-bi-van-phong/bo-luu-dien-masu-offline-line-interactive-ms2200va/) | 4.840.000đ
+- [Máy hủy tài liệu Silicon PS-910LCD (Hủy vụn, 10 Tờ/lần, A4, A5)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps910lcd/) | 4.690.000đ
+- [Máy hủy tài liệu Silicon PS-2200M (Hủy vụn, 10 Tờ/lần, A4, A5)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps2200m/) | 4.880.000đ
+- [Máy hủy tài liệu MAGITECH DM-220C (Hủy vụn 4x20mm, 14-16 Tờ/lần, A4,A5, 30 Lít)](thiet-bi-van-phong/may-huy-tai-lieu-magitech-dm220c/) | 5.990.000đ
+- [Máy hủy tài liệu Silicon PS-1200C (Hủy sợi, 12 Tờ/lần, A4, A5)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps1200c/) | 5.490.000đ
+- [Máy hủy tài liệu Silicon PS-890C (Hủy sợi, 20 Tờ/lần, A4, A5)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps890c/) | 6.950.000đ
+- [Máy hủy tài liệu Silicon PS-630C (Hủy sợi, 12 Tờ/lần, A4, A5)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps630c-huy-soi-12-tolan-a4-a5/) | 4.180.000đ
+- [Máy hủy tài liệu Silicon PS-620C (Hủy vụn, 12 Tờ/lần, A4, A5)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps620c/) | 4.650.000đ
+- [Máy hủy tài liệu Silicon PS-3000C (Hủy vụn, 22 Tờ/lần, A4, A5)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps3000c/) | 7.690.000đ
+- [Máy hủy tài liệu Silicon PS-836C (Hủy sợi, 17 Tờ/lần, A4, A5)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps836c/) | 6.090.000đ
+- [Phần mềm Office Microsoft Home & Business 2024 ESD EP2-06604 (1 Thiết Bị, Vĩnh Viễn)](thiet-bi-van-phong/phan-mem-office-microsoft-home-business-2024-esd-ep206604/) | 5.500.000đ
+- [Cloud Key Gen2 SSD UniFi UCK-G2-SSD (Chưa nguồn)](thiet-bi-van-phong/cloud-key-gen2-ssd-unifi-uckg2ssd-chua-nguon/) | Liên Hệ
+- [Máy Hủy Tài Liệu HP W2010MC (Hủy Vụn, 10 Tờ A4/Lần, A4, A5, 20 Lít)](thiet-bi-van-phong/may-huy-tai-lieu-hp-w2010mc/) | 4.380.000đ
+- [Máy Chấm Công Khuôn Mặt RONALD JACK AI03F (5.000 Khuôn mặt, 5.000 Vân Tay, 500000 Lần Chấm Công, 2000mA, USB, WIFI, < 0.2 giây)](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-ai03f/) | 4.850.000đ
+- [Máy Scan Brother ADS-1800W (Quét 2 Mặt, 30ppm, ADF 20 tờ, Wifi)](thiet-bi-van-phong/may-scan-brother-ads1800w/) | 10.450.000đ
+- [Máy Hủy Giấy Bosser 220X (220mm, 52dB, 2,9x15mm, 13-15 tờ A4, 21L)](thiet-bi-van-phong/may-huy-giay-bosser-220x/) | 4.950.000đ
+- [Máy Hủy Giấy Bosser 240X (230mm, 58dB, 3,9x40mm, 23-25 tờ A4, 40L)](thiet-bi-van-phong/may-huy-giay-bosser-240x/) | 10.450.000đ
+- [Máy Hủy Tài Liệu Bingo C36 (220mm, 3x30mm, 12-14 tờ A4, 25L)](thiet-bi-van-phong/may-huy-tai-lieu-bingo-c36/) | 5.490.000đ
+- [Máy hủy tài liệu BINGO C35 (220mm, 2x12mm, 8-10 tờ A4, 20L)](thiet-bi-van-phong/may-huy-tai-lieu-bingo-c35/) | 4.939.000đ
+- [Máy Hủy Giấy Bingo C32 (220mm, 2x6mm, 7-8 towf A4, 20L)](thiet-bi-van-phong/may-huy-tai-lieu-bingo-c32/) | 5.100.000đ
+- [Camera Hội Nghị Kandao Meeting 360 độ (Camera 1920x1080, Micro 4m, Loa 5W, USB, Bluetooth, Wifi)](thiet-bi-van-phong/camera-hoi-nghi-kandao-meeting/) | 21.990.000đ
+- [Máy huỷ tài liệu Silicon PS-610C ( Vụn thành mảnh 4x50mm, 230mm 10 tờ/1 lần)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps-610c/) | 4.469.000đ
+- [Máy Hủy Tài Liệu Bingo C40CD (230mm, 3x40mm, 1-12 tờ A4, 22L)](thiet-bi-van-phong/may-huy-tai-lieu-bingo-c40cd/) | 4.539.000đ
+- [Máy huỷ tài liệu Silicon PS-800CN (Vụn 4x30mm, 230mm, 8tờ/1 lần)](thiet-bi-van-phong/may-huy-tai-lieu-gia-re-silicon-ps-800cn/) | 2.729.000đ
+- [Camera hội Nghị Kandao Meeting 360 Pro (Camera 1920x1080, Micro 5.5m, Loa 5W, Kết Nối USB, Wifi, Bluetooth)](thiet-bi-van-phong/camera-hoi-nghi-kandao-meeting-360-pro/) | 24.500.000đ
+- [Máy Hủy Tài Liệu Bingo C30 (220mm, 2x10mm, 5-6 tờ A4, 15L)](thiet-bi-van-phong/may-huy-giay-bingo-c30/) | 3.890.000đ
+- [Máy hủy tài liệu Silicon PS-8900C (34 lít, 18 tờ/ 1 lần, màn hình LED)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps-8900c/) | 8.890.000đ
+- [Webcam Logitech BRIO 500 1080p FHD (60 FPS/ FHD/ USB Type-C)](thiet-bi-van-phong/webcam-logitech-brio-500-1080p-fhd/) | 2.950.000đ
+- [Máy hủy tài liệu ZIBA HC-52 (Vụn thành mảnh 3x30mm, Chống ồn)](thiet-bi-van-phong/may-huy-tai-lieu-ziba-hc-52/) | 6.000.000đ
+- [Máy hủy tài liệu ZIBA HC-27 (220mm, 3x16mm, 6 tờ A4, 15L)](thiet-bi-van-phong/may-huy-tai-lieu-ziba-hc-27/) | 2.950.000đ
+- [Máy chiếu Epson EB-U50 (3LCD, 3700lm, WUXGA, 16,000:1, Lamp 10.000h, Wifi, LAN)](thiet-bi-van-phong/may-chieu-epson-eb-u50/) | 32.350.000đ
+- [Máy Scan Fujitsu SP-1125N (25ppm, Scan 2 mặt, USB, Lan)](thiet-bi-van-phong/may-scan-fujitsu-sp-1125n/) | 10.650.000đ
+- [Máy chiếu Panasonic PT-VX610 (LCD, 5.500lm, 16,000:1, 1024 x 768 pixels, Lamp 5.000h, Speaker 10W)](thiet-bi-van-phong/may-chieu-panasonic-ptvx610/) | 29.850.000đ
+- [Máy chiếu LCD Panasonic PT-VX430 (4.500 lumens, Lens 1.6x, 1024 x 768 pixels, Lamp 5000h)](thiet-bi-van-phong/may-chieu-lcd-panasonic-ptvx430/) | 25.600.000đ
+- [Máy chiếu LCD Panasonic PT-LB386 (3.800 lumens, LCD, XGA, Lamp 10.000h, 1024 x 768 pixels, Lens 1.2x)](thiet-bi-van-phong/may-chieu-lcd-panasonic-pt-lb386/) | 15.990.000đ
+- [Thiết bị hội nghị truyền hình Grandstream GVC3210 (4K Android Video Conferencing End Point)](thiet-bi-van-phong/thiet-bi-hoi-nghi-truyen-hinh-grandstream-gvc3210-4k-android-video-conferencing-end-point/) | 27.900.000đ
+- [Tai nghe Jabra Biz 1100 USB Duo](thiet-bi-van-phong/tai-nghe-jabra-biz-1100-usb-duo/) | 1.050.000đ
+- [Máy in hóa đơn ATP 58T (máy in bill nhiệt)](thiet-bi-van-phong/may-in-hoa-don-atp-58t-may-in-bill-nhiet/) | 900.000đ
+- [Máy scan Epson DS-360W (Sheet-fed, 2 mặt, Pin, Mobile app, USB & Wifi, 25ppm, ADF 20 tờ)](thiet-bi-van-phong/may-scan-epson-ds360w/) | 9.639.000đ
+- [Máy in hóa đơn Xprinter XP-K200L (USB + LAN) Chính Hãng](thiet-bi-van-phong/may-in-hoa-don-xprinter-xp-k200l-usb-wifi-chinh-hang/) | 1.490.000đ
+- [Webcam Logitech C925E (1080p/30fps, Lấy Nét Tự Động, Phạm Vi 1m, 1.2x, USB-A)](thiet-bi-van-phong/webcam-logitech-c925e/) | 2.589.000đ
+- [Máy In Hóa Đơn Epson TM-m30III - C31CK50301 (USB, LAN, Type C Tablet POS Receipt Printer, White)](thiet-bi-van-phong/may-in-hoa-don-epson-tmm30iii-c31ck50301/) | 7.990.000đ
+- [PIN sạc AA Energizer 2300MAH NH15ERP2](thiet-bi-van-phong/pin-sac-aa-energizer-2300mah-nh15erp2/) | 250.000đ
+- [Máy chiếu đa năng ViewSonic LS860WU (0.48 inch, WUXGA, 5.000 ANSI Lumens, 20.000 giờ, 60 – 200 inch, 1.04 – 3.83 m)](thiet-bi-van-phong/may-chieu-da-nang-viewsonic-ls860wu/) | 69.000.000đ
+- [Camera hội nghị Huain HY-DH10U](thiet-bi-van-phong/camera-hoi-nghi-huain-hydh10u/) | 9.600.000đ
+- [Ruy băng PLQ -50M C13S015592 (1 hộp 3 cuộn)](thiet-bi-van-phong/ruy-bang-plq-50m-c13s015592-1-hop-3-cuon/) | 1.250.000đ
+- [Máy in mã vạch TPL TD-402S (203 DPI, 152 mm/s, USB, Ethernet, Bluetooth, WiFi)](thiet-bi-van-phong/may-in-ma-vach-tpl-td402s/) | 1.595.000đ
+- [Máy hủy tài liệu MAGITECH XM-300C (Vụn 4x30mm, 32 tờ/lần, 3.5m/phút, khe 310mm, 115L)](thiet-bi-van-phong/may-huy-tai-lieu-magitech-xm300c/) | 42.390.000đ
+- [Máy hủy tài liệu Silicon PS-880C (Hủy vụn, 17 Tờ/lần, A4, A5)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps880c-huy-vun-17-tolan-a4-a5/) | 7.490.000đ
+- [Máy hủy tài liệu Silicon PS-2200C (Hủy sợi, 16 Tờ/lần, A4, A5)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps2200c/) | 4.750.000đ
+- [Máy hủy tài liệu MAGITECH DM-300M (Hủy vụn, 15 Tờ/lần, A4, A5, 38 Lít)](thiet-bi-van-phong/may-huy-tai-lieu-magitech-dm300m/) | 7.450.000đ
+- [Máy hủy tài liệu Silicon PS-915LCD (Hủy vụn, 15 tờ/ 1 lần, 230mm, 21 Lít)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps915lcd/) | 5.095.000đ
+- [Máy hủy tài liệu Silicon PS-3000M (Hủy vụn, 15 Tờ/lần, A4, A5)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps3000m/) | 6.950.000đ
+- [Máy hủy tài liệu MAGITECH DM-300C (Hủy vụn, 20-22 Tờ/lần, A4, A5, 38 Lít)](thiet-bi-van-phong/may-huy-tai-lieu-magitech-dm300c/) | 7.990.000đ
+- [Máy hủy tài liệu Silicon PS-650C (Hủy vụn, 10 Tờ/lần, A4, A5)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps650c/) | 4.450.000đ
+- [Máy Scan Canon DR-C240 (2 Mặt, 45ppm, ADF 60 Tờ, USB)](thiet-bi-van-phong/may-scan-canon-drc240/) | 16.690.000đ
+- [Máy Chiếu Viewsonic M2e (1000 LED lm, 1920x1080 Full HD, 3000000:1, Loa 3W Cube x2)](thiet-bi-van-phong/may-chieu-viewsonic-m2e/) | 16.490.000đ
+- [Máy Chiếu Viewsonic M2 (1200 LED Lumens, 1920x1080 Full HD, 3000000:1)](thiet-bi-van-phong/may-chieu-viewsonic-m2/) | 18.590.000đ
+- [Máy Chiếu Viewsonic PX701HDH (3500lm, 1920x1080, 12000:1, Lamp 5000h, Zoom 1.1x, Loa 10W)](thiet-bi-van-phong/may-chieu-viewsonic-px701hdh-3500lm-1920x1080-120001-lamp-5000h-zoom-11x-loa-10w/) | 17.590.000đ
+- [Máy Chiếu Acer Vero PL2520i (DLP, 4000lm, 3840 x 2160, Zoom 2x, Speaker 15W, Lamp Laser 5000h)](thiet-bi-van-phong/may-chieu-acer-vero-pl2520i/) | Liên Hệ
+- [Máy Chiếu Acer P1386WHN (DLP, 3600lm, 1920 x 1200, Zoom 2x, Speaker 16W, Lamp 5000h)](thiet-bi-van-phong/may-chieu-acer-p1386whn/) | Liên Hệ
+- [Máy Chiếu Acer P1357Wi (DLP, 4800 lm, 1920 x 1200, Zoom 2x, Speaker 10W)](thiet-bi-van-phong/may-chieu-acer-p1357wi-dlp-4800-lm-1920-x-1200-zoom-2x-speaker-10w/) | Liên Hệ
+- [Máy Chiếu Acer H5386BDi (DLP, 4500 lm, 1920 x 1200, Zoom 2x, Không Dây)](thiet-bi-van-phong/may-chieu-acer-h5386bdi/) | 15.290.000đ
+- [Máy Chiếu Acer P1257i (DLP, 4800 lm, 1920 x 1200, Zoom 2x, Speaker 10W)](thiet-bi-van-phong/may-chieu-acer-p1257i-dlp-4800-lm-1920-x-1200-zoom-2x-speaker-10w/) | Liên Hệ
+- [Máy Chiếu Acer P5330W (DLP, 4500 lm, 1920 x 1200, Zoom 2x, Speaker 16W)](thiet-bi-van-phong/may-chieu-acer-p5330w/) | Liên Hệ
+- [Máy Chiếu Panasonic PT-LW376 (3,600 lumens, Lens 1.2x, 1280 x 800 pixels, Lamp 10.000h)](thiet-bi-van-phong/may-chieu-panasonic-pt-lw376/) | 19.490.000đ
+- [Máy hủy tài liệu Bingo C45CD (230mm, 2x10mm, 8-10 Tờ A4, 23L)](thiet-bi-van-phong/may-huy-tai-lieu-bingo-c45cd/) | 6.049.000đ
+- [Loa hội nghị Jabra Speak2 75 MS/ UC (Thay Thế 710 MS/UC)](thiet-bi-van-phong/loa-hoi-nghi-Jabra-speak2-75-ms-uc/) | 8.350.000đ
+- [Loa hội nghị Jabra Speak2 55 MS/ UC](thiet-bi-van-phong/loa-hoi-nghi-jabra-speak2-55-ms-uc/) | 4.150.000đ
+- [Loa hội nghị Jabra Speak2 40 MS/ UC](thiet-bi-van-phong/loa-hoi-nghi-jabra-speak2-40-ms-uc/) | 3.850.000đ
+- [Máy chiếu Epson EB-2165W](thiet-bi-van-phong/may-chieu-epson-eb-2165w/) | 42.590.000đ
+- [Máy chiếu Epson EB-2255U (3LCD, 5000lm, WUXGA 1920 x 1200, 15,000:1, Lamp 5.000h, Speaker 16W, LAN, Wifi)](thiet-bi-van-phong/may-chieu-epson-eb-2255u/) | 45.490.000đ
+- [Máy chiếu Epson EB-W50](thiet-bi-van-phong/may-chieu-epson-ebw50/) | 21.790.000đ
+- [Máy chiếu LCD Panasonic PT-VW360 (4,000 lumens, Lens 1.6x, 1280 x 800 pixels, Lamp 5.000h)](thiet-bi-van-phong/may-chieu-lcd-panasonic-pt-vw360/) | 20.950.000đ
+- [Máy scan HP ScanJet Enterprise Flow N7000 snw1 6FW10A (ADF 80 tờ, 2 mặt, 75 ppm, LAN, Wifi)](thiet-bi-van-phong/may-quet-hp-scanjet-enterprise-flow-n7000-snw1-6fw10a/) | 28.690.000đ
+- [Thiết bị hội nghị Logitech Rally Bar Mini](thiet-bi-van-phong/thiet-bi-hoi-nghi-logitech-rally-bar-mini/) | 79.000.000đ
+- [Giấy in A3/ A4/ A5 Double A 70gsm (500 Tờ)](thiet-bi-van-phong/giay-in-a3-a4-a5-double-a-70gsm/) | 95.000đ
+- [Giấy in A3/ A4/ A5 Double A 80gsm (500 Tờ)](thiet-bi-van-phong/giay-in-a3-a4-a5-double-a-80gsm/) | 107.000đ
+- [Máy chiếu Viewsonic M1 mini Plus (Kết nối Wifi, Bluetooth)](thiet-bi-van-phong/may-chieu-viewsonic-m1-mini-plus/) | 6.300.000đ
+- [Máy Scan Canon DR C225 II (2 mặt, 25ppm, USB, ADF 30 tờ)](thiet-bi-van-phong/may-scan-canon-dr-c225-ii/) | 8.490.000đ
+- [Máy Scan Di Động Epson ES-50 (A4, ADF 1 Tờ, USB, 5,5s/ tờ)](thiet-bi-van-phong/may-scan-epson-es50/) | 5.439.000đ
+- [Máy in nhiệt EPSON TM-T82II - LAN](thiet-bi-van-phong/may-in-nhiet-epson-tmt82ii-lan/) | 4.249.000đ
+- [Máy in nhiệt EPSON TM-T82II - USB](thiet-bi-van-phong/may-in-nhiet-epson-tm-t82ii-usb/) | 3.549.000đ
+- [Máy hủy tài liệu Nikatei PS-780C (Hủy vụn, 14 tờ, 32 lít, 55 dB)](thiet-bi-van-phong/may-huy-tai-lieu-nikatei-ps780c/) | 4.740.000đ
+- [Máy hủy tài liệu WINDORA S41CD (Hủy vụn, 12-15 tờ, 23 lít, A4/A5)](thiet-bi-van-phong/may-huy-tai-lieu-windora-s41cd/) | 6.490.000đ
+- [Máy hủy tài liệu WINDORA S55CD (Hủy siêu vụn, 8-12 tờ, 23 lít, <47 dB)](thiet-bi-van-phong/may-huy-tai-lieu-windora-s55cd/) | 4.990.000đ
+- [Máy Hủy WINDORA S60CD (Hủy vụn, 17-21 tờ, 31 Lít, <50 dB)](thiet-bi-van-phong/may-huy-windora-s60cd/) | 9.900.000đ
+- [Máy chiếu Epson EB-2065 (XGA, LAN, Wi-Fi, 5500 lm, 4001 Lumens, 30 - 300 inch)](thiet-bi-van-phong/may-chieu-epson-eb2065/) | 40.590.000đ
+- [Máy Scan Epson DS-1760WN (Hai Mặt, A4, ADF, USB 2.0, LAN, WIFI)](thiet-bi-van-phong/may-scan-epson-ds1760wn/) | Liên Hệ
+- [Máy Scan Epson WorkForce DS-1730 (Hai Mặt, A4, A5, ADF, USB)](thiet-bi-van-phong/may-scan-epson-workforce-ds1730/) | Liên Hệ
+- [Máy Scan Plustek SmartOffice S30 (Hai Mặt, A3, A4, ADF, USB)](thiet-bi-van-phong/may-scan-plustek-smartoffice-s30/) | Liên Hệ
+- [Máy Scan Plustek SmartOffice PT440 (Hai Mặt, A4, A5, ADF, USB)](thiet-bi-van-phong/may-scan-plustek-smartoffice-pt440/) | 16.790.000đ
+- [Máy Scan Plustek OpticSlim OS1680 (A3, A4, USB, 1200 dpi)](thiet-bi-van-phong/may-scan-plustek-opticslim-os1680/) | 13.990.000đ
+- [Máy Scan Plustek SmartOffice DS68 (Hai Mặt, A3, A4, ADF, USB)](thiet-bi-van-phong/may-scan-plustek-smartoffice-ds68/) | Liên Hệ
+- [Máy Scan Plustek SmartOffice S60 (Hai Mặt, ADF, A3, A4, USB)](thiet-bi-van-phong/may-scan-plustek-smartoffice-s60/) | Liên Hệ
+- [Máy Scan Plustek eScan A450 Pro (Hai Mặt, ADF, A4, A5, LAN, WIFI)](thiet-bi-van-phong/may-scan-plustek-escan-a450-pro/) | Liên Hệ
+- [Máy Scan Plustek SmartOffice PT800 (Hai Mặt, ADF, A4, A5, USB)](thiet-bi-van-phong/may-scan-plustek-smartoffice-pt800/) | Liên Hệ
+- [Máy Scan Plustek SmartOffice PT2160 (Hai Mặt, ADF, A4, A5, USB)](thiet-bi-van-phong/may-scan-plustek-smartoffice-pt2160/) | Liên Hệ
+- [Máy Scan Plustek SmartOffice PS456U Plus (Hai Mặt, ADF, A4, A5, USB)](thiet-bi-van-phong/may-scan-plustek-smartoffice-ps456u-plus/) | Liên Hệ
+- [Máy Scan Plustek Smart Office PN30U (Hai Mặt, A4, A5, ADF, USB, LAN)](thiet-bi-van-phong/may-scan-plustek-smart-office-pn30u/) | 12.990.000đ
+- [Máy Scan Plustek PS30U (A4, A5, Đảo mặt, ADF, USB)](thiet-bi-van-phong/may-scan-plustek-ps30u-a4-a5-dao-mat-adf-usb/) | 11.990.000đ
+- [Máy Scan Plustek SmartOffice PS188 (Scan Hai Mặt, 600 dpi, ADF, A4, A5, USB 2.0)](thiet-bi-van-phong/may-scan-plustek-smartoffice-ps188/) | 9.990.000đ
+- [Máy Scan Plustek MobileOffice AD470 (Scan 2 mặt, A4, A5, USB 2.0, ADF)](thiet-bi-van-phong/may-scan-plustek-mobileoffice-ad470/) | 6.990.000đ
+- [Máy Scan Plustek SmartOffice PL3135S (Scan 2 mặt, A4, A5, ADF, USB)](thiet-bi-van-phong/may-scan-plustek-smartoffice-pl3135s/) | 12.990.000đ
+- [Máy Scan Plustek SmartOffice PL3260 (Quét 2 Mặt, ADF, A4, A5, USB 2.0)](thiet-bi-van-phong/may-scan-plustek-smartoffice-pl3260/) | 10.590.000đ
+- [Máy kiểm kho Zebra TC22 (New 2025)](thiet-bi-van-phong/may-kiem-kho-zebra-tc22-new-2025/) | 13.250.000đ
+- [Webcam AI WC20X2C - 2 camera hỗ trợ tracking](thiet-bi-van-phong/webcam-ai-wc20x2c-2-camera-ho-tro-tracking/) | 20.890.000đ
+- [Bộ thiết bị loa hội nghị không dây Grandstream GAU7](thiet-bi-van-phong/bo-thiet-bi-loa-hoi-nghi-khong-day-grandstream-gau7/) | 12.050.000đ
+- [Máy hủy tài liệu Magitech XM-200C (Vụn 4x30mm, 28 tờ/lần, 3m/phút, 80L, chống ồn <55dB)](thiet-bi-van-phong/may-huy-tai-lieu-magitech-xm200c/) | 29.510.000đ
+- [Máy hủy tài liệu Magitech XM-200S (Hủy sợi 4mm, 35 tờ/lần, 80L, 3.0 m/phút, Hủy CD & Thẻ Từ)](thiet-bi-van-phong/may-huy-tai-lieu-magitech-xm200s/) | 22.990.000đ
+- [Máy chiếu laser Epson EB-L260F (4600Lumens, FHD 1080p, Wifi, 20.000h)](thiet-bi-van-phong/may-chieu-laser-epson-ebl260f/) | Liên Hệ
+- [Máy Ép Plastic Bosser DYNAMIC 330LED](thiet-bi-van-phong/may-ep-plastic-bosser-dynamic-330led/) | 3.490.000đ
+- [Máy Chiếu Optoma PX480 (4800 Ansi Lumens, XGA, 50.000:1, 18.000 giờ)](thiet-bi-van-phong/may-chieu-optoma-px480/) | Liên Hệ
+- [Phần Mềm Office Microsoft Home 2024 EP2-06811 (1 thiết bị, Vĩnh viễn)](thiet-bi-van-phong/phan-mem-office-microsoft-home-2024-ep206811-1-thiet-bi-vinh-vien/) | 2.990.000đ
+- [Phần mềm Office Microsoft Home 2024 ESD EP2-06796 (1 thiết bị, Vĩnh viễn)](thiet-bi-van-phong/phan-mem-office-microsoft-home-2024-esd-ep206796/) | 2.990.000đ
+- [Phần mềm Office Microsoft 365 Personal QQ2-01896 (1 người, 5 thiết bị, 12 tháng)](thiet-bi-van-phong/phan-mem-office-microsoft-365-personal-qq201896/) | 1.640.000đ
+- [Phần mềm Office Microsoft 365 Family 6GQ-01896 (6 người, 30 thiết bị, 12 tháng)](thiet-bi-van-phong/phan-mem-office-microsoft-365-family-6gq01896/) | 1.940.000đ
+- [Microsoft 365 Family AllLng Sub PK Lic 1YR Online APAC EM C2R NR 6GQ-00083 (sản phẩm dành cho người dùng cá nhân)](thiet-bi-van-phong/microsoft-365-family-alllng-sub-pk-lic-1yr-online-apac-em-c2r-nr-6gq00083/) | 1.790.000đ
+- [Webcam Logitech MX BRIO 705](thiet-bi-van-phong/webcam-logitech-mx-brio-705/) | 4.490.000đ
+- [Bộ Chuyển Đổi USB Wi-Fi TP-Link T2U Plus (AC600) Băng Tần Kép](thiet-bi-van-phong/bo-chuyen-doi-usb-wifi-tplink-t2u-ac600/) | 290.000đ
+- [Webcam MX Brio UHD 4K (4K/30fps 3840x2160 pixel, Lấy nét tự động, Mic 1.2m, USB-C)](thiet-bi-van-phong/webcam-mx-brio-uhd-4k/) | 4.390.000đ
+- [Máy Hủy Giấy Bosser 310X (310mm, A3, 3,9x40mm, 60dB, 33-35 tờ A4, 100L)](thiet-bi-van-phong/may-huy-giay-bosser-310x/) | 30.939.000đ
+- [Máy Chiếu Viewsonic PX704HD (4000lm, 1080p Full HD, 22000:1, Lamp 4.000h, Loa 3W)](thiet-bi-van-phong/may-chieu-viewsonic-px704hd/) | 23.790.000đ
+- [Máy Chiếu Optoma UHZ65LV (DLP, 5000lm, UHD 3840x2160, 1.6x Zoom, 300.000:1, Lamp Laser 30.000h)](thiet-bi-van-phong/may-chieu-optoma-uhz65lv/) | 126.990.000đ
+- [Máy Chiếu Optoma ZH507 (DLP, 5500lm, Full HD 1920x1080, 1.6x Zoom, 300.000:1, Lamp DuraCore Laser 30.000h)](thiet-bi-van-phong/may-chieu-optoma-zh507-dlp-5500lm-full-hd-1920x1080-16x-zoom-3000001-lamp-duracore-laser-30000h/) | Liên Hệ
+- [Máy Chiếu Optoma EH512 (DLP, 5000lm, Full HD 1920x1080)](thiet-bi-van-phong/may-chieu-optoma-eh512-dlp-5000lm-full-hd-1920x1080/) | 40.990.000đ
+- [Máy Chiếu Optoma UHD35+ (DLP, 4000lm, UHD 3840x2160, Zoom 1.1, 1,200,000:1, Lamp 4000h, Speaker 10W)](thiet-bi-van-phong/may-chieu-optoma-uhd35/) | 38.790.000đ
+- [Máy Chiếu Optoma EH412 (DLP, 4500lm, Full HD 1920x1080, Zoom 1.3, Lamp 4000h, Speaker 10W)](thiet-bi-van-phong/may-chieu-optoma-eh412/) | 29.790.000đ
+- [Máy Chiếu Optoma ZH350 (DLP, 3600lm, Full HD 1920x1080, Zoom 1.1x, Lamp Laser 30.000h)](thiet-bi-van-phong/may-chieu-optoma-zh350/) | Liên Hệ
+- [Máy Chiếu Optoma HD30HDR (DLP, 3800lm, Full HD 1920x1080, Zoom 1.1x, 50.000:1, Speaker 10W, Lamp 4000h)](thiet-bi-van-phong/may-chieu-optoma-hd30hdr/) | 23.890.000đ
+- [Máy Chiếu Panasonic PT-VW540 (LCD, 5.500 lumens, WXGA1280 x 800 pixels, 16,000:1, Lamp 5.000h, Speaker 10W)](thiet-bi-van-phong/may-chieu-panasonic-vw540/) | 30.990.000đ
+- [Máy Chiếu Panasonic PT-VW545N (LCD, 5.500 lumens, WXGA 1280 x 800 pixels, 16,000:1, Lamp 5.000h, Speaker 10W)](thiet-bi-van-phong/may-chieu-panasonic-ptvw545n-lcd-5500-lumens-wxga-1280-x-800-pixels-160001-lamp-5000h-speaker-10w/) | 42.990.000đ
+- [Máy Chiếu Panasonic PT-VX615N (LCD, 5,500 lumens, XGA 1024 x 768 pixels, 16,000:1, Lamp 5.000h, Speaker 10W)](thiet-bi-van-phong/may-chieu-panasonic-pt-vx615n/) | 40.990.000đ
+- [Máy Chiếu Panasonic PT-MZ880 (7.000 lumens, Lens 1.6x, WUXGA 1920 x 1200 pixels)](thiet-bi-van-phong/may-chieu-panasonic-pt-mz880/) | 160.900.000đ
+- [Máy Chiếu Panasonic PT-MZ780 (7.000 lumens, Lens 1.6x, WUXGA 1920 x 1200 pixels)](thiet-bi-van-phong/may-chieu-panasonic-pt-mz780/) | 155.900.000đ
+- [Máy Chiếu Panasonic PT-VMZ51S (5.200 lumens, Lens 1.6x, WUXGA 1920 x 1200 pixels, Lamp 20.000h)](thiet-bi-van-phong/may-chieu-panasonic-pt-vmz51s/) | 61.090.000đ
+- [Máy Chiếu Panasonic PT-VMZ51 (5.200 lumens, Lens 1.6x, WUXGA 1920 x 1200 pixels, Lamp 20.000h)](thiet-bi-van-phong/may-chieu-panasonic-pt-vmz51/) | 62.490.000đ
+- [Máy Chiếu Panasonic PT-VMZ50 (5.000 lumens, Lens 1.6x, 1920 x 1200 pixels, Lamp 20.000h)](thiet-bi-van-phong/may-chieu-panasonic-pt-vmz50/) | 59.900.000đ
+- [Máy Chiếu Panasonic PT-VZ580 (5.000 lumens, Lens 1.6x, 1920 x 1200 pixels, Lamp 5.000h)](thiet-bi-van-phong/may-chieu-panasonic-pt-vz580/) | 53.900.000đ
+- [Phần Mềm Win Pro FPP 11 64-bit All Lng PK Lic Online DwnLd NR FQC-10572](thiet-bi-van-phong/phan-mem-win-pro-fpp-11-64bit-all-lng-pk-lic-online-dwnld-nr-fqc10572/) | 4.990.000đ
+- [Phần Mềm Win HOME FPP 11 64-bit All Lng PK Lic Online DwnLd NR KW9-00664](thiet-bi-van-phong/phan-mem-win-home-fpp-11-64bit-all-lng-pk-lic-online-dwnld-nr-kw900664/) | 3.350.000đ
+- [Phần Mềm Microsoft 365 Personal AllLng Sub PKLic 1YR Online APAC EM C2R NR QQ2-00003 (1user, 3 thiết bị, oneDrive 1 TB)](thiet-bi-van-phong/phan-mem-microsoft-365-personal-alllng-sub-pklic-1yr-online-apac-em-c2r-nr-qq200003-1user-3-thiet-bi-onedrive-1-tb/) | 1.690.000đ
+- [Phần Mềm Win Pro for Wrkstns 11 64Bit Eng Intl 1pk DSP OEI DVD HZV-00101](thiet-bi-van-phong/phan-mem-win-pro-for-wrkstns-11-64bit-eng-intl-1pk-dsp-oei-dvd-hzv00101/) | 6.990.000đ
+- [Phần mềm Win Home 11 64Bit Eng Intl 1pk DSP OEI DVD KW9-00632](thiet-bi-van-phong/phan-mem-win-home-11-64bit-eng-intl-1pk-dsp-oei-dvd-kw900632/) | 3.250.000đ
+- [Phần Mềm Win 11 Pro Bản Quyền 64Bit Eng Intl 1pk DSP OEI DVD FQC-10528 (Dùng Cho Máy Mới)](thiet-bi-van-phong/phan-mem-win-11-pro-ban-quyen-64bit-eng-intl-1pk-dsp-oei-dvd-fqc10528/) | 4.500.000đ
+- [Máy Scan Epson DS-C330 (A4, 30ppm, 2 mặt, ADF 20 tờ, USB)](thiet-bi-van-phong/may-scan-epson-dsc330-a4-30ppm-2-mat-adf-20-to-usb/) | 6.250.000đ
+- [Máy Chiếu Gần Viewsonic X2-4K Thông Minh (4K 3840x2160, LED, HDR, 240Hz, 4.2ms)](thiet-bi-van-phong/may-chieu-gan-viewsonic-x2-4k/) | 49.000.000đ
+- [Máy Chiếu Viewsonic X1-4K (Led, 4K 3840x2160, 1.3X, 4.2ms, 2900)](thiet-bi-van-phong/may-chieu-viewsonic-x1-4k/) | 45.950.000đ
+- [Thiết bị hội nghị Logitech Rally Plus](thiet-bi-van-phong/thiet-bi-hoi-nghi-logitech-rally-plus/) | 99.390.000đ
+- [Thiết bị hội nghị Logitech Rally Bar](thiet-bi-van-phong/thiet-bi-hoi-nghi-logitech-rally-bar/) | 114.990.000đ
+- [Webcam Logitech Brio 305](thiet-bi-van-phong/webcam-logitech-brio-305/) | 1.490.000đ
+- [Máy In Nhãn Brother PT-D610BT (QWERTY, 20 Ký Tự & 2 Dòng, 180 dpi, 30mm/s, USB 2.0, Bluetooth, Thay thế Brother PT-D600)](thiet-bi-van-phong/may-in-nhan-brother-ptd610bt/) | 4.500.000đ
+- [Máy Chấm Công Vân Tay Ronald Jack 9300Pro](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-9300pro/) | 2.100.000đ
+- [Máy Scan Kodak ALARIS S2050 (50ppm, 6000ppd, A4, USB)](thiet-bi-van-phong/may-scan-kodak-alaris-s2050/) | 26.990.000đ
+- [Giấy In Ảnh 1 Mặt A3 (Định Lượng 135gsm, 180gsm, 210gsm, 230gsm)](thiet-bi-van-phong/giay-in-anh-1-mat-a3-dinh-luong-135gsm-180gsm-210gsm-230gsm/) | 69.000đ
+- [Giá Đỡ Để Bàn Desk Bracket Hiệu Wanbo (Thép SPCC, 60cm - 170cm, 3 chân, 700g)](thiet-bi-van-phong/gia-do-de-ban-desk-bracket-hieu-wanbo/) | 250.000đ
+- [Chân Đế Máy Chiếu Wanbo Điều Chỉnh Cao 60 - 170Cm 3 Chân (Cho T2, T6, X1)](thiet-bi-van-phong/chan-de-may-chieu-wanbo/) | 490.000đ
+- [Máy Chiếu Mini Vimgo Projector P10 (Android 9.0, 1080P, 1+8G, Electrical Focus)](thiet-bi-van-phong/may-chieu-mini-vimgo-projector-p10/) | 2.990.000đ
+- [Máy Chiếu Mini Wanbo Projector T4 (1G+16G, Auto Forcus, 2x5W Dolby DTS, Full HD)](thiet-bi-van-phong/wanbo-projector-t4/) | 3.390.000đ
+- [Máy Chiếu Mini Wanbo Projector T6R Max (Android 9.0, 1080P, 2+16G, Auto Focus)](thiet-bi-van-phong/wanbo-projector-t6r-max/) | 5.590.000đ
+- [Máy Chiếu Mini Wanbo Projector TT (Linux 1G+8G, 1080, Auto Focus)](thiet-bi-van-phong/wanbo-projector-tt/) | 4.990.000đ
+- [Máy Chiếu Mini Wanbo Projector T2 Max (Android 9.0, 1GB+16G, 1080P, EU)](thiet-bi-van-phong/wanbo-projector-t2-max/) | 2.990.000đ
+- [Bộ Phát Wifi Vô Tuyến Rocket M5AC-Lite (R5AC-Lite, kèm PoE)](thiet-bi-van-phong/bo-phat-wifi-vo-tuyen-rocket-m5ac-lite/) | 4.950.000đ
+- [Bộ Phát Wifi Vô Tuyến PowerBeam 5AC Gen2 (PBE-5AC-Gen2 (kèm POE)](thiet-bi-van-phong/bo-phat-wifi-vo-tuyen-powerbeam-5ac-gen2/) | 4.539.000đ
+- [Bộ Phát Wifi Vô Tuyến LiteBeam 5AC Gen2 (LBE-5AC-Gen2 kèm POE 24v)](thiet-bi-van-phong/bo-phat-wifi-vo-tuyen-litebeam-5ac-gen2/) | 2.890.000đ
+- [Máy Hủy Tài Liệu Bingo Elegant (240mm, 3x20mm, 16-19 tờ A4, 25L)](thiet-bi-van-phong/may-huy-tai-lieu-bingo-elegant/) | 8.090.000đ
+- [Bộ lưu điện UPS Santak C2KS LCD (2000VA, 1800W, 4 ổ chuẩn IEC320-10A, True sine-wave)](thiet-bi-van-phong/bo-luu-dien-ups-santak-c2ks-lcd/) | 14.890.000đ
+- [Bộ lưu điện UPS Santak C1KS LCD (1000VA, 900W, ổ cắm chuẩn IEC320, 3 ổ chuẩn IEC320-10A)](thiet-bi-van-phong/bo-luu-dien-ups-santak-c1ks-lcd/) | 8.890.000đ
+- [Bộ lưu điện UPS Santak C6K LCD (6000VA/5400KW)](thiet-bi-van-phong/bo-luu-dien-santak-c6k-lcd/) | 38.890.000đ
+- [Bộ lưu điện UPS ARES AR-MP1KS (1000VA/1000W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar-mp1ks/) | 8.950.000đ
+- [Bộ lưu điện UPS Santak C3K LCD (3000VA /2700W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-c3k-lcd/) | 16.439.000đ
+- [Bộ lưu điện UPS ARES AR610 (1000VA/800W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar610/) | 4.490.000đ
+- [Bộ lưu điện APC Smart-UPS SMT1500I (1500VA/1000W)](thiet-bi-van-phong/bo-luu-dien-apc-smart-ups-smt1500i/) | 13.799.000đ
+- [Bộ lưu điện Santak C1K LCD Online (1 KVA / 0,9 KW)](thiet-bi-van-phong/bo-luu-dien-santak-c1k-lcd/) | 8.850.000đ
+- [Bộ lưu điện UPS ARES AR2200 (2000VA 1200W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar2200/) | 4.390.000đ
+- [Máy in tem mã vạch TSC MH641 (Khổ 104, RS-232, SB 2.0, LAN, USB host)](thiet-bi-van-phong/may-in-tem-ma-vach-tsc-mh641/) | 41.400.000đ
+- [Thiết bị hội nghị truyền hình Jabra PanaCast 50 (4K 3840x1080 30fps, 3xCamera, Zoom 6x, Microphone x8, USB, Bluetooth)](thiet-bi-van-phong/thiet-bi-hoi-nghi-truyen-hinh-jabra-panacast-50/) | 34.790.000đ
+- [Máy Chiếu Viewsonic M2W](thiet-bi-van-phong/may-chieu-viewsonic-m2w/) | 21.890.000đ
+- [Máy Chiếu Viewsonic M1 PRO](thiet-bi-van-phong/may-chieu-viewsonic-m1-pro/) | 18.590.000đ
+- [Máy chiếu Viewsonic PG603X](thiet-bi-van-phong/may-chieu-viewsonic-pg603x/) | 14.190.000đ
+- [Máy chiếu Viewsonic X1 (Led, Full HD, 3100 Lumens, Wi-Fi)](thiet-bi-van-phong/may-chieu-viewsonic-x1/) | 31.880.000đ
+- [Máy chiếu ViewSonic X2 (Led, Full HD, 3100 (Lumen LED), tuổi thọ 30000 giờ)](thiet-bi-van-phong/may-chieu-viewsonic-x2/) | 34.300.000đ
+- [Máy hủy tài liệu ZIBA PC PRO-30 (Máy hủy tài liệu A3/A4 miệng cắt 330 mm, Cảm ứng)](thiet-bi-van-phong/may-huy-tai-lieu-ziba-pc-pro-30/) | 44.875.000đ
+- [Máy hủy tài liệu ZIBA PC-PRO-24 (Máy hủy tài liệu A3/A4 miệng cắt 310 mm, Cảm ứng)](thiet-bi-van-phong/may-huy-tai-lieu-ziba-pc-pro-24/) | 26.650.000đ
+- [Máy hủy tài liệu ZIBA PC-415CD (Vụn thành mảnh 2x10mm, Chống ồn)](thiet-bi-van-phong/may-huy-tai-lieu-ziba-pc-415cd/) | 9.150.000đ
+- [Máy quét mã vạch 2D Honeywell 1472G (Bluetooth)](thiet-bi-van-phong/may-quet-ma-vach-2d-honeywell-1472g-bluetooth/) | 6.390.000đ
+- [Máy quét Epson DS-770 (Scan 2 mặt, 45ppm, USB 3.0, 5000 trang/ Ngày)](thiet-bi-van-phong/may-quet-epson-ds-770/) | 15.190.000đ
+- [Máy chiếu Optoma PX390](thiet-bi-van-phong/may-chieu-optoma-px390/) | 10.590.000đ
+- [Máy scan Avision AD345G (2 mặt/ 60ppm/ ADF 50 tờ/ 10.000 tờ/ngày)](thiet-bi-van-phong/may-scan-avision-ad345g/) | Liên Hệ
+- [Máy đếm tiền CASHTA 2010UV](thiet-bi-van-phong/may-dem-tien-cashta-2010uv/) | 2.790.000đ
+- [Thiết bị máy tuần tra bảo vệ MITA 9000E (700.000 lần chấm/ 125khz/ 7.2V/ USB)](thiet-bi-van-phong/may-tuan-tra-bao-ve-mita-9000e/) | 3.150.000đ
+- [Máy in mã vạch Zebra TT Printer ZT510 203DPI / 300DPI](thiet-bi-van-phong/may-in-ma-vach-zebra-tt-printer-zt510-203dpi/) | 32.390.000đ
+- [Màn hình Dell cũ U2421H (Mới 90%)](thiet-bi-van-phong/man-hinh-dell-cu-u2421h-moi-90/) | 4.990.000đ
+- [Máy chiếu Epson EB-1785W 3LCD WXGA wireless projector](thiet-bi-van-phong/may-chieu-epson-eb-1785w/) | 37.390.000đ
+- [Máy chiếu Epson EB-W06 (3LCD, WXGA 1280 x 800, 16,000:1, Lamp 6.000h, Wifi)](thiet-bi-van-phong/may-chieu-epson-eb-w06/) | 18.839.000đ
+- [Máy chiếu Epson EB-972](thiet-bi-van-phong/may-chieu-epson-eb-972/) | 20.890.000đ
+- [Máy Chấm Công Vân Tay Kiểm Soát Cửa GIGATA 879A](thiet-bi-van-phong/may-cham-cong-van-tay-giga-879a/) | 4.350.000đ
+- [Máy chấm công vân tay thẻ cảm ứng Wise Eye WSE-269](thiet-bi-van-phong/may-cham-cong-van-tay-the-cam-ung-Wise-Eye-WSE-269/) | 2.390.000đ
+- [Màn chiếu điện có Remote Dalite 300 inch (236 x 177 inch) Chính Hãng - Giá Rẻ](thiet-bi-van-phong/man-chieu-dien-co-remote-dalite-300-inch/) | 39.900.000đ
+- [Máy in tem nhãn mã vạch Godex G500 (Khổ 110mm/ 203 DPI)](thiet-bi-van-phong/may-in-tem-nhan-ma-vach-godex-g500/) | 4.790.000đ
+- [Máy in mã vạch Zebra ZD421 300dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-zd421-300dpi/) | 7.750.000đ
+- [Giấy In Ảnh 1 Mặt A4 (Định Lượng 115gsm, 135gsm, 160gsm, 180gsm, 210gsm, 230gsm)](thiet-bi-van-phong/giay-in-anh-epson-135gsm/) | 69.000đ
+- [Loa hội nghị Yealink MSpeaker II](thiet-bi-van-phong/loa-hoi-nghi-yealink-mspeaker-ii/) | 6.939.000đ
+- [Máy scan phẳng HP ScanJet Pro 3600 f1 20G06A (ADF 60 tờ, 2 mặt, 30ppm)](thiet-bi-van-phong/may-scan-hp-scanjet-pro-3600-f1/) | 15.500.000đ
+- [Máy Scan Brother ADS-3600W (2 mặt, USB, LAN, NFC, Wifi, ADF 50 tờ, 50 ppm)](thiet-bi-van-phong/may-scan-brother-ads-3600w/) | 28.350.000đ
+- [Máy Scan Brother DS-640 (Scan/ USB) Chính Hãng- Giá Rẻ](thiet-bi-van-phong/may-scan-brother-ds-640/) | 3.990.000đ
+- [Máy in Canon MF241d cũ -Còn bảo hành](thiet-bi-van-phong/may-in-cu-canon-mf241d/) | 3.990.000đ
+- [Điện thoại hội nghị Yealink CP965 (720×1280 pixel, Full-Duplex, Android 9.0, Ethernet, Wifi)](thiet-bi-van-phong/dien-thoai-hoi-nghi-yealink-cp965/) | Liên Hệ
+- [Microphone đa hướng Cisco CM-MIC-TABLE-J](thiet-bi-van-phong/microphone-da-huong-cisco-cm-mic-table-j/) | 10.990.000đ
+- [Máy scan Brother ADS-1700W (2 mặt, 25ppm, ADF 20 tờ, USB, Wifi)](thiet-bi-van-phong/may-scan-brother-1700W/) | Liên Hệ
+- [Tổng đài điện thoại  UCM6300A](thiet-bi-van-phong/tong-dai-dien-thoai-ucm6300a/) | 7.890.000đ
+- [Camera hội nghị yealink UVC86 (Zoom 12x, 8MP, 120° DFOV, USB)](thiet-bi-van-phong/camera-hoi-nghi-yealink-uvc86/) | 69.090.000đ
+- [Thiết bị hội nghị Logitech RALLY Camera](thiet-bi-van-phong/thiet-bi-hoi-nghi-logitech-rally/) | 39.900.000đ
+- [Thiết bị hội nghị Logitech RoomMate](thiet-bi-van-phong/thiet-bi-hoi-nghi-logitech-roommate/) | Liên Hệ
+- [Giấy In Ảnh 2 Mặt A4 (Định Lượng 140gsm, 160gsm,180gsm, 210 gsm, 230gsm, 300gsm)](thiet-bi-van-phong/giay-in-anh-a4-epson-dinh-luong-210-50-to-1-xap/) | 110.000đ
+- [Giấy In A3/ A4/ A5 Excel 70gsm (500 tờ)](thiet-bi-van-phong/giay-in-a3-a4-a5-excel-70gsm/) | 65.000đ
+- [Giấy In A3/ A4/ A5 Excel 80gsm (500 Tờ)](thiet-bi-van-phong/giay-in-a3-a4-a5-excel-80gsm/) | 75.000đ
+- [Máy in nhãn Brother PJ-722](thiet-bi-van-phong/may-in-nhan-brother-pj722/) | 11.390.000đ
+- [Máy in nhãn Brother QL-1100](thiet-bi-van-phong/may-in-nhan-brother-ql1100/) | 7.279.000đ
+- [Máy in nhãn Brother QL-800](thiet-bi-van-phong/may-in-nhan-brother-ql800/) | 4.149.000đ
+- [Máy in nhãn Brother QL-700](thiet-bi-van-phong/may-in-nhan-brother-ql-700/) | 4.349.000đ
+- [Tai nghe Jabra Evolve 20 Ms Stereo](thiet-bi-van-phong/tai-nghe-jabra-evolve-20-ms-stereo/) | 1.390.000đ
+- [Tai nghe Logitech H540](thiet-bi-van-phong/tai-nghe-logitech-h540/) | 999.000đ
+- [Tai nghe Logitech H111](thiet-bi-van-phong/tai-nghe-logitech-h111/) | 275.000đ
+- [Máy Fax Brother FAX-2840 (In 21 trang/ phút, Fax, Copy, ADF, Tích Hợp Tai Nghe)](thiet-bi-van-phong/may-fax-brother-fax-2840/) | 5.990.000đ
+- [Máy in mã vạch Xprinter XP 350BM (76mm/ USB, COM, LAN)](thiet-bi-van-phong/may-in-ma-vach-xprinter-xp-350bm/) | 1.650.000đ
+- [Máy in mã vạch Honeywell PM43 - 203dpi](thiet-bi-van-phong/may-in-ma-vach-honeywell-pm43-203dpi/) | 26.235.000đ
+- [Máy in tem mã vạch XPRINTER XP-350B (203Dpi, 76mm, USB, Black)](thiet-bi-van-phong/may-in-tem-ma-vach-xprinter-xp-350b/) | 1.699.000đ
+- [Máy in nhãn BROTHER QL-820NWB](thiet-bi-van-phong/may-in-ql820nwb/) | 7.490.000đ
+- [Máy in hóa đơn Epson TM-T82II (USB, RS232)](thiet-bi-van-phong/may-in-hoa-don-epson-tmt82ii-usb-rs232/) | 3.900.000đ
+- [Ribbon Epson LQ 2190 S015531 (Ruy băng cho máy Epson FX-2170, LQ-2070, 2170, 2080, 2180, 2190)](thiet-bi-van-phong/ribbon-epson-lq-2190/) | 120.000đ
+- [Máy in mã vạch TSC TE200 (108 mm, Kết Nối USB, 203 dpi)](thiet-bi-van-phong/may-in-ma-vach-tsc-te-200/) | 3.990.000đ
+- [Bộ lưu điện APC BVX1200LI-MS Easy UPS 1200VA](thiet-bi-van-phong/bo-luu-dien-apc-bvx1200li-ms-easy-ups-1200va/) | 2.990.000đ
+- [Máy quét mã vạch không dây 2D ZEBRA DS8178](thiet-bi-van-phong/may-quet-ma-vach-khong-day-2d-zebra-ds8178/) | 8.390.000đ
+- [Máy quét mã vạch Zebra DS8108](thiet-bi-van-phong/may-quet-ma-vach-zebra-ds8108/) | 4.690.000đ
+- [Máy quét mã vạch 2D ZEBRA DS2208](thiet-bi-van-phong/may-quet-ma-vach-2d-zebra-ds2208/) | 2.540.000đ
+- [Điện thoại bàn Yealink SIP-T31P](thiet-bi-van-phong/dien-thoai-ban-yealink-sipt31p/) | 2.015.000đ
+- [Điện Thoại Yealink SIP-T30P](thiet-bi-van-phong/dien-thoai-yealink-sipt30p/) | 1.445.000đ
+- [Máy scan Epson DS-70000 (A3, Flatbed, USB & LAN, 70ppm, ADF 200 tờ)](thiet-bi-van-phong/may-scan-epson-ds-70000/) | 120.249.000đ
+- [Máy scan Epson DS-50000](thiet-bi-van-phong/may-scan-epson-ds50000/) | 42.949.000đ
+- [Máy scan Epson ES-60W (Pin, Mobile app, USB & Wifi, 4s/trang)](thiet-bi-van-phong/may-scan-epsones60w/) | 6.649.000đ
+- [Máy quét mã vạch 1D Symbol LS2208 có dây](thiet-bi-van-phong/may-quet-ma-vach-1d-symbol-ls2208-co-day/) | 1.990.000đ
+- [Điện thoại KX-TS500](thiet-bi-van-phong/dien-thoai-kx-ts500/) | 399.000đ
+- [Máy in hóa đơn Xprinter XP-Q200](thiet-bi-van-phong/may-in-hoa-don-xprinter-xp-q200/) | 1.650.000đ
+- [Máy in hóa đơn Xprinter XP-V320N (USB + LAN)](thiet-bi-van-phong/may-in-hoa-don-xprinter-xpv320n/) | 1.690.000đ
+- [Máy in hóa đơn XP-V320L](thiet-bi-van-phong/may-in-hoa-don-xpv320l/) | 1.380.000đ
+- [Máy chấm công Ronald Jack RJ550A](thiet-bi-van-phong/may-cham-cong-ronald-jack-rj550a/) | 2.990.000đ
+- [Máy in nhiệt EPSON TM-T82III (USB + LAN)](thiet-bi-van-phong/may-in-nhiet-epson-tmt82iii-usb-lan/) | 4.090.000đ
+- [APTEK AP1115-20B - Chuyển đổi quang điện Media Converter Gigabit (B)](thiet-bi-van-phong/aptek-ap1115-20b-chuyen-doi-quang-dien-media-converter-gigabit-b/) | 545.000đ
+- [Camera Hội Nghị Logitech BCC950 (Camera Full HD 1080p, Loa 80 dB SPL, Micro 2.4m)](thiet-bi-van-phong/thiet-bi-ghi-hinhwebcam-logitech-bcc950/) | 5.290.000đ
+- [Máy in nhãn Brother Ql-1110NWB](thiet-bi-van-phong/may-in-nhan-brother-ql1110nwb/) | 10.290.000đ
+- [Máy Quét Mã Vạch Datalogic QW2520 (2D, QR Code, USB, IP52, Thay Thế Datalogic QW2120)](thiet-bi-van-phong/may-quet-ma-vach-datalogic-qw2520/) | 1.850.000đ
+- [Máy Soi Tiền Giả MASU 168 LED](thiet-bi-van-phong/may-soi-tien-gia-masu-168-led/) | 1.090.000đ
+- [Máy Soi Ngoại Tệ MASU 579](thiet-bi-van-phong/may-soi-ngoai-te-masu-579/) | 4.690.000đ
+- [Máy Soi Ngoại Tệ MASU 579 Plus](thiet-bi-van-phong/may-soi-ngoai-te-masu-579-plus/) | 4.690.000đ
+- [Máy Đếm Tiền MASU 999 (60W, 1220 Tờ/Phút)](thiet-bi-van-phong/may-dem-tien-masu-999/) | 10.490.000đ
+- [Máy đếm tiền MASU 999 Plus (1600 tờ/phút, 65W)](thiet-bi-van-phong/may-dem-tien-masu-999-plus/) | 10.490.000đ
+- [Máy quét Kodak Alaris S2040 (A4, 40ppm/80ipm, 600dpi, ADF 80 tờ, Duplex, USB 3.2)](thiet-bi-van-phong/may-quet-kodak-alaris-s2040/) | 15.490.000đ
+- [Máy Ghi Âm Philips VTR 6500 32GB (Bluetooth 5.3, Thu Âm HD, Pin 20 Giờ, Ghi Âm MP3)](thiet-bi-van-phong/may-ghi-am-philips-vtr-6500-32gb/) | 3.619.000đ
+- [Máy Ghi Âm Philips VTR 6960 32GB (Bluetooth 5.3, Thu Âm HD 96kHz, Màn Hình Màu, Hỗ Trợ Thẻ Nhớ 128GB)](thiet-bi-van-phong/may-ghi-am-philips-vtr-6960/) | 4.169.000đ
+- [Máy Ghi Âm Philips VTR 5260 32GB (Bluetooth 5.3, Thu Âm HD, Giảm Tiếng Ồn, Màn Hình Màu, Hỗ Trợ Thẻ Nhớ 128GB)](thiet-bi-van-phong/may-ghi-am-philips-vtr-5260/) | 2.979.000đ
+- [Máy Scan Ricoh ScanSnap iX100 (Scan 1 mặt, USB, Wi-Fi, Pin Li-ion)](thiet-bi-van-phong/may-scan-ricoh-scansnap-ix100/) | 9.490.000đ
+- [Máy quét mã vạch OPTICON M11 (USB, Màu Đen)](thiet-bi-van-phong/may-quet-ma-vach-opticon-m11/) | 4.480.000đ
+- [Combo Máy đếm tiền MASU 999 Plus và Máy in hóa đơn](thiet-bi-van-phong/combo-may-dem-tien-masu-999-plus-va-may-in-hoa-don/) | 11.900.000đ
+- [Máy đếm tiền MASU 888 Plus (1600 Tờ/Phút, 65W)](thiet-bi-van-phong/may-dem-tien-masu-888-plus/) | 9.900.000đ
+- [Máy đếm tiền MASU 888 (1.220 Tờ/Phút)](thiet-bi-van-phong/may-dem-tien-masu-888/) | 8.100.000đ
+- [Máy đếm tiền Masu 666 (1220 Tờ/Phút, 60W)](thiet-bi-van-phong/may-dem-tien-masu-666/) | 9.000.000đ
+- [Máy đếm tiền MASU 5688 (1220 Tờ/Phút)](thiet-bi-van-phong/may-dem-tien-masu-5688/) | 9.900.000đ
+- [Máy đếm tiền MASU 8899 (1100 Tờ/Phút, 60W)](thiet-bi-van-phong/may-dem-tien-masu-8899X/) | 4.990.000đ
+- [Máy đếm tiền MASU 385 (1000 Tờ/Phút)](thiet-bi-van-phong/may-dem-tien-masu-385/) | 7.300.000đ
+- [Máy đếm tiền MASU 365 (1220 Tờ/Phút, 80W)](thiet-bi-van-phong/may-dem-tien-masu-365/) | 4.490.000đ
+- [Máy hủy tài liệu HP W23120CC](thiet-bi-van-phong/may-huy-tai-lieu-hp-w23120cc/) | 7.990.000đ
+- [Máy Scan Brother ADS-4100 (Scan 2 Mặt Tự Động, 35 Trang/Phút, 70 Ảnh/Phút, ADF 60 Tờ, 600 DPI, USB 3.0)](thiet-bi-van-phong/may-scan-brother-ads4100/) | Liên Hệ
+- [Máy In Thẻ Nhựa HiTi CS270e (In 2 Mặt Tự Động, 300 DPI, In Màu YMCKO, USB 2.0, Khay 100 Thẻ, 512MB RAM)](thiet-bi-van-phong/may-in-the-nhua-hiti-cs270e/) | Liên Hệ
+- [Máy In Thẻ Nhựa HiTi CS200e (NMN) (In Màu 300 DPI, 144 Thẻ/Giờ, In Đảo Mặt, USB, Thẻ PVC, 64MB)](thiet-bi-van-phong/may-in-the-nhua-hiti-cs200e/) | Liên Hệ
+- [Loa hội nghị Poly Sync 10 USB-A USB-C (772C3AA)](thiet-bi-van-phong/loa-hoi-nghi-poly-sync-10-usba-usbc-772c3aa/) | 3.190.000đ
+- [Máy hủy giấy BINGO 168-CDT](thiet-bi-van-phong/may-huy-giay-bingo-168cdt/) | 15.510.000đ
+- [Máy tính tiền POS DT-W13](thiet-bi-van-phong/may-tinh-tien-pos-dtw13/) | 10.990.000đ
+- [Máy tính tiền POS DT-W12 (Core i5-6300U, 8GB DDR3 2133MHz, SSD 256G)](thiet-bi-van-phong/may-tinh-tien-pos-dtw12/) | 9.440.000đ
+- [Giấy in nhiệt K80 phi 45 (Thùng 100 cuộn)](thiet-bi-van-phong/giay-in-nhiet-k80-phi-45/) | 539.000đ
+- [Giấy in nhiệt K57 phi 45 (Thùng 100 cuộn)](thiet-bi-van-phong/giay-in-nhiet-k57-phi-45/) | 419.000đ
+- [Két đựng tiền JJ405R](thiet-bi-van-phong/ket-dung-tien-jj405r/) | 620.000đ
+- [Máy đọc mã vạch WNI-6013B](thiet-bi-van-phong/may-doc-ma-vach-wni6013b/) | 1.430.000đ
+- [Máy đọc mã vạch WNI-S014](thiet-bi-van-phong/may-doc-ma-vach-wnis014/) | 1.165.000đ
+- [Máy đọc mã vạch WNI-6710P](thiet-bi-van-phong/may-doc-ma-vach-wni6710p/) | 950.000đ
+- [Máy đóng công văn Ronald Jack AP50](thiet-bi-van-phong/may-dong-cong-van-ap50/) | 6.690.000đ
+- [Bộ lưu điện UPS APC Easy BVG1200I-MSN (Line interactive, 1200VA, 650W, Tower)](thiet-bi-van-phong/bo-luu-dien-ups-apc-easy-bvg1200imsn-line-interactive-1200va-650w-tower/) | 3.990.000đ
+- [Máy quét Avision FB5100 (600dpi, USB 3.2, 2 giây/trang, 2.500 tờ/ngày)](thiet-bi-van-phong/may-quet-avision-fb5100/) | 35.000.000đ
+- [Máy chiếu BenQ MS560 (DLP, SVGA (800x600), 4000 ANSI Lumens, Loa 10W, 2 cổng HDMI)](thiet-bi-van-phong/may-chieu-benq-ms560/) | 10.700.000đ
+- [Máy chiếu BENQ MW560 (WXGA, 4000 ANSI Lumens, DLP, HDMI x2, Loa 10W)](thiet-bi-van-phong/may-chieu-benq-mw560/) | 13.100.000đ
+- [Phần mềm Microsoft SQL Server 2025 Standard edition Perpetual 1 Server License (1 Thiết Bị, Vĩnh Viễn, Dành Cho Server)](thiet-bi-van-phong/phan-mem-microsoft-sql-server-2025-standard-edition-perpetual-1-server-license/) | 28.380.000đ
+- [Nguồn lưu điện Inverter SOROTEC EP3024](thiet-bi-van-phong/nguon-luu-dien-inverter-sorotec-ep3024/) | 10.730.000đ
+- [Bộ lưu điện UPS Inverter SOROTEC IH2000](thiet-bi-van-phong/bo-luu-dien-ups-inverter-sorotec-ih2000/) | 5.549.000đ
+- [Nguồn lưu điện UPS SOROTEC IG1200](thiet-bi-van-phong/nguon-luu-dien-ups-sorotec-ig1200/) | 5.336.000đ
+- [Module Ắc Quy Mở Rộng 240VDC BPT240V-9A (đã có bình)](thiet-bi-van-phong/module-ac-quy-mo-rong-240vdc-bpt240v9a-da-co-binh/) | 11.385.000đ
+- [Nguồn lưu điện UPS SOROTEC HP3116C PLUS 6KR XL](thiet-bi-van-phong/nguon-luu-dien-ups-sorotec-hp3116c-plus-6kr-xl/) | 29.490.000đ
+- [Bộ lưu điện UPS SOROTEC HP3117C PLUS 3KT](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3117c-plus-3kt/) | 11.750.000đ
+- [Bộ lưu điện Sorotec Offline BL2000](thiet-bi-van-phong/bo-luu-dien-sorotec-offline-bl2000/) | 5.192.000đ
+- [Camera hội nghị Kandao Meeting Pro 2 (Camera kép 360°, 8 Micro, Loa 10W, Wi-Fi 6, Bluetooth 5.4, USB-C, HDMI, LAN, 64GB)](thiet-bi-van-phong/camera-hoi-nghi-kandao-meeting-pro-2/) | 33.550.000đ
+- [Tản nhiệt SSD M.2 ASUSTOR AS-HK1](thiet-bi-van-phong/tan-nhiet-ssd-m2-asustor-ashk1/) | 700.000đ
+- [Máy Chấm Công Khuôn Mặt RONALD JACK AI-08T ( Đo Thân Nhiệt)](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-ai08t-do-than-nhiet/) | 10.890.000đ
+- [Máy chấm công kiểm soát cửa bằng khuôn mặt RONALD JACK AI-X1](thiet-bi-van-phong/may-cham-cong-kiem-soat-cua-bang-khuon-mat-ronald-jack-aix1/) | 9.750.000đ
+- [Máy chấm công nhận diện khuôn mặt Ronald Jack  Facepro-009](thiet-bi-van-phong/may-cham-cong-nhan-dien-khuon-mat-ronald-jack-facepro009/) | 6.140.000đ
+- [Máy Chấm Công Khuôn Mặt Ronald Jack AI18EF](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-ai18ef/) | 5.850.000đ
+- [Máy Chấm Công Khuôn Mặt Ronald Jack AI24B](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-ai24b/) | 3.690.000đ
+- [Máy Chấm Công Khuôn Mặt Ronald Jack AI24](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-ai24/) | 3.290.000đ
+- [Bộ nguồn dự phòng NAS ASUSTOR AS-550W-R](thiet-bi-van-phong/bo-nguon-du-phong-nas-asustor-as550wr/) | 7.700.000đ
+- [Bộ nguồn dự phòng NAS ASUSTOR AS-350W-R](thiet-bi-van-phong/bo-nguon-du-phong-nas-asustor-as350wr/) | 5.800.000đ
+- [Bộ nguồn dự phòng NAS ASUSTOR AS-250W-R](thiet-bi-van-phong/bo-nguon-du-phong-nas-asustor-as250wr/) | 3.800.000đ
+- [Bộ nguồn NAS ASUSTOR AS-350W](thiet-bi-van-phong/bo-nguon-nas-asustor-as350w/) | 3.500.000đ
+- [Bộ nguồn NAS ASUSTOR AS-250W](thiet-bi-van-phong/bo-nguon-nas-asustor-as250w/) | 2.500.000đ
+- [Bộ nguồn NAS ASUSTOR AS-120W](thiet-bi-van-phong/bo-nguon-nas-asustor-as120w/) | 1.800.000đ
+- [Bộ nguồn ASUS 90W Universal Adapter AS-90W](thiet-bi-van-phong/bo-nguon-asus-90w-universal-adapter-as90w/) | 1.400.000đ
+- [Bộ nguồn NAS ASUSTOR AS-65W](thiet-bi-van-phong/bo-nguon-nas-asustor-as65w/) | 1.100.000đ
+- [Điều khiển hồng ngoại ASUSTOR AS-RC13](thiet-bi-van-phong/dieu-khien-hong-ngoai-asustor-asrc13/) | 500.000đ
+- [Máy Chấm Công khuôn mặt MB10-VL](thiet-bi-van-phong/may-cham-cong-khuon-mat-mb10vl/) | 2.990.000đ
+- [Máy Chấm Công khuôn mặt MB40-VL](thiet-bi-van-phong/may-cham-cong-khuon-mat-mb40vl/) | 4.990.000đ
+- [Máy Chấm Công khuôn mặt MB160](thiet-bi-van-phong/may-cham-cong-khuon-mat-mb160/) | 3.990.000đ
+- [Cáp Mini SAS HD ASUSTOR AX-HD1M](thiet-bi-van-phong/asustor-axhd1m/) | 1.800.000đ
+- [Máy Chấm Công khuôn mặt Sense Face 2A](thiet-bi-van-phong/may-cham-cong-khuon-mat-sense-face-2a/) | 2.220.000đ
+- [Máy Chấm Công khuôn mặt GRANDING FACEPRO1-P WIFI](thiet-bi-van-phong/may-cham-cong-khuon-mat-granding-facepro1p-wifi/) | 8.650.000đ
+- [Máy chấm công kiểm soát cửa RONALD JACK S90](thiet-bi-van-phong/may-cham-cong-kiem-soat-cua-ronald-jack-s90/) | 2.550.000đ
+- [Máy chấm công kiểm soát cửa RONALD JACK S70](thiet-bi-van-phong/may-cham-cong-kiem-soat-cua-ronald-jack-s70/) | 2.350.000đ
+- [Máy chấm công vân tay RONALD JACK T68](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-t68/) | 1.990.000đ
+- [Máy chấm công vân tay RONALD JACK K39](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-k39/) | 1.695.000đ
+- [Máy chấm công vân tay RONALD JACK K78](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-k78/) | 1.650.000đ
+- [Máy chấm công vân tay Ronald Jack TM3800 Wifi](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-tm3800-wifi/) | 1.440.000đ
+- [Máy chấm công vân tay RONALD JACK 7900](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-7900/) | 1.250.000đ
+- [Máy Chấm Công Vân Tay RONALD JACK S800/ID](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-s800id/) | 3.840.000đ
+- [Máy Chấm Công Vân Tay ZKTeco 988](thiet-bi-van-phong/may-cham-cong-van-tay-zkteco-988/) | 2.490.000đ
+- [Máy Chấm Công Vân Tay Ronald Jack 989C](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-989c/) | 2.490.000đ
+- [Máy Chấm Công Vân Tay Ronald Jack 123C](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-123c/) | 2.590.000đ
+- [Máy Chấm Công Vân Tay RONALD JACK  TFT 500](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-tft-500/) | 5.410.000đ
+- [Máy chấm công vân tay RONALD JACK 4000-G](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-4000g/) | 3.550.000đ
+- [Máy Chấm Công Vân Tay RONALD JACK 5000TID-C](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-5000tidc/) | 3.590.000đ
+- [Máy Chấm Công Vân Tay GIGATA T9](thiet-bi-van-phong/may-cham-cong-van-tay-gigata-t9/) | 2.410.000đ
+- [Máy chấm công vân tay Ronald Jack T10](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-t10/) | 3.290.000đ
+- [Loa hội nghị không dây Bluetooth Jabra SPEAK 750 MS (Micro đa hướng 360 độ, phạm vi tới 2.3 m, USB 2.0, Bluetooth, 11 giờ đàm thoại)](thiet-bi-van-phong/loa-hoi-nghi-khong-day-bluetooth-jabra-speak-750-ms/) | 6.845.000đ
+- [Giá treo Tivi di động NB AVA1500-60-1P](thiet-bi-van-phong/gia-treo-tivi-di-dong-nb-ava1500601p/) | 1.480.000đ
+- [Giá treo màn hình HIKVISION DS-D5ABKY2-S](thiet-bi-van-phong/gia-treo-man-hinh-hikvision-dsd5abky2s/) | Liên Hệ
+- [Micro hội nghị không dây Yealink VCM36-W (3 micro tích hợp, 6 mét,  360 độ đa hướng, 2450mAh)](thiet-bi-van-phong/micro-hoi-nghi-khong-day-yealink-vcm36w/) | 6.650.000đ
+- [Micro hội nghị Yealink VCM35 (VAD, 5 mét, 360 độ đa hướng)](thiet-bi-van-phong/micro-hoi-nghi-yealink-vcm35/) | 8.450.000đ
+- [Chân đế di động cho Samsung Flip 65 inch BT8566/WW](thiet-bi-van-phong/chan-de-di-dong-cho-samsung-flip-65-inch-bt8566ww/) | Liên Hệ
+- [Chân đế di động màn hình Samsung Flip 55_ STN-WM55RXXV](thiet-bi-van-phong/chan-de-di-dong-man-hinh-samsung-flip-55-stnwm55rxxv/) | Liên Hệ
+- [Máy hủy tài liệu GBC Swingline C30 - 36](thiet-bi-van-phong/may-huy-tai-lieu-gbc-swingline-c30-36/) | Liên Hệ
+- [Máy hủy giấy GBC AUTO +600M](thiet-bi-van-phong/may-huy-giay-gbc-auto-600m/) | Liên Hệ
+- [Máy hủy giấy GBC ShredMaster 150M Autofeed](thiet-bi-van-phong/may-huy-giay-gbc-shredmaster-150m-autofeed/) | 12.680.000đ
+- [Máy hủy giấy GBC AUTO 100X](thiet-bi-van-phong/may-huy-giay-gbc-auto-100x/) | 10.490.000đ
+- [Máy hủy giấy GBC AUTO +50X](thiet-bi-van-phong/may-huy-giay-gbc-auto-50x/) | 7.345.000đ
+- [Máy hủy giấy GBC ShredMaster 22SM (Hủy siêu vụn)](thiet-bi-van-phong/may-huy-giay-gbc-shredmaster-22sm-huy-sieu-vun/) | 8.790.000đ
+- [Máy Hủy Giấy GBC ShredMaster X415](thiet-bi-van-phong/may-huy-giay-gbc-shredmaster-x415/) | 9.790.000đ
+- [Máy hủy giấy GBC DUO](thiet-bi-van-phong/may-huy-giay-gbc-duo/) | 3.590.000đ
+- [Máy Hủy Giấy GBC ShredMaster X308](thiet-bi-van-phong/may-huy-giay-gbc-shredmaster-x308/) | 2.190.000đ
+- [Máy Hủy Giấy GBC ShredMaster S206](thiet-bi-van-phong/may-huy-giay-gbc-shredmaster-s206/) | 1.740.000đ
+- [Máy quét Ricoh fi-7700_PA03740-B001 (ADF + Flatbed, 100ppm/200ipm, USB 3.1, Quét A3, 600dpi)](thiet-bi-van-phong/may-quet-ricoh-fi7700pa03740b001/) | 249.000.000đ
+- [Máy quét Ricoh fi-7460_PA03710-B051 (ADF, 60ppm/120ipm, 18.000 tờ/ngày, Cảm biến CCD kép, USB 3.0)](thiet-bi-van-phong/may-quet-ricoh-fi7460pa03710b051/) | 79.800.000đ
+- [Máy quét Ricoh fi-8040_PA03836-B001 (ADF 50 tờ, 40ppm/80ipm, 600dpi, USB 3.2 + LAN Gigabit, 6.000 tờ/ngày)](thiet-bi-van-phong/may-quet-ricoh-fi8040pa03836b001/) | 25.990.000đ
+- [Máy quét Ricoh fi-8290_PA03810-B501 (ADF + Flatbed, 90ppm/180ipm, 3.000 tờ/ngày, USB 3.2 + LAN Gigabit, 600dpi)](thiet-bi-van-phong/may-quet-ricoh-fi8290pa03810b501/) | 79.800.000đ
+- [Máy quét Ricoh fi-8270_PA03810-B551 (Scan ADF + Flatbed, 70ppm/140ipm, 10.000 tờ/ngày, USB 3.2, LAN Gigabit)](thiet-bi-van-phong/may-quet-ricoh-fi8270pa03810b551/) | 48.390.000đ
+- [Máy quét Ricoh fi-8190_PA03810-B001 (ADF Duplex, A4, 90ppm/180ipm, 100 Tờ, USB, LAN)](thiet-bi-van-phong/may-quet-ricoh-fi8190pa03810b001/) | 54.900.000đ
+- [Máy Scan Ricoh Scanner fi-8150_PA03810-B101 (ADF Duplex, A4, 50ppm/100ipm, Khay 100 Tờ, USB LAN, 600dpi, 8000 Trang/Ngày)](thiet-bi-van-phong/may-scan-ricoh-scanner-fi8150pa03810b101/) | 21.490.000đ
+- [Máy quét Ricoh fi-8150U_PA03810-B151 (ADF 2 mặt tự động, A4/A5, 50ppm/100ipm, 600dpi, USB)](thiet-bi-van-phong/may-quet-ricoh-fi8150upa03810b151/) | 19.490.000đ
+- [Máy Scan Ricoh Fi-800R_PA03795-B001 (Scan 2 mặt tự động, A4/A5, 40ppm/80ipm, ADF 20 tờ, 600dpi, USB)](thiet-bi-van-phong/may-scan-ricoh-fi800rpa03795b001/) | 15.890.000đ
+- [Máy Scan Ricoh SV600 PA03641-B301 (Quét A3/A4, 3 Giây/Trang, USB, 600dpi)](thiet-bi-van-phong/may-scan-ricoh-sv600-pa03641b301/) | 22.890.000đ
+- [Máy quét Ricoh iX1600_PA03770-B401/B501 (quét 2 mặt/ ADF 50 tờ/ 40 ppm/ 80 ipm/ Wi-Fi/ USB 3.2/ khổ A4  )](thiet-bi-van-phong/may-quet-ricoh-ix1600pa03770b401b501/) | 15.990.000đ
+- [Máy Scan Ricoh IX1300_PA03805-B001/B101 (Quét 2 Mặt Tự Động, 30ppm, 20 Tờ, 600dpi, 4500 Tờ/Ngày, USB 3.2, WiFi)](thiet-bi-van-phong/may-scan-ricoh-ix1300pa03805b001b101/) | 15.290.000đ
+- [Máy scan Ricoh SP-1125N_PA03811-B011 (ADF Duplex, 25ppm/50ipm, 600dpi, USB, Ethernet)](thiet-bi-van-phong/may-scan-ricoh-sp1125npa03811b011/) | 9.190.000đ
+- [Máy scan Ricoh SP-1120N_PA03811-B001 (ADF 2 mặt, ADF 50 tờ, USB 3.2, LAN Gigabit, 600 dpi)](thiet-bi-van-phong/may-scan-ricoh-sp1120npa03811b001/) | 7.490.000đ
+- [Giá Treo Góc LCD Brateck LDA40-223](thiet-bi-van-phong/gia-treo-goc-lcd-brateck-lda40223/) | Liên Hệ
+- [Giá treo tường màn hình F120](thiet-bi-van-phong/gia-treo-tuong-man-hinh-f120/) | Liên Hệ
+- [Chân đế màn hình ComQ Q-Stand 1527](thiet-bi-van-phong/chan-de-man-hinh-comq-qstand-1527/) | Liên Hệ
+- [Máy Scan Ricoh iX100_PA03688-B001](thiet-bi-van-phong/may-scan-ricoh-ix100pa03688b001/) | 7.990.000đ
+- [Phần mềm Substance 3D Collection for teams ALL Multiple Platforms Multi Asian Languages Subscription New (65317572CA01A12)](thiet-bi-van-phong/phan-mem-substance-3d-collection-for-teams-all-multiple-platforms-multi-asian-languages-subscription-new-65317572ca01a12/) | 31.960.000đ
+- [Phần mềm Adobe Lightroom w Classic for teams ALL Multiple Platforms 12 month (65305307CA01A12)](thiet-bi-van-phong/phan-mem-adobe-lightroom-w-classic-for-teams-all-multiple-platforms-12-month-65305307ca01a12/) | 12.490.000đ
+- [Phần mềm Adobe InDesign for teams ALL Multiple Platforms 12 month (65305415CA01A12)](thiet-bi-van-phong/phan-mem-adobe-indesign-for-teams-all-multiple-platforms-12-month-65305415ca01a12/) | 12.490.000đ
+- [Phần mềm  Dreamweaver for teams All Apps ALL Multiple Platforms Multi Asian Languages Subscription New 12 month (65304920CA01A12)](thiet-bi-van-phong/phan-mem-dreamweaver-for-teams-all-apps-all-multiple-platforms-multi-asian-languages-subscription-new-12-month-65304920ca01a12/) | 11.489.000đ
+- [Phần mềm Creative Cloud for teams All Apps ALL Multiple Platforms Multi Asian Languages Subscription New 12 month (65304574CA01A12)](thiet-bi-van-phong/phan-mem-creative-cloud-for-teams-all-apps-all-multiple-platforms-multi-asian-languages-subscription-new-12-month-65304574ca01a12/) | 32.988.000đ
+- [Phần mềm Adobe After Effects for teams ALL Multiple Platforms new 12 Months (65304602CA01A12)](thiet-bi-van-phong/phan-mem-adobe-after-effects-for-teams-all-multiple-platforms-new-12-months-65304602ca01a12/) | 12.490.000đ
+- [Phần mềm Premiere Pro for teams ALL Multiple Platforms Multi Asian Languages Subscription New 12 Months (65305364CA01A12)](thiet-bi-van-phong/phan-mem-premiere-pro-for-teams-all-multiple-platforms-multi-asian-languages-subscription-new-12-months-65305364ca01a12/) | 12.690.000đ
+- [Phần mềm Adobe Audition for teams ALL Multiple Platforms Multi Asian Languages Subscription New 12 Months (65304480CA01A12)](thiet-bi-van-phong/phan-mem-adobe-audition-for-teams-all-multiple-platforms-multi-asian-languages-subscription-new-65304480ca01a12/) | 11.490.000đ
+- [Phần mềm Acrobat Standard for teams ALL Multiple Platforms Multi Asian Languages Subscription (65304883CA01A12)](thiet-bi-van-phong/phan-mem-acrobat-standard-for-teams-all-multiple-platforms-multi-asian-languages-subscription-65304883ca01a12/) | 5.400.000đ
+- [Phần mềm Acrobat Pro for teams ALL Multiple Platforms MultiAsian Languages Subscription New 12 months (65304470CA01A12)](thiet-bi-van-phong/phan-mem-acrobat-pro-for-teams-all-multiple-platforms-multiasian-languages-subscription-new-12-months-65304470ca01a12/) | 7.990.000đ
+- [Phần mềm Photoshop for teams ALL Multiple Platforms Multi Asian Languages Subscription New 12 months (65305155CA01A12)](thiet-bi-van-phong/phan-mem-photoshop-for-teams-all-multiple-platforms-multi-asian-languages-subscription-new-12-months-65305155ca01a12/) | 12.590.000đ
+- [Phần mềm Illustrator for teams ALL Multiple Platforms Multi Asian Languages Subscription New 12 months (65305188CA01A12)](thiet-bi-van-phong/phan-mem-illustrator-for-teams-all-multiple-platforms-multi-asian-languages-subscription-new-12-months-65305188ca01a12/) | 12.290.000đ
+- [Máy in mã vạch BIXOLON XD3-40d (In nhiệt, 203 dpi, 127 mm/s, USB)](thiet-bi-van-phong/may-in-ma-vach-bixolon-xd340d/) | 3.790.000đ
+- [Máy hủy giấy Dino Super Grand (Hủy vụn, 4 x 35 mm, 25 tờ/lần, 240 mm, A4, 27 lít)](thiet-bi-van-phong/may-huy-giay-dino-super-grand/) | 8.940.000đ
+- [Máy hủy giấy Dino Grand (Hủy vụn,20 tờ/lần, 3 x 23 mm, 30 lít)](thiet-bi-van-phong/may-huy-giay-dino-grand/) | 8.190.000đ
+- [Máy hủy giấy Dino Plus (Hủy vụn, 15 tờ/lần, 3 x 20 mm, 220 mm, 25 lít)](thiet-bi-van-phong/may-huy-giay-dino-plus-huy-vun-15-tolan-3-x-20-mm-220-mm-25-lit/) | 6.350.000đ
+- [Máy hủy giấy Dino Deluxe (Hủy vụn, 10 tờ/lần, 220 mm, 20 lít)](thiet-bi-van-phong/may-huy-giay-dino-deluxe/) | 5.580.000đ
+- [Máy hủy giấy Dino SuperStar (Hủy vụn, 6 tờ/lần, 3 x 15 mm, 220 mm, 15 lít)](thiet-bi-van-phong/may-huy-giay-dino-superstar/) | 3.650.000đ
+- [Máy hủy giấy HSM Securio C18 (Hủy vụn, 8 – 9 tờ/lần, 3.9 x 30 mm, 230 mm, 25 lít)](thiet-bi-van-phong/may-huy-giay-hsm-securio-c18-huy-vun/) | 14.990.000đ
+- [Máy hủy giấy HSM Securio C18 (Hủy sợi, 14 – 15 tờ/lần, 3.9 mm, 230 mm, 25 lít)](thiet-bi-van-phong/may-huy-giay-hsm-securio-c18/) | 13.740.000đ
+- [Máy hủy giấy HSM Securio B34 (Hủy sợi, 28 – 30 tờ/lần, 3.9 mm, A3, 310 mm, 100 lít)](thiet-bi-van-phong/may-huy-giay-hsm-securio-b34/) | 36.850.000đ
+- [Máy hủy giấy HSM Securio B24 (Hủy vụn, 14 – 16 tờ/lần, 4.5 x 30 mm, 240 mm, 34 lít)](thiet-bi-van-phong/may-huy-giay-hsm-securio-b24/) | 24.150.000đ
+- [Máy hủy giấy HSM SECURIO AF300 (Hủy vụn, 12 – 14 tờ/lần, 4.5 x 30 mm, A4, 220 mm, 34 lít)](thiet-bi-van-phong/may-huy-giay-hsm-securio-af300/) | 27.490.000đ
+- [Máy hủy giấy HSM Shredstar X10 (Hủy vụn, 10 - 12 tờ/lần, 4.5 x 30 mm, 20 lít, 220 mm)](thiet-bi-van-phong/may-huy-giay-hsm-shredstar-x10/) | 5.290.000đ
+- [Máy hủy giấy HSM Shredstar S10 (Hủy sợi, 12 tờ/lần, 6mm, 220 mm, 18 lít)](thiet-bi-van-phong/may-huy-giay-hsm-shredstar-s10-6mm/) | 4.190.000đ
+- [Phần mềm M365 Family Subscr PK Lic 1YR Online APAC EM ESD (EP2-36890)](thiet-bi-van-phong/phan-mem-m365-family-subscr-pk-lic-1yr-online-apac-em-esd-ep236890/) | 1.990.000đ
+- [Card Thu Màn Led Novastar DH7512-S](thiet-bi-van-phong/card-thu-man-led-novastar-dh7512s/) | Liên Hệ
+- [Máy Đọc Mã Vạch iMarcone MC-3003HRB (1D, 2D,: 2.200 mAh 8 Giờ, USB, Bluetooth)](thiet-bi-van-phong/may-doc-ma-vach-imarcone-mc3003hrb/) | 2.250.000đ
+- [Máy quét mã vạch HPRT N101 (1D, 2D, RS-232, USB)](thiet-bi-van-phong/may-quet-ma-vach-hprt-n101-1d-2d-rs232-usb/) | 1.875.000đ
+- [Máy đọc mã vạch MC-9103L (1D, 2D, 640 × 480 pixel, 300 mã/giây, 10 – 180 mm, USB)](thiet-bi-van-phong/may-doc-ma-vach-mc9103l-1d-2d-640-480-pixel-300-magiay-10-180-mm-usb/) | 1.550.000đ
+- [Máy đọc mã vạch iMarcone MC-3303L (1D, 2D, 30 – 220 mm, USB)](thiet-bi-van-phong/may-doc-ma-vach-imarcone-mc3303l/) | 790.000đ
+- [Máy in mã vạch HPRT HT530 (In nhiệt, 106 mm, 300 dpi, 127 mm/giây, USB, LAN)](thiet-bi-van-phong/may-in-ma-vach-hprt-ht530/) | 5.180.000đ
+- [Máy in mã vạch HPRT HT500 (In nhiệt, 203 dpi, 152 mm/giây, 106 mm, RS232, LAN, USB, 50 km)](thiet-bi-van-phong/may-in-ma-vach-hprt-ht500/) | 3.450.000đ
+- [Máy in mã vạch HPRT SL43W (In nhiệt, 203 dpi, 127 mm/s, 108 mm, USB, Bluetooth, WiFi)](thiet-bi-van-phong/may-in-ma-vach-hprt-sl43w-usb-bluetooth-wifi/) | 1.740.000đ
+- [Máy in mã vạch HPRT SP460BT (In nhiệt, 203 DPI, 127 mm/s, USB, Bluetooth)](thiet-bi-van-phong/may-in-ma-vach-hprt-sp460bt/) | 1.850.000đ
+- [Máy in mã vạch HPRT HD200 (In nhiệt, 203 dpi, 200 mm/giây, 108 mm, USB + LAN)](thiet-bi-van-phong/may-in-ma-vach-hprt-hd200/) | 2.950.000đ
+- [Máy in mã vạch HPRT SL32 (D35E) (In nhiệt, 203 DPI, 180 mm/giây, USB + LAN)](thiet-bi-van-phong/may-in-ma-vach-hprt-sl32-d35e/) | 1.750.000đ
+- [Máy hủy công nghiệp Silicon PS-526C (Hủy vụn, A4, 2 x 18 mm, 53L, 200 – 300 lần)](thiet-bi-van-phong/may-huy-cong-nghiep-silicon-ps526c/) | 19.390.000đ
+- [Đầu Đoc Lấy Mẫu Vân Tay ZK Teco ZK9500 (500 dpi, 300 x 400 pixel, USB)](thiet-bi-van-phong/dau-doc-lay-mau-van-tay-zk-teco-zk9500/) | 1.750.000đ
+- [Máy Scan HP ScanJet Enterprise Flow N6600 fnw1_20G08A (ADF 100 tờ, 50ppm/100ipm, scan 2 mặt tự động, 1200dpi, WiFi + LAN + USB, màn hình cảm ứng 2.8 inch)](thiet-bi-van-phong/may-scan-hp-scanjet-enterprise-flow-n6600-fnw120g08a/) | 40.690.000đ
+- [Máy Quét HP ScanJet Pro 4200 S1_8Q4W2A (Scan 2 mặt 1 lần, 40ppm/80ipm, 600dpi, USB 3.0 + LAN Gigabit, 4500 trang/ngày)](thiet-bi-van-phong/may-quet-hp-scanjet-pro-4200-s18q4w2a/) | 14.590.000đ
+- [Loa hội nghị Yealink SP96 (6 micro tích hợp, thu âm lên đến 5m, 6000 mAh 26 giờ đàm thoại)](thiet-bi-van-phong/loa-hoi-nghi-yealink-sp96/) | 4.650.000đ
+- [Máy Đếm Tiền Xiudun XD8000 (4–6 giây/100 tờ, 60W)](thiet-bi-van-phong/may-dem-tien-xiudun-xd8000/) | 3.450.000đ
+- [Máy đếm tiền Bingo BC40](thiet-bi-van-phong/may-dem-tien-bingo-bc40/) | 8.840.000đ
+- [Máy đếm tiền Bingo TH-109E (1,220 tờ/phút, công suất 60W)](thiet-bi-van-phong/may-dem-tien-bingo-th109e-1220-tophut-cong-suat-60w/) | 7.669.000đ
+- [Máy đếm tiền Bingo TH-109B](thiet-bi-van-phong/may-dem-tien-bingo-th109b/) | 8.439.000đ
+- [Máy đếm tiền Bingo TH-109A (1220 tờ/phút, công suất 60W)](thiet-bi-van-phong/may-dem-tien-bingo-th109a-1220-tophut-cong-suat-60w/) | 7.350.000đ
+- [Máy đếm tiền Bingo TH-38D (1,000 tờ/phút/ 370 x 310 x 270 mm/ 7,8 kg)](thiet-bi-van-phong/may-dem-tien-bingo-th38d-1000-tophut-370-x-310-x-270-mm-78-kg/) | 4.024.000đ
+- [Máy đếm tiền Bingo TH-720 (1000 tờ/phút, 6.5kg)](thiet-bi-van-phong/may-dem-tien-bingo-th720-1000-tophut-65kg/) | 3.249.000đ
+- [Camera Hội Nghị Kandao Meeting Ultra Standard](thiet-bi-van-phong/camera-hoi-nghi-kandao-meeting-ultra-standard/) | 46.990.000đ
+- [Camera Hội Nghị Kandao Meeting Ultra 4K](thiet-bi-van-phong/camera-hoi-nghi-kandao-meeting-ultra-4k/) | 79.990.000đ
+- [Giấy in ảnh decal NTS A4 1 mặt(135gsm, 150gsm)](thiet-bi-van-phong/giay-in-anh-decal-a4-135gsm-150gsm/) | 67.000đ
+- [Giấy in ảnh Epson A4 230gsm (20 tờ)](thiet-bi-van-phong/giay-in-anh-epson-a4-230gsm-20-to/) | 45.000đ
+- [Máy kiểm kho iData K3 Pro](thiet-bi-van-phong/may-kiem-kho-idata-k3-pro/) | 13.500.000đ
+- [Thiết bị kiểm kho Cipherlab CPT-8000L](thiet-bi-van-phong/thiet-bi-kiem-kho-cipherlab-cpt8000l/) | 8.890.000đ
+- [Máy Scan Epson Workforce ES-580W (Hai mặt, ADF, A4, USB, Wi-Fi)](thiet-bi-van-phong/may-scan-epson-workforce-es580w/) | 16.900.000đ
+- [Máy in hóa đơn ATP A868-U-WF (USB, WIFI)](thiet-bi-van-phong/may-in-hoa-don-atp-a868uwf/) | 1.750.000đ
+- [Bộ lưu điện UPS CyberPower Line-interactive BU1000EA (1000VA/600W)](thiet-bi-van-phong/bo-luu-dien-ups-cyberpower-lineinteractive-bu1000ea/) | 1.500.000đ
+- [Máy in hóa đơn ATP-A168 (In nhiệt, 80mm, USB, LAN)](thiet-bi-van-phong/may-in-hoa-don-atpa168/) | 990.000đ
+- [Bộ lưu điện UPS CyberPower UT2200EG (Tower, Line Interactive, 2200VA, 1320W)](thiet-bi-van-phong/bo-luu-dien-ups-cyberpower-ut2200eg-tower-line-interactive-2200va-1320w/) | 3.290.000đ
+- [Bộ lưu điện UPS CyberPower OLS1000EC (Online/Tower, 1000VA/800W)](thiet-bi-van-phong/bo-luu-dien-ups-cyberpower-ols1000ec-onlinetower-1000va800w/) | 5.990.000đ
+- [Két đựng tiền ARICH 420](thiet-bi-van-phong/ket-dung-tien-arich-420/) | 845.000đ
+- [Máy in mã vạch Zebra ZD230 (203dpi, 152 mm/giây, USB; Bluetooth, thay thế máy Zebra GT800)](thiet-bi-van-phong/may-in-ma-vach-zebra-zd230-203dpi-152-mmgiay-usb-bluetooth/) | 4.499.000đ
+- [Máy quét mã vạch 2D NEWLAND HR2081-BT (640 × 480 MP, 3 mil, IP42, Pin Li-ion 2200 mAh, USB)](thiet-bi-van-phong/may-quet-ma-vach-2d-newland-hr2081bt/) | 2.399.000đ
+- [Máy quét mã vạch 2D ATS-9322B-U (30 khung hình/s, 3 Mil, USB, Bluetooth, Wi-Fi, pin 16giờ)](thiet-bi-van-phong/may-quet-ma-vach-2d-ats9322bu/) | 2.230.000đ
+- [Máy quét mã vạch 1D Symbol Zebra LS2208 (100 scans/s, 5 mil, USB, RS-232, có dây)](thiet-bi-van-phong/may-quet-ma-vach-1d-symbol-zebra-ls2208-co-day/) | 1.599.000đ
+- [Máy in nhãn Brother PT-P300BT (12mm, 20mm/giây, 180dpi, 6 x pin AAA không đi kèm, Bluetooth)](thiet-bi-van-phong/may-in-nhan-brother-ptp300bt/) | 1.390.000đ
+- [Máy in nhãn Brother PT-P710BT (24 mm, 180 dpi, USB 2.0, Bluetooth, 24 mm)](thiet-bi-van-phong/may-in-nhan-brother-ptp710bt/) | 2.760.000đ
+- [Máy in hóa đơn ATP-A868-UL (230 mm/s, 83 mm, 203 dpi, USB, LAN)](thiet-bi-van-phong/may-in-hoa-don-atpa868ul/) | 990.000đ
+- [Máy in tem mã vạch Xprinter XP-Q361U (203 DPI, 127 mm/s, < 80mm, USB, LAN)](thiet-bi-van-phong/may-in-tem-ma-vach-xprinter-xpq361u/) | 1.259.000đ
+- [Máy chấm công vân tay Ronald Jack 1800 (3000 vân tay, 3000 thẻ cảm ứng, 193000 lần chấm công, USB, Wifi, < 0.6 giây, 5 – 100 nhân viên)](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-1800/) | 1.430.000đ
+- [Máy chấm công vân tay Ronald Jack TM2800 (3.000 vân tay, 3.000 thẻ cảm ứng, 193000 lần chấm công, USB, Wifi, < 0.6 giây, 5 – 100 nhân viên)](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-tm2800-wifi/) | 1.430.000đ
+- [Máy chấm công vân tay Ronald Jack RJ800 (5000 khuôn mặt, 500000 lượt chấm công, 0.5 – 3 mét, < 0.2 giây, WiFi, USB)](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-rj800/) | Liên Hệ
+- [Máy chấm công khuôn mặt Ronald Jack AI02 (5000 khuôn mặt, 500000 lượt chấm công, 0.5 – 3 mét, < 0.2 giây, USb, Wi-Fi)](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-ai02/) | Liên Hệ
+- [Máy chấm công vân tay Ronald Jack 4800 (5.000 khuôn mặt, 5.000 vân tay, 500000 lần chấm công, 0.5–3m, USB, Wi-Fi, < 0.2 giây, 5 – 150 nhân viên)](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-4800-wifi/) | Liên Hệ
+- [Máy chấm công vân tay Ronald Jack RJ2400 (80.000 lượt IN/OUT, USB, 1.000 dấu vân tay, 1.000 Password,  < 1 giây/lần, 5–60 nhân viên)](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-rj2400/) | Liên Hệ
+- [Máy chấm công khuôn mặt Ronald Jack MB23VL (150.000 lân chấm công, 500 khuôn mặt, 80 vân tay, 800 thẻ, USB, WIFI, pin 4–6 giờ)](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-mb23vl-wifi/) | Liên Hệ
+- [Máy chấm công khuôn mặt Ronald Jack FA900 (500 khuôn mặt, 500 vân tay, 50.000 lần chấm công, USB, Wifi)](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-fa900/) | 2.900.000đ
+- [Máy chấm công vân tay Ronald Jack RJ1200 (5.000 vân tay, 5.000 thẻ cảm ứng, < 1 giây, TCP/IP, USB, có pin 2–4 giờ)](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-rj1200-co-pin/) | Liên Hệ
+- [Máy chấm công khuôn mặt Ronald Jack AI26 (5.000 khuôn mặt, 500000 lần chấm công, 0,5 đến 3m, USB, Wi-FI, < 0,2 giây)](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-ai26-5000/) | Liên Hệ
+- [Máy chấm công ZKteco LX35 (500 vân tay, 50.000 lần giao dịch, Wifi, USB, < 0.5 giây)](thiet-bi-van-phong/may-cham-cong-zkteco-lx35-500-van-tay-50000-lan-giao-dich-wifi-usb-05-giay/) | Liên Hệ
+- [Máy Chấm Công Vân Tay ZKTeco MB360 (1500 khuôn mặt, 2000 vân tay, 2000 thẻ, 100.000 bản ghi, USB, Wi-Fi](thiet-bi-van-phong/may-cham-cong-van-tay-zkteco-mb360/) | 4.190.000đ
+- [Máy chiếu Acer X128HP (1920 x 1200, 4000 ANSI Lumens, 23 - 300 inch)](thiet-bi-van-phong/may-chieu-acer-x128hp/) | 11.490.000đ
+- [Bút trình chiếu Logitech R500S (Màu xám trung tính, 910-006522)](thiet-bi-van-phong/but-trinh-chieu-logitech-r500s-mau-xam-trung-tinh-910006522/) | 749.000đ
+- [Máy chiếu Panasonic PT-LB306 (LCD, 3.100 Ansi Lumens, XGA, 30-300 inch)](thiet-bi-van-phong/may-chieu-panasonic-ptlb306/) | 15.550.000đ
+- [Máy chiếu Android Epson CO-FH02 (FHD, 34 – 391 inch, 3000 lm)](thiet-bi-van-phong/may-chieu-android-epson-cofh02/) | Liên Hệ
+- [Máy chấm công vân tay Dahua DHIVNM1222G (100000 lần chấm công, 2,000 vân tay, < 0.5s, USB 2.0, LAN)](thiet-bi-van-phong/may-cham-cong-van-tay-dahua-dhivnm1222g/) | Liên Hệ
+- [Máy chấm công vân tay Dahua DHIVNM2212H-W (3.000 vân tay, 150.000 giao dịch)](thiet-bi-van-phong/may-cham-cong-van-tay-dahua-dhivnm2212hw/) | Liên Hệ
+- [Máy chấm công khuôn mặt DAHUA DHI-VNM6214J-MFW](thiet-bi-van-phong/may-cham-cong-khuon-mat-dahua-dhivnm6214jmfw/) | Liên Hệ
+- [Máy chấm công vân tay ZKTeco LX50 (500 vân tay, 50000 lần chấm công, TCP/IP, USB, 50–100 nhân viên)](thiet-bi-van-phong/may-cham-cong-van-tay-zkteco-lx50/) | Liên Hệ
+- [Máy chấm công khuôn mặt ZKTeco SpeedFace-V5L (6000 vân tay, 6000 khuôn mặt, 3000 vân tay, 200000 lân chấm công, thẻ RFID, QR)](thiet-bi-van-phong/may-cham-cong-khuon-mat-zkteco-speedfacev5l/) | Liên Hệ
+- [Máy chấm công khuôn mặt ZKTeco MB2000 (2000 khuôn mặt, 3000 vân tay, 3000 thẻ ID, 100,000 lần chấm công)](thiet-bi-van-phong/may-cham-cong-khuon-mat-zkteco-mb2000/) | Liên Hệ
+- [Máy chấm công khuôn mặt ZKTeco MB1000 (2000 khuôn mặt, 3000 vân tay, 100000 lần chấm công, RS232/485, TCP/IP, USB)](thiet-bi-van-phong/may-cham-cong-khuon-mat-zkteco-mb1000/) | 4.950.000đ
+- [Máy chấm công vân tay thẻ ZKTeco K20 Pro (3000 vân tay, 3.000 Thẻ, 200000 lần chấm công, TCP/IP, USB)](thiet-bi-van-phong/may-cham-cong-van-tay-the-zkteco-k20-pro/) | 2.050.000đ
+- [Máy Chấm Công Vân Tay ZKTeco MB20-VL (100 Khuôn Mặt, 500 Vân Tay, 50000 Lần Chấm Công)](thiet-bi-van-phong/may-cham-cong-van-tay-zkteco-mb20vl/) | 2.450.000đ
+- [Máy Chấm Công Kiểm Soát Cửa ZKTeco SpeedFace-V3L (3000 Thẻ, 3000 Vân Tay, 500 Khuôn Mặt, 200,000 Lần Chấm Công)](thiet-bi-van-phong/may-cham-cong-kiem-soat-cua-zkteco-speedfacev3l/) | 3.250.000đ
+- [Máy chấm công vân tay ZKTeco SF400 (1500 vân tay, 80000 chấm công, TCP/IP, USB)](thiet-bi-van-phong/may-cham-cong-van-tay-zkteco-sf400/) | 2.587.000đ
+- [Máy Scan Ricoh fi-8950 (Hai Mặt, A3, A4, ADF, USB, LAN)](thiet-bi-van-phong/may-scan-ricoh-fi8950-hai-mat-a3-a4-adf-usb-lan/) | 800.000.000đ
+- [Máy Scan Ricoh fi-8820 (Đảo Mặt, A3, A4, ADF, USB, LAN)](thiet-bi-van-phong/may-scan-ricoh-fi8820/) | 600.000.000đ
+- [Máy Scan Ricoh fi-7900 (Hai Mặt, A3, A4, ADF, USB)](thiet-bi-van-phong/may-scan-ricoh-fi7900/) | 550.000.000đ
+- [Máy Scan Ricoh FI-7700 (Hai Mặt, A3, A4, ADF, USB)](thiet-bi-van-phong/may-scan-ricoh-fi7700/) | 275.000.000đ
+- [Máy Scan Ricoh IX1600 (A4, A5, Đảo Mặt, ADF, USB, Wifi)](thiet-bi-van-phong/may-scan-ricoh-ix1600-a4-a5-dao-mat-adf-usb-wifi/) | 18.000.000đ
+- [Máy Scan Ricoh IX1400 (A4, A5, Đảo mặt, ADF, USB)](thiet-bi-van-phong/may-scan-ricoh-ix1400-a4-a5-dao-mat-adf-usb/) | 12.300.000đ
+- [Máy Scan Ricoh IX1300 (A4, A5, Hai Mặt, ADF, USB, WIFI)](thiet-bi-van-phong/may-scan-ricoh-ix1300/) | 20.000.000đ
+- [Máy Scan Plustek SmartOffice PS186 (Hai Mặt, ADF, A4, A5, USB)](thiet-bi-van-phong/may-scan-plustek-smartoffice-ps186/) | 8.000.000đ
+- [Máy Scan Plustek MobileOffice M150 (Hai Mặt, ADF, A4, A5, USB 2.0)](thiet-bi-van-phong/may-scan-plustek-mobileoffice-m150/) | 6.500.000đ
+- [Máy Scan Plustek SmartOffice PL3060 (A4, A5, ADF, USB)](thiet-bi-van-phong/may-scan-plustek-smartoffice-pl3060/) | 10.000.000đ
+- [Máy Scan Plustek PL4080 (Scan 2 mặt, A4, A5, ADF, USB 2.0)](thiet-bi-van-phong/may-scan-plustek-pl4080-scan-2-mat-/) | Liên Hệ
+- [Máy in nhãn Brother PT-D460BT (18mm, 30 mm/giây, 180 dpi, USB 2.0, Bluetooth)](thiet-bi-van-phong/may-in-nhan-brother-ptd460bt/) | Liên Hệ
+- [Máy in mã vạch TSC TE310 (USB + LAN)](thiet-bi-van-phong/may-in-ma-vach-tsc-te310-usb-lan/) | Liên Hệ
+- [ổ cắm điện LIOA 4SNW3.3.10 (3m, 4 ổ cắm 3 chấu, 1 công tắc 10A)](thiet-bi-van-phong/o-cam-dien-lioa-4snw3310-3m-4-o-cam-3-chau-1-cong-tac-10a/) | Liên Hệ
+- [Gel tản nhiệt HT-WT160](thiet-bi-van-phong/gel-tan-nhiet-htwt160/) | Liên Hệ
+- [Cáp HDMI 2.0 4K 60Hz UHD dài 3m Unitek Y-C 139M](thiet-bi-van-phong/cap-hdmi-20-4k-60hz-uhd-dai-3m-unitek-yc-139m/) | Liên Hệ
+- [Cáp VGA LCD 3+6 1.5m KINGMASTER KV601](thiet-bi-van-phong/cap-vga-lcd-36-15m-kingmaster-kv601/) | Liên Hệ
+- [Máy in mã vạch TSC TTP 345](thiet-bi-van-phong/may-in-ma-vach-tsc-ttp-345/) | Liên Hệ
+- [Máy in mã vạch Bixolon SRP-332II](thiet-bi-van-phong/may-in-ma-vach-bixolon-srp332ii/) | Liên Hệ
+- [Máy in mã vạch Bixolon SRP 330II](thiet-bi-van-phong/may-in-ma-vach-bixolon-srp-330ii/) | Liên Hệ
+- [Máy in mã vạch Bixolon TX403](thiet-bi-van-phong/may-in-ma-vach-bixolon-tx403/) | 5.490.000đ
+- [Máy quét mã vạch HPRT N160 - có dây](thiet-bi-van-phong/may-quet-ma-vach-hprt-n160-co-day/) | 1.390.000đ
+- [Máy quét mã vạch HPRT N160BT - không dây](thiet-bi-van-phong/may-quet-ma-vach-hprt-n160bt-khong-day/) | 1.620.000đ
+- [Máy in hoá đơn HPRT TP80K (cổng USB, LAN, RS232)](thiet-bi-van-phong/may-in-hoa-don-hprt-tp80k-cong-usb-lan-rs232/) | 1.620.000đ
+- [Máy in mã vạch HPRT HT800 (203dpi)](thiet-bi-van-phong/may-in-ma-vach-hprt-ht800-203dpi/) | Liên Hệ
+- [Máy in mã vạch HPRT HT330 (300dpi)](thiet-bi-van-phong/may-in-ma-vach-hprt-ht330-300dpi/) | Liên Hệ
+- [Máy in mã vạch HPRT HT300 (203dpi)](thiet-bi-van-phong/may-in-ma-vach-hprt-ht300-203dpi/) | 3.390.000đ
+- [Thiết bị đọc thẻ RFID UHF Zebra FX9600](thiet-bi-van-phong/thiet-bi-doc-the-rfid-uhf-zebra-fx9600/) | Liên Hệ
+- [Đầu đọc RFID cầm tay RFD4031](thiet-bi-van-phong/dau-doc-rfid-cam-tay-rfd4031/) | Liên Hệ
+- [Máy in mã vạch di động ZQ630 PLUS](thiet-bi-van-phong/may-in-ma-vach-di-dong-zq630-plus/) | Liên Hệ
+- [Máy in mã vạch di động ZQ521](thiet-bi-van-phong/may-in-ma-vach-di-dong-zq521/) | Liên Hệ
+- [Máy in mã vạch di động ZQ520](thiet-bi-van-phong/may-in-ma-vach-di-dong-zq520/) | Liên Hệ
+- [Máy in mã vạch di động ZQ320](thiet-bi-van-phong/may-in-ma-vach-di-dong-zq320/) | Liên Hệ
+- [Máy kiểm kho Honeywell CK65](thiet-bi-van-phong/may-kiem-kho-honeywell-ck65/) | Liên Hệ
+- [Máy kiểm kho Honeywell EDA52](thiet-bi-van-phong/may-kiem-kho-honeywell-eda52/) | Liên Hệ
+- [Máy kiểm kho Honeywell EDA51](thiet-bi-van-phong/may-kiem-kho-honeywell-eda51/) | 15.660.000đ
+- [Máy kiểm kho Zebra TC57](thiet-bi-van-phong/may-kiem-kho-zebra-tc57/) | Liên Hệ
+- [Máy kiểm kho Zebra TC52](thiet-bi-van-phong/may-kiem-kho-zebra-tc52/) | Liên Hệ
+- [Máy kiểm kho Zebra TC27 (New 2025)](thiet-bi-van-phong/may-kiem-kho-zebra-tc27-new-2025/) | Liên Hệ
+- [Máy kiểm kho Zebra TC15](thiet-bi-van-phong/may-kiem-kho-zebra-tc15/) | Liên Hệ
+- [Máy kiểm kho Zebra MC9300](thiet-bi-van-phong/may-kiem-kho-zebra-mc9300/) | Liên Hệ
+- [Máy kiểm kho Zebra MC330 RFID](thiet-bi-van-phong/may-kiem-kho-zebra-mc330-rfid/) | Liên Hệ
+- [Máy kiểm kho Zebra MC330L](thiet-bi-van-phong/may-kiem-kho-zebra-mc330l/) | Liên Hệ
+- [Máy kiểm kho Zebra MC330M](thiet-bi-van-phong/may-kiem-kho-zebra-mc330m/) | Liên Hệ
+- [Máy đọc mã vạch Honeywell HF680](thiet-bi-van-phong/may-doc-ma-vach-honeywell-hf680/) | Liên Hệ
+- [Máy đọc mã vạch Zebra DS3678ER](thiet-bi-van-phong/may-doc-ma-vach-zebra-ds3678er/) | Liên Hệ
+- [Máy đọc mã vạch Zebra DS3608](thiet-bi-van-phong/may-doc-ma-vach-zebra-ds3608/) | Liên Hệ
+- [Máy đọc mã vạch Honeywell 1952GSR](thiet-bi-van-phong/may-doc-ma-vach-honeywell-1952gsr/) | Liên Hệ
+- [Máy đọc mã vạch Honeywell 1952GHD](thiet-bi-van-phong/may-doc-ma-vach-honeywell-1952ghd/) | 11.990.000đ
+- [Máy đọc mã vạch Honeywell 1472g](thiet-bi-van-phong/may-doc-ma-vach-honeywell-1472g/) | 5.724.000đ
+- [Máy đọc mã vạch Zebra DS4608-XD](thiet-bi-van-phong/may-doc-ma-vach-zebra-ds4608xd/) | Liên Hệ
+- [Máy đọc mã vạch Zebra DS4608-SR](thiet-bi-van-phong/may-doc-ma-vach-zebra-ds4608sr/) | 2.700.000đ
+- [Chân đế Honeywell 1900GSR/GHD; 1950GSR/GHD](thiet-bi-van-phong/chan-de-honeywell-1900gsrghd-1950gsrghd/) | 486.000đ
+- [Máy đọc mã vạch Honeywell 1950GSR](thiet-bi-van-phong/may-doc-ma-vach-honeywell-1950gsr/) | 3.186.000đ
+- [Máy đọc mã vạch Honeywell 1470g](thiet-bi-van-phong/may-doc-ma-vach-honeywell-1470g/) | 1.998.000đ
+- [Máy đọc mã vạch Zebra LI3678](thiet-bi-van-phong/may-doc-ma-vach-zebra-li3678/) | Liên Hệ
+- [Máy đọc mã vạch Zebra LI3608](thiet-bi-van-phong/may-doc-ma-vach-zebra-li3608/) | Liên Hệ
+- [Chân đế Honeywell 1250g/1470g](thiet-bi-van-phong/chan-de-honeywell-1250g1470g/) | 432.000đ
+- [Máy đọc mã vạch Honeywell 1250g](thiet-bi-van-phong/may-doc-ma-vach-honeywell-1250g/) | 28.620.000đ
+- [Máy in mã vạch Zebra ZT620 203dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-zt620-203dpi/) | Liên Hệ
+- [Máy in mã vạch Zebra ZT610 600dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-zt610-600dpi/) | Liên Hệ
+- [Máy in mã vạch Zebra ZT610 203dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-zt610-203dpi/) | Liên Hệ
+- [Máy in mã vạch Zebra ZT510 300dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-zt510-300dpi/) | 28.620.000đ
+- [Máy in mã vạch Zebra ZT421 300dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-zt421-300dpi/) | 39.420.000đ
+- [Máy in mã vạch Zebra ZT411 600dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-zt411-600dpi/) | 34.020.000đ
+- [Máy in mã vạch Zebra ZT411 300dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-zt411-300dpi/) | 24.350.000đ
+- [Máy in mã vạch Zebra ZD621 RFID](thiet-bi-van-phong/may-in-ma-vach-zebra-zd621-rfid/) | Liên Hệ
+- [Máy in mã vạch Zebra ZD621 203dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-zd621-203dpi/) | Liên Hệ
+- [Máy in mã vạch Zebra ZD230TA 203dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-zd230ta-203dpi/) | Liên Hệ
+- [Máy Hủy Giấy Silicon PS-6800C (6 tờ/lần, 22L, công suất 350W, tốc độ 3m/phút, độ ồn <56dB)](thiet-bi-van-phong/may-huy-giay-silicon-ps6800/) | 7.480.000đ
+- [Máy Hủy Giấy Silicon PS-5700C (6 tờ/lần, Dung tích 60L, Độ ồn <56dB, Công suất 355W, Tốc độ 3m/phút)](thiet-bi-van-phong/may-huy-giay-silicon-ps5700c/) | 35.780.000đ
+- [Máy Hủy Giấy Silicon PS-5300C](thiet-bi-van-phong/may-huy-giay-silicon-ps5300c/) | 17.650.000đ
+- [Máy Hủy Giấy Silicon PS-2800C](thiet-bi-van-phong/may-huy-giay-silicon-ps2800c/) | 5.690.000đ
+- [Máy Hủy Giấy Silicon PS-720C](thiet-bi-van-phong/may-huy-giay-silicon-ps720c/) | 3.939.000đ
+- [Máy Hủy Giấy Silicon PS-510C](thiet-bi-van-phong/may-huy-giay-silicon-ps510c/) | 32.490.000đ
+- [Máy Hủy Giấy Silicon PS-25000C](thiet-bi-van-phong/may-huy-giay-silicon-ps25000c/) | 42.490.000đ
+- [Máy Hủy Giấy Silicon PS-850C](thiet-bi-van-phong/may-huy-giay-silicon-ps850c/) | 22.290.000đ
+- [Máy Hủy Giấy Silicon PS-2000S](thiet-bi-van-phong/may-huy-giay-silicon-ps2000s/) | 21.190.000đ
+- [Máy Hủy Giấy Silicon PS-2000M](thiet-bi-van-phong/may-huy-giay-silicon-ps2000m/) | 23.900.000đ
+- [Máy Hủy Giấy Silicon PS-2000C](thiet-bi-van-phong/may-huy-giay-silicon-ps2000c/) | 22.590.000đ
+- [Máy Hủy Giấy Silicon PS-4500C](thiet-bi-van-phong/may-huy-giay-silicon-ps4500c/) | 54.990.000đ
+- [Máy Hủy Giấy Silicon PS-5800C](thiet-bi-van-phong/may-huy-giay-silicon-ps5800c/) | 129.990.000đ
+- [Máy ghi âm 8 cổng AK8](thiet-bi-van-phong/may-ghi-am-8-cong-ak8/) | 28.620.000đ
+- [Máy ghi âm 32 đường điện thoại AR3200](thiet-bi-van-phong/may-ghi-am-32-duong-dien-thoai-ar3200/) | 59.690.000đ
+- [Máy ghi âm 24 đường điện thoại AR2400](thiet-bi-van-phong/may-ghi-am-24-duong-dien-thoai-ar2400/) | Liên Hệ
+- [Máy ghi âm 16 đường điện thoại AR1600](thiet-bi-van-phong/may-ghi-am-16-duong-dien-thoai-ar1600/) | 25.380.000đ
+- [Máy ghi âm 8 đường điện thoại AR800](thiet-bi-van-phong/may-ghi-am-8-duong-dien-thoai-ar800/) | 21.060.000đ
+- [Máy ghi âm 4 đường điện thoại AR400](thiet-bi-van-phong/may-ghi-am-4-duong-dien-thoai-ar400/) | 15.876.000đ
+- [Máy ghi âm 2 đường điện thoại AJ2L](thiet-bi-van-phong/may-ghi-am-2-duong-dien-thoai-aj2l/) | 5.940.000đ
+- [Máy ghi âm 1 đường điện thoại AJ1L](thiet-bi-van-phong/may-ghi-am-1-duong-dien-thoai-aj1l/) | 6.190.000đ
+- [Máy ghi âm 1 đường điện thoại AR120](thiet-bi-van-phong/may-ghi-am-1-duong-dien-thoai-ar120/) | 2.646.000đ
+- [Máy ghi âm 1 đường điện thoại AR100](thiet-bi-van-phong/may-ghi-am-1-duong-dien-thoai-ar100/) | 2.590.000đ
+- [Bộ chuyển đổi tín hiệu thoại, 2 cổng dùng cho điện thoại - SWG-M202 (SWG-M202, 2 SIM)](thiet-bi-van-phong/bo-chuyen-doi-tin-hieu-thoai-2-cong-dung-cho-dien-thoai-swgm202-swgm202-2-sim/) | 13.390.000đ
+- [Bộ giao tiếp Sim di động 1 kênh FWT-C800-4G (1 SIM GSM, 900/1800 MHz, 2 cổng điện thoại bàn)](thiet-bi-van-phong/bo-giao-tiep-sim-di-dong-1-kenh-fwtc8004g/) | 3.350.000đ
+- [Tai nghe Call center VBET VT8000UNC-D (đeo 2 bên tai, micro AGC, bảo hành 12 tháng)](thiet-bi-van-phong/tai-nghe-call-center-vbet-vt8000uncd-deo-2-ben-tai-micro-agc-bao-hanh-12-thang/) | 1.069.200đ
+- [Tai nghe Call center VBET VT8000UNC (1 bên tai, Jack RJ9, Jack 2.5mm)](thiet-bi-van-phong/tai-nghe-call-center-vbet-vt8000unc-1-ben-tai-jack-rj9-jack-25mm/) | 961.200đ
+- [Tai nghe điện thoại có dây Vbet VT2000NC (Jack 2.5mm RJ9 , Hủy nhiễu nền , Nút Volume & Mute)](thiet-bi-van-phong/tai-nghe-dien-thoai-co-day-vbet-vt2000nc/) | 594.000đ
+- [Tai nghe điện thoại có dây Grandstream GUV3005 (USB 2.0, loa 27mm, trở kháng 32Ω, tần số 20Hz-20kHz)](thiet-bi-van-phong/tai-nghe-dien-thoai-co-day-grandstream-guv3005/) | 1.285.200đ
+- [Tai nghe điện thoại có dây Grandstream GUV3000 (SB 2.0, loa 27mm, tần số 100Hz~7kHz, micro cardioid, trọng lượng 125g, dây 2m)](thiet-bi-van-phong/tai-nghe-dien-thoai-co-day-grandstream-guv3000/) | 637.200đ
+- [Loa IP gắn trần hoặc tường GSC3516 (Bluetooth 5.0, Wi-Fi băng tần kép 2.4/5GHz, Loa HD 15W)](thiet-bi-van-phong/loa-ip-gan-tran-hoac-tuong-gsc3516/) | Liên Hệ
+- [Loa IP gắn âm trần GSC3506 (30W, 110Hz–20kHz, SIP paging, PoE/DC24V, Ø257.5mm, 2.14kg)](thiet-bi-van-phong/loa-ip-gan-am-tran-gsc3506/) | Liên Hệ
+- [Máy Quay Sony PXW-Z190V](thiet-bi-van-phong/may-quay-sony-pxwz190v/) | 97.990.000đ
+- [Mô-đun điều khiển thang máy EVC-ICC-A5 (Công suất 4-7W, RJ45 10/100 Mbps, 16 Relay, Firmware Ethernet/USB)](thiet-bi-van-phong/modun-dieu-khien-thang-may-evcicca5/) | Liên Hệ
+- [Thiết bị Video door system GDS3705 (oE IEEE 802.3af Class3, Nguồn 12VDC/1A, SIP/VoIP, Voice Codec G.711 μ/a G.722, Micro tích hợp 2 chiếc)](thiet-bi-van-phong/thiet-bi-video-door-system-gds3705/) | Liên Hệ
+- [Nút bấm S213 - Dùng cho Villa, căn hộ (RAM 64MB, ROM 128MB, Camera 2MP, IP65/IK07)](thiet-bi-van-phong/nut-bam-s213-dung-cho-villa-can-ho/) | Liên Hệ
+- [Nút bấm chuông cửa GDS3710 (2MP 1920x1080, 1/2 F2.5, FOV 180°x150°, LED trắng thông minh, 30fps, 0.5Lux, WDR 120dB)](thiet-bi-van-phong/nut-bam-chuong-cua-gds3710/) | Liên Hệ
+- [Nút bấm chuông cửa S213K (Linux, RAM 64 MB, ROM 128 MB, Standby 1,5W, Rated 3,5W)](thiet-bi-van-phong/nut-bam-chuong-cua-s213k/) | Liên Hệ
+- [Nút bấm màn hình - S125 (4.3-inch TFT LCD, Camera 2MP CMOS, PoE/DC12V)](thiet-bi-van-phong/nut-bam-man-hinh-s125/) | Liên Hệ
+- [Nút bấm Android nhận dạng khuôn mặt - S615 (RAM 1GB, ROM 8GB, 4.3 TFT LCD, Camera 2MP WDR, PoE+/DC12V, IP65)](thiet-bi-van-phong/nut-bam-android-nhan-dang-khuon-mat-s615/) | Liên Hệ
+- [Trạm cửa Android nhận dạng khuôn mặt - S617 (Camera 2MP WDR, 3 Relay Output, 20,000 Khuôn mặt, 60,000 thẻ, RAM 2GB ROM 8GB, IP65 IK08)](thiet-bi-van-phong/tram-cua-android-nhan-dang-khuon-mat-s617/) | Liên Hệ
+- [Thiết bị Video door system - GDS3702 (IP66, IK10, SIP/VoIP, PoE IEEE 802.3af, Micro & Loa HD, 2× Relay Output)](thiet-bi-van-phong/thiet-bi-video-door-system-gds3702/) | Liên Hệ
+- [Nút bấm chuông hình C112 (2MP CMOS WDR, H.265/H.264, 1080P@25fps, Hỗ trợ 60.000 thẻ IC, IP65, PoE/DC12V)](thiet-bi-van-phong/nut-bam-chuong-hinh-c112/) | Liên Hệ
+- [Thiết bị Video door system GDS3712 ( H.264, 2MP, FOV 180×150, WDR 120dB, IP66 IK10, PoE/12VDC)](thiet-bi-van-phong/thiet-bi-video-door-system-gds3712/) | Liên Hệ
+- [Màn hình hiển thị video doorphone GSC3575 (RAM 2GB, ROM 8GB, Wi-Fi 6 Dual-band, Bluetooth 5.0, Android 13)](thiet-bi-van-phong/man-hinh-hien-thi-video-doorphone-gsc3575/) | Liên Hệ
+- [Màn hình hiển thị video doorphone GSC3574 (1024×600, 2GB RAM, 8GB eMMC, Wi-Fi 6, Bluetooth 5.0)](thiet-bi-van-phong/man-hinh-hien-thi-video-doorphone-gsc3574-1024600-2gb-ram-8gb-emmc-wifi-6-bluetooth-50/) | Liên Hệ
+- [Màn hình hiển thị video doorphone GSC3570 (LCD 7 inch 1024×600, loa & micro tích hợp, Wi-Fi Dual-band, PoE)](thiet-bi-van-phong/man-hinh-hien-thi-video-doorphone-gsc3570/) | Liên Hệ
+- [Thiết bị họp trực tuyến GDX4K](thiet-bi-van-phong/thiet-bi-hop-truc-tuyen-gdx4k/) | 14.850.000đ
+- [Thiết bị hội nghị truyền hình GVC3220](thiet-bi-van-phong/thiet-bi-hoi-nghi-truyen-hinh-gvc3220/) | Liên Hệ
+- [Webcam AI Grandstream WC5 - Camera 4K Tracking View](thiet-bi-van-phong/webcam-ai-grandstream-wc5-camera-4k-tracking-view/) | 8.532.000đ
+- [Camera hội nghị kết nối cổng USB có điều khiển HD6540](thiet-bi-van-phong/camera-hoi-nghi-ket-noi-cong-usb-co-dieu-khien-hd6540/) | 12.450.000đ
+- [Camera hội nghị truyền hình HD6530](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-hd6530/) | 6.850.000đ
+- [Micro đa hướng hội nghị Grandstream GAU6](thiet-bi-van-phong/micro-da-huong-hoi-nghi-grandstream-gau6/) | 9.450.000đ
+- [Micro đa hướng hội nghị Grandstream GAU4Ex](thiet-bi-van-phong/micro-da-huong-hoi-nghi-grandstream-gau4ex/) | 6.962.000đ
+- [Mic đa hướng hội nghị GAU4](thiet-bi-van-phong/mic-da-huong-hoi-nghi-gau4/) | 5.782.000đ
+- [Mic đa hướng hội nghị GAU](thiet-bi-van-phong/mic-da-huong-hoi-nghi-gau/) | 2.350.000đ
+- [Điện thoại hội nghị Grandstream GAC2570](thiet-bi-van-phong/dien-thoai-hoi-nghi-grandstream-gac2570/) | 16.450.000đ
+- [Điện thoại hội nghị Grandstream GAC2500](thiet-bi-van-phong/dien-thoai-hoi-nghi-grandstream-gac2500/) | 9.490.000đ
+- [Điện thoại IP khách sạn GHP631W](thiet-bi-van-phong/dien-thoai-ip-khach-san-ghp631w/) | Liên Hệ
+- [Điện thoại IP khách sạn GHP631](thiet-bi-van-phong/dien-thoai-ip-khach-san-ghp631/) | Liên Hệ
+- [Điện thoại IP khách sạn GHP630W](thiet-bi-van-phong/dien-thoai-ip-khach-san-ghp630w/) | Liên Hệ
+- [Điện thoại IP khách sạn GHP630](thiet-bi-van-phong/dien-thoai-ip-khach-san-ghp630/) | Liên Hệ
+- [Điện thoại IP khách sạn GHP621W](thiet-bi-van-phong/dien-thoai-ip-khach-san-ghp621w/) | Liên Hệ
+- [Điện thoại IP khách sạn GHP611W](thiet-bi-van-phong/dien-thoai-ip-khach-san-ghp611w/) | Liên Hệ
+- [Điện thoại IP khách sạn GHP611](thiet-bi-van-phong/dien-thoai-ip-khach-san-ghp611/) | Liên Hệ
+- [Điện thoại IP Video Grandstream GXV3480](thiet-bi-van-phong/dien-thoai-ip-video-grandstream-gxv3480/) | Liên Hệ
+- [Điện thoại IP Video Grandstream GXV3470](thiet-bi-van-phong/dien-thoai-ip-video-grandstream-gxv3470/) | Liên Hệ
+- [Điện thoại IP Video Grandstream GXV3450](thiet-bi-van-phong/dien-thoai-ip-video-grandstream-gxv3450/) | Liên Hệ
+- [Điện thoại IP Video call không dây Grandstream GXV3380](thiet-bi-van-phong/dien-thoai-ip-video-call-khong-day-grandstream-gxv3380/) | 11.340.000đ
+- [Điện thoại IP Wi-Fi không dây Grandstream WP836](thiet-bi-van-phong/dien-thoai-ip-wifi-khong-day-grandstream-wp836/) | Liên Hệ
+- [Điện thoại IP không dây Wi-Fi 6 Grandstream WP826](thiet-bi-van-phong/dien-thoai-ip-khong-day-wifi-6-grandstream-wp826/) | Liên Hệ
+- [Điện thoại IP Wifi Grandstream WP825](thiet-bi-van-phong/dien-thoai-ip-wifi-grandstream-wp825/) | Liên Hệ
+- [Điện thoại IP Wifi Grandstream WP816](thiet-bi-van-phong/dien-thoai-ip-wifi-grandstream-wp816/) | 2.690.000đ
+- [Điện thoại IP không dây Grandstream WP810](thiet-bi-van-phong/dien-thoai-ip-khong-day-grandstream-wp810/) | 2.541.000đ
+- [Điện thoại IP không dây DP730](thiet-bi-van-phong/dien-thoai-ip-khong-day-dp730/) | Liên Hệ
+- [Máy điện thoại không dây cầm tay DP725 (Màn hình 1.8 inch TFT, 27 phím, Loa ngoài, Bluetooth)](thiet-bi-van-phong/may-dien-thoai-khong-day-cam-tay-dp725/) | 1.609.200đ
+- [Bộ phát điện thoại IP DP755](thiet-bi-van-phong/bo-phat-dien-thoai-ip-dp755/) | 1.825.200đ
+- [Bàn phím mở rộng 20x2 phím GBX20](thiet-bi-van-phong/ban-phim-mo-rong-20x2-phim-gbx20/) | 3.520.000đ
+- [Điện thoại ip GRP2670](thiet-bi-van-phong/dien-thoai-ip-grp2670/) | Liên Hệ
+- [Điện thoại ip GRP2650](thiet-bi-van-phong/dien-thoai-ip-grp2650/) | 4.968.000đ
+- [Điện thoại ip GRP2636](thiet-bi-van-phong/dien-thoai-ip-grp2636/) | Liên Hệ
+- [Điện thoại ip GRP2634](thiet-bi-van-phong/dien-thoai-ip-grp2634/) | Liên Hệ
+- [Điện thoại ip GRP2624](thiet-bi-van-phong/dien-thoai-ip-grp2624/) | Liên Hệ
+- [Điện thoại ip GRP2616](thiet-bi-van-phong/dien-thoai-ip-grp2616/) | Liên Hệ
+- [Điện thoại IP GRP2612W](thiet-bi-van-phong/dien-thoai-ip-grp2612w/) | 2.376.000đ
+- [Điện thoại ip GXP2170](thiet-bi-van-phong/dien-thoai-ip-gxp2170/) | Liên Hệ
+- [Điện thoại ip GXP2135](thiet-bi-van-phong/dien-thoai-ip-gxp2135/) | Liên Hệ
+- [Điện thoại IP GRP2604P - Gigabit](thiet-bi-van-phong/dien-thoai-ip-grp2604p-gigabit/) | Liên Hệ
+- [Điện thoại IP GRP2604 - Gigabit](thiet-bi-van-phong/dien-thoai-ip-grp2604-gigabit/) | Liên Hệ
+- [Điện thoại IP GRP2602G](thiet-bi-van-phong/dien-thoai-ip-grp2602g/) | Liên Hệ
+- [Điện thoại IP GRP2602P](thiet-bi-van-phong/dien-thoai-ip-grp2602p/) | Liên Hệ
+- [Điện thoại IP GRP2602](thiet-bi-van-phong/dien-thoai-ip-grp2602/) | Liên Hệ
+- [Điện thoại IP Wi-Fi GRP2601W](thiet-bi-van-phong/dien-thoai-ip-wifi-grp2601w/) | 1.290.000đ
+- [Điện thoại bàn treo tường TC-990](thiet-bi-van-phong/dien-thoai-ban-treo-tuong-tc990/) | 205.200đ
+- [Điện thoại bàn Moderphone Homedesk Digiphone TC-9200](thiet-bi-van-phong/dien-thoai-ban-moderphone-homedesk-digiphone-tc9200/) | 390.000đ
+- [Điện thoại IP Yealink SIP-T20](thiet-bi-van-phong/dien-thoai-ip-yealink-sipt20/) | 4.350.000đ
+- [Gói License Cơ Bản 100 Máy - PMS basic](thiet-bi-van-phong/goi-license-co-ban-100-may-pms-basic/) | Liên Hệ
+- [Software UCM Upgrade 500 (5000 extensions, 1000 calls, Online & Offline Activation, X86 server, Hypervisors support)](thiet-bi-van-phong/software-ucm-upgrade-500/) | Liên Hệ
+- [Software UCM Upgrade 50 (5000 extensions , 1000 calls , Online & Offline Activation , X86 server/PC)](thiet-bi-van-phong/software-ucm-upgrade-50/) | Liên Hệ
+- [Software UCM Base (5000 extensions, 1000 calls, Online & Offline Activation, X86 server)](thiet-bi-van-phong/software-ucm-base/) | 10.163.000đ
+- [Tổng đài software UCM (5000 extensions , 1000 calls , Online/Offline Activation , X86 server/PC)](thiet-bi-van-phong/tong-dai-software-ucm/) | Liên Hệ
+- [Grandstream GCC-UC-200 SMB](thiet-bi-van-phong/grandstream-gccuc200-smb/) | 5.180.000đ
+- [Grandstream GCC-UC-Extra-100-EXT](thiet-bi-van-phong/grandstream-gccucextra100ext/) | 1.286.000đ
+- [Grandstream GCC-UC-Extra-16-Call](thiet-bi-van-phong/grandstream-gccucextra16call/) | 2.702.000đ
+- [Grandstream GCC-UC-50 SMB](thiet-bi-van-phong/grandstream-gccuc50-smb/) | 1.907.000đ
+- [Grandstream GCC-UC-Extra-50-EXT](thiet-bi-van-phong/grandstream-gccucextra50ext/) | 745.200đ
+- [Grandstream GCC-UC-Extra-4-Call](thiet-bi-van-phong/grandstream-gccucextra4call/) | 815.000đ
+- [Bộ lưu điện UPS Santak C2K LCD Online (2000VA, 1800W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-c2k-lcd-online/) | 13.950.000đ
+- [Máy hủy tài liệu Silicon PS-4012C (Hủy Vụn, 12 Tờ/Lần, 4×15mm, Thùng 40 Lít, Màn Hình LED)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps4012c/) | 7.450.000đ
+- [Máy hủy tài liệu Silicon PS-1012C (Hủy vụn, Công suất 12 tờ, Độ ồn 65 dB, Kích thước hủy 4×40 mm, Thùng 20L, Tốc độ 2.5m/phút, LED)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps1012c-huy-vun-cong-suat-12-to-do-on-65-db-kich-thuoc-huy-440-mm-thung-20l-toc-do-25mphut-led/) | 2.750.000đ
+- [Máy hủy tài liệu Silicon PS-1008C (Hủy vụn, 8 tờ/lần, Độ ồn <52 dB, Thùng chứa 12 lít, Miệng hủy 230 mm, Tốc độ 1.8 m/phút, Thời gian 5 phút)](thiet-bi-van-phong/may-huy-tai-lieu-silicon-ps1008c/) | 2.950.000đ
+- [Tai nghe stereo USB-C Poly BW 3220 Stereo USB-C HS +USB-C/A - 8X228AA](thiet-bi-van-phong/tai-nghe-stereo-usbc-poly-bw-3220-stereo-usbc-hs-usbca-8x228aa/) | 1.680.000đ
+- [Tai nghe Poly Voyager Focus 2 Microsoft Teams Certified USB-C-C Headset +USB-C/A Adapter - 9T9J4AA](thiet-bi-van-phong/tai-nghe-poly-voyager-focus-2-microsoft-teams-certified-usbcc-headset-usbca-adapter-9t9j4aa/) | 6.303.000đ
+- [Tai nghe Poly EP 510 Mono HS +QD - 783Q2AA](thiet-bi-van-phong/tai-nghe-poly-ep-510-mono-hs-qd-783q2aa/) | 1.848.000đ
+- [Tai nghe USB-C và Bluetooth Poly Voyager 4320 Microsoft Teams Certified USB-C Headset +BT700 dongle - 77Z30AA](thiet-bi-van-phong/tai-nghe-usbc-va-bluetooth-poly-voyager-4320-microsoft-teams-certified-usbc-headset-bt700-dongle-77z30aa/) | 4.587.000đ
+- [Loa hội nghị Poly Sync 60 -M Speakerphone - 77P41AA](thiet-bi-van-phong/loa-hoi-nghi-poly-sync-60-m-speakerphone-77p41aa/) | 12.450.000đ
+- [Camera hội nghị truyền hình Poly Studio R30 USB Video Bar - 842D2AA](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-poly-studio-r30-usb-video-bar-842d2aa/) | 17.138.000đ
+- [Micro mở rộng Poly Studio X50/X52/X70/USB Table Microphone - 875M6AA](thiet-bi-van-phong/micro-mo-rong-poly-studio-x50x52x70usb-table-microphone-875m6aa/) | 4.246.000đ
+- [Camera hội nghị truyền hình Poly V52 UVB - A09D4AA (20MP, 5–60 fps, 5x digital zoom, 110° dFoV, USB Type-C, HDMI, RJ-45, Wi-Fi 802.11ax, Bluetooth 5.0)](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-poly-v52-uvb-a09d4aa/) | 54.956.000đ
+- [Phần mềm Power Apps Premium](thiet-bi-van-phong/phan-mem-power-apps-premium/) | 5.270.000đ
+- [Phần mềm Power Automate Process](thiet-bi-van-phong/phan-mem-power-automate-process/) | 40.080.000đ
+- [Phần mềm Power Automate per flow plan](thiet-bi-van-phong/phan-mem-power-automate-per-flow-plan/) | 25.160.000đ
+- [Phần mềm Power Automate per user plan](thiet-bi-van-phong/phan-mem-power-automate-per-user-plan/) | 4.030.000đ
+- [Phần mềm Power Automate Premium](thiet-bi-van-phong/phan-mem-power-automate-premium/) | 4.030.000đ
+- [Phần mềm Power BI Premium Per User](thiet-bi-van-phong/phan-mem-power-bi-premium-per-user/) | 6.670.000đ
+- [Phần mềm Power BI Pro](thiet-bi-van-phong/phan-mem-power-bi-pro/) | 4.470.000đ
+- [Phần mềm Planner and Project Plan 5](thiet-bi-van-phong/phan-mem-planner-and-project-plan-5/) | 14.890.000đ
+- [Phần mềm Planner Plan 1](thiet-bi-van-phong/phan-mem-planner-plan-1/) | 2.960.000đ
+- [Phần mềm Planner and Project Plan 3](thiet-bi-van-phong/phan-mem-planner-and-project-plan-3/) | 8.260.000đ
+- [Phần mềm Visio Plan 2](thiet-bi-van-phong/phan-mem-visio-plan-2/) | 4.280.000đ
+- [Phần mềm Visio Plan 1](thiet-bi-van-phong/phan-mem-visio-plan-1/) | 1.630.000đ
+- [Phần mềm SharePoint (Plan 2)](thiet-bi-van-phong/phan-mem-sharepoint-plan-2/) | 2.960.000đ
+- [Phần mềm SharePoint Online Plan 1](thiet-bi-van-phong/phan-mem-sharepoint-online-plan-1/) | 1.630.000đ
+- [Phần mềm OneDrive for business (Plan 2)](thiet-bi-van-phong/phan-mem-onedrive-for-business-plan-2/) | 2.960.000đ
+- [Phần mềm OneDrive for business (Plan 1)](thiet-bi-van-phong/phan-mem-onedrive-for-business-plan-1/) | 1.630.000đ
+- [Phần mềm Exchange Online Archiving for Exchange Online](thiet-bi-van-phong/phan-mem-exchange-online-archiving-for-exchange-online/) | 1.100.000đ
+- [Phần mềm Exchange Online Protection](thiet-bi-van-phong/phan-mem-exchange-online-protection/) | 570.000đ
+- [Exchange Online Kiosk](thiet-bi-van-phong/exchange-online-kiosk/) | 840.000đ
+- [Phần mềm Exchange Online (Plan 2)](thiet-bi-van-phong/phan-mem-exchange-online-plan-2/) | 2.430.000đ
+- [Phần mềm Exchange Online (Plan 1)](thiet-bi-van-phong/phan-mem-exchange-online-plan-1/) | 1.370.000đ
+- [Phần mềm Microsoft Defender for Endpoint P2](thiet-bi-van-phong/phan-mem-microsoft-defender-for-endpoint-p2/) | 1.690.000đ
+- [Phần mềm Microsoft Defender for Endpoint P1](thiet-bi-van-phong/phan-mem-microsoft-defender-for-endpoint-p1/) | 1.100.000đ
+- [Phần mềm Microsoft Defender for Office 365 (Plan 2)](thiet-bi-van-phong/phan-mem-microsoft-defender-for-office-365-plan-2/) | 1.630.000đ
+- [Phần mềm Microsoft Defender for Office 365 (Plan 1)](thiet-bi-van-phong/phan-mem-microsoft-defender-for-office-365-plan-1/) | 840.000đ
+- [Phần mềm Microsoft Defender for Business](thiet-bi-van-phong/phan-mem-microsoft-defender-for-business/) | 940.000đ
+- [Phần mềm Microsoft Teams Shared Devices](thiet-bi-van-phong/phan-mem-microsoft-teams-shared-devices/) | 2.430.000đ
+- [Phần mềm Microsoft Teams Rooms Pro](thiet-bi-van-phong/phan-mem-microsoft-teams-rooms-pro/) | 10.910.000đ
+- [Phần mềm Microsoft Teams Phone Standard](thiet-bi-van-phong/phan-mem-microsoft-teams-phone-standard/) | 2.430.000đ
+- [Phần mềm Microsoft Teams Premium](thiet-bi-van-phong/phan-mem-microsoft-teams-premium/) | 2.960.000đ
+- [Phần mềm Microsoft Teams Essentials](thiet-bi-van-phong/phan-mem-microsoft-teams-essentials/) | 840.000đ
+- [Phần mềm Microsoft 365 Apps for enterprise](thiet-bi-van-phong/phan-mem-microsoft-365-apps-for-enterprise/) | 3.490.000đ
+- [Phần mềm Microsoft 365 Apps for business](thiet-bi-van-phong/phan-mem-microsoft-365-apps-for-business/) | 3.370.000đ
+- [Office 365 Extra File Storage](thiet-bi-van-phong/office-365-extra-file-storage/) | 360.000đ
+- [Office 365 E1 Plus](thiet-bi-van-phong/office-365-e1-plus/) | 5.610.000đ
+- [Office 365 E1 Plus (No Teams)](thiet-bi-van-phong/office-365-e1-plus-no-teams/) | 5.020.000đ
+- [Microsoft 365 E3 (no Teams)](thiet-bi-van-phong/microsoft-365-e3-no-teams/) | 9.270.000đ
+- [Microsoft 365 E5 (no Teams)](thiet-bi-van-phong/microsoft-365-e5-no-teams/) | 14.830.000đ
+- [Office 365 E5 (no Teams)](thiet-bi-van-phong/office-365-e5-no-teams/) | 9.800.000đ
+- [Office 365 E3 (no Teams)](thiet-bi-van-phong/office-365-e3-no-teams/) | 5.820.000đ
+- [Office 365 E1 (no Teams)](thiet-bi-van-phong/office-365-e1-no-teams/) | 2.380.000đ
+- [Microsoft 365 F3](thiet-bi-van-phong/microsoft-365-f3/) | 2.430.000đ
+- [Microsoft 365 F1](thiet-bi-van-phong/microsoft-365-f1/) | 910.000đ
+- [Phần mềm Microsoft 365 Business Premium (no Teams)](thiet-bi-van-phong/phan-mem-microsoft-365-business-premium-no-teams/) | 6.500.000đ
+- [Phần mềm Microsoft 365 Business Standard (no Teams)](thiet-bi-van-phong/phan-mem-microsoft-365-business-standard-no-teams/) | 2.960.000đ
+- [Phần mềm Microsoft 365 Business Basic (no Teams)](thiet-bi-van-phong/phan-mem-microsoft-365-business-basic-no-teams/) | 940.000đ
+- [Phần mềm Microsoft 365 Business Standard](thiet-bi-van-phong/phan-mem-microsoft-365-business-standard/) | 3.650.000đ
+- [Phần mềm Microsoft Microsoft 365 Business Basic](thiet-bi-van-phong/phan-mem-microsoft-microsoft-365-business-basic/) | 1.100.000đ
+- [SQL Server 2022 Enterprise Core - 2 Core License Pack](thiet-bi-van-phong/sql-server-2022-enterprise-core-2-core-license-pack/) | 355.330.000đ
+- [SQL Server 2022 Standard Core - 2 Core License Pack](thiet-bi-van-phong/sql-server-2022-standard-core-2-core-license-pack/) | Liên Hệ
+- [SQL Server 2022 - 1 Device CAL](thiet-bi-van-phong/sql-server-2022-1-device-cal/) | 5.680.000đ
+- [SQL Server 2022 - 1 User CAL](thiet-bi-van-phong/sql-server-2022-1-user-cal/) | 5.680.000đ
+- [Phần mềm Microsoft SQL Server 2022 Standard Edition](thiet-bi-van-phong/phan-mem-microsoft-sql-server-2022-standard-edition/) | 23.480.000đ
+- [Phần mềm Microsoft Windows Server 2025 - 1 Device CAL](thiet-bi-van-phong/phan-mem-microsoft-windows-server-2025-1-device-cal/) | 1.220.000đ
+- [Phần mềm Microsoft Windows Server 2025 - 1 User Cal](thiet-bi-van-phong/phan-mem-microsoft-windows-server-2025-1-user-cal/) | 6.590.000đ
+- [Phần mềm Microsoft Windows Server 2025 Standard - 16 Core License Pack](thiet-bi-van-phong/phan-mem-microsoft-windows-server-2025-standard-16-core-license-pack/) | 27.910.000đ
+- [Windows Server 2025 Datacenter - 2 Core](thiet-bi-van-phong/windows-server-2025-datacenter-2-core/) | 20.160.000đ
+- [Visual Studio Professional 2022](thiet-bi-van-phong/visual-studio-professional-2022/) | 12.020.000đ
+- [Project Professional 2024](thiet-bi-van-phong/project-professional-2024/) | 26.840.000đ
+- [Visio LTSC Professional 2024](thiet-bi-van-phong/visio-ltsc-professional-2024/) | 13.920.000đ
+- [Visio LTSC Standard 2024](thiet-bi-van-phong/visio-ltsc-standard-2024/) | 7.590.000đ
+- [Phần mềm Office LTSC Standard for Mac 2024](thiet-bi-van-phong/phan-mem-office-ltsc-standard-for-mac-2024/) | 11.920.000đ
+- [Phần mềm Office LTSC Standard 2024](thiet-bi-van-phong/phan-mem-office-ltsc-standard-2024/) | 11.920.000đ
+- [Phần mềm Office LTSC Professional Plus 2024](thiet-bi-van-phong/phan-mem-office-ltsc-professional-plus-2024/) | 16.160.000đ
+- [Windows 11 IoT Enterprise LTSC 2024](thiet-bi-van-phong/windows-11-iot-enterprise-ltsc-2024/) | 7.230.000đ
+- [Windows 11 Enterprise LTSC 2024 Upgrade](thiet-bi-van-phong/windows-11-enterprise-ltsc-2024-upgrade/) | 7.230.000đ
+- [Windows 11 Pro Upgrade](thiet-bi-van-phong/windows-11-pro-upgrade/) | 4.690.000đ
+- [Phần mềm Microsoft  Windows GGWA - Windows 11 Pro - Legalization Get Genuine](thiet-bi-van-phong/phan-mem-microsoft-windows-ggwa-windows-11-pro-legalization-get-genuine/) | 4.720.000đ
+- [Phần mềm Microsoft Project Pro 2024 All Lng Retail Online ESD - EP2_07001](thiet-bi-van-phong/phan-mem-microsoft-project-pro-2024-all-lng-retail-online-esd-ep207001/) | 28.300.000đ
+- [Phần mềm Microsoft Project Standard 2024 All Lng Retail Online ESD - EP2_07057](thiet-bi-van-phong/phan-mem-microsoft-project-standard-2024-all-lng-retail-online-esd-ep207057/) | 17.100.000đ
+- [Phần mềm Microsoft Visio Pro 2024 All Lng Retail Online ESD - EP2-07110](thiet-bi-van-phong/phan-mem-microsoft-visio-pro-2024-all-lng-retail-online-esd-ep207110/) | 15.900.000đ
+- [Phần mềm Microsoft Visio Std 2024 All Lng Retail Online ESD - EP2_07167](thiet-bi-van-phong/phan-mem-microsoft-visio-std-2024-all-lng-retail-online-esd-ep207167/) | 8.600.000đ
+- [Windows Svr Std 2025 64Bit English 1pk DSP OEI DVD 16 Core (EP2-25187)](thiet-bi-van-phong/windows-svr-std-2025-64bit-english-1pk-dsp-oei-dvd-16-core-ep225187/) | 23.200.000đ
+- [UPS Eaton 9SX 11000i G2 - 9104-32729 (11kVA / 10kW)](thiet-bi-van-phong/ups-eaton-9sx-11000i-g2-910432729/) | 98.766.000đ
+- [UPS Eaton 9SX 5000i RT3U G2 - 9104-52007 (5000VA / 4500W)](thiet-bi-van-phong/ups-eaton-9sx-5000i-rt3u-g2-910452007/) | 62.640.000đ
+- [UPS Eaton 9SX 3000i Rack 2U - 9103-83962 (3000VA / 2700W)](thiet-bi-van-phong/ups-eaton-9sx-3000i-rack-2u-910383962/) | 40.543.200đ
+- [UPS Eaton 9SX - 9106-52217EA1 (Rack 3U, 20kVA / 20kW)](thiet-bi-van-phong/ups-eaton-9sx-910652217ea1/) | 122.212.800đ
+- [UPS Eaton 1132SRT (DRG) - 9104-32687EA1 (Tower, 10kVA, 220/220V, DXRT, AP)](thiet-bi-van-phong/ups-eaton-1132srt-drg-910432687ea1/) | 45.532.800đ
+- [UPS Eaton 1112SRT (DRG) - 9104-12897EA1 (Tower, 6kVA, 220/220V, DXRT, AP)](thiet-bi-van-phong/ups-eaton-1112srt-drg-910412897ea1/) | 39.387.600đ
+- [UPS Eaton 1132RT ETN TB - 9104-32686EA2 (10kVA, 220/220V, DXRT, AP1)](thiet-bi-van-phong/ups-eaton-1132rt-etn-tb-910432686ea2/) | 88.959.600đ
+- [UPS Eaton 1112RT ETN TB - 9104-12896EA2 (6kVA, 220/220V, DXRT, AP2)](thiet-bi-van-phong/ups-eaton-1112rt-etn-tb-910412896ea2/) | 54.183.600đ
+- [UPS Eaton 1083R IEC - 9103-83A45 (3kVA, 220/230/240V, 9A)](thiet-bi-van-phong/ups-eaton-1083r-iec-910383a45/) | 23.436.000đ
+- [UPS Eaton 1073R IEC - 9103-73999 (2kVA, 220/230/240V, 9A)](thiet-bi-van-phong/ups-eaton-1073r-iec-910373999/) | 17.863.200đ
+- [UPS Eaton 1053R IEC - 9103-53973 (1kVA, 220/230/240V, 9A)](thiet-bi-van-phong/ups-eaton-1053r-iec-910353973/) | 9.698.400đ
+- [UPS Eaton 1083T IEC - 9103-83A46 (3kVA, 220/230/240V, 9A)](thiet-bi-van-phong/ups-eaton-1083t-iec-910383a46/) | 18.252.000đ
+- [UPS Eaton 1073T IEC - 9103-73A00 (2kVA, 220/230/240V, 9A)](thiet-bi-van-phong/ups-eaton-1073t-iec-910373a00/) | 14.979.600đ
+- [UPS Eaton 1053T IEC - 9103-53974 (1kVA, 220/230/240V, 9A)](thiet-bi-van-phong/ups-eaton-1053t-iec-910353974/) | 7.873.200đ
+- [UPS Eaton 5PX 3000i RT2U G2 - 9210-83120 (3000VA / 3000W)](thiet-bi-van-phong/ups-eaton-5px-3000i-rt2u-g2-921083120/) | 35.445.600đ
+- [UPS Eaton 5PX 2200i RT2U G2 - 9210-73043 (2200VA / 2200W)](thiet-bi-van-phong/ups-eaton-5px-2200i-rt2u-g2-921073043-2200va-2200w/) | 27.572.400đ
+- [UPS Eaton 5PX 1500i RT2U G2 - 9210-63060 (1500VA / 1500W)](thiet-bi-van-phong/ups-eaton-5px-1500i-rt2u-921063060/) | 20.455.200đ
+- [UPS Eaton 5PX 1000i RT2U G2 - 9210-53050 (1000VA / 1000W)](thiet-bi-van-phong/ups-eaton-5px-1000i-rt2u-921053050/) | 19.116.000đ
+- [UPS Eaton 5P 1550i G2 - 9210-63068 (1550VA / 1100W)](thiet-bi-van-phong/ups-eaton-5p-1550i-921063068/) | 13.640.400đ
+- [UPS Eaton 5P 1150i G2 - 9210-53052 (1150VA / 770W)](thiet-bi-van-phong/ups-eaton-5p-1150i-921053052/) | 11.804.400đ
+- [UPS Eaton 5SC 3000i RT2U - 9210-83117 (3000VA / 2700W)](thiet-bi-van-phong/ups-eaton-5sc-3000i-921083117/) | 27.280.800đ
+- [UPS Eaton 5SC 2200i RT2U - 9210-73033 (2200VA / 1980W)](thiet-bi-van-phong/ups-eaton-5sc-2200i-921073033/) | 22.280.400đ
+- [UPS Eaton 5SC - 9210-6399 (1500VA / 1050W)](thiet-bi-van-phong/ups-eaton-5sc-92106399/) | 11.718.000đ
+- [UPS Eaton 5SC - 9210-5395 (1000VA / 700W)](thiet-bi-van-phong/ups-eaton-5sc-92105395/) | 9.212.400đ
+- [UPS Eaton 5A2200I - P-5A2200I-NEMA (Line Interactive, 2200VA / 1200W)](thiet-bi-van-phong/ups-eaton-5a2200i-p5a2200inema/) | 5.367.600đ
+- [UPS Eaton 5A1500I - P-5A1500I-NEMA (Line Interactive, 1500VA / 900W)](thiet-bi-van-phong/ups-eaton-5a1500i-p5a1500inema/) | 4.028.400đ
+- [UPS Eaton 5A1200I - P-5A1200I-NEMA (Line Interactive, 1200VA / 650W)](thiet-bi-van-phong/ups-eaton-5a1200i-p5a1200inema/) | 2.581.200đ
+- [UPS Eaton 5A700I - P-5A700I-NEMA (Line Interactive, 700VA / 360W)](thiet-bi-van-phong/ups-eaton-5a700i-p5a700inema/) | 1.305.000đ
+- [UPS APC Easy UPS On-Line SRV - SRV3KRIRK-E (3000VA RM, 230V, with Rail Kit)](thiet-bi-van-phong/ups-apc-easy-ups-online-srv-srv3krirke/) | 23.220.000đ
+- [UPS APC Easy UPS On-Line SRV - SRV3KI-E (3000VA, 230V)](thiet-bi-van-phong/ups-apc-easy-ups-online-srv-srv3kie/) | 21.492.000đ
+- [UPS APC Easy UPS On-Line SRV - SRV2KRIRK-E (2000VA RM, 230V, with Rail Kit)](thiet-bi-van-phong/ups-apc-easy-ups-online-srv-srv2krirke/) | 16.524.000đ
+- [UPS APC Easy UPS On-Line SRV - SRV2KI-E (2000VA, 230V)](thiet-bi-van-phong/ups-apc-easy-ups-online-srv-srv2kie/) | 14.688.000đ
+- [UPS APC Easy UPS On-Line SRV - SRV1KI-E (1000VA, 230V)](thiet-bi-van-phong/ups-apc-easy-ups-online-srv-srv1kie/) | 6.790.000đ
+- [UPS APC Smart-UPS SRT - SRT10KRMXLI (10000VA RM, 230V)](thiet-bi-van-phong/ups-apc-smartups-srt-srt10krmxli/) | 107.460.000đ
+- [UPS APC Smart-UPS SRT - SRT10KXLI (10000VA, 230V)](thiet-bi-van-phong/ups-apc-smartups-srt-srt10kxli/) | 105.300.000đ
+- [UPS APC Smart-UPS SRT - SRT8KRMXLI (8000VA RM, 230V)](thiet-bi-van-phong/ups-apc-smartups-srt-srt8krmxli/) | 81.864.000đ
+- [UPS APC Smart-UPS SRT - SRT8KXLI (8000VA, 230V)](thiet-bi-van-phong/ups-apc-smartups-srt/) | 100.980.000đ
+- [UPS APC Smart-UPS SRT - SRT6KXLI (6000VA, 230V)](thiet-bi-van-phong/ups-apc-smartups-srt-srt6kxli/) | 76.896.000đ
+- [UPS APC Smart-UPS SRT - SRT5KRMXLI (5000VA RM, 230V)](thiet-bi-van-phong/ups-apc-smartups-srt-srt5krmxli/) | 62.424.000đ
+- [UPS APC Smart-UPS SRT - SRT5KXLI (5000VA, 230V)](thiet-bi-van-phong/ups-apc-smartups-srt-srt5kxli/) | 61.452.000đ
+- [UPS APC Smart-UPS SRT - SRT3000XLI (3000VA, 230V)](thiet-bi-van-phong/ups-apc-smartups-srt-srt3000xli/) | 42.660.000đ
+- [UPS APC Smart-UPS SRT - SRT2200RMXLI (2200VA RM, 230V)](thiet-bi-van-phong/ups-apc-smartups-srt-srt2200rmxli/) | 32.724.000đ
+- [UPS APC Smart-UPS SRT - SRT2200XLI (2200VA, 230V)](thiet-bi-van-phong/ups-apc-smartups-srt-srt2200xli/) | 28.080.000đ
+- [UPS APC Smart-UPS C - SMC3000I (3000VA LCD, 230V)](thiet-bi-van-phong/ups-apc-smartups-c-smc3000i/) | 23.544.000đ
+- [UPS APC Smart-UPS C - SMC2000I-2U (2000VA LCD, 230V)](thiet-bi-van-phong/ups-apc-smartups-c-smc2000i2u/) | 19.764.000đ
+- [UPS APC Smart-UPS C - SMC2000I (2000VA LCD, 230V)](thiet-bi-van-phong/ups-apc-smartups-c-smc2000i/) | 16.416.000đ
+- [UPS APC Smart-UPS C - SMC1500IC (1500VA LCD, 230V, with SmartConnect)](thiet-bi-van-phong/ups-apc-smartups-c-smc1500ic/) | 11.232.000đ
+- [UPS APC Smart-UPS C - SMC1000IC  (1000VA LCD, 230V, with SmartConnect)](thiet-bi-van-phong/ups-apc-smartups-c-smc1000ic/) | 8.856.000đ
+- [UPS APC Smart-UPS - SMT3000IC (3000VA LCD, 230V, with SmartConnect)](thiet-bi-van-phong/ups-apc-smartups-smt3000ic/) | 30.672.000đ
+- [UPS APC Smart-UPS - SMT3000I (3000VA LCD, 230V)](thiet-bi-van-phong/ups-apc-smartups-smt3000i/) | 27.600.000đ
+- [UPS APC Smart-UPS - SMT2200RMI2UC (2200VA LCD RM 2U, 230V, SmartConnect)](thiet-bi-van-phong/ups-apc-smartups-smt2200rmi2uc/) | 27.216.000đ
+- [UPS APC Smart-UPS - SMT2200IC (2200VA LCD, 230V, SmartConnect)](thiet-bi-van-phong/ups-apc-smartups-smt2200ic/) | 21.168.000đ
+- [UPS APC Smart-UPS - SMT1500RMI2UC (1500VA LCD RM 2U, 230V, SmartConnect)](thiet-bi-van-phong/ups-apc-smartups-smt1500rmi2uc/) | 19.980.000đ
+- [UPS APC Smart-UPS - SMT1000RMI2UC (1000VA LCD RM 2U, 230V, SmartConnect)](thiet-bi-van-phong/ups-apc-smartups-smt1000rmi2uc-1000va-lcd-rm-2u-230v-smartconnect/) | 19.656.000đ
+- [UPS APC Smart - SMT2200I (UPS 2200VA LCD, 1980W/230V, SmartSlot, Black)](thiet-bi-van-phong/ups-apc-smart-smt2200i/) | 19.990.000đ
+- [UPS APC Smart-UPS - SMT1000IC (1000VA LCD, 230V, SmartConnect)](thiet-bi-van-phong/ups-apc-smartups-smt1000ic/) | 11.988.000đ
+- [UPS APC Back-UPS - BX2200MI-MS (2200VA – 230V, AVR, Ổ Cắm Universal)](thiet-bi-van-phong/ups-apc-backups-bx2200mims/) | Liên Hệ
+- [UPS APC Back-UPS BV - BV1000I-MS  (1000VA – AVR, Ổ Cắm Universal, 230V)](thiet-bi-van-phong/ups-apc-backups-bv-bv1000ims/) | 1.836.000đ
+- [UPS APC Easy 900VA - BVX900LI-MS (230V, AVR, Ổ Cắm Universal)](thiet-bi-van-phong/ups-apc-easy-900va-bvx900lims/) | 2.052.000đ
+- [Máy quét Fujitsu SP-1130N - PA03811-B021 (ADF, Duplex, A4, Khay 50 tờ, 30ppm/60ipm, 50-600dpi, USB, LAN, 4.500trang/ngày, 298x135x133mm, 2,5kg)](thiet-bi-van-phong/may-quet-fujitsu-sp1130n-pa03811b021/) | 10.616.400đ
+- [Máy quét Ricoh Fi-8170 - PA03810-B051 (ADF, Duplex, Khổ A4, 100 tờ, 70 ppm, 600 dpi, USB/LAN, 10.000 trang/ngày, 4 kg)](thiet-bi-van-phong/may-quet-ricoh-fi8170-pa03810b051/) | 28.650.000đ
+- [Máy quét Ricoh fi-7480 - PA03710-B001 (ADF, Duplex, A3, 80ppm ngang, 65ppm dọc, 50-600dpi, USB, 24.000 trang/ngày)](thiet-bi-van-phong/may-quet-ricoh-fi7480-pa03710b001/) | Liên Hệ
+- [Máy in mã vạch màu Epson TM-C7510G (LCD 2 dòng, 1200x600dpi, tốc độ 300mm/giây, USB/Ethernet, khổ in 4.1 inch)](thiet-bi-van-phong/may-in-ma-vach-mau-epson-tmc7510g/) | 200.642.400đ
+- [Loa dạy học kèm Mic không dây Boxlight CH-30P](thiet-bi-van-phong/loa-day-hoc-kem-mic-khong-day-boxlight-ch30p/) | 8.000.000đ
+- [Loa dạy học Boxlight CH-10W](thiet-bi-van-phong/loa-day-hoc-boxlight-ch10w/) | 3.875.000đ
+- [Máy chiếu Laser siêu gần Boxlight UPU520](thiet-bi-van-phong/may-chieu-laser-sieu-gan-boxlight-upu520/) | 75.625.000đ
+- [Máy chiếu gần Boxlight ANW 355ST](thiet-bi-van-phong/may-chieu-gan-boxlight-anw-355st/) | 24.375.000đ
+- [Máy chiếu gần Boxlight ANX405ST](thiet-bi-van-phong/may-chieu-gan-boxlight-anx405st/) | 24.125.000đ
+- [Máy chiếu gần Boxlight ANX 355ST](thiet-bi-van-phong/may-chieu-gan-boxlight-anx-355st/) | 23.125.000đ
+- [Máy chiếu Laser Boxlight PM11K](thiet-bi-van-phong/may-chieu-laser-boxlight-pm11k/) | 318.750.000đ
+- [Máy chiếu Laser Boxlight PM9000](thiet-bi-van-phong/may-chieu-laser-boxlight-pm9000/) | 237.500.000đ
+- [Máy chiếu Laser Boxlight KVU600](thiet-bi-van-phong/may-chieu-laser-boxlight-kvu600/) | 87.500.000đ
+- [Máy chiếu Laser Boxlight KVU700](thiet-bi-van-phong/may-chieu-laser-boxlight-kvu700/) | 102.500.000đ
+- [Máy chiếu Laser Boxlight AYU606](thiet-bi-van-phong/may-chieu-laser-boxlight-ayu606/) | 69.875.000đ
+- [Máy chiếu Laser Boxlight AYU522](thiet-bi-van-phong/may-chieu-laser-boxlight-ayu522/) | 60.750.000đ
+- [Máy chiếu Laser Boxlight AYW502](thiet-bi-van-phong/may-chieu-laser-boxlight-ayw502/) | 44.125.000đ
+- [Máy chiếu Laser Boxlight AYX552](thiet-bi-van-phong/may-chieu-laser-boxlight-ayx552/) | 37.375.000đ
+- [Máy chiếu Laser Boxlight AYX402](thiet-bi-van-phong/may-chieu-laser-boxlight-ayx402/) | 32.875.000đ
+- [Máy chiếu Boxlight KTU600](thiet-bi-van-phong/may-chieu-boxlight-ktu600/) | 36.250.000đ
+- [Máy chiếu Boxlight KTX600](thiet-bi-van-phong/may-chieu-boxlight-ktx600/) | 29.125.000đ
+- [Máy chiếu Boxlight  ALU452](thiet-bi-van-phong/may-chieu-boxlight-alu452/) | 30.375.000đ
+- [Máy chiếu Boxlight ALX502](thiet-bi-van-phong/may-chieu-boxlight-alx502/) | 19.875.000đ
+- [Máy chiếu Boxlight ALX422](thiet-bi-van-phong/may-chieu-boxlight-alx422/) | 18.125.000đ
+- [Máy chiếu công nghệ Mỹ Boxlight ALX352](thiet-bi-van-phong/may-chieu-cong-nghe-my-boxlight-alx352/) | 12.375.000đ
+- [Màn hình cảm ứng 15.6 inch COMQ QMT156C (15.6 Inch, LED, 1920 x 1080, 16:9, 8ms)](thiet-bi-van-phong/man-hinh-cam-ung-156-inch-comq-qmt156c/) | Liên Hệ
+- [UPS công nghiệp 3 phase vào 1 phase ra (không có biến áp cách ly) MSI31 - 40KS](thiet-bi-van-phong/ups-cong-nghiep-3-phase-vao-1-phase-ra-khong-co-bien-ap-cach-ly-msi31-40ks/) | 152.700.000đ
+- [UPS công nghiệp 3 phase vào 1 phase ra (không có biến áp cách ly) MSI 31 - 30KS](thiet-bi-van-phong/ups-cong-nghiep-3-phase-vao-1-phase-ra-khong-co-bien-ap-cach-ly-msi-31-30ks/) | 127.500.000đ
+- [UPS công nghiệp 3 phase vào 1 phase ra (không có biến áp cách ly) MSI 31 - 20KS](thiet-bi-van-phong/ups-cong-nghiep-3-phase-vao-1-phase-ra-khong-co-bien-ap-cach-ly-msi-31-20ks/) | 88.100.000đ
+- [UPS công nghiệp 3 phase vào 1 phase ra (không có biến áp cách ly) MSI 31 - 15KS](thiet-bi-van-phong/ups-cong-nghiep-3-phase-vao-1-phase-ra-khong-co-bien-ap-cach-ly-msi-31-15ks/) | 85.300.000đ
+- [UPS công nghiệp 3 phase vào 1 phase ra (không có biến áp cách ly) MSI 31 - 10KS](thiet-bi-van-phong/ups-cong-nghiep-3-phase-vao-1-phase-ra-khong-co-bien-ap-cach-ly-msi-31-10ks/) | 71.200.000đ
+- [Bộ lưu điện công nghiệp 3 phase vào 3 phase ra (không có biến áp cách ly) MSI33 - 200KS](thiet-bi-van-phong/bo-luu-dien-cong-nghiep-3-phase-vao-3-phase-ra-khong-co-bien-ap-cach-ly-msi33-200ks/) | 597.600.000đ
+- [Bộ lưu điện công nghiệp 3 phase vào 3 phase ra (không có biến áp cách ly) MSI33 - 180KS](thiet-bi-van-phong/bo-luu-dien-cong-nghiep-3-phase-vao-3-phase-ra-khong-co-bien-ap-cach-ly-msi33-180ks/) | 576.000.000đ
+- [Bộ lưu điện công nghiệp 3 phase vào 3 phase ra (không có biến áp cách ly) MSI33 - 120KS](thiet-bi-van-phong/bo-luu-dien-cong-nghiep-3-phase-vao-3-phase-ra-khong-co-bien-ap-cach-ly-msi33-120ks/) | 390.000.000đ
+- [Bộ lưu điện công nghiệp 3 phase vào 3 phase ra (không có biến áp cách ly) MSI 33 - 100KS](thiet-bi-van-phong/bo-luu-dien-cong-nghiep-3-phase-vao-3-phase-ra-khong-co-bien-ap-cach-ly-msi-33-100ks/) | 366.000.000đ
+- [Bộ lưu điện công nghiệp 3 phase vào 3 phase ra (không có biến áp cách ly) MSI 33 - 60KS](thiet-bi-van-phong/bo-luu-dien-cong-nghiep-3-phase-vao-3-phase-ra-khong-co-bien-ap-cach-ly-msi-33-60ks/) | 175.200.000đ
+- [Bộ lưu điện công nghiệp 3 phase vào 3 phase ra (không có biến áp cách ly) MSI33 – 40KS](thiet-bi-van-phong/bo-luu-dien-cong-nghiep-3-phase-vao-3-phase-ra-khong-co-bien-ap-cach-ly-msi33-40ks/) | 126.000.000đ
+- [Bộ lưu điện công nghiệp 3 phase vào 3 phase ra (không có biến áp cách ly) MSI33 - 30KS](thiet-bi-van-phong/bo-luu-dien-cong-nghiep-3-phase-vao-3-phase-ra-khong-co-bien-ap-cach-ly-msi33-30ks/) | 108.000.000đ
+- [Bộ lưu điện công nghiệp 3 phase vào 3 phase ra (không có biến áp cách ly) MSI 33 - 20K](thiet-bi-van-phong/bo-luu-dien-cong-nghiep-3-phase-vao-3-phase-ra-khong-co-bien-ap-cach-ly-msi-33-20k/) | 111.600.000đ
+- [Bộ lưu điện công nghiệp 3 phase vào 3 phase ra (không có biến áp cách ly) MSI 33 - 20KS](thiet-bi-van-phong/bo-luu-dien-cong-nghiep-3-phase-vao-3-phase-ra-khong-co-bien-ap-cach-ly-msi-33-20ks/) | 87.600.000đ
+- [Bộ lưu điện công nghiệp 3 phase vào 3 phase ra (không có biến áp cách ly) MS33 - 10K](thiet-bi-van-phong/bo-luu-dien-cong-nghiep-3-phase-vao-3-phase-ra-khong-co-bien-ap-cach-ly-ms33-10k/) | 98.400.000đ
+- [Bộ lưu điện Masu online rack mở rộng chưa có ắc quy  MS 10KRS LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-rack-mo-rong-chua-co-ac-quy-ms-10krs-lcd/) | 42.500.000đ
+- [Bộ lưu điện công nghiệp 3 phase vào 3 phase ra (không có biến áp cách ly) MS33 - 10KS](thiet-bi-van-phong/bo-luu-dien-cong-nghiep-3-phase-vao-3-phase-ra-khong-co-bien-ap-cach-ly-ms33-10ks/) | 75.600.000đ
+- [Bộ lưu điện Masu online rack mở rộng chưa có ắc quy MS 6KRS LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-rack-mo-rong-chua-co-ac-quy-ms-6krs-lcd/) | 35.000.000đ
+- [Bộ lưu điện Masu online rack mở rộng chưa có ắc quy MS 3KRS LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-rack-mo-rong-chua-co-ac-quy-ms-3krs-lcd/) | 17.550.000đ
+- [Bộ lưu điện Masu online rack mở rộng chưa có ắc quy MS 2KRS LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-rack-mo-rong-chua-co-ac-quy-ms-2krs-lcd/) | 15.850.000đ
+- [Bộ lưu điện Masu online rack mở rộng chưa có ắc quy MS 1KRS LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-rack-mo-rong-chua-co-ac-quy-ms-1krs-lcd/) | 8.150.000đ
+- [Bộ lưu điện Masu online rack  MS 3KR LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-rack-ms-3kr-lcd/) | 18.950.000đ
+- [Bộ lưu điện Masu online rack MS 2KR LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-rack-ms-2kr-lcd/) | 16.500.000đ
+- [Bộ lưu điện Masu online rack MS 1KR LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-rack-ms-1kr-lcd/) | 8.850.000đ
+- [Bộ lưu điện Masu online tower mở rộng MS 10KS LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-tower-mo-rong-ms-10ks-lcd/) | 48.550.000đ
+- [Bộ lưu điện Masu online tower mở rộng MS 6KS LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-tower-mo-rong-ms-6ks-lcd/) | 28.550.000đ
+- [Bộ lưu điện Masu online tower mở rộng MS 3KS LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-tower-mo-rong-ms-3ks-lcd/) | 13.950.000đ
+- [Bộ lưu điện Masu online tower mở rộng MS 2KS LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-tower-mo-rong-ms-2ks-lcd/) | 11.350.000đ
+- [Bộ lưu điện Masu online tower mở rộng MS 1KS LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-tower-mo-rong-ms-1ks-lcd/) | 7.250.000đ
+- [Bộ lưu điện Masu online tower MS 10K LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-tower-ms-10k-lcd/) | 53.650.000đ
+- [Bộ lưu điện Masu offline line interactive  MS 6K LCD](thiet-bi-van-phong/bo-luu-dien-masu-offline-line-interactive-ms-6k-lcd/) | 39.650.000đ
+- [Bộ lưu điện Masu online tower MS 3K LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-tower-ms-3k-lcd/) | 15.950.000đ
+- [Bộ lưu điện Masu online tower MS 2K LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-tower-ms-2k-lcd/) | 13.250.000đ
+- [Bộ lưu điện Masu online tower MS 1K LCD](thiet-bi-van-phong/bo-luu-dien-masu-online-tower-ms-1k-lcd/) | 8.350.000đ
+- [Bộ lưu điện Masu offline line interactive  MS-1200VA](thiet-bi-van-phong/bo-luu-dien-masu-offline-line-interactive-ms1200va/) | 2.695.000đ
+- [Bộ lưu điện Masu offline line interactive  MS-650VA](thiet-bi-van-phong/bo-luu-dien-masu-offline-line-interactive-ms650va/) | 1.265.000đ
+- [Máy hủy tài liệu công nghiệp Silicon PS-536C (siêu vụn, A4, 230 mm, 16 tờ/lần, 40 lít)](thiet-bi-van-phong/may-huy-tai-lieu-cong-nghiep-silicon-ps536c/) | 17.890.000đ
+- [Nhãn in brother có màng bảo vệ TZE 631 12mm](thiet-bi-van-phong/nhan-in-brother-co-mang-bao-ve-tze-631-12mm/) | 450.000đ
+- [Nhãn in brother có màng bảo vệ TZE 231 12mm](thiet-bi-van-phong/nhan-in-brother-co-mang-bao-ve-tze-231-12mm/) | 450.000đ
+- [Máy Đếm Tiền Xinda 2178L (1200 tờ/phút, 1 bộ cảm ứng hồng ngoại, 2 cụm mắt phát, 2 cụm mắt thu, 1 cảm biến 3 màu)](thiet-bi-van-phong/may-dem-tien-xinda-2178l/) | 11.800.000đ
+- [Máy Đếm Tiền Xinda BC-39F (4 – 6 giây/100 tờ tiền, 10 bộ đèn LED kiểm giả, 32 mắt thần kiểm tra hình chìm, RS232)](thiet-bi-van-phong/may-dem-tien-xinda-bc39f/) | 13.690.000đ
+- [Bộ phát WiFi 6 Ubiquiti UniFi U6 Plus (U6+)](thiet-bi-van-phong/bo-phat-wifi-6-ubiquiti-unifi-u6-plus-u6/) | Liên Hệ
+- [Máy Chiếu Optoma PS460 (4800 ANSI Lumens, SVGA, 18.000 giờ)](thiet-bi-van-phong/may-chieu-optoma-ps460/) | Liên Hệ
+- [Thiết bị hội nghị Yealink MeetingBar A40](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-meetingbar-a40/) | Liên Hệ
+- [Thiết bị trình chiếu Yealink WPP30](thiet-bi-van-phong/thiet-bi-trinh-chieu-yealink-wpp30/) | Liên Hệ
+- [Mic Mở Rộng Cho Webcam Logitech Group](thiet-bi-van-phong/mic-mo-rong-cho-webcam-logitech-group/) | 7.690.000đ
+- [Phần mềm Microsoft Office Mac Home Business 1PK 2016 English APAC EM Medialess P2 W6F-00882 (1 Thiết Bị, Vĩnh Viễn)](thiet-bi-van-phong/phan-mem-microsoft-office-mac-home-business-1pk-2016-english-apac-em-medialess-p2-w6f00882/) | 4.640.000đ
+- [Phần mềm Microsoft Windows 10 Home 32bit 1pk DSP OEI DVD KW9-00185 1502078 (1 Thiết Bị, Vĩnh Viễn)](thiet-bi-van-phong/phan-mem-microsoft-windows-10-home-32bit-1pk-dsp-oei-dvd-kw900185-1502078-1-thiet-bi-vinh-vien/) | 2.599.000đ
+- [Phần Mềm Microsoft Win 11 Pro FPP 64 bit Eng Intl USB HAV-00163 220500533 (1 Thiết Bị, Vĩnh Viễn)](thiet-bi-van-phong/phan-mem-microsoft-win-11-pro-fpp-64-bit-eng-intl-usb-hav00163-220500533-1-thiet-bi-vinh-vien/) | 4.950.000đ
+- [Phần mềm Office Microsoft Home & Business 2024 EP2-06630 (1 thiết bị, Vĩnh viễn)](thiet-bi-van-phong/phan-mem-office-microsoft-home-business-2024-ep206630-1-thiet-bi-vinh-vien/) | 5.740.000đ
+- [Máy ghi âm Sony ICD-TX660 (16Gb, Black)](thiet-bi-van-phong/may-ghi-am-sony-icdtx660-16gb-black/) | 3.590.000đ
+- [Phần Mềm Microsoft 365 Business Premium 1 User 12 Tháng](thiet-bi-van-phong/phan-mem-microsoft-365-business-premium-1-user-12-thang/) | 6.700.000đ
+- [Máy Hủy Tài Liệu HP OneShred 12CC (Hủy Sợi, 12 Tờ/Lần, 23 Lít, A4, A5, 220 mm)](thiet-bi-van-phong/may-huy-tai-lieu-hp-oneshred-12cc/) | 2.850.000đ
+- [Camera Hội Nghị Logitech MeetUp 2](thiet-bi-van-phong/camera-hoi-nghi-logitech-meetup-2/) | 24.480.000đ
+- [Camera Hội Nghị Truyền Hình AVer CAM340+](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-aver-cam340/) | Liên Hệ
+- [Loa Hội Nghị Truyền Hình AVer FONE540](thiet-bi-van-phong/loa-hoi-nghi-truyen-hinh-aver-fone540/) | Liên Hệ
+- [Thiết Bị Hội Nghị Truyền Hình AVer VC520 Pro2](thiet-bi-van-phong/thiet-bi-hoi-nghi-truyen-hinh-aver-vc520-pro2/) | Liên Hệ
+- [Camera Hội Nghị Truyền Hình AVer CAM520 Pro2](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-aver-cam520-pro2/) | Liên Hệ
+- [Camera Hội Nghị Truyền Hình AVer VB130](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-aver-vb130/) | Liên Hệ
+- [Camera Hội Nghị Truyền Hình AVer CAM130](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-aver-cam130/) | Liên Hệ
+- [Camera Hội Nghị Truyền Hình AVer VB342 Pro](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-aver-vb342-pro/) | Liên Hệ
+- [Camera Hội Nghị Truyền Hình AVer CAM550](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-aver-cam550/) | Liên Hệ
+- [Camera Hội Nghị Truyền Hình AVer VC550](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-aver-vc550/) | Liên Hệ
+- [Camera Hội Nghị Truyền Hình AVer CAM570](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-aver-cam570/) | Liên Hệ
+- [Camera Hội Nghị Truyền Hình AVer VB350](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-aver-vb350/) | Liên Hệ
+- [Camera Hội Nghị Truyền Hình AVer CAM520 Pro3](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-aver-cam520-pro3/) | Liên Hệ
+- [Loa Gắn Trần Aver FONE700 (Hệ Thống Loa Cho Bất Kỳ Loại Phòng Họp Nào)](thiet-bi-van-phong/loa-gan-tran-aver-fone700/) | Liên Hệ
+- [Loa Hội Nghị Yealink CPE40 (8 Micrô, 6m, 360 độ, Full-duplex)](thiet-bi-van-phong/loa-hoi-nghi-yealink-cpe40/) | 7.990.000đ
+- [Loa Hội Nghị Yealink CP50 (8 Mảng Micro, 6m, 360 Độ, Full-Duplex)](thiet-bi-van-phong/loa-hoi-nghi-yealink-cp50/) | 9.990.000đ
+- [Máy In Hóa Đơn EPSON TM-m30III (USB, Ethernet, Bluetooth, WiFi)](thiet-bi-van-phong/may-in-hoa-don-epson-tmm30iii/) | 8.990.000đ
+- [Máy Quét Mã Vạch CCCD NEWLAND RARQR01](thiet-bi-van-phong/may-quet-ma-vach-cccd-newland-rarqr01/) | 3.450.000đ
+- [Điện Thoại IP Yealink SIP-T46U](thiet-bi-van-phong/dien-thoai-ip-yealink-sipt46u/) | 3.841.000đ
+- [Pin Sạc Energizer Powerplus AAA 700MAH NH12RP2](thiet-bi-van-phong/energizer-powerplus-aaa-700mah-nh12rp2/) | 169.000đ
+- [Cloud Managed PoE Router Ruijie Reyee RG-EG105G-P-V3](thiet-bi-van-phong/cloud-managed-poe-router-ruijie-reyee-rgeg105gpv3/) | 2.064.000đ
+- [Switch 26 Cổng POE RUIJIE REYEE RG-ES226GC-P](thiet-bi-van-phong/switch-26-cong-poe-ruijie-reyee-rges226gcp/) | 6.636.000đ
+- [Unmanaged Switch 24 Cổng RUIJIE REYEE RG-ES126S-LP V2](thiet-bi-van-phong/unmanaged-switch-24-cong-ruijie-reyee-rges126slp-v2/) | 4.250.000đ
+- [Bộ Thiết Bị Họp Trực Tuyến Yealink Hub Extra Plus](thiet-bi-van-phong/bo-thiet-bi-hop-truc-tuyen-yealink-hub-extra-plus/) | 34.990.000đ
+- [Unmanaged Switch 16 Cổng Ruijie Reyee RG-ES118S-LP](thiet-bi-van-phong/unmanaged-switch-16-cong-ruijie-reyee-rges118slp/) | 3.204.000đ
+- [Router Wifi 6 Ruijie Reyee RG-M18(2PACK)](thiet-bi-van-phong/router-wifi-6-ruijie-reyee-rgm182pack/) | 3.636.000đ
+- [Module Ruijie Reyee RG-PA600I-FS (RG-NBS7006 Power Module (support redundancy,AC, 600W))](thiet-bi-van-phong/module-ruijie-reyee-rgpa600ifs/) | 8.380.000đ
+- [Module Ruijie Reyee M6000-16SFP8GT2XS (16 Gigabit Ethernet fiber port (SFP,LC) + 8Gigabit Ethernet copper port (RJ45) + 2 10-Gigabit Ethernet fiber port (SFP+,LC))](thiet-bi-van-phong/module-ruijie-reyee-m600016sfp8gt2xs/) | 8.939.000đ
+- [Switch Ruijie Reyee RG-NBS6002 (1U Two-Slot Modular Core Switch)](thiet-bi-van-phong/switch-ruijie-reyee-rgnbs6002/) | 9.045.000đ
+- [Giấy In Ảnh 2 Mặt A3 (Định Lượng 140gsm, 160gsm,180gsm, 210 gsm, 230gsm, 300gsm)](thiet-bi-van-phong/giay-in-anh-2-mat-a3/) | 119.000đ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 2KT XL](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-2kt-xl/) | 12.420.000đ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 2KT](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-2kt/) | 6.670.000đ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 10KT](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-10kt/) | Liên Hệ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 6KT XL](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-6kt-xl/) | 31.050.000đ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 1KT XL](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-1kt-xl/) | 7.130.000đ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 2KR XL](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-2kr-xl/) | 13.150.000đ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 3KR](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-3kr/) | 15.150.000đ
+- [Bộ Lưu Điện UPS SOROTEC BX5000XL](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-bx5000xl/) | 14.950.000đ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 1KR XL](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-1kr-xl/) | 7.740.000đ
+- [Bộ Lưu Điện UPS SOROTEC BX5000](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-bx5000/) | 18.400.000đ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 10KT XL](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-10kt-xl/) | 36.800.000đ
+- [Bộ Lưu Điện Bộ Lưu Điện UPS SOROTEC BX3000](thiet-bi-van-phong/bo-luu-dien-bo-luu-dien-ups-sorotec-bx3000/) | 8.625.000đ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 3KT XL](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-3kr-xl/) | 14.490.000đ
+- [Bộ Lưu Điện UPS SOROTEC BX2000](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-bx2000/) | 6.268.000đ
+- [Bộ Lưu Điện UPS SOROTEC BX1500](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-bx1500/) | 5.175.000đ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 6KR](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-6kr/) | 33.408.000đ
+- [HP3116C PLUS 1KT - XL](thiet-bi-van-phong/hp3116c-plus-1kt-xl/) | 29.440.000đ
+- [Bộ Lưu Điện UPS SOROTEC BX1000](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-bx1000/) | 4.370.000đ
+- [Bộ Lưu Điện UPS SOROTEC BL3000](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-bl3000/) | 6.210.000đ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 10KR](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-10kr/) | 44.333.000đ
+- [Bộ Lưu Điện UPS SOROTEC BL2000](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-bl2000/) | 3.795.000đ
+- [Bộ Lưu Điện UPS SOROTEC BL2000E](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-bl2000e/) | 4.830.000đ
+- [Bộ Lưu Điện UPS SOROTEC BL1500](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-bl1500/) | 3.105.000đ
+- [Bộ Lưu Điện UPS SOROTEC HP3116C PLUS 10KR XL](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-hp3116c-plus-10kr-xl/) | 37.720.000đ
+- [Bộ Lưu Điện UPS SOROTEC BL1200](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-bl1200/) | 2.450.000đ
+- [Bộ Lưu Điện Inverter SOROTEC EP1012](thiet-bi-van-phong/bo-luu-dien-inverter-sorotec-ep1012/) | 10.120.000đ
+- [Bộ Lưu Điện Inverter SOROTEC EP2024](thiet-bi-van-phong/bo-luu-dien-inverter-sorotec-ep2024/) | 14.950.000đ
+- [Bộ Lưu Điện UPS SOROTEC BL1000](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-bl1000/) | 2.358.000đ
+- [Bộ Lưu Điện Inverter SOROTEC EP4048](thiet-bi-van-phong/bo-luu-dien-inverter-sorotec-ep4048/) | 19.550.000đ
+- [Bộ Lưu Điện UPS SOROTEC BL700](thiet-bi-van-phong/bo-luu-dien-ups-sorotec-bl700/) | 1.150.000đ
+- [Bộ Lưu Điện Inverter SOROTEC EP6048](thiet-bi-van-phong/bo-luu-dien-inverter-sorotec-ep6048/) | 23.000.000đ
+- [Bộ Lưu Điện UPS Sorotecc BL650](thiet-bi-van-phong/bo-luu-dien-ups-sorotecc-bl650/) | 1.093.000đ
+- [Bộ Lưu Điện Inverter SOROTEC IG600](thiet-bi-van-phong/bo-luu-dien-inverter-sorotec-ig600/) | 5.291.000đ
+- [Máy Chiếu Vật Thể VERTEX VT-M60](thiet-bi-van-phong/may-chieu-vat-the-vertex-vtm60/) | Liên Hệ
+- [Máy Chiếu Vật Thể VERTEX VT-G60](thiet-bi-van-phong/may-chieu-vat-the-vertex-vtg60/) | Liên Hệ
+- [Máy Chiếu Vật Thể VERTEX VT-G50](thiet-bi-van-phong/may-chieu-vat-the-vertex-vtg50/) | Liên Hệ
+- [Máy Chiếu Vật Thể VERTEX VT-G40](thiet-bi-van-phong/may-chieu-vat-the-vertex-vtg40/) | Liên Hệ
+- [Máy Chiếu Vật Thể VERTEX VT-G30](thiet-bi-van-phong/may-chieu-vat-the-vertex-vtg30/) | Liên Hệ
+- [Máy Chiếu Vật Thể VERTEX VT-D50](thiet-bi-van-phong/may-chieu-vat-the-vertex-vtd50/) | Liên Hệ
+- [Máy Chấm Công Khuôn Mặt RONALD JACK AI11 (5.000 Khuôn Mặt, 5.000 Thẻ, 500.000 Lần Chấm Công, WIFI, USB, < 0.2 giây)](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-ai11/) | Liên Hệ
+- [Máy Chấm Công Khuôn Mặt RONALD JACK AI09F (5.000 khuôn mặt, 5.000 vân tay, 500.000 lần chấm công, USB, WIFI, < 0.2 giây)](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-ai09f/) | 5.600.000đ
+- [Máy Chấm Công khuôn Mặt RONALD JACK AI09 (5.000 Khuôn Mặt, 5.000 Thẻ, Mã Số, 500.000 Lần Chấm Công, Wifi, USB, < 0.2 giây)](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-ai09/) | Liên Hệ
+- [Máy Chấm Công Khuôn Mặt RONALD JACK AI-26 (5.000 Khuôn Mặt, 5.000 Thẻ Cảm Ứng, 500.000 Lần Chấm Công, Wifi, USB, < 0.2 giây)](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-ai26/) | Liên Hệ
+- [Máy Chấm Công Khuôn Mặt RONALD JACK AI-16 (5.000 Khuôn Mặt, 500.000 Lần Chấm Công, < 0.2 giây, WIFI, USB)](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-ai16-5000-khuon-mat-500000-lan-cham-cong-02-giay-wifi-usb/) | Liên Hệ
+- [Phần Mềm Kaspersky Plus 5 Máy Tính (kis5)](thiet-bi-van-phong/phan-mem-kaspersky-plus-5-may-tinh-kis5/) | 1.050.000đ
+- [Phần Mềm Kaspersky Plus 3 Máy Tính (kis3)](thiet-bi-van-phong/phan-mem-kaspersky-plus-3-may-tinh-kis3/) | 850.000đ
+- [Phần Mềm Kaspersky Plus 1 Máy Tính (kis1)](thiet-bi-van-phong/phan-mem-kaspersky-plus-1-may-tinh-kis1/) | 370.000đ
+- [Máy Chiếu ViewSonic Siêu Gần PS750W (WXGA, 3500 ANSI lm, 10000:1, 3000h, Zoom Fixed)](thiet-bi-van-phong/may-chieu-viewsonic-sieu-gan-ps750w-wxga-3500-ansi-lm-100001-3000h-zoom-fixed/) | 39.900.000đ
+- [Máy Chiếu ViewSonic LS700HD (FHD, 3500 ANSI lm, 3000000:1, 20.000h, Zoom 1.3X)](thiet-bi-van-phong/may-chieu-viewsonic-ls700hd-fhd-3500-ansi-lm-30000001-20000h-zoom-13x/) | 41.090.000đ
+- [Máy Chiếu ViewSonic X2000L-4K (4K, 2000 ANSI lm, 3000000:1, 20.000h, Zoom Fixed)](thiet-bi-van-phong/may-chieu-viewsonic-x2000l4k-4k-2000-ansi-lm-30000001-20000h-zoom-fixed/) | 75.650.000đ
+- [Máy Chiếu ViewSonic X2000B-4K (4K, 2000 ANSI lm, 3.000.000:1, 20.000h, Zoom Fixed)](thiet-bi-van-phong/may-chieu-viewsonic-x2000b4k-4k-2000-ansi-lm-30000001-20000h-zoom-fixed/) | 79.990.000đ
+- [Máy Chiếu ViewSonic X1000-4K+ (4K, 2400 LED lm, 4.000.000:1, 30.000h, Zoom Fixed)](thiet-bi-van-phong/may-chieu-viewsonic-x10004k-4k-2400-led-lm-40000001-30000h-zoom-fixed/) | 53.690.000đ
+- [Máy Chiếu ViewSonic X100-4K+ (4K, 2900 LED lm, 4000000:1, 30.000h, Zoom 1.2x)](thiet-bi-van-phong/may-chieu-viewsonic-x1004k-4k-2900-led-lm-40000001-30000h-zoom-12x/) | 50.790.000đ
+- [Máy Chiếu ViewSonic X11-4KP (4K, 2400 LED lm, 4000000:1, 30.000h, Zoom 0.8X-1.0)](thiet-bi-van-phong/may-chieu-viewsonic-x114kp-4k-2400-led-lm-40000001-30000h-zoom-08x10/) | 44.790.000đ
+- [Máy Chiếu ViewSonic PX701-4K (4K, 3.200 ANSI lm, 12000:1, 6000h, Zoom 1.1x, Loa 10W)](thiet-bi-van-phong/may-chieu-viewsonic-px7014k-4k-3200-ansi-lm-120001-6000h-zoom-11x-loa-10w/) | 36.090.000đ
+- [Máy Chiếu ViewSonic PX748-4K (4K, 4,000 ANSI lm, 12000:1, 4000h, Zoom 1.3x)](thiet-bi-van-phong/may-chieu-viewsonic-px7484k-4k-4000-ansi-lm-120001-4000h-zoom-13x/) | 37.900.000đ
+- [Máy Chiếu ViewSonic PX728-4K (4K 3840x2160, 2.000lm ANSI, 4000h, 12000:1, Zoom 1.3x)](thiet-bi-van-phong/may-chieu-viewsonic-px7284k-4k-3840x2160-2000lm-ansi-4000h-120001-zoom-13x/) | 34.900.000đ
+- [Switch Hikvision DS-3E0524-E(B)](thiet-bi-van-phong/switch-hikvision-ds3e0524eb/) | 3.140.000đ
+- [Switch Hikvision DS-3E0516-E(B)](thiet-bi-van-phong/switch-hikvision-ds3e0516eb/) | 2.280.000đ
+- [Router Wifi Hikvision DS-3WR12GC(O-STD)/EU](thiet-bi-van-phong/router-wifi-hikvision-ds3wr12gcostdeu/) | 1.080.000đ
+- [Tai nghe Yealink UH37](thiet-bi-van-phong/tai-nghe-yealink-uh37/) | 1.290.000đ
+- [Máy Hủy Tài Liệu Bingo 168-CD5 (310mm, 4x30mm, 40-43 tờ A4, 130L)](thiet-bi-van-phong/may-huy-tai-lieu-bingo-168cd5/) | Liên Hệ
+- [Máy Hủy Tài Liệu Bingo 168-CD2 (310mm, 4x33mm, 32-35 tờ A4, 80L)](thiet-bi-van-phong/may-huy-tai-lieu-bingo-168cd2/) | 25.080.000đ
+- [Máy Hủy Tài Liệu Bingo 168-CD1 (270mm, 4x40mm, 25-27 tờ A4, 53L)](thiet-bi-van-phong/may-huy-tai-lieu-bingo-168cd1/) | 21.500.000đ
+- [Máy Hủy Tài Liệu Bingo C46CDT (230mm, 3x40mm, 15-17 towf A4, 25L)](thiet-bi-van-phong/may-huy-tai-lieu-bingo-c46cdt/) | 6.479.000đ
+- [Máy Hủy Giấy Bosser 220CC (220mm, 52dB, 1,9x6mm, 6 tờ A4, 25L)](thiet-bi-van-phong/may-huy-giay-bosser-220cc/) | Liên Hệ
+- [Máy Hủy Tài Liệu Bosser 150X (230mm, 58dB, 4x35mm, 7-8 tờ A4, 12L)](thiet-bi-van-phong/may-huy-tai-lieu-bosser-150x/) | Liên Hệ
+- [Máy Hủy Tài Liệu Bosser 370X (310mm, A3, 3,9x40mm, 60dB, 33-35 tờ A4, 170L)](thiet-bi-van-phong/may-huy-tai-lieu-bosser-370x/) | 33.490.000đ
+- [Máy Chiếu Viewsonic LS710HD (4.200lm, 1920x1080, 3000000:1, Lamp 5.000h, Loa 15Wx2)](thiet-bi-van-phong/may-chieu-viewsonic-ls710hd/) | Liên Hệ
+- [Máy Chiếu Viewsonic PS501X (3.600lm, XGA 1024x768, 22000:1, Lamp 5.000h, Loa 2W)](thiet-bi-van-phong/may-chieu-viewsonic-ps501x-3600lm-xga-1024x768-220001-lamp-5000h-loa-2w/) | 15.990.000đ
+- [Máy Chiếu Viewsonic M1+_G2 (300 LED lm, WVGA 854x480, 120000:1, Lamp 30.000h, Loa 3W Cube x2)](thiet-bi-van-phong/may-chieu-viewsonic-m1g2/) | 11.490.000đ
+- [Máy Chiếu Epson EF-100W (3LCD, 2000lm, WXGA, 2,500,000:1, Lamp 12.000h, Speaker 5W)](thiet-bi-van-phong/may-chieu-epson-ef100w-3lcd-2000lm-wxga-25000001-lamp-12000h-speaker-5w/) | 25.390.000đ
+- [Thiết bị mở rộng microphones cho webcam Logitech Meetup](thiet-bi-van-phong/thiet-bi-mo-rong-microphones-cho-webcam-logitech-meetup/) | 6.090.000đ
+- [Phần Mềm Project Pro 2021 Win All Lng PK Lic Online DwnLd C2R NR H30-05939](thiet-bi-van-phong/phan-mem-project-pro-2021-win-all-lng-pk-lic-online-dwnld-c2r-nr-h3005939/) | 27.990.000đ
+- [Phần Mềm Project Standard 2021 Win All Lng PK Lic Online DwnLd C2R NR 076-05905](thiet-bi-van-phong/phan-mem-project-standard-2021-win-all-lng-pk-lic-online-dwnld-c2r-nr-07605905/) | 15.990.000đ
+- [Phần Mềm Visio Pro 2021 Win All Lng PK Lic Online DwnLd C2R NR D87-07606](thiet-bi-van-phong/phan-mem-visio-pro-2021-win-all-lng-pk-lic-online-dwnld-c2r-nr-d8707606/) | 14.890.000đ
+- [Phần Mềm Visio Std 2021 Win All Lng PK Lic Online DwnLd C2R NR D86-05942](thiet-bi-van-phong/phan-mem-visio-std-2021-win-all-lng-pk-lic-online-dwnld-c2r-nr-d8605942/) | 7.989.000đ
+- [Phần Mềm Microsoft 365 Bus Std Retail All Lng APAC EM SubPKL 1YR Onln DwnLd NR KLQ-00209 (1user, 5 thiết bị, oneDrive 1 TB, Offline, Online)](thiet-bi-van-phong/phan-mem-microsoft-365-bus-std-retail-all-lng-apac-em-subpkl-1yr-onln-dwnld-nr-klq00209-1user-5-thiet-bi-onedrive-1-tb-offline-online/) | 3.150.000đ
+- [Phần Mềm Office Pro 2021 Win All Lng APAC EM PK Lic Online DwnLd C2R NR 269-17185](thiet-bi-van-phong/phan-mem-office-pro-2021-win-all-lng-apac-em-pk-lic-online-dwnld-c2r-nr-26917185/) | Liên Hệ
+- [Phần Mềm Windows Svr Std 2022 64Bit English 1pk DSP OEI DVD 16 Core P73-08328](thiet-bi-van-phong/phan-mem-windows-svr-std-2022-64bit-english-1pk-dsp-oei-dvd-16-core-p7308328/) | Liên Hệ
+- [Phần Mềm Windows SVR STD 2019 64Bit English 1PK DSP OEI DVD 16 Core P73-07788](thiet-bi-van-phong/phan-mem-windows-svr-std-2019-64bit-english-1pk-dsp-oei-dvd-16-core-p7307788/) | Liên Hệ
+- [Phần Mềm Office Home and Student 2021 English APAC EM Medialess 79G-05387](thiet-bi-van-phong/phan-mem-office-home-and-student-2021-english-apac-em-medialess-79g05387/) | Liên Hệ
+- [Phần Mềm Office Home and Business 2021 All Lng APAC EM PK Lic Online DwnLd NR T5D-03483](thiet-bi-van-phong/phan-mem-office-home-and-business-2021-all-lng-apac-em-pk-lic-online-dwnld-nr-t5d03483/) | Liên Hệ
+- [Phần Mềm Office Home and Business 2021 English APAC EM Medialess T5D-03510](thiet-bi-van-phong/phan-mem-office-home-and-business-2021-english-apac-em-medialess-t5d03510/) | Liên Hệ
+- [Máy Chiếu Laser Viewsonic LS740HD (FHD 1920x1080, 1.3X, 5000 Lumens, 120Hz)](thiet-bi-van-phong/may-chieu-laser-viewsonic-ls740hd/) | Liên Hệ
+- [Máy Chiếu Laser Viewsonic LS740W (WXGA 1280x800, 49.5ms, 1.3X, 5000 Lumens)](thiet-bi-van-phong/may-chieu-laser-viewsonic-ls740w/) | Liên Hệ
+- [Router Wifi Tenda AC5 băng tầng kép AC1200](thiet-bi-van-phong/router-wifi-tenda-ac5-bang-tang-kep-ac1200/) | 375.000đ
+- [Webcam Logitech Brio 505](thiet-bi-van-phong/webcam-logitech-brio-505/) | 2.589.000đ
+- [Webcam Logitech C505 HD 720p](thiet-bi-van-phong/webcam-logitech-c505-hd-720p/) | 749.000đ
+- [Webcam Logitech BRIO 100 Full HD 1080p](thiet-bi-van-phong/webcam-logitech-brio-100-full-hd-1080p/) | 689.000đ
+- [Webcam Logitech Brio Micro 300 FHD 1080P](thiet-bi-van-phong/webcam-logitech-brio-micro-300-fhd-1080p/) | 1.350.000đ
+- [Thiết Bị Hội Nghị Logitech Rally Bar Huddle](thiet-bi-van-phong/thiet-bi-hoi-nghi-logitech-rally-bar-huddle/) | Liên Hệ
+- [Giấy In 3 Liên, 4 Liên Khổ A4, A5](thiet-bi-van-phong/giay-in-3-lien-4-lien-kho-a4-a5/) | 450.000đ
+- [Máy Chấm Công Vân Tay Ronald Jack TM20 Wifi](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-tm20-wifi/) | 1.939.000đ
+- [Máy Chấm Công Vân Tay Ronald Jack 3800Pro Wifi](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-3800pro-wifi/) | 1.939.000đ
+- [Camera Hội Nghị Trực Tuyến Không Dây MST EX10-1080W](thiet-bi-van-phong/camera-hoi-nghi-truc-tuyen-khong-day-mst-ex101080w/) | 14.990.000đ
+- [Máy Scan Plustek OpticSlim 2700 (Scan Phẳng, Scan 1 Mặt A4, CIS, 1200 x 1200 dpi)](thiet-bi-van-phong/may-scan-plustek-opticslim-2700/) | Liên Hệ
+- [Máy in tem nhãn APOS-A909-U (203dpi, Khổ 108, 8MB Flash Memory, 32-bit RISC CPU, USB)](thiet-bi-van-phong/may-in-tem-nhan-apos-a909-u/) | 1.412.500đ
+- [Máy In Mã Vạch APOS-350B (5IPS, 8dots, 4M Flash, 4M Dram, USB)](thiet-bi-van-phong/may-in-ma-vach-apos-350b/) | 1.676.500đ
+- [Máy in mã vạch APOS-470B-U (8dots, Khổ 108, Khổ A6, 4MB Flash, USB)](thiet-bi-van-phong/may-in-ma-vach-apos-470b-u/) | 1.756.250đ
+- [Máy In Tem Nhãn APOS-420B-U (6IPS, 203Dpi, Khổ 108, USB, 8MB Flash)](thiet-bi-van-phong/may-in-tem-nhan-apos-420b/) | 1.660.000đ
+- [Máy in tem nhãn TSC TTP-384MT (Khổ 220, RS-232, Parallel, USB 2.0, LAN, USB host)](thiet-bi-van-phong/may-in-tem-nhan-tsc-ttp-384mt/) | 83.263.500đ
+- [Máy in tem nhãn TSC TTP286MT (Khổ 216, RS-232, Parallel, USB 2.0, LAN, USB host)](thiet-bi-van-phong/may-in-tem-nhan-tsc-ttp286mt/) | 71.928.440đ
+- [Máy in tem nhãn TSC MH361T (Khổ 168, RS-232, Parallel, USB 2.0, LAN)](thiet-bi-van-phong/may-in-tem-nhan-tsc-mh361t/) | 66.587.500đ
+- [Máy in tem nhãn TSC MH261T (Khổ 168, RS-232, USB 2.0, LAN, USB Host)](thiet-bi-van-phong/may-in-tem-nhan-tsc-mh261t/) | 7.739.000đ
+- [Máy Scan Sách CZUR ET18 PRO (80 trang/ phút, CMOS, Wifi, USB 2.0)](thiet-bi-van-phong/may-scan-sach-czur-et18-pro-80/) | 18.490.000đ
+- [Micro cài áo Shure PG185 (60 Hz, 12 KHz, -47 dBV/Pa, 4.5 mV/Pa, 120 dB)](thiet-bi-van-phong/micro-cai-ao-shure-pg185/) | Liên Hệ
+- [Máy Chấm Công Và Kiểm Soát Ra Vào ZKTeco F22 (5000 ID (Mifare), Cảm Biến BioID/ Bộ Cảm Biến SilkID)](thiet-bi-van-phong/may-cham-cong-va-kiem-soat-ra-vao-zkteco-f22/) | 3.490.000đ
+- [Máy Chiếu Mini Wanbo Projector Mini XS01 (Android 9.0, 720P, 1+8G, EU)](thiet-bi-van-phong/may-chieu-mini-wanbo-projector-XS01/) | 1.990.000đ
+- [Máy Chiếu Mini Wanbo Projector X1 Pro (Android 9.0, 720P, 1+8G, EU)](thiet-bi-van-phong/may-chieu-mini-wanbo-projector-x1/) | 3.290.000đ
+- [Máy Chiếu Mini Wanbo Projector T2R Max (Android 9.0, 2GB+16GB, 1080P, EU)](thiet-bi-van-phong/wanbo-projector-t2r-max/) | 4.990.000đ
+- [Máy Scan Avision FB10 (Cảm biến CIS, LED, 9 sec, USB2.0, 4800dpi)](thiet-bi-van-phong/may-scan-avision-fb10/) | Liên Hệ
+- [Bộ lưu điện UPS Santak Blazer 1500 Pro 1500 VA (900 W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-blazer-1500-pro/) | Liên Hệ
+- [Bộ lưu điện UPS Santak Blazer 1000 Pro 1000VA (600W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-blazer-1000-pro/) | Liên Hệ
+- [Bộ lưu điện UPS Santak Blazer 800 Pro 800 VA (480 W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-blazer-800-pro-800-va-480-w/) | Liên Hệ
+- [Bộ lưu điện UPS Santak Blazer 600 Pro 600 VA (360 W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-blazer-600-pro-600-va-360-w/) | Liên Hệ
+- [Bộ lưu điện UPS Santak RACK 10K EBM](thiet-bi-van-phong/bo-luu-dien-ups-santak-rack-10k-ebm/) | Liên Hệ
+- [Bộ lưu điện UPS Santak RACK 10K (10000VA/10000W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-rack-10k/) | Liên Hệ
+- [Bộ lưu điện UPS Santak RACK 6K (6000VA/6000W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-rack-6k/) | Liên Hệ
+- [Bộ lưu điện UPS Santak RACK 3K (3000VA/2700W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-rack-3k/) | Liên Hệ
+- [Bộ lưu điện UPS Santak RACK 2K (2000VA /1800W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-rack-2k/) | Liên Hệ
+- [Bộ lưu điện UPS Santak RACK 1K (1000VA/ 900W)](thiet-bi-van-phong/bo-luu-dien-santak-rack-1k/) | Liên Hệ
+- [Bộ lưu điện UPS Santak C3KS LCD (3000VA/2700KW)](thiet-bi-van-phong/bo-luu-dien-ups-santak-c3ks-lcd/) | Liên Hệ
+- [Bộ lưu điện UPS Santak C10K LCD (10000VA/9000KW)](thiet-bi-van-phong/bo-luu-dien-ups-santak-c10k-lcd/) | 6.599.000đ
+- [Bộ lưu điện UPS ARES AR-MP6KS (6000VA/6000W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar-mp6ks/) | 40.359.000đ
+- [Bộ lưu điện UPS ARES AR903PH (3000VA/2700W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar903ph/) | 17.400.000đ
+- [Bộ lưu điện UPS ARES AR902PH (2000VA/1800W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar902ph/) | 12.229.000đ
+- [Bộ lưu điện UPS ARES AR901PH (1000VA/900W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar901ph/) | 6.899.000đ
+- [Bộ lưu điện UPS ARES AR-MP3KS (3000VA/3000W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar-mp3ks/) | 15.799.000đ
+- [Bộ lưu điện UPS ARES AR-MP2KS (2000VA/2000KW)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar-mp2ks/) | 13.700.000đ
+- [Bộ Phát Wifi Ngoài Trời UniFi AP-FlexHD + Nguồn PoE](thiet-bi-van-phong/bo-phat-wifi-ngoai-troi-unifi-ap-flexhd/) | 5.239.000đ
+- [Bộ lưu điện UPS ARES AR903PS (3000VA/2700W) Online](thiet-bi-van-phong/bo-luu-dien-ups-ar903ps/) | 18.500.000đ
+- [Bộ lưu điện UPS AR901II 110V (1000VA/900W) Online](thiet-bi-van-phong/bo-luu-dien-ups-ar901ii-110v/) | 8.929.000đ
+- [Bộ lưu điện UPS ARES AR630H (3000VA/2400W) ắc quy ngoài](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar630h/) | 7.605.000đ
+- [Bộ lưu điện UPS ARES AR620H (2000VA/1600W) ắc quy ngoài](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar620h/) | 5.489.000đ
+- [Bộ lưu điện UPS ARES AR610H (1000VA/800W) ắc quy ngoài](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar610h/) | 4.035.000đ
+- [Bộ lưu điện UPS ARES AR630RT (3000VA/2400W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar630rt/) | 9.459.000đ
+- [Bộ Lưu Điện UPS ARES AR620RT (2000VA/1600W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar620rt/) | 7.015.000đ
+- [Bộ Lưu Điện UPS ARES AR610RT (1000VA/800W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar610rt/) | 5.359.000đ
+- [Bộ lưu điện UPS ARES AR630 110V (3000VA/2400W)](thiet-bi-van-phong/Bộ lưu điện UPS ARES AR630 110V/) | 8.609.000đ
+- [Bộ lưu điện UPS ARES AR620 (2000VA/1600W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar620/) | 5.749.000đ
+- [Thiết Bị Hội Nghị Yealink MVC640-C3-050 (4K UVC86 USB PTZ, MCore mini-PC, MSpeech, MTouch II)](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-mvc640-c3-050/) | Liên Hệ
+- [Thiết Bị Hội Nghị Yealink MVC320 (Ultra HD 4K/ 128GB/ HD 4K UVC30-Room/ USB)](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-mvc320/) | Liên Hệ
+- [Bộ lưu điện UPS ARES AR630 (3000VA/2400W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar630/) | 8.059.000đ
+- [Bộ lưu điện UPS PROLINK PRO2000SFCU (2000VA)](thiet-bi-van-phong/bo-luu-dien-ups-prolink-pro2000sfcu/) | 3.769.000đ
+- [Bộ lưu điện UPS PROLINK PRO1201SFC (1200VA)](thiet-bi-van-phong/bo-luu-dien-ups-prolink-pro1201sfc/) | 1.759.000đ
+- [Bộ lưu điện UPS PROLINK PRO851SFC (850VA)](thiet-bi-van-phong/bo-luu-dien-ups-prolink-pro851sfc-850va/) | Liên Hệ
+- [Máy hủy tài liệu công nghiệp Bingo 168 - CD3 ( Hủy vụn 3 x 20mm, 2,5m/phút, 100 lít, 25-27 tờ)](thiet-bi-van-phong/may-huy-tai-lieu-cong-nghiep-bingo-168--cd3/) | 31.549.000đ
+- [Máy hủy tài liệu công nghiệp Silicon PS-4000C (Hủy vụn, A3, 40 tờ / 1 lần, 56 dB)](thiet-bi-van-phong/may-huy-tai-lieu-cong-nghiep-silicon-ps-4000c/) | 46.990.000đ
+- [Máy hủy tài liệu công nghiệp Bingo 168 - CD2](thiet-bi-van-phong/may-huy-tai-lieu-cong-nghiep-bingo-168--cd2/) | 25.999.000đ
+- [Bộ lưu điện APC Smart-UPS SMT1500RMI2U LCD RM 2 (1500VA/1000W)](thiet-bi-van-phong/bo-luu-dien-apc-smart-ups-smt1500rmi2u-lcd-rm-2/) | 20.249.000đ
+- [Máy hủy tài liệu công nghiệp Silicon PS-1000C](thiet-bi-van-phong/may-huy-tai-lieu-cong-nghiep-silicon-ps-1000c/) | 53.940.000đ
+- [Bộ lưu điện UPS ARES AR265i (650VA/390W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar265i/) | 1.289.000đ
+- [Bộ lưu điện UPS ARES AR2120 (1200VA/720W)](thiet-bi-van-phong/bo-luu-dien-ups-ares-ar2120/) | 2.489.000đ
+- [Bộ lưu điện UPS APC BX1600MI-MS 1600VA, 230V, AVR, Universal Sockets](thiet-bi-van-phong/bo-luu-dien-ups-apc-bx1600mi-ms/) | 4.950.000đ
+- [Bộ lưu điện APC BVX700LUI-MS Line Interactive 360W/700VA](thiet-bi-van-phong/bo-luu-dien-apc-bvx700lui-ms-line-interactive-360w700va/) | 1.595.000đ
+- [Máy in tem mã vạch TSC MH341 (Khổ 104, RS-232, USB, LAN)](thiet-bi-van-phong/may-in-tem-ma-vach-tsc-mh341/) | 28.676.000đ
+- [Máy in tem nhãn TSC MH 241 (Khổ 104, RS-232, USB, LAN)](thiet-bi-van-phong/may-in-tem-nhan-tsc-mh-241/) | 25.640.000đ
+- [Máy in tem nhãn TSC TX 610 (Khổ 106,  USB 2.0, RS-232, LAN, USB Host)](thiet-bi-van-phong/may-in-tem-nhan-tsc-tx-610/) | Liên Hệ
+- [Máy in tem nhãn TTP 345 (Khổ 108, USB 2.0 + RS-232)](thiet-bi-van-phong/may-in-tem-nhan-ttp-345-kho-108-usb-20-rs-232/) | 15.940.200đ
+- [Máy in tem nhãn TSC TTP-247 (Khổ 108, USB, RS232, Parallel)](thiet-bi-van-phong/may-in-tem-nhan-tsc-ttp-247/) | 10.422.600đ
+- [Két đựng tiền thu ngân JJ335R](thiet-bi-van-phong/ket-dung-tien-thu-ngan-jj335r/) | 690.000đ
+- [Két đựng tiền thu ngân JJ405](thiet-bi-van-phong/ket-dung-tien-thu-ngan-jj405/) | 790.000đ
+- [Máy in hóa đơn Epson T81III (thay thế TM-T81II) (Tùy chọn cáp USB hoặc cáp RS232)](thiet-bi-van-phong/may-in-hoa-don-epson-t81iii/) | 2.249.600đ
+- [Mobile TV Stand with Wheels (SSTV 55 Icnh)](thiet-bi-van-phong/mobile-tv-stand-with-wheels/) | 1.485.000đ
+- [Thanh Lý Máy in Epson EcoTank L4260 Cũ (In/ Scan/ Copy/ USB/ Wifi)](thiet-bi-van-phong/thanh-ly-may-in-epson-ecotank-l4260-cu/) | Liên Hệ
+- [Thanh Lý Máy in Canon PIXMA TR4570S Cũ (In 2 mặt/ Scan/ Copy/ Fax/ USB & Wifi, ADF)](thiet-bi-van-phong/thanh-ly-may-in-canon-pixma-tr4570s-cu/) | Liên Hệ
+- [Thanh Lý Máy in Epson L805 Cũ (Chuyên in ảnh, 6 màu, USB 2.0, Wifi)](thiet-bi-van-phong/thanh-ly-may-in-epson-l805-cu/) | Liên Hệ
+- [Màn Hình Xiaomi Monitor BHR4510GL 1C 23.8 inch (24 inch/ FHD/ 60Hz/ 6ms/ 1000: 1) Thanh Lý](thiet-bi-van-phong/man-hinh-xiaomi-monitor-bhr4510gl-1c-238-inch/) | Liên Hệ
+- [Màn Hình Asus VY249HE (23.8 inch/ FHD/ LED/ IPS/ 75Hz/ 1ms) Thanh Lý](thiet-bi-van-phong/man-hinh-asus-vy249he/) | 2.489.000đ
+- [Bộ Micro thu phát không dây TOA WS-5225 (UHF/ Thời Gian Sử Dụng Lên Đến 13h)](thiet-bi-van-phong/bo-micro-thu-phat-khong-day-toa-ws-5225/) | Liên Hệ
+- [Máy Scan Plustek OpticSlim OS2700 (Copy/ Scan/ USB 2.0)](thiet-bi-van-phong/may-scan-plustek-opticslim-os2700/) | Liên Hệ
+- [Giấy Decal Đế Vàng (100 tờ)](thiet-bi-van-phong/giay-decal-de-vang-100-to/) | 99.000đ
+- [Android Tivi XIAOMI EA43 2022 Smart Series (43 inch/ 178 °/ 60Hz/  Android 9.0)](thiet-bi-van-phong/tivi-xiaomi-ea43-2022/) | 4.790.000đ
+- [Máy Chiếu Viewsonic LS921WU](thiet-bi-van-phong/may-chieu-viewsonic-ls921wu/) | Liên Hệ
+- [Máy Chiếu Viewsonic LS920WU](thiet-bi-van-phong/may-chieu-viewsonic-ls920wu/) | Liên Hệ
+- [Máy Chiếu Viewsonic PG603W](thiet-bi-van-phong/may-chieu-viewsonic-pg603w/) | Liên Hệ
+- [Máy Chiếu Panasonic PT-LB356 (1024 x 768, 30-300 inch, 3300 lm)](thiet-bi-van-phong/may-chieu-panasonic-pt-lb356/) | 16.550.000đ
+- [Máy chiếu Viewsonic VB-VIS-002 tích hợp mic thu âm](thiet-bi-van-phong/may-chieu-viewsonic-vb-vis-002/) | Liên Hệ
+- [Máy hủy tài liệu LBA P-22CD (Vụn thành mảnh 2x10mm)](thiet-bi-van-phong/may-huy-tai-lieu-lba-p-22cd/) | Liên Hệ
+- [Máy hủy tài liệu LBA P-13CD (Vụn thành mảnh 3x18mm)](thiet-bi-van-phong/may-huy-tai-lieu-lba-p-13cd/) | Liên Hệ
+- [Máy hủy tài liệu LBA H-8CD (Vụn thành mảnh 2x8mm)](thiet-bi-van-phong/may-huy-tai-lieu-lba-h-8cd-vun-thanh-manh-2x8mm/) | Liên Hệ
+- [Máy hủy tài liệu ZIBA PC-417CD (Vụn thành mảnh 2x10mm, Chống ồn)](thiet-bi-van-phong/may-huy-tai-lieu-ziba-pc-417cd/) | 11.200.000đ
+- [Máy hủy tài liệu ZIBA PC-413CD (Vụn thành mảnh 3x20mm, Chống ồn)](thiet-bi-van-phong/may-huy-tai-lieu-ziba-pc-413cd/) | 8.450.000đ
+- [Bộ phát Wifi Không dây Ruijie RG-RAP2200(E) Chính Hãng](thiet-bi-van-phong/bo-phat-wifi-khong-day-ruijie-rg-rap2200-e/) | 1.498.000đ
+- [Máy hủy tài liệu ZIBA PC-410CD (Vụn thành mảnh 2.5x15mm, Chống ồn)](thiet-bi-van-phong/may-huy-tai-lieu-ziba-pc-410cd/) | 8.150.000đ
+- [Bộ phát Wifi Không dây Ruijie RG-EW1200G PRO chính hãng](thiet-bi-van-phong/bo-phat-wifi-khong-day-ruijie-rg-ew1200-pro/) | 959.000đ
+- [Máy hủy tài liệu ZIBA HC-39 (Vụn thành mảnh 3x20mm)](thiet-bi-van-phong/may-huy-tai-lieu-ziba-hc-39/) | 5.590.000đ
+- [Bộ phát Wifi Không dây Ruijie RG-RAP2200(F) Giá Rẻ](thiet-bi-van-phong/bo-phat-wifi-khong-day-ruijie-rg-rap2200/) | 1.290.000đ
+- [Micro Mở Rộng Không Dây Yealink CPW65-DECT-Duo](thiet-bi-van-phong/micro-mo-rong-khong-day-yealink-cpw65-dect-duo/) | 5.590.000đ
+- [Máy in hóa đơn và tem nhãn khổ 80mm Print-371 SingpC (127mm/ s, USB, Serial, LAN)](thiet-bi-van-phong/may-in-hoa-don-va-tem-nhan-kho-80mm-print-371-singpc/) | 2.400.000đ
+- [Máy in hóa đơn nhiệt di động khổ 58mm Print-M103 SingpC (70mm/s, USB, Bluetooth))](thiet-bi-van-phong/may-in-hoa-don-nhiet-di-dong-kho-58mm-print-m103-singpc/) | 1.250.000đ
+- [Máy in hóa đơn nhiệt khổ 80mm Print-311 SingpC (260mm/ s, USB, Seria, LAN)](thiet-bi-van-phong/may-in-hoa-don-nhiet-kho-80mm-print-311-singpc/) | 2.020.000đ
+- [Máy in hóa đơn nhiệt khổ 58mm Print-211 SingpC (384 điểm/ dòng, 90mm / s, USB)](thiet-bi-van-phong/may-in-hoa-don-nhiet-kho-58mm-print-211-singpc/) | 1.090.000đ
+- [Chân đế máy quét mã vạch STD01 SingPC (Thích hợp với máy Scan 1D, 2D)](thiet-bi-van-phong/chan-de-may-quet-ma-vach-std01-singpc/) | 190.000đ
+- [Máy quét mã vạch 2D cầm tay có dây Scan-2623U SingPC (1,8M/ CMOS/ USB/ LED)](thiet-bi-van-phong/may-quet-ma-vach-2d-cam-tay-co-day-scan-2623u-singpc/) | 1.050.000đ
+- [Máy đếm tiền phát hiện tiền giả XINDA BC-35 (32 mắt hồng ngoại, 8 led tím đặc chủng)](thiet-bi-van-phong/may-dem-tien-phat-hien-tien-gia-xinda-bc-35/) | 4.300.000đ
+- [Máy Chấm Công Khuôn Mặt Ronald Jack Facepro-007](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-facepro-007/) | 5.090.000đ
+- [Máy Chấm Công Khuôn Mặt Ronald Jack Facepro-008](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-facepro-008/) | 4.349.000đ
+- [Máy Chấm Công Khuôn Mặt Ronald Jack Facepro-006](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-facepro-006/) | 3.700.000đ
+- [Router Mikrotik RB4011iGS-RM](thiet-bi-van-phong/router-mikrotik-rb4011igs-rm/) | 6.330.000đ
+- [Máy scan Avision AD8150 (2 mặt, 150ppm, ADF 500 tờ, 100.000 tờ/ngày)](thiet-bi-van-phong/may-scan-avision-ad8150/) | Liên Hệ
+- [Máy scan Avision AD8120UN (2 mặt/ 120ppm/ ADF 500 tờ/ 100.000 tờ/ngày/ LAN)](thiet-bi-van-phong/may-scan-avision-ad8120un/) | Liên Hệ
+- [Máy scan Avision AD8120U (2 mặt, 120ppm, ADF 500 tờ, 100.000 tờ/ngày)](thiet-bi-van-phong/may-scan-avision-ad8120u/) | Liên Hệ
+- [Máy scan Avision AD6090N (2 mặt, 90ppm, ADF 150 tờ, 20.000 tờ/ngày, LAN)](thiet-bi-van-phong/may-scan-avision-ad6090n/) | Liên Hệ
+- [Máy scan Avision AD6090 (2 mặt/ 90ppm/ ADF 150 tờ/ 20.000 tờ/ngày)](thiet-bi-van-phong/may-scan-avision-ad6090/) | Liên Hệ
+- [Máy scan Avision AV5400 (2 mặt/ 50ppm/ ADF 50 tờ/ 3000 tờ/ngày)](thiet-bi-van-phong/may-scan-avision-av5400/) | Liên Hệ
+- [Máy scan Avision AD370WN (A3/ 2 mặt/ 70ppm/ ADF 100 tờ/ 15.000 tờ/ngày/ LAN/ Wifi)](thiet-bi-van-phong/may-scan-avision-ad370wn/) | Liên Hệ
+- [Máy scan Avision AD360G (2 mặt/ 80ppm/ ADF 50 tờ/ 6000 tờ/ngày)](thiet-bi-van-phong/may-scan-avision-ad360g/) | Liên Hệ
+- [Máy scan Avision AD345GWN (2 mặt/ 60ppm/ ADF 50 tờ/ 10.000 tờ/ngày/ LAN/ Wifi)](thiet-bi-van-phong/may-scan-avision-ad345gwn/) | Liên Hệ
+- [Máy scan Avision AD340GWN (2 mặt, 40ppm, ADF 50 tờ, 8000 tờ/ngày/ USB)](thiet-bi-van-phong/may-scan-avision-ad340gwn/) | Liên Hệ
+- [Máy scan Avision AD340G (2 mặt, 40ppm, ADF 50 tờ, 8000 tờ/ngày)](thiet-bi-van-phong/may-scan-avision-ad340g/) | Liên Hệ
+- [Máy scan Avision AV332U (2 mặt/ 40ppm/ ADF 50 tờ/ 5000 tờ/ngày/ USB 2.0)](thiet-bi-van-phong/may-scan-avision-av332u/) | Liên Hệ
+- [Máy scan Avision AD225WN (2 mặt, 25ppm, ADF 25 tờ, 3000 tờ/ngày, LAN, Wifi)](thiet-bi-van-phong/may-scan-avision-ad225wn/) | Liên Hệ
+- [Máy scan Avision AD225 (25ppm/ ADF 25 tờ/ 3000 tờ/ ngày)](thiet-bi-van-phong/may-scan-avision-ad225/) | Liên Hệ
+- [Máy đếm tiền Hennry HL-2800 UV (1000 tờ/phút, Bộ đếm 4 chữ số, Phát hiện tiền giả)](thiet-bi-van-phong/may-dem-tien-hennry-hl-2800-uv/) | 2.200.000đ
+- [Máy đếm tiền CASHTA 3900UV (1200 tờ/phút, Số mức độ phát hiện tiền giả 4 mức độ)](thiet-bi-van-phong/may-dem-tien-cashta-3900uv/) | 2.750.000đ
+- [Máy đếm tiền Hennry HL-2020 UV (1000 tờ/phút, Phát Hiện Tiền Giả Bằng Tia UV)](thiet-bi-van-phong/may-dem-tien-hennry-hl-2020-uv/) | 2.490.000đ
+- [Máy scan Avision AD120 (2 mặt/ 25ppm/ ADF 50 tờ/ 2000 tờ/ ngày)](thiet-bi-van-phong/may-scan-avision-ad120/) | Liên Hệ
+- [Máy chấm công kiểm soát cửa Ronald Jack S15](thiet-bi-van-phong/may-cham-cong-kiem-soat-cua-ronald-jack-s15/) | 2.250.000đ
+- [Máy tuần tra bảo vệ GS 8100C](thiet-bi-van-phong/may-tuan-tra-bao-ve-gs-8100c/) | 2.890.000đ
+- [Thiết Bị Máy Tuần Tra Bảo Vệ GS 7000C (Chống Nước/ Chống Va Đập/ Độ Bền Lên Đến 20 Năm)](thiet-bi-van-phong/may-tuan-tra-bao-ve-gs-7000c/) | 3.290.000đ
+- [Thiết bị máy tuần tra bảo vệ GS 6100C (30.000 lần/ 7.2V/ USB/ 1s)](thiet-bi-van-phong/may-tuan-tra-bao-ve-gs-6100c/) | 3.239.000đ
+- [Máy quét mã vạch 2D cầm tay không dây Scan-2623TR SingPC](thiet-bi-van-phong/may-quet-ma-vach-2d-cam-tay-khong-day-scan-2623tr-singpc/) | 1.310.000đ
+- [Máy quét mã vạch 1D cầm tay có dây Scan-1600U SingPC](thiet-bi-van-phong/may-quet-ma-vach-1d-cam-tay-co-day-scan-1600u-singpc/) | 840.000đ
+- [Thiết bị kiểm kho Zebra TC21 TC210K (01B212-A6)](thiet-bi-van-phong/thiet-bi-kiem-kho-zebra-tc21/) | Liên Hệ
+- [Máy in mã vạch Zebra TT Printer ZT610 300dpi (ZT61046-T0P0100Z)](thiet-bi-van-phong/may-in-ma-vach-zebra-tt-printer-zt610-300dpi/) | Liên Hệ
+- [Máy in mã vạch Zebra TT Printer ZT421 203 dpi (ZT42163-T0P0000Z)](thiet-bi-van-phong/may-in-ma-vach-zebra-tt-printer-zt421-203-dpi/) | Liên Hệ
+- [Máy in mã vạch Zebra TT Printer ZT411 203dpi (ZT41142-T0P0000Z)](thiet-bi-van-phong/may-in-ma-vach-zebra-tt-printer-zt411-203dpi/) | 22.290.000đ
+- [Máy In Mã Vạch Zebra TT Printer ZT231 300dpi (Thay Thế Cho Máy ZT230 300 dpi)](thiet-bi-van-phong/may-in-ma-vach-zebra-tt-printer-zt231/) | 21.390.000đ
+- [Máy quét mã vạch 2D để bàn có dây Scan-2800U SingPC](thiet-bi-van-phong/may-quet-ma-vach-2d-de-ban-co-day-scan-2800u-singpc/) | 1.750.000đ
+- [Máy chấm công kiểm soát cửa RONALD JACK F18-T](thiet-bi-van-phong/may-cham-con-kiem-soat-cua-ronald-jack-f18-t/) | 2.690.000đ
+- [Máy chấm công RONALD JACK TM60](thiet-bi-van-phong/may-cham-cong-ronald-jack-tm60/) | 1.890.000đ
+- [Switch Mikrotik CRS328-24P-4S+RM](thiet-bi-van-phong/switch-mikrotik-crs328-24p-4srm/) | 15.690.000đ
+- [Máy chiếu Epson EB-1795F Wireless Full HD 3LCD Projector](thiet-bi-van-phong/may-chieu-epson-eb-1795f/) | Liên Hệ
+- [Tai nghe USB Logitech H570e](thiet-bi-van-phong/tai-nghe-usb-logitech-h570e/) | 1.370.000đ
+- [Máy tuần tra bảo vệ MITA 6100CZ](thiet-bi-van-phong/may-tuan-tra-bao-ve-mita-6100cz/) | 2.900.000đ
+- [Máy tuần tra bảo vệ MITA 6100CL](thiet-bi-van-phong/may-tuan-tra-bao-ve-mita-6100cl/) | 3.350.000đ
+- [Phụ kiện máy chấm công](thiet-bi-van-phong/phu-kien-may-cham-cong/) | Liên Hệ
+- [Kiểm soát cửa độc lập bằng vân tay & thẻ MITA F03](thiet-bi-van-phong/kiem-soat-cua-doc-lap-bang-van-tay-the-mita-f03/) | Liên Hệ
+- [Bút trình chiếu Pisen Air mouse Laser Power Pen 2500mAh](thiet-bi-van-phong/but-trinh-chieu-pisen-air-mouse-laser-power-pen-2500mah/) | 495.000đ
+- [Yealink VCM34 – Video Conferencing Microphone](thiet-bi-van-phong/yealink-vcm34/) | 6.420.000đ
+- [MÁY ĐÓNG CÔNG VĂN SEIKO TP-6](thiet-bi-van-phong/may-dong-cong-van-seiko-tp-6/) | 6.990.000đ
+- [Máy chiếu Sony EF-100W](thiet-bi-van-phong/may-chieu-sony-ef-100w/) | Liên Hệ
+- [Máy chiếu Sony EH-LS12000B](thiet-bi-van-phong/may-chieu-sony-eh-ls12000b/) | Liên Hệ
+- [Máy in mã vạch Argox CX-2040](thiet-bi-van-phong/may-in-ma-vach-argox-cx-2040/) | 4.850.000đ
+- [Máy chiếu Sony EH-TW9400](thiet-bi-van-phong/may-chieu-sony-eh-tw9400/) | Liên Hệ
+- [Máy chiếu Sony EH-TW5825](thiet-bi-van-phong/may-chieu-sony-eh-tw5825/) | Liên Hệ
+- [Máy chiếu Sony EB-695Wi](thiet-bi-van-phong/may-chieu-sony-eb-695wi/) | Liên Hệ
+- [Máy chiếu Sony EB-685Wi](thiet-bi-van-phong/may-chieu-sony-eb-685wi/) | Liên Hệ
+- [Máy chiếu Sony EB-685W](thiet-bi-van-phong/may-chieu-sony-eb-685w/) | 46.990.000đ
+- [Máy chiếu Sony EB-L730U](thiet-bi-van-phong/may-chieu-sony-eb-l730u/) | Liên Hệ
+- [Máy chiếu Sony EB-L610U](thiet-bi-van-phong/may-chieu-sony-eb-l610u/) | Liên Hệ
+- [Máy Scan Brother ADS-4900W (Scan 2 Mặt Tự Động, ADF, USB 3.0)](thiet-bi-van-phong/may-scan-brother-ads-4900w/) | 35.000.000đ
+- [Máy Scan Brother ADS-4300N (Scan 2 mặt, ADF, LAN, USB)](thiet-bi-van-phong/may-scan-brother-ads-4300n/) | Liên Hệ
+- [Bộ phát wifi Unifi U6 Lite (Không Nguồn, WiFi 6 Chuẩn AX, Wifi Mesh, Gắn Trần, Tường, 1501Mbps, 300 User)](thiet-bi-van-phong/bo-phat-wifi-unifi-u6-lite/) | Liên Hệ
+- [Máy chấm công vân tay & thẻ từ kiểm soát cửa MITA F03](thiet-bi-van-phong/may-cham-cong-mita-f03/) | 1.200.000đ
+- [Đầu đọc phụ vân tay và thẻ cảm ứng FR1200](thiet-bi-van-phong/dau-doc-phu-van-tay-fr1200/) | 1.990.000đ
+- [Máy Chấm Công Thẻ Giấy KINGPOWER 670A](thiet-bi-van-phong/may-cham-cong-the-giay-kingpower-670A/) | 6.250.000đ
+- [Máy chấm công thẻ giấy KINGPOWER 670 (Tốc độ in nhanh)](thiet-bi-van-phong/may-cham-cong-the-giay-kingpower-670/) | 6.250.000đ
+- [Máy chấm công thẻ giấy SEIKO  Z120](thiet-bi-van-phong/may-cham-cong-the-giay-seiko-z120/) | 3.750.000đ
+- [Máy chấm công thẻ giấy SEIKO QR 395 hiện đại](thiet-bi-van-phong/may-cham-cong-the-giay-seiko-qr-395/) | 3.750.000đ
+- [Máy chấm công thẻ giấy Ronald Jack RJ-2200N](thiet-bi-van-phong/may-cham-cong-the-giay-ronald-jack-rj2200n/) | 3.190.000đ
+- [Máy chấm công thẻ giấy Ronald Jack  RJ-2200A](thiet-bi-van-phong/may-cham-cong-the-giay-rj-2200a/) | 3.190.000đ
+- [Máy Chấm Công Kiểm Soát Cửa Khuôn Mặt RONALD JACK FA-1000/ID](thiet-bi-van-phong/may-cham-cong-ronald-jack-fa-1000-id/) | 3.590.000đ
+- [Máy chiếu Sony VPL-FHZ90L](thiet-bi-van-phong/may-chieu-sony-vpl-fhz90l/) | Liên Hệ
+- [Máy Chấm Công Kiểm Soát Cửa Khuôn Mặt RONALD JACK FA110](thiet-bi-van-phong/may-cham-cong-ronald-jack-FA-110/) | 2.650.000đ
+- [Máy chấm công khuôn mặt đo thân nhiệt granding facepro1 td](thiet-bi-van-phong/may-cham-cong-granding-facepro1-td/) | 19.550.000đ
+- [Máy chiếu Sony VPL-CXZ10](thiet-bi-van-phong/may-chieu-sony-vpl-cxz10/) | Liên Hệ
+- [Máy Chấm Công Granding Face Pro 1P (Linux, 2s/1 Lần, 6.000 Khuôn Mặt/ Dấu Vân Tay)](thiet-bi-van-phong/may-cham-cong-granding-face-pro-1p/) | 7.990.000đ
+- [Gói Combo thiết bị văn phòng - Cơ bản (Basic)](thiet-bi-van-phong/goi-combo-thiet-bi-van-phong-co-ban/) | Liên Hệ
+- [Máy chấm công Ronald Jack D800G Chính Hãng](thiet-bi-van-phong/may-cham-cong-rj-d800g/) | Liên Hệ
+- [Máy chấm công Ronald Jack RJ2500 Chính Hãng](thiet-bi-van-phong/may-cham-cong-ronald-jack-rj2500/) | 2.200.000đ
+- [Máy chấm công Ronald Jack RJ1300 Chính Hãng](thiet-bi-van-phong/may-cham-cong-ronald-jack-rj1300/) | Liên Hệ
+- [Máy chấm công Ronald Jack X628C (vân tay + thẻ từ)](thiet-bi-van-phong/may-cham-cong-ronald-jack-x628c/) | Liên Hệ
+- [Máy chấm công Ronald Jack F18 (vân tay, thẻ từ, kiểm soát cửa)](thiet-bi-van-phong/may-cham-cong-ronald-jack-f18/) | 3.649.000đ
+- [Máy chấm công Wise Eye 808](thiet-bi-van-phong/may-cham-cong-wise-eye-808/) | Liên Hệ
+- [Máy chấm công Ronald Jack 3000TID-C](thiet-bi-van-phong/may-cham-cong-ronald-jack-3000tid-c/) | 3.150.000đ
+- [Máy chấm công vân tay cảm ứng Wise Eye 808](thiet-bi-van-phong/may-cham-cong-van-tay-cam-ung-Wise-Eye-808/) | 3.450.000đ
+- [Máy chấm công Ronald Jack 8000T](thiet-bi-van-phong/may-cham-ronald-jack-8000t/) | 3.290.000đ
+- [Máy chấm công vân tay thẻ cảm ứng G ZKTECO ICLOCK -4000G](thiet-bi-van-phong/may-cham-cong-van-tay-the-cam-ung-G-ZKTECO-ICLOCK-400G/) | 3.090.000đ
+- [Máy chấm công vân tay cảm ứng Ronald Jack U-160C/ID](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-160C-ID/) | 4.250.000đ
+- [Máy chấm công vân tay Ronald Jack DG-600ID Chính Hãng](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-dg-600id/) | 2.090.000đ
+- [Máy chấm công vân tay cảm ứng Ronald Jack DG 100 Chính Hãng](thiet-bi-van-phong/may-cham-cong-van-tay-cam-ung-ronald-jack-dg-100/) | 3.390.000đ
+- [Máy chấm công vân tay cảm ứng Ronald Jack RJ 919 Chính Hãng](thiet-bi-van-phong/may-cham-cong-van-tay-cam-ung-ronald-jack-rj-919/) | 4.390.000đ
+- [Máy chấm công vân tay thẻ cảm ứng Ronald Jack X989-C Chính Hãng](thiet-bi-van-phong/may-cham-cong-van-tay-cam-ung-ronald-jack-x989-c/) | 3.450.000đ
+- [Máy chấm công vân tay cảm ứng Ronald Jack X938-C Chính Hãng](thiet-bi-van-phong/may-cham-cong-van-tay-cam-ung-ronald-jack-x938-c/) | 3.650.000đ
+- [Máy chấm công vân tay cảm ứng Ronald Jack X628-C Chính Hãng](thiet-bi-van-phong/may-cham-cong-van-tay-cam-ung-ronald-jack-x628-c/) | 2.890.000đ
+- [Máy chấm công vân tay thẻ cảm ứng Wise Eye WSE-9089 Chính Hãng](thiet-bi-van-phong/may-cham-cong-van-tay-the-cam-ung-wise-eye-9089/) | 8.590.000đ
+- [Máy chấm công vân tay thẻ cảm ứng Wise Eye WSE-9079 Chính Hãng](thiet-bi-van-phong/may-cham-cong-van-tay-the-cam-ung-wise-eye-wse-9079/) | Liên Hệ
+- [Máy chấm công vân tay thẻ cảm ứng Wise Eye WSE-9039 Chính Hãng](thiet-bi-van-phong/may-cham-cong-van-tay-the-cam-ung-wise-eye-wse-9039/) | 5.890.000đ
+- [Máy chấm công vân tay Ronald Jack DG-600BID Chính Hãng](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-dg600bid-chinh-hang/) | 2.190.000đ
+- [Máy chấm công vân tay Ronald Jack DG-600 Chính Hãng](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-dg-600/) | 1.950.000đ
+- [Màn chiếu điện có Remote Dalite 250 inch (198x150 inch) Chính Hãng - Giá Rẻ](thiet-bi-van-phong/man-chieu-dien-co-remote-dalite-250-inch/) | 14.590.000đ
+- [Màn chiếu điện có Remote Dalite 225 inch (160x160 inch) Chính Hãng - Giá Rẻ](thiet-bi-van-phong/man-chieu-dien-co-remote-dalite-225-inch-160x160-inch/) | 10.950.000đ
+- [Màn chiếu điện có Remote Dalite 200 inch (144x144 inch) Chính Hãng - Giá Rẻ](thiet-bi-van-phong/man-chieu-dien-co-remote-dalite-200-inch-144x144-inch/) | 7.150.000đ
+- [Màn chiếu điện có Remote Dalite PW200EST (200 inch/ 160 x 120 inch) Chính Hãng](thiet-bi-van-phong/man-chieu-dien-co-remote-dalite-pw200est/) | 6.750.000đ
+- [Màn chiếu điện có Remote Dalite PW180EST (180 inch/ 144 x 108 inch) Chính Hãng](thiet-bi-van-phong/man-chieu-dien-co-remote-dalite-pw180est/) | 6.090.000đ
+- [Màn chiếu điện có Remote Dalite PW170EST (170 inch/ 120 x 120 inch) Chính Hãng](thiet-bi-van-phong/man-chieu-dien-co-remote-dalite-pw170est/) | 3.350.000đ
+- [Màn chiếu điện có Remote Dalite PW150EST (150 inch/ 120 x 90 inch) Chính Hãng](thiet-bi-van-phong/man-chieu-dien-co-remote-dalite-pw150est/) | 3.250.000đ
+- [Giấy in tem nhãn 35x55mm cuộn 50m (Cuộn in tem nhãn)](thiet-bi-van-phong/giay-in-tem-nhan-35x55mm-cuon-50m/) | 59.000đ
+- [Máy in vận đơn Xprinter XP-D463B (In, QR, USB, 4×6 inch)](thiet-bi-van-phong/may-in-van-don-xprinter-xp-d463b/) | 1.750.000đ
+- [Máy quét mã vạch không dây Winson WNI-6213V (1D/ 2D/ Scan/ USB) Giá Rẻ](thiet-bi-van-phong/may-quet-ma-vach-khong-day-winson-wni-6213v/) | 2.550.000đ
+- [Máy quét mã vạch không dây Winson WNI-5013V (2D/ USB/ Bluetooth ) Giá Rẻ](thiet-bi-van-phong/may-quet-ma-vach-khong-day-winson-wni-5013/) | 2.290.000đ
+- [Máy quét Honeywell 1950GSR (Laser/ 2D/ USB/ Cap 2m) Giá Rẻ](thiet-bi-van-phong/may-quet-honeywell-1950gsr/) | 3.239.000đ
+- [Máy đọc mã vạch đa WAI-318](thiet-bi-van-phong/may-doc-ma-vach-da-wai318/) | 1.390.000đ
+- [Máy đọc mã vạch đa WAI-6780](thiet-bi-van-phong/may-doc-ma-vach-da-wai6780/) | 1.890.000đ
+- [Tai Nghe Jabra Evolve2 65 MS Stereo](thiet-bi-van-phong/tai-nghe-jabra-evolve2-65-ms-stereo/) | 5.950.000đ
+- [Tai Nghe Jabra Biz 2400 II Mono USB](thiet-bi-van-phong/tai-nghe-jabra-biz-2400-ii-mono-usb/) | 4.550.000đ
+- [Thiết bị hội nghị truyền hình Jabra PanaCast](thiet-bi-van-phong/thiet-bi-hoi-nghi-truyen-hinh-jabra-panacast/) | 17.650.000đ
+- [Thiết bị hội nghị truyền hình Jabra PanaCast 20](thiet-bi-van-phong/thiet-bi-hoi-nghi-truyen-hinh-jabra-panacast-20/) | 4.950.000đ
+- [Tai Nghe Jabra Evolve 80 MS Strereo](thiet-bi-van-phong/tai-nghe-jabra-evolve-80-ms-strereo/) | 8.150.000đ
+- [Tai nghe Jabra Evolve 75 Headset UC Stereo](thiet-bi-van-phong/tai-nghe-jabra-evolve-75-headset-uc-stereo/) | 6.450.000đ
+- [Tai Nghe Jabra Evolve2 65 UC Mono Stand](thiet-bi-van-phong/tai-nghe-jabra-evolve2-65-uc-mono-stand/) | 6.050.000đ
+- [Tai Nghe Jabra Evolve2 40 UC Mono](thiet-bi-van-phong/tai-nghe-jabra-evolve2-40-uc-mono/) | 3.350.000đ
+- [Tai Nghe Jabra Evolve2 40 MS Stereo](thiet-bi-van-phong/tai-nghe-jabra-evolve2-40-ms-stereo/) | 3.590.000đ
+- [Tai nghe Jabra Evolve 30 II MS Mono (USB-A)](thiet-bi-van-phong/tai-nghe-jabra-evolve-30-ii-ms-mono/) | 2.050.000đ
+- [Tai nghe Jabra Evolve 30 II MS Stereo (USB-A)](thiet-bi-van-phong/tai-nghe-jabra-evolve-30-ii-ms-stereo-usba/) | 2.250.000đ
+- [Tai Nghe Jabra Evolve2 30 UC Mono](thiet-bi-van-phong/tai-nghe-jabra-evolve2-30-uc-mono/) | Liên Hệ
+- [Tai Nghe Jabra Evolve2 30 MS Stereo](thiet-bi-van-phong/tai-nghe-jabra-evolve2-30-ms-stereo/) | 2.939.000đ
+- [Tai Nghe Jabra Biz 2400 II Duo USB](thiet-bi-van-phong/tai-nghe-jabra-biz-2400-ii-duo-usb/) | 4.390.000đ
+- [Tai Nghe Jabra Biz 2300 Duo USB](thiet-bi-van-phong/tai-nghe-jabra-biz-2300-duo-usb/) | 3.990.000đ
+- [Tai Nghe Jabra Biz 2300 MS Mono USB](thiet-bi-van-phong/tai-nghe-jabra-biz-2300-ms-mono-usb/) | 3.450.000đ
+- [Tai nghe Jabra Biz 1500 Duo USB](thiet-bi-van-phong/tai-nghe-jabra-biz-1500-duo-usb/) | 1.950.000đ
+- [Điện thoại IP Yealink SIP-T43U](thiet-bi-van-phong/dien-thoai-ip-yealink-sipt43u/) | Liên Hệ
+- [Bộ phát tín hiệu Yealink W80B](thiet-bi-van-phong/bo-phat-tin-hieu-yealink-w80b/) | 5.190.000đ
+- [Điện thoại VoIP không dây DECT Yealink W60P](thiet-bi-van-phong/dien-thoai-voip-khong-day-dect-yealink-w60p/) | 2.990.000đ
+- [Điện thoại IP Yealink W59R](thiet-bi-van-phong/dien-thoai-ip-yealink-w59r/) | 3.050.000đ
+- [Điện thoại IP Yealink MP56 Microsoft Teams](thiet-bi-van-phong/dien-thoai-ip-yealink-mp56-microsoft-teams/) | Liên Hệ
+- [Điện thoại IP Yealink SIP-T55A MS Skype for Business](thiet-bi-van-phong/dien-thoai-ip-yealink-sipt55a-ms-skype-for-business/) | 4.490.000đ
+- [Điện thoại VoIP Yealink SIP-T58A](thiet-bi-van-phong/dien-thoai-voip-yealink-sipt58a/) | 7.690.000đ
+- [Điện thoại VoIP Yealink SIP-T57W Chính Hãng - Giá Rẻ](thiet-bi-van-phong/dien-thoai-voip-yealink-sipt57w/) | 5.990.000đ
+- [Điện thoại IP Yealink W56H](thiet-bi-van-phong/dien-thoai-ip-yealink-w56h/) | 1.890.000đ
+- [Điện thoại VoIP Yealink SIP-T54W](thiet-bi-van-phong/dien-thoai-voip-yealink-sipt54w/) | 4.190.000đ
+- [Điện thoại IP Yealink SIP-T53W](thiet-bi-van-phong/dien-thoai-ip-yealink-sipt53w/) | 3.690.000đ
+- [Điện thoại VoIP không dây Yealink W52P](thiet-bi-van-phong/dien-thoai-voip-khong-day-yealink-w52p/) | 2.790.000đ
+- [Điện thoại VoIP Yealink SIP VP-T49G](thiet-bi-van-phong/dien-thoai-voip-yealink-sip-vpt49g/) | 14.950.000đ
+- [Điện thoại VoIP Yealink SIP-T48S](thiet-bi-van-phong/dien-thoai-voip-yealink-sipt48s/) | 6.690.000đ
+- [Điện thoại VoIP Yealink SIP-T46S](thiet-bi-van-phong/dien-thoai-voip-yealink-sipt46s/) | Liên Hệ
+- [Điện thoại VoIP Yealink SIP-T42S](thiet-bi-van-phong/dien-thoai-voip-yealink-sipt42s/) | 3.290.000đ
+- [Điện thoại VoIP Không dây Yealink W41P](thiet-bi-van-phong/dien-thoai-voip-khong-day-yealink-w41p/) | Liên Hệ
+- [Điện thoại IP Yealink SIP-T40G](thiet-bi-van-phong/dien-thoai-ip-yealink-sipt40g/) | 2.650.000đ
+- [Điện thoại IP Yealink SIP-T23G](thiet-bi-van-phong/dien-thoai-ip-yealink-sipt23g/) | Liên Hệ
+- [Điện thoại VoIP Yealink SIP-T21P E2](thiet-bi-van-phong/dien-thoai-voip-yealink-sipt21p-e2/) | 1.190.000đ
+- [Tai nghe Yealink YHS32 (Call center)](thiet-bi-van-phong/tai-nghe-yealink-yhs32/) | 1.250.000đ
+- [Tai nghe Yealink UH34](thiet-bi-van-phong/tai-nghe-yealink-uh34/) | 1.150.000đ
+- [Tai nghe Yealink WH62](thiet-bi-van-phong/tai-nghe-yealink-wh62/) | 3.150.000đ
+- [Tai nghe Yealink WH63](thiet-bi-van-phong/tai-nghe-yealink-wh63/) | Liên Hệ
+- [Tai nghe Yealink WH66](thiet-bi-van-phong/tai-nghe-yealink-wh66/) | 5.790.000đ
+- [Tai nghe Bluetooth Yealink BH72 (Black/ Lite Light Gray/ Lite Black)](thiet-bi-van-phong/tai-nghe-bluetooth-yealink-bh72/) | 5.218.000đ
+- [Máy chiếu Canon LV-X420](thiet-bi-van-phong/may-chieu-canon-lv-x420/) | Liên Hệ
+- [Màn hình Cảm ứng POS 17 inch (Màn hình 17 inch/ Cảm ứng đa điểm/ USB/ VGA) Chính Hãng](thiet-bi-van-phong/man-hinh-cam-ung-pos-17-inch/) | 5.590.000đ
+- [Màn hình Cảm ứng POS 15 inch (Màn hình 15 inch/ Cảm ứng đa điểm/ USB/ VGA) Chính Hãng](thiet-bi-van-phong/man-hinh-cam-ung-pos-15-inch/) | 3.990.000đ
+- [Máy tính tiền POS DT-W8 (Celeron J1900 / 4GB RAM/ 64GB SSD/ 15.6 inch/ Wifi) Giá Rẻ](thiet-bi-van-phong/may-tinh-tien-pos-dt-w8/) | 9.690.000đ
+- [Máy chiếu Canon LV-HD420](thiet-bi-van-phong/may-chieu-canon-lv-hd420/) | Liên Hệ
+- [Máy tính tiền POS DT-W9D (i5-3337U/ 4GB RAM/ 128GB SSD/ 15 inch/ Wifi) Giá Rẻ](thiet-bi-van-phong/may-tinh-tien-pos-dt-w9d/) | 12.200.000đ
+- [Máy đọc mã vạch WNI-5010G](thiet-bi-van-phong/may-doc-ma-vach-wni5010g/) | 1.550.000đ
+- [Máy Chiếu Canon Mini MP-250](thiet-bi-van-phong/may-chieu-canon-mini-mp-250/) | Liên Hệ
+- [Máy tính tiền POS DT-W9 (i5-3337U/ 4GB RAM/ 128GB SSD/ 15 inch/ Wifi) Giá Rẻ](thiet-bi-van-phong/may-tinh-tien-pos-dt-w9/) | 10.350.000đ
+- [Máy chiếu Canon LV-WU360](thiet-bi-van-phong/may-chieu-canon-lv-wu360/) | Liên Hệ
+- [Máy chiếu Canon LV-WX370](thiet-bi-van-phong/may-chieu-canon-lv-wx370/) | Liên Hệ
+- [Máy chiếu Canon LV-X350](thiet-bi-van-phong/may-chieu-canon-lv-x350/) | Liên Hệ
+- [Máy đọc mã vạch WNI-6213B/V](thiet-bi-van-phong/may-doc-ma-vach-wni6213bv/) | 2.350.000đ
+- [Máy đọc mã vạch đa WAI-5780](thiet-bi-van-phong/may-doc-ma-vach-da-wai5780/) | 1.550.000đ
+- [Máy đọc mã vạch đa WAI-6000](thiet-bi-van-phong/may-doc-ma-vach-da-wai6000/) | 2.890.000đ
+- [Máy đọc mã vạch WNL-6000G](thiet-bi-van-phong/may-doc-ma-vach-wnl6000g/) | 890.000đ
+- [Máy chiếu Epson EB-535W](thiet-bi-van-phong/may-chieu-epson-eb-535w/) | Liên Hệ
+- [Máy chiếu Epson EB-X05](thiet-bi-van-phong/may-chieu-eson-eb-x05/) | Liên Hệ
+- [Smart Tivi Samsung 4K 55 inch UA55AU7002](thiet-bi-van-phong/smart-tivi-samsung-4k-55-inch-ua55au7002/) | 13.090.000đ
+- [Máy in hóa đơn Xprinter XP-K200U (USB) Chính Hãng - Giá Rẻ](thiet-bi-van-phong/may-in-hoa-don-xp-k200l-usb/) | 1.089.000đ
+- [Máy chiếu Epson EB-S41](thiet-bi-van-phong/may-chieu-epson-eb-s41/) | 8.690.000đ
+- [Máy chiếu Epson EB-U42](thiet-bi-van-phong/may-chieu-epson-eb-u42/) | 18.790.000đ
+- [Máy chiếu Epson EB-W05](thiet-bi-van-phong/may-chieu-epson-eb-w05/) | 10.950.000đ
+- [Máy chiếu Epson EB-X41](thiet-bi-van-phong/may-chieu-epson-eb-x41/) | 12.890.000đ
+- [Máy Scan Brother ADS-1200 (2 mặt, 25 ppm, ADF 20 tờ)](thiet-bi-van-phong/may-scan-brother-ads-1200/) | 6.550.000đ
+- [Máy Scan Brother ADS-3000N (2 mặt, USB, LAN, 50 ppm, ADF 50 tờ)](thiet-bi-van-phong/may-scan-brother-ads-3000n/) | 25.000.000đ
+- [Máy Scan Brother DS-720D (Scan/ USB/ ADF) Chính Hãng - Giá Rẻ](thiet-bi-van-phong/may-scan-brother-ds-720d/) | 6.500.000đ
+- [Máy Scan Brother ADS-2800W (2 mặt, USB, LAN, Wifi, 40ppm, ADF 50 tờ)](thiet-bi-van-phong/may-scan-brother-ads-2800w/) | 19.450.000đ
+- [Máy chiếu Epson EB-S05](thiet-bi-van-phong/may-chieu-epson-eb-s05/) | Liên Hệ
+- [Máy chiếu Epson EB-X04](thiet-bi-van-phong/may-chieu-epson-eb-x04/) | 10.450.000đ
+- [Máy Scan Brother ADS-2400N (2 mặt, USB, LAN, 40ppm, ADF 50 tờ)](thiet-bi-van-phong/may-scan-brother-ads-2400n/) | 14.750.000đ
+- [Máy scan Canon R40 (2 mặt/ 40ppm/ ADF 60 tờ/ USB)](thiet-bi-van-phong/may-scan-canon-r40/) | 12.500.000đ
+- [Máy chiếu Epson EB-E10 (3LCD, 3600lm, XGA, 15,000:1, Lamp 6.000h)](thiet-bi-van-phong/may-chieu-epson-eb-e10/) | Liên Hệ
+- [Máy Scan Canon DR-S150 (2 mặt, USB, Wifi, LAN, USB, 45ppm, ADF)](thiet-bi-van-phong/may-scan-canon-dr-s150/) | 20.790.000đ
+- [Máy Scan Epson WorkForce DS-870](thiet-bi-van-phong/may-scan-epson-workforce-ds-870/) | 30.450.000đ
+- [Máy Scan Epson WorkForce DS-7500](thiet-bi-van-phong/may-scan-epson-workforceds-7500/) | 33.250.000đ
+- [Máy Scan Epson WorkForce DS-6500 (Flatbed, 2 mặt, 1200dpi, USB & LAN, 50 ipm, ADF 100 tờ)](thiet-bi-van-phong/may-scan-epson-workforce-ds-6500/) | 27.250.000đ
+- [Máy Chấm Công Ronald Jack K14 Pro (1s, 3.000 Thẻ Cảm Ứng Và Vân Tay, Chấm Công 100.000)](thiet-bi-van-phong/may-cham-cong-ronald-jack-k14-pro-chinh-hang/) | 1.820.000đ
+- [Micro mở rộng không dây Yealink CPW90](thiet-bi-van-phong/micro-mo-rong-khong-day-yealink-cpw90/) | 4.990.000đ
+- [Bút Chiếu NEWMEN P012](thiet-bi-van-phong/but-chieu-newmen-p012/) | 595.000đ
+- [Bút Chiếu Logitech SPOTLIGHT](thiet-bi-van-phong/but-chieu-logitech-spotlight/) | 2.290.000đ
+- [Bút Chiếu Logitech R400](thiet-bi-van-phong/but-chieu-logitech-r400/) | 650.000đ
+- [Máy chiếu Epson EB-X400](thiet-bi-van-phong/may-chieu-epson-ebx400/) | 11.190.000đ
+- [Máy chiếu Sony EX570](thiet-bi-van-phong/may-chieu-sony-ex570/) | 22.390.000đ
+- [Máy chiếu Sony EX453](thiet-bi-van-phong/may-chieu-sony-ex453/) | 17.650.000đ
+- [Máy chiếu Sony EX430](thiet-bi-van-phong/may-chieu-sony-ex430/) | 15.250.000đ
+- [Máy chiếu LCD Panasonic PT-LB426 (4,100 lm, Lamp 10.000h, 1024 x 768 pixels, Lens 1.2x)](thiet-bi-van-phong/may-chieu-lcd-panasonic-pt-lb426/) | 19.750.000đ
+- [Máy chiếu Panasonic LB423](thiet-bi-van-phong/may-chieu-panasonic-lb423/) | 18.390.000đ
+- [Máy Scan Brother ADS 2200 (35ppm/ Quét 2 mặt/ ADF 50 tờ/ USB)](thiet-bi-van-phong/may-scan-brother-ads-2200/) | 7.590.000đ
+- [Smart Tivi Casper 43 inch 43FX5200](thiet-bi-van-phong/smart-tivi-casper-43-inch-43fx5200/) | 5.890.000đ
+- [Micro ghi âm cài áo BOYA BY-M1(Chính hãng)](thiet-bi-van-phong/micro-ghi-am-cai-ao-boya-by-m1chinh-hang/) | 310.000đ
+- [Máy in tem nhãn Xprinter XP-TT426B (USB, 203 DPI)](thiet-bi-van-phong/may-in-tem-nhan-xprinter-xptt426b/) | 2.820.000đ
+- [Loa Colorful Soundbar CSP-5201 Desktop Speaker](thiet-bi-van-phong/loa-colorful-soundbar-csp-5201-desktop-speaker/) | 399.000đ
+- [Bút trình chiếu Logitech R500S Chính Hãng](thiet-bi-van-phong/dieu-khien-trinh-chieu-tu-xa-tia-laze/) | 890.000đ
+- [Máy In Canon LBP 6030W Cũ - Bảo hành 10 tháng](thiet-bi-van-phong/may-in-laser-canon-lbp-6030w-may-thanh-ly/) | Liên Hệ
+- [Router WiFi MU-MIMO AC1200 router TP-Link Archer C64](thiet-bi-van-phong/router-wifi-mu-mimo-ac1200-router-tp-link-archer-c64/) | 815.000đ
+- [Màn chiếu Điện Dalite P170ES (3,05m x 3.05m | 170inch)](thiet-bi-van-phong/man-chieu-dien-dalite-p170es-305m-x-305m-170inch/) | 3.790.000đ
+- [Màn chiếu treo tường Dalite PW150ES (120 x 90 inch | 150 inch)](thiet-bi-van-phong/man-chieu-treo-tuong-dalite-pw150es-305-m-x-229-m-150-inch/) | 3.370.000đ
+- [Màn chiếu điện DALITE PW96ES ( 96inch x 72inch | 120 inch)](thiet-bi-van-phong/man-chieu-dien-dalite-pw96es-96inch-x-72inch-120-inch/) | 2.290.000đ
+- [Màn chiếu điện DALITE P96ES ( 96inch x 96inch | 135 inch)](thiet-bi-van-phong/man-chieu-dien-dalite-p96es-96inch-x-96inch-96-inch/) | 2.290.000đ
+- [Màn chiếu điện DALITE P84ES (84inch x 84inch | 120 inch)](thiet-bi-van-phong/man-chieu-dien-dalite-p84es-84inch-x-84inch-120-inch/) | 2.490.000đ
+- [Màn chiếu treo tường Dalite PW150WS (120inch x 90inch | 150 inch)](thiet-bi-van-phong/man-chieu-treo-tuong-dalite-pw150ws-120inch-x-90inch-150-inch/) | 1.890.000đ
+- [Màn chiếu treo tường DALITE P96WS (96inch x 96inch | 135 inch)](thiet-bi-van-phong/man-chieu-treo-tuong-dalite-p96ws-96inch-x-96inch-96-inch/) | 1.550.000đ
+- [Màn chiếu treo tường DALITE P70WS (70inch x 70inch | 100inch)](thiet-bi-van-phong/man-chieu-treo-tuong-dalite-p70ws-70inch-x-70inch-100inch/) | 950.000đ
+- [Màn chiếu chân DALITE P96TS ( 96inch x 96inch | 96 inch)](thiet-bi-van-phong/man-chieu-chan-dalite-p96ts-96inch-x-96inch-96-inch/) | 1.690.000đ
+- [Màn chiếu chân DALITE PW150TS (120inch x 90inch | 150 inch)](thiet-bi-van-phong/man-chieu-chan-dalite-pw150ts-120inch-x-90inch-150-inch/) | 3.350.000đ
+- [Màn chiếu chân DALITE P84TS (84inch x 84inch | 120 inch)](thiet-bi-van-phong/man-chieu-chan-dalite-p84ts-84inch-x-84inch-120-inch/) | 1.600.000đ
+- [Màn chiếu điện DALITE P70ES (70inchx70inch/ 100 inch)](thiet-bi-van-phong/man-chieu-dien-dalite-p70es-70inchx70inch-100-inch/) | 1.950.000đ
+- [Màn chiếu treo tường DALITE P84WS (84 Inch x 84 Inch | 120 Inch)](thiet-bi-van-phong/man-chieu-treo-tuong-dalite-p84ws-84-inch-x-84-inch-120-inch/) | 1.250.000đ
+- [Màn chiếu đứng 3 chân DALITE P70TS (70inchx70inch/ 100 inch)](thiet-bi-van-phong/man-chieu-dung-3-chan-dalite-p70ts-70inchx70inch-100-inch/) | 1.250.000đ
+- [Access Point DrayTek Vigor AP903](thiet-bi-van-phong/access-point-draytek-vigor-ap903/) | 3.290.000đ
+- [Bộ phát Wifi Grandstream GWN7660LR (2x2 802.11 a/b/g/n/ac/ax Wi-Fi 6 Outdoor Long Range AP, 256+ clients)](thiet-bi-van-phong/bo-phat-wifi-grandstream-gwn7660lr-2x2-80211-abgnacax-wifi-6-outdoor-long-range-ap-256-clients/) | 4.950.000đ
+- [Loa IP Grandstream GSC3510 (2 Way SIP Intercom Speaker w/ MIC)](thiet-bi-van-phong/loa-ip-grandstream-gsc3510-2-way-sip-intercom-speaker-w-mic/) | 6.370.000đ
+- [Thiết bị hội nghị truyền hình Grandstream GVC3212 (HD Video Conferencing End Point)](thiet-bi-van-phong/thiet-bi-hoi-nghi-truyen-hinh-grandstream-gvc3212-hd-video-conferencing-end-point/) | 3.150.000đ
+- [Thiết bị hội nghị video Grandstream GVC3202 (3 Way MCU, 9X Zoom, Bluetooth)](thiet-bi-van-phong/thiet-bi-hoi-nghi-video-grandstream-gvc3202-3-way-mcu-9x-zoom-bluetooth/) | 55.700.000đ
+- [Điện thoại hội nghị Grandstream GigabyteC2500 (Android Enterprise Conference Phone)](thiet-bi-van-phong/dien-thoai-hoi-nghi-grandstream-gigabytec2500-android-enterprise-conference-phone/) | 9.550.000đ
+- [Micro hội nghị không dây Grandstream GMD1208 (Wireless Cordless Microphone)](thiet-bi-van-phong/micro-hoi-nghi-khong-day-grandstream-gmd1208-wireless-cordless-microphone/) | 4.800.000đ
+- [Điện thoại IP Video Grandstream GXV3370 (Android 7 w/ 7.0 inch LCD Touchscreen)](thiet-bi-van-phong/dien-thoai-ip-video-grandstream-gxv3370-android-7-w-70-inch-lcd-touchscreen/) | 8.020.000đ
+- [Điện thoại IP Video Grandstream GXV3350 (Android 7 w/ 5.0 inch LCD Touchscreen + Hardkeys)](thiet-bi-van-phong/dien-thoai-ip-video-grandstream-gxv3350-android-7-w-50-inch-lcd-touchscreen-hardkeys/) | 6.750.000đ
+- [Điện thoại IP Grandstream GHP620W/621W (Điện thoại khách sạn, 6 phím service gọi nhanh, treo tường, loa ngoài, Wifi)](thiet-bi-van-phong/dien-thoai-ip-grandstream-ghp620w621w-dien-thoai-khach-san-6-phim-service-goi-nhanh-treo-tuong-loa-ngoai-wifi/) | Liên Hệ
+- [Điện thoại IP Grandstream GHP620/GHP621 (Điện thoại khách sạn, 6 phím service gọi nhanh, treo tường, loa ngoài)](thiet-bi-van-phong/dien-thoai-ip-grandstream-ghp620ghp621-dien-thoai-khach-san-6-phim-service-goi-nhanh-treo-tuong-loa-ngoai/) | 1.950.000đ
+- [Điện thoại IP Grandstream GHP610W/611W (Điện thoại khách sạn, 3 phím service gọi nhanh, treo tường, loa ngoài, WiFi)](thiet-bi-van-phong/dien-thoai-ip-grandstream-ghp610w611w-dien-thoai-khach-san-3-phim-service-goi-nhanh-treo-tuong-loa-ngoai-wifi/) | 2.150.000đ
+- [Điện thoại IP Grandstream GHP610/611 (Điện thoại khách sạn, 3 phím service gọi nhanh, treo tường, loa ngoài)](thiet-bi-van-phong/dien-thoai-ip-grandstream-ghp610611-dien-thoai-khach-san-3-phim-service-goi-nhanh-treo-tuong-loa-ngoai/) | 1.550.000đ
+- [Điện thoại IP Grandstream GXP2200 EXT (LCD Extension Module)](thiet-bi-van-phong/dien-thoai-ip-grandstream-gxp2200-ext-lcd-extension-module/) | 2.576.000đ
+- [Điện thoại IP Grandstream GXP2160 (6 Lines, 6 SIP Accounts, PoE + GigE, Color)](thiet-bi-van-phong/dien-thoai-ip-grandstream-gxp2160-6-lines-6-sip-accounts-poe-gige-color/) | 3.149.000đ
+- [Điện thoại IP Grandstream GXP2140 (4 Lines, 4 SIP Accounts, PoE + GigE, Color)](thiet-bi-van-phong/dien-thoai-ip-grandstream-gxp2140-4-lines-4-sip-accounts-poe-gige-color/) | 3.050.000đ
+- [Điện thoại IP Grandstream GXP2130 (3 Lines, 3 SIP Accounts, PoE + GigE, Color)](thiet-bi-van-phong/dien-thoai-ip-grandstream-gxp2130-3-lines-3-sip-accounts-poe-gige-color/) | 2.390.000đ
+- [Điện thoại IP Wifi Grandstream GRP2615 (10 Lines, 16 SIP Sccounts, 4.3 in scrn, PoE, WiFi)](thiet-bi-van-phong/dien-thoai-ip-wifi-grandstream-grp2615-10-lines-16-sip-sccounts-43-in-scrn-poe-wifi/) | 4.350.000đ
+- [Điện thoại IP Wifi Grandstream GRP2614 (4 Lines, 4 SIP Accounts, 2.8 in + 2.4 in scrn, PoE + GigE, Color)](thiet-bi-van-phong/dien-thoai-ip-wifi-grandstream-grp2614-4-lines-4-sip-accounts-28-in-24-in-scrn-poe-gige-color/) | 4.350.000đ
+- [Điện thoại IP để bàn Grandstream GRP2613 (6 Lines, 3 SIP Accounts, 2.8 in scrn, PoE + GigE, Color)](thiet-bi-van-phong/dien-thoai-ip-de-ban-grandstream-grp2613-6-lines-3-sip-accounts-28-in-scrn-poe-gige-color/) | 2.450.000đ
+- [Điện thoại IP để bàn Grandstream GRP2612P (4 Lines, 2 SIP Accounts, 2.4 in scrn, PoE, Color)](thiet-bi-van-phong/dien-thoai-ip-de-ban-grandstream-grp2612p-4-lines-2-sip-accounts-24-in-scrn-poe-color/) | 1.850.000đ
+- [Điện thoại IP để bàn Grandstream GRP2603P (3 Lines, 3 SIP Accounts, 2.98 in scrn, PoE)](thiet-bi-van-phong/dien-thoai-ip-de-ban-grandstream-grp2603p-3-lines-3-sip-accounts-298-in-scrn-poe/) | 2.390.000đ
+- [Điện thoại IP để bàn Grandstream GRP2603 (3 Lines, 3 SIP Accounts, 2.98 in scrn)](thiet-bi-van-phong/dien-thoai-ip-de-ban-grandstream-grp2603-3-lines-3-sip-accounts-298-in-scrn/) | 1.620.000đ
+- [Điện thoại dectphone GRP2602W](thiet-bi-van-phong/dien-thoai-dectphone-grp2602w/) | 1.880.000đ
+- [Điện thoại dectphone GRP2601P](thiet-bi-van-phong/dien-thoai-dectphone-grp2601p/) | 1.080.000đ
+- [Điện thoại dectphone không dây WP822](thiet-bi-van-phong/dien-thoai-dectphone-wp822/) | 3.950.000đ
+- [Điện thoại dectphone không dây WP820](thiet-bi-van-phong/dien-thoai-dectphone-wp820/) | 5.220.000đ
+- [Điện thoại dectphone không dây DP722](thiet-bi-van-phong/dien-thoai-dectphone-dp722/) | Liên Hệ
+- [Điện thoại dectphone không dây DP760](thiet-bi-van-phong/dien-thoai-dectphone-dp760/) | 2.585.000đ
+- [Điện thoại dectphone không dây DP752](thiet-bi-van-phong/dien-thoai-dectphone-dp752/) | 1.650.000đ
+- [Điện thoại dectphone không dây DP720](thiet-bi-van-phong/dien-thoai-dectphone-dp720/) | 1.690.000đ
+- [Tổng đài điện thoại HA100](thiet-bi-van-phong/tong-dai-dien-thoai-ha100/) | 18.500.000đ
+- [Tổng đài điện thoại UCM6510](thiet-bi-van-phong/tong-dai-dien-thoai-ucm6510/) | 39.500.000đ
+- [Tổng đài điện thoại UCM6308A](thiet-bi-van-phong/tong-dai-dien-thoai-ucm6308a/) | 42.770.000đ
+- [Tổng đài điện thoại UCM6304A](thiet-bi-van-phong/tong-dai-dien-thoai-ucm6304a/) | 27.850.000đ
+- [Tổng đài điện thoại UCM6302](thiet-bi-van-phong/tong-dai-dien-thoai-ucm6302/) | 18.450.000đ
+- [Tổng đài điện thoại UCM6302A](thiet-bi-van-phong/tong-dai-dien-thoai-ucm6302a/) | 14.990.000đ
+- [Tổng đài điện thoại UCM6301](thiet-bi-van-phong/tong-dai-dien-thoai-ucm6301/) | 9.519.000đ
+- [Thiết bị chia sẻ không dây ScreenBeam 960](thiet-bi-van-phong/thiet-bi-chia-se-khong-day-screenbeam-960/) | 12.490.000đ
+- [Thiết bị chia sẻ không dây ScreenBeam 1000 EDU](thiet-bi-van-phong/thiet-bi-chia-se-khong-day-screenbeam-1000-edu/) | 19.590.000đ
+- [Thiết bị chia sẻ không dây ScreenBeam 1100 Plus](thiet-bi-van-phong/thiet-bi-chia-se-khong-day-screenbeam-1100-plus/) | 32.290.000đ
+- [Thiết bị hội nghị không dây Barco Clickshare CX-20](thiet-bi-van-phong/thiet-bi-hoi-nghi-khong-day-barco-clickshare-cx20/) | Liên Hệ
+- [Thiết bị hội nghị không dây Barco Clickshare CX-30](thiet-bi-van-phong/thiet-bi-hoi-nghi-khong-day-barco-clickshare-cx30/) | Liên Hệ
+- [Thiết bị hội nghị không dây Barco Clickshare CX-50](thiet-bi-van-phong/thiet-bi-hoi-nghi-khong-day-barco-clickshare-cx50/) | Liên Hệ
+- [Thiết bị trình chiếu không dây Barco ClickShare CS-100](thiet-bi-van-phong/thiet-bi-trinh-chieu-khong-day-barco-clickshare-cs100/) | Liên Hệ
+- [Thiết bị trình chiếu không dây Barco ClickShare CSE-200 plus](thiet-bi-van-phong/thiet-bi-trinh-chieu-khong-day-barco-clickshare-cse200-plus/) | Liên Hệ
+- [Thiết bị trình chiếu không dây Barco ClickShare CSE-800](thiet-bi-van-phong/thiet-bi-trinh-chieu-khong-day-barco-clickshare-cse800/) | Liên Hệ
+- [Thiết bị trình chiếu Barco ClickShare CS-100 Huddle](thiet-bi-van-phong/thiet-bi-trinh-chieu-barco-clickshare-cs100-huddle/) | Liên Hệ
+- [Thiết bị trình chiếu không dây Barco ClickShare C-5](thiet-bi-van-phong/thiet-bi-trinh-chieu-khong-day-barco-clickshare-c5/) | Liên Hệ
+- [Thiết bị trình chiếu không dây Barco ClickShare C-10](thiet-bi-van-phong/thiet-bi-trinh-chieu-khong-day-barco-clickshare-c10/) | Liên Hệ
+- [Thiết bị trình chiếu không dây Yealink RoomCast](thiet-bi-van-phong/thiet-bi-trinh-chieu-khong-day-yealink-roomcast/) | Liên Hệ
+- [Camera hội nghị truyền hình VCC18](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-vcc18/) | Liên Hệ
+- [Camera hội nghị truyền hình VCC20](thiet-bi-van-phong/camera-hoi-nghi-truyen-hinh-c/) | Liên Hệ
+- [Camera hội nghị Yealink MeetingEye 600](thiet-bi-van-phong/camera-hoi-nghi-yealink-meetingeye-600/) | Liên Hệ
+- [Camera hội nghị Yealink MeetingEye 400](thiet-bi-van-phong/camera-hoi-nghi-yealink-meetingeye-400/) | Liên Hệ
+- [Camera hội nghị Yealink VCC22](thiet-bi-van-phong/camera-hoi-nghi-yealink-vcc22/) | Liên Hệ
+- [Camera hội nghị Yealink UVC50](thiet-bi-van-phong/camera-hoi-nghi-yealink-uvc50/) | Liên Hệ
+- [Camera hội nghị Yealink UVC80](thiet-bi-van-phong/camera-hoi-nghi-yealink-uvc80/) | Liên Hệ
+- [Thiết bị hội nghị Yealink VC210 Microsoft Teams](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-vc210-microsoft-teams/) | Liên Hệ
+- [Thiết bị hội nghị Yealink VC210](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-vc210/) | Liên Hệ
+- [Loa hội nghị USB Yealink Mspeech](thiet-bi-van-phong/loa-hoi-nghi-usb-yealink-mspeech/) | Liên Hệ
+- [Loa hội nghị Logitech P710E Chính Hãng](thiet-bi-van-phong/loa-hoi-nghi-logitech-p710e/) | Liên Hệ
+- [Thiết bị hội nghị Yealink VC200](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-vc200/) | Liên Hệ
+- [Thiết bị hội nghị Yealink VC880](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-vc880/) | Liên Hệ
+- [Thiết bị hội nghị Yealink MeetingBar A20](thiet-bi-van-phong/thiet-bi-hoi-nghi-yealink-meetingbar-a20/) | Liên Hệ
+- [Bộ thiết bị hội nghị Yealink MeetingBar A20 và màn hình cảm ứng CTP18](thiet-bi-van-phong/bo-thiet-bi-hoi-nghi-yealink-meetingbar-a20-ctp18/) | Liên Hệ
+- [Bảng điều khiển cuộc họp Yealink Panel Touch CTP18](thiet-bi-van-phong/bang-dieu-khien-cuoc-hop-yealink-panel-touch-ctp18/) | Liên Hệ
+- [Thiết bị điều khiển cuộc họp Yealink CTP20](thiet-bi-van-phong/thiet-bi-dieu-khien-cuoc-hop-yealink-ctp20/) | Liên Hệ
+- [Bộ thiết bị hội nghị Yealink MVC940](thiet-bi-van-phong/bo-thiet-bi-hoi-nghi-yealink-mvc940/) | Liên Hệ
+- [Cáp chuyển USB type C sang Lan Ugreen 50737 10/100/1000Mbps](thiet-bi-van-phong/cap-chuyen-usb-type-c-sang-lan-ugreen-50737-10-100-1000mbps/) | 440.000đ
+- [Giấy in A4 decal đế xanh](thiet-bi-van-phong/giay-in-a4-decal-de-xanh/) | 80.000đ
+- [Giấy In A3 A4 A5 Idea 70gsm](thiet-bi-van-phong/giay-in-a3-a4-idea-70gsm/) | 85.000đ
+- [Ngăn kéo đựng tiền Maxcode M405](thiet-bi-van-phong/ngan-keo-dung-tien-maxcode-m405/) | 1.150.000đ
+- [ĐIỆN THOẠI BÀN KHÔNG DÂY UNIDEN AT-4502](thiet-bi-van-phong/dien-thoai-ban-khong-day-uniden-at-4502/) | 990.000đ
+- [ĐIỆN THOẠI UNIDEN AT 4501](thiet-bi-van-phong/dien-thoai-uniden-at-4501/) | 990.000đ
+- [ĐIỆN THOẠI BÀN KHÔNG DÂY UNIDEN AT-4102-2](thiet-bi-van-phong/dien-thoai-ban-khong-day-uniden-at41022/) | Liên Hệ
+- [ĐIỆN THOẠI BÀN KHÔNG DÂY UNIDEN AT-4101-2](thiet-bi-van-phong/dien-thoai-ban-khong-day-uniden-at41012/) | Liên Hệ
+- [Tay con mở rộng Panasonic KX-TGDA30](thiet-bi-van-phong/tay-con-mo-rong-panasonic-kxtgda30/) | Liên Hệ
+- [Điện thoại Kéo dài Panasonic KX-TGF320](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgf320/) | Liên Hệ
+- [Điện thoại Kéo dài Panasonic KX-TGF310](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgf310/) | Liên Hệ
+- [Điện thoại Kéo dài Panasonic KX-TGD312](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgd312/) | Liên Hệ
+- [Điện thoại Kéo dài Panasonic KX-TGD310](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgd310/) | Liên Hệ
+- [Điện thoại kéo dài Panasonic KX-TGC412](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgc412/) | Liên Hệ
+- [Điện thoại kéo dài Panasonic KX-TGC410](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgc410/) | Liên Hệ
+- [Điện thoại kéo dài Panasonic KX-TGC313](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgc313/) | Liên Hệ
+- [Điện thoại Kéo dài Panasonic KX-TGC312](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgc312/) | Liên Hệ
+- [Điện thoại Kéo dài Panasonic KX-TGC310](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgc310/) | Liên Hệ
+- [Điện thoại kéo dài Panasonic KX-TGC212](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgc212/) | Liên Hệ
+- [Điện thoại kéo dài Panasonic KX-TGC210](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgc210/) | Liên Hệ
+- [Điện thoại kéo dài Panasonic KX-TGK210](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgk210/) | Liên Hệ
+- [Điện thoại kéo dài Panasonic KX-TGB112](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgb112/) | Liên Hệ
+- [Điện thoại Kéo dài Panasonic KX-TGB110](thiet-bi-van-phong/dien-thoai-keo-dai-panasonic-kxtgb110/) | Liên Hệ
+- [Điện thoại Cố định Panasonic KX TS840](thiet-bi-van-phong/dien-thoai-co-dinh-panasonic-kx-ts840/) | Liên Hệ
+- [Điện thoại Panasonic KX-TS820](thiet-bi-van-phong/dien-thoai-panasonic-kxts820/) | Liên Hệ
+- [Điện thoại bàn Panasonic KX- TS580](thiet-bi-van-phong/dien-thoai-ban-panasonic-kx-ts580/) | Liên Hệ
+- [Máy Điện Thoại Để Bàn Panasonic KX-TS520](thiet-bi-van-phong/may-dien-thoai-de-ban-panasonic-kxts520/) | Liên Hệ
+- [Máy in nhãn Brother PT-D210](thiet-bi-van-phong/may-in-nhan-brother-ptd210/) | 1.649.000đ
+- [Máy in nhãn Brother TD-2130N](thiet-bi-van-phong/may-in-nhan-brother-td2130n/) | 8.249.000đ
+- [Máy in nhãn cầm tay Brother RJ-3050](thiet-bi-van-phong/may-in-nhan-cam-tay-brother-rj3050/) | 7.949.000đ
+- [Máy in nhãn Brother PJ-773](thiet-bi-van-phong/may-in-nhan-brother-pj773/) | 15.449.000đ
+- [Máy in nhãn Brother TD-4000](thiet-bi-van-phong/may-in-nhan-brother-td4000/) | 8.349.000đ
+- [Máy in nhãn Brother TD-2020](thiet-bi-van-phong/may-in-nhan-brother-td2020/) | 5.249.000đ
+- [Máy in nhãn Brother QL-1060N](thiet-bi-van-phong/may-in-nhan-brother-ql1060n/) | 7.461.300đ
+- [Máy in nhãn Brother PT-E800T](thiet-bi-van-phong/may-in-nhan-brother-pt-e800t/) | 11.749.000đ
+- [Máy in nhãn Brother PT-E850TKW](thiet-bi-van-phong/may-in-nhan-brother-pte850tkw/) | 15.600.900đ
+- [Máy in nhãn Brother PTP-950NW](thiet-bi-van-phong/may-in-nhan-brother-ptp950nw/) | 12.209.400đ
+- [Máy in nhãn Brother PT-P900W](thiet-bi-van-phong/may-in-nhan-brother-pt-p900w/) | 8.350.000đ
+- [Máy in nhãn Brother PTP-750W](thiet-bi-van-phong/may-in-nhan-brother-ptp750w/) | 4.956.000đ
+- [Máy in nhãn Brother PT-E550WVP](thiet-bi-van-phong/may-in-nhan-brother-pte550wvp/) | 8.449.000đ
+- [Máy in nhãn Brother PT-E500VP](thiet-bi-van-phong/may-in-nhan-brother-pte500vp/) | 8.249.000đ
+- [Máy in Brother PT-D600](thiet-bi-van-phong/may-in-brother-ptd600/) | Liên Hệ
+- [Máy in nhãn Brother PT-E300VP](thiet-bi-van-phong/may-in-nhan-brother-pt-e300vp/) | 4.149.000đ
+- [Máy in nhãn Brother PT-E110](thiet-bi-van-phong/may-in-nhan-brother-pte110/) | 1.222.000đ
+- [Máy in nhãn Brother PT-D450](thiet-bi-van-phong/may-in-nhan-brother-ptd450/) | Liên Hệ
+- [Kaspersky Internet Security 2022 3 Máy - KIS 3PC](thiet-bi-van-phong/kaspersky-internet-security-2020-3-may/) | 890.000đ
+- [CÁP USB - LIGHTNING +MICRO USB 1M2 UNITEK C 4049RD](thiet-bi-van-phong/cap-usb-lightning-micro-usb-1m2-unitek-c-4049rd/) | 135.000đ
+- [HP DHC-CT500 HDMI to VGA CONVERTER CABLE](thiet-bi-van-phong/hp-dhcct500-hdmi-to-vga-converter-cable/) | 300.000đ
+- [HP DHC-CT201 USB C to VGA 1080p Adaptor DHC CT201](thiet-bi-van-phong/hp-dhc-ct201-usb-c-to-vga-1080p-adaptor-dhc-ct201/) | 340.000đ
+- [Dây tín hiệu HDMI Unitek Y6316](thiet-bi-van-phong/day-tin-hieu-hdmi-unitek-y6316/) | 495.000đ
+- [Loa hội nghị Anker PowerConf A3301](thiet-bi-van-phong/loa-hoi-nghi-anker-powerconf-a3301/) | 3.790.000đ
+- [Thẻ nhớ MicroSDXC SanDisk Ultra 16/ 32/ 64/ 128/ 256GB 100MB/s](thiet-bi-van-phong/the-nho-microsdxc-sandisk-ultra-16gb-100mbs/) | 99.000đ
+- [Phần mềm Office Home and Business 2019 (T5D-03302)](thiet-bi-van-phong/phan_mem_office_home_and_business_2019/) | 4.881.000đ
+- [Phần mềm Microsoft Office Home and Student 2019 (79G-05143)](thiet-bi-van-phong/phan_mem_microsoft_office_home_and_student_2019/) | Liên Hệ
+- [Windows 10 Home 64bit (KW-00139)](thiet-bi-van-phong/windows-10-home-64bit-kw00139/) | 2.631.000đ
+- [Windows 10 Pro 64Bit (FQC-08929)](thiet-bi-van-phong/windows-10-pro-64bit-fqc08929/) | 3.100.000đ
+- [Windows 10 Home 32bit (KW-00185)](thiet-bi-van-phong/windows-10-home-32bit-kw00185/) | 2.600.000đ
+- [Phần mềm Microsoft 365 Family (6GQ-01144)](thiet-bi-van-phong/phan_mem_microsoft_365_family/) | Liên Hệ
+- [Phần mềm Microsoft 365 Personal (QQ2-00983)](thiet-bi-van-phong/phan-mem-microsoft-365-personal-qq200983/) | Liên Hệ
+- [Windows 10 Home 32/64bit (HAJ-00055)](thiet-bi-van-phong/windows-10-home-3264bit-haj00055/) | 2.981.000đ
+- [Windows 10 Pro 32Bit (FQC-08969)](thiet-bi-van-phong/windows_10_pro_32bit/) | 1.029.000đ
+- [Thẻ nhớ MicroSDXC SanDisk Ultra 32GB 100MB/s](thiet-bi-van-phong/the-nho-microsdxc-sandisk-ultra-32gb-100mbs/) | 590.000đ
+- [Thẻ Nhớ MicroSDXC SanDisk Ultra 128GB 100MB/s](thiet-bi-van-phong/the-nho-microsdxc-sandisk-ultra-128gb-100mbs/) | 720.000đ
+- [Thẻ Nhớ MicroSDXC SanDisk Ultra 64GB 100MB/s](thiet-bi-van-phong/the-nho-microsdxc-sandisk-ultra-64gb-100mbs/) | 790đ
+- [Tai nghe Yealink YHS33](thiet-bi-van-phong/tai-nghe-yealink-yhs33/) | 850.000đ
+- [Tai nghe Yealink UH33](thiet-bi-van-phong/tai-nghe-yealink-uh33/) | 1.050.000đ
+- [Tai nghe Jabra Biz 1100 USB Mono](thiet-bi-van-phong/tai-nghe-jabra-biz-1100-usb-mono/) | 890.000đ
+- [Tai nghe Jabra Evolve 20 Mono](thiet-bi-van-phong/tai-nghe-jabra-evolve-20-mono/) | 1.079.000đ
+- [Tai nghe Plantronics C3220](thiet-bi-van-phong/tai-nghe-plantronics-c3220/) | 1.490.000đ
+- [Tai nghe Plantronics C3210](thiet-bi-van-phong/tai-nghe-plantronics-c3210/) | 1.249.000đ
+- [Tổng đài Grandstream UCM 6208](thiet-bi-van-phong/tong-dai-grandstream-ucm-6208/) | 15.689.000đ
+- [Tổng đài Grandstream UCM 6204](thiet-bi-van-phong/tong-dai-grandstream-ucm-6204/) | 7.800.000đ
+- [Tai nghe Logitech H600 Wireless](thiet-bi-van-phong/tai-nghe-logitech-h600-wireless/) | Liên Hệ
+- [Tai nghe Logitech H370 (USB, Micro chống ồn, 2.4m, nút tăng giảm âm lượng)](thiet-bi-van-phong/tai-nghe-logitech-h370-usb-micro-chong-on-24m/) | Liên Hệ
+- [Tai nghe Logitech H151/ 1 Rack 3.5](thiet-bi-van-phong/tai-nghe-logitech-h151/) | 395.000đ
+- [Tai nghe Logitech H110 2rack 3.5](thiet-bi-van-phong/tai-nghe-logitech-h110/) | 330.000đ
+- [Tai nghe Logitech H340 (USB/ Micro chống ồn/ 1.8m)](thiet-bi-van-phong/tai-nghe-logitech-h340/) | 520.000đ
+- [Tai nghe Jabra Evole 20 MS Mono](thiet-bi-van-phong/tai-nghe-jabra-evole-20-ms-mono/) | 1.500.000đ
+- [Tai nghe Logitech H150 2 rack 3.5](thiet-bi-van-phong/tai-nghe-logitech-h150/) | 350.000đ
+- [USB 64GB Kingston](thiet-bi-van-phong/usb-64gb-kingston/) | 225.000đ
+- [USB 16GB Sandisk](thiet-bi-van-phong/usb-16gb-sandisk/) | 169.000đ
+- [USB 16GB Kingston](thiet-bi-van-phong/usb-16gb-kingston/) | 120.000đ
+- [USB 64GB Sandisk](thiet-bi-van-phong/usb-64gb-sandisk/) | 255.000đ
+- [USB 128Gb Kingmax](thiet-bi-van-phong/usb-128gb-kingmax/) | 700.000đ
+- [Thẻ nhớ 64GB Sandisk](thiet-bi-van-phong/the-nho-64gb-sandisk/) | 215.000đ
+- [Tai nghe Callcenter Yealink UH36 (Dual)](thiet-bi-van-phong/tai-nghe-callcenter-yealink-uh36-dual/) | 1.890.000đ
+- [Tổng đài MyPBX S100 | Tổng đài Yeastar S100](thiet-bi-van-phong/tong-dai-mypbx-s100tong-dai-yeastar-s100/) | 13.249.000đ
+- [Tổng đài MyPBX S20](thiet-bi-van-phong/tong-dai-mypbx-s20/) | 5.949.000đ
+- [Mực 1230D](thiet-bi-van-phong/muc-1230d/) | 495.000đ
+- [Mực NPG - 51](thiet-bi-van-phong/muc-npg-51/) | 1.450.000đ
+- [Máy in tem mã vạch Xprinter XP 318B (76mm/ USB)](thiet-bi-van-phong/may-in-tem-ma-vach-xprinter-xp-318b/) | 1.650.000đ
+- [Giấy in nhiệt k57, đường kính Ø 45mm](thiet-bi-van-phong/giay-in-nhiet-k57-duong-kinh-45mm/) | 6.500đ
+- [Giấy in nhiệt K80 đường kính Ø 80mm](thiet-bi-van-phong/giay-in-nhiet-k80-duong-kinh-o-80mm/) | 35.000đ
+- [Giấy in nhiệt k80 đường kính Ø 45mm](thiet-bi-van-phong/giay-in-nhiet-k80-duong-kinh-45mm/) | 23.000đ
+- [Giấy in nhiệt /giấy in tem 3 tem 35x22 30m](thiet-bi-van-phong/giay-in-nhiet-giay-in-tem-3-tem-35x22-30m/) | 59.000đ
+- [Giấy in nhiệt /giấy in tem 2 tem 50x30x50m](thiet-bi-van-phong/giay-in-nhiet-giay-in-tem-2-tem-50x30x50m/) | 65.000đ
+- [Giấy in nhiệt /giấy in tem 2 tem 70x22x30m](thiet-bi-van-phong/giay-in-nhiet-giay-in-tem-2-tem-70x22x30m/) | 45.000đ
+- [Giấy in nhiệt /giấy in tem 2 tem 70x22x25m](thiet-bi-van-phong/giay-in-nhiet-giay-in-tem-2-tem-70x22x25m/) | 40.000đ
+- [Giấy in nhiệt /giấy in tem 2 tem 35x22x30m 2400 tem](thiet-bi-van-phong/giay-in-nhiet-giay-in-tem-2-tem-35x22x30m-2400-tem/) | 55.000đ
+- [Giấy in nhiệt /giấy in tem 2 tem 35x22 (25m)](thiet-bi-van-phong/giay-in-nhiet-giay-in-tem-2-tem-35x22-25m/) | 45.000đ
+- [Giấy in nhiệt /giấy in tem 1 tem 75x100x30m 300 tem (In đơn hàng lazada,shopee,tiki,sendo...)](thiet-bi-van-phong/giay-in-nhiet-giay-in-tem-1-tem-75x100x30m-300-tem-in-don-hang-lazadashopeetikisendo/) | 55.000đ
+- [Giấy in nhiệt /giấy in tem 1 tem 58x40x30m 700tem](thiet-bi-van-phong/giay-in-nhiet-giay-in-tem-1-tem-58x40x30m-700tem/) | 45.000đ
+- [Giấy in nhiệt /giấy in tem 1 tem 50x30x30m](thiet-bi-van-phong/giay-in-nhiet-giay-in-tem-1-tem-50x30x30m/) | 45.000đ
+- [Giấy in nhiệt /giấy in tem 1 tem 100x150x50m](thiet-bi-van-phong/giay-in-nhiet-giay-in-tem-1-tem-100x150x50m/) | 90.000đ
+- [Giấy in tem nhiệt 1 tem 50x50 mm (Cuộn 30 Mét)](thiet-bi-van-phong/giay-in-tem-nhiet-1-tem-50x50-mm-cuon-30-met/) | 39.000đ
+- [Máy chiếu Panasonic PT-LB355](thiet-bi-van-phong/may-chieu-panasonic-pt-lb355/) | 12.850.000đ
+- [Máy chiếu Panasonic PT-LB305](thiet-bi-van-phong/may-chieu-panasonic-pt-lb305/) | 11.800.000đ
+- [Máy chiếu Panasonic PT-LB303](thiet-bi-van-phong/may-chieu-panasonic-pt-lb303/) | 11.450.000đ
+- [Giấy in nhiệt 100x150 (50m) | Giấy in vận đơn Shopee, Tiki, Lazada, Sendo](thiet-bi-van-phong/giay-in-nhiet-100x150mmx50m-330-tem-o25-giay-in-van-don-don-hang-shopee-tiki-lazada-sendo/) | 75.000đ
+- [Máy in mã vạch Honeywell PM42 - 300dpi](thiet-bi-van-phong/may-in-ma-vach-honeywell-pm42-300dpi/) | 25.800.000đ
+- [Máy in mã vạch Honeywell PM42 - 203dpi](thiet-bi-van-phong/may-in-ma-vach-honeywell-pm42-203dpi/) | 17.680.000đ
+- [Máy in mã vạch Datamax I4310e - 300dpi](thiet-bi-van-phong/may-in-ma-vach-datamax-i4310e-300dpi/) | 35.149.000đ
+- [Máy in mã vạch Datamax I4212e - 203dpi](thiet-bi-van-phong/may-in-ma-vach-datamax-i4212e-203dpi/) | 23.890.000đ
+- [Máy in mã vạch Honeywell PC42T plus (USB)](thiet-bi-van-phong/may-in-ma-vach-honeywell-pc42t-plus-usb/) | Liên Hệ
+- [Máy in mã vạch Godex EZ1100 Plus](thiet-bi-van-phong/may-in-ma-vach-godex-ez1100-plus/) | Liên Hệ
+- [Máy in mã vạch GODEX G530](thiet-bi-van-phong/may-in-ma-vach-godex-g530/) | 5.649.000đ
+- [Máy in mã vạch Zebra TT Printer ZT410 - 300dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-tt-printer-zt410-300dpi/) | 23.780.000đ
+- [Máy in mã vạch Zebra TT Printer ZT410 - 203dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-tt-printer-zt410-203dpi/) | 20.780.000đ
+- [Máy in mã vạch Zebra TT Printer ZT230- 203 dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-tt-printer-zt230-203-dpi/) | 20.490.000đ
+- [Máy in mã vạch Xprinter XP-420B](thiet-bi-van-phong/may-in-ma-vach-xprinter-xp-420b/) | 1.350.000đ
+- [Máy in mã vạch Zebra ZD420- 300dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-zd420-300dpi/) | 7.120.000đ
+- [Thẻ cảm ứng dầy MITA 1.8mm](thiet-bi-van-phong/the-cam-ung-day-mita-18mm/) | 8.000đ
+- [Máy in mã vạch Zebra ZD220](thiet-bi-van-phong/may-in-ma-vach-zebra-zd220/) | 4.290.000đ
+- [Máy in mã vạch Zebra GC420T](thiet-bi-van-phong/may-in-ma-vach-zebra-gc420t/) | 4.649.000đ
+- [Máy quét mã vạch 2D Honeywell 1950GHD](thiet-bi-van-phong/may-quet-ma-vach-2d-honeywell-1950ghd/) | 3.650.000đ
+- [Máy Fujitsu Scanner FI-7140 (2 mặt, ADF 80 tờ)](thiet-bi-van-phong/may-fujitsu-scanner-fi7140-dang-dung/) | 18.690.000đ
+- [MÁY QUÉT FUJITSU SCANNER SP30F](thiet-bi-van-phong/may-quet-fujitsu-scanner-sp30f/) | 18.000.000đ
+- [Mực Fax 83E](thiet-bi-van-phong/muc-fax-83e/) | 320.000đ
+- [Ribbon Epson LQ 680](thiet-bi-van-phong/ribbon-epson-lq-680/) | 135.000đ
+- [Đầu Điện Thoại  RJ11 - 2 line (A) (bịch 100 cái)](thiet-bi-van-phong/dau-dien-thoai-rj-11-2-line-a-bich-100-cai/) | 200.000đ
+- [Đầu Điện Thoại  RJ 11 - 4 line (A) (bịch 100 cái)](thiet-bi-van-phong/dau-dien-thoai-rj-11-4-line-a-bich-100-cai/) | 198.000đ
+- [Máy in hóa đơn APOS P100](thiet-bi-van-phong/may-in-hoa-don-apos-p100/) | 2.000.000đ
+- [Máy in hóa đơn Epson TM-T81II M249B (K80/ USB)](thiet-bi-van-phong/may-in-hoa-don-epson-tmt81ii-m249b/) | 3.000.000đ
+- [Ribbon Epson LQ 2180](thiet-bi-van-phong/ribbon-epson-lq-2180/) | 160.000đ
+- [Máy In Mã Vạch Argox CP-3140](thiet-bi-van-phong/may-in-ma-vach-argox-cp3140/) | 7.500.000đ
+- [Máy in tem nhãn TSC TTP ME 240](thiet-bi-van-phong/may-in-tem-nhan-tsc-ttp-me-240/) | 15.050.000đ
+- [Máy in mã vạch Argox iX4-250](thiet-bi-van-phong/may-in-ma-vach-argox-ix4250/) | 17.000.000đ
+- [Máy in tem mã vạch TSC TTP-244 Pro](thiet-bi-van-phong/may-in-tem-ma-vach-tsc-ttp-244-pro/) | 4.355.000đ
+- [Máy in mã vạch Argox iX4-350](thiet-bi-van-phong/may-in-ma-vach-argox-ix4350/) | 23.700.000đ
+- [Máy in mã vạch argox IX6-250](thiet-bi-van-phong/may-in-ma-vach-argox-ix6250/) | 34.500.000đ
+- [Máy in mã vạch Apos 350BN (75mm/ USB, RS232, Ethernet)](thiet-bi-van-phong/may-in-ma-vach-apos-350bn/) | 2.400.000đ
+- [Ribbon Epson LQ 310 S015639](thiet-bi-van-phong/ribbon-epson-lq-310/) | 169.000đ
+- [Ribbon Epson LQ 300 (Ruy Băng Mực Máy Epson LQ 300, LQ 310)](thiet-bi-van-phong/ribbon-epson-lq-300/) | 169.000đ
+- [Máy in tem nhãn mã vạch Zebra GT800 203dpi](thiet-bi-van-phong/may-in-tem-nhan-ma-vach-zebra-gt800-203dpi/) | Liên Hệ
+- [Máy in mã vạch Zebra ZT230 - 300DPI](thiet-bi-van-phong/may-in-ma-vach-zebra-zt230-300dpi/) | 21.190.000đ
+- [Máy in mã vạch Zebra GT800 300dpi](thiet-bi-van-phong/may-in-ma-vach-zebra-gt800-300dpi/) | Liên Hệ
+- [Máy in tem nhãn mã vạch Datamax E 4204B Mark III](thiet-bi-van-phong/may-in-tem-nhan-ma-vach-datamax-e-4204b-mark-iii/) | Liên Hệ
+- [Mực cho máy Fax KX-FA 57E](thiet-bi-van-phong/muc-cho-may-fax-kxfa-57e/) | 88.000đ
+- [Máy chiếu Sony VPL-EX435](thiet-bi-van-phong/may-chieu-sony-vplex435/) | 14.499.000đ
+- [Máy chiếu Sony VPL-DX221](thiet-bi-van-phong/may-chieu-sony-vpldx221/) | Liên Hệ
+- [Máy in mã vạch Argox CP-2140](thiet-bi-van-phong/may-in-ma-vach-argox-cp2140/) | Liên Hệ
+- [Bộ Cấp nguồn liên tục UPS Mini 5V](thiet-bi-van-phong/bo-cap-nguon-lien-tuc-ups-mini-5v/) | 520.000đ
+- [Ruy băng mực ERC27B (dùng cho máy in EPSON U295)](thiet-bi-van-phong/ruy-bang-muc-erc27b-dung-cho-may-in-epson-u295-/) | 110.000đ
+- [Ruy băng mực ERC38B/R (Dùng Cho Máy Epson TM U220A, TM U220B)](thiet-bi-van-phong/ruy-bang-muc-erc38b-r-doden-cho-may-epson-tm-u220a-tm-u220b/) | 109.000đ
+- [Ruy băng mực ERC38B (đen) cho máy in EPSON TM U220B, TM U220A](thiet-bi-van-phong/ruy-bang-muc-erc38b-den-cho-may-in-epson-tm-u220b-tm-u220a/) | 95.000đ
+- [Cân tính giá UTE - UPA-Q 30kgs](thiet-bi-van-phong/can-tinh-gia-ute-upa-q-30kgs/) | 1.050.000đ
+- [Cân in tem nhãn Rongta RLS1100 (có wifi + Lan) 30kgs](thiet-bi-van-phong/can-in-tem-nhan-rongta-rls1100-co-wifi-lan-30kgs/) | 9.680.000đ
+- [Cân in tem nhãn Rongta RLS1000 (có wifi + Lan) 15kgs](thiet-bi-van-phong/can-in-tem-nhan-rongta-rls1000-co-wifi-lan-15kgs/) | 9.680.000đ
+- [Két đựng tiền MAKEN MK 410](thiet-bi-van-phong/ket-dung-tien-maken-mk-410/) | 1.190.000đ
+- [Ngăn kéo đựng tiền APOS 1404](thiet-bi-van-phong/ngan-keo-dung-tien-apos-1404/) | 1.500.000đ
+- [Ngăn kéo đựng tiền APOS-330](thiet-bi-van-phong/ngan-keo-dung-tien-apos330/) | 1.000.000đ
+- [Màn hình hiển thị giá APOS-A8](thiet-bi-van-phong/man-hinh-hien-thi-gia-aposa8/) | 1.600.000đ
+- [Máy kiểm kho Cipherlab CPT-8000C](thiet-bi-van-phong/may-kiem-kho-cipherlab-cpt8000c/) | 6.490.000đ
+- [Bộ lưu điện UPS APC BX1100LI-MS 1100VA](thiet-bi-van-phong/bo-luu-dien-ups-apc-bx1100li-ms/) | Liên Hệ
+- [Bộ lưu điện Online Santak C3KVA](thiet-bi-van-phong/bo-luu-dien-online-santak-c3kva/) | Liên Hệ
+- [Bộ Lưu Điện UPS Offline Santak TG1000 (1000VA/ 600W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-1000va-600w/) | Liên Hệ
+- [Bộ lưu điện UPS Santak Blazer 2000 Pro 2000VA (1200W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-blazer-2000-pro-2000va-1200w/) | Liên Hệ
+- [Bộ lưu điện UPS Emerson Liebert PSA600-BX 600VA / 360W](thiet-bi-van-phong/bo-luu-dien-ups-emerson-liebert-psa600-bx/) | 1.445.000đ
+- [Bộ Lưu Điện UPS Offline Santak TG500 (500VA/300W)](thiet-bi-van-phong/bo-luu-dien-ups-santak-tg500-500va-300w/) | Liên Hệ
+- [Máy scan phẳng HP ScanJet Pro 3500 f1 (Flatbed, ADF 50 tờ, 2 mặt, 25ppm)](thiet-bi-van-phong/may-scan-hp-3500-f1/) | 11.700.000đ
+- [Đầu đọc mã vạch ATS 2308-R](thiet-bi-van-phong/dau-doc-ma-vach-ats-2308-r/) | 2.210.000đ
+- [Đầu đọc mã vạch ATS-3610-U](thiet-bi-van-phong/dau-doc-ma-vach-ats-3610-u/) | 2.210.000đ
+- [Đầu đọc mã vạch ATS Z3200S-U](thiet-bi-van-phong/dau-doc-ma-vach-ats-z3200s-u/) | 1.200.000đ
+- [Đầu đọc mã vạch ATS Z3200-U](thiet-bi-van-phong/dau-doc-ma-vach-ats-z3200-u/) | 950.000đ
+- [Máy quét mã vạch 1D 2D Datalogic QD2430](thiet-bi-van-phong/may-quet-ma-vach-2d-datalogic-qd2430/) | 2.830.000đ
+- [Máy đọc mã vạch Datalogic QuickScan QW2100](thiet-bi-van-phong/may-doc-ma-vach-datalogic-quickscan-qw2100/) | 1.550.000đ
+- [Máy đọc mã vạch 2D Honeywell 1452G](thiet-bi-van-phong/may-doc-ma-vach-2d-honeywell-1452g/) | Liên Hệ
+- [Máy quét mã vạch 1D Honeywell 1452G](thiet-bi-van-phong/may-quet-ma-vach-1d-honeywell-1452g/) | Liên Hệ
+- [Đầu đọc mã vạch không dây Honeywell Voyager 1202g](thiet-bi-van-phong/dau-doc-ma-vach-khong-day-honeywell-voyager-1202g/) | 5.449.000đ
+- [Máy quét mã vạch 1D Honeywell HH360](thiet-bi-van-phong/may-quet-ma-vach-1d-honeywell-hh360/) | 1.430.000đ
+- [Máy quét mã vạch Honeywell Voyager 1602g](thiet-bi-van-phong/may-quet-ma-vach-honeywell-voyager-1602g/) | 4.280.000đ
+- [Máy quét mã vạch 1D Honeywell 1200G](thiet-bi-van-phong/may-quet-ma-vach-1d-honeywell-1200g/) | 2.450.000đ
+- [Máy quét mã vạch 1D Honeywell YJ4600](thiet-bi-van-phong/may-quet-ma-vach-1d-honeywell-yj4600/) | 2.649.000đ
+- [Máy quét mã vạch 1D Honeywell 5145](thiet-bi-van-phong/may-quet-ma-vach-1d-honeywell-5145/) | 1.410.000đ
+- [Máy quét mã vạch 1D Honeywell YJ5900](thiet-bi-van-phong/may-quet-ma-vach-1d-honeywell-yj5900/) | Liên Hệ
+- [Máy quét mã vạch 1D Honeywell MK3780 (đa tia)](thiet-bi-van-phong/may-quet-ma-vach-1d-honeywell-mk3780-da-tia/) | 4.449.000đ
+- [Máy quét mã vạch 1D Honeywell MS7120 (đa tia)](thiet-bi-van-phong/may-quet-ma-vach-1d-honeywell-ms7120-da-tia/) | 3.549.000đ
+- [Máy quét mã vạch 2D Honeywell 7980G](thiet-bi-van-phong/may-quet-ma-vach-2d-honeywell-7980g/) | 5.680.000đ
+- [Máy quét mã vạch 2D Honeywell 7190G](thiet-bi-van-phong/may-quet-ma-vach-2d-honeywell-7190g/) | 4.480.000đ
+- [Máy quét mã vạch Honeywell 1470 GHD](thiet-bi-van-phong/may-quet-ma-vach-honeywell-1470-ghd/) | 2.649.000đ
+- [Máy quét kiểm kê kho ZEBRA - TC20 (TC200J-10C112A6)](thiet-bi-van-phong/may-quet-kiem-ke-kho-zebra-tc20-tc200j-10c112a6/) | 11.449.000đ
+- [Máy quét kiểm kê kho ZEBRA TC20 (TC200J-10A111A6)](thiet-bi-van-phong/may-quet-kiem-ke-kho-zebra-tc20-tc200j-10a111a6/) | 9.449.000đ
+- [Máy quét mã vạch 2D ZEBRA DS9908](thiet-bi-van-phong/may-quet-ma-vach-2d-zebra-ds9908/) | 5.849.000đ
+- [Máy quét mã vạch 2D ZEBRA DS2278 (Không Dây)](thiet-bi-van-phong/may-quet-ma-vach-2d-zebra-ds2278-khong-day/) | 5.890.000đ
+- [Máy quét mã vạch 2D ZEBRA DS4608](thiet-bi-van-phong/may-quet-ma-vach-2d-zebra-ds4608/) | 3.490.000đ
+- [Máy quét mã vạch 1D ZEBRA LS1203](thiet-bi-van-phong/may-quet-ma-vach-1d-zebra-ls1203/) | 1.329.000đ
+- [Kodak i2600 - Máy scan Kodak i2600](thiet-bi-van-phong/kodak-i2600-may-scan-kodak-i2600/) | 29.700.000đ
+- [KODAK i2400 Scanner](thiet-bi-van-phong/kodak-i2400-scanner/) | 20.295.000đ
+- [Máy quét 2 mặt tốc độ cao KODAK Scanmate i1150](thiet-bi-van-phong/may-quet-2-mat-toc-do-cao-kodak-scanmate-i1150/) | 13.090.000đ
+- [Máy scan Fujitsu Scanner SP1125](thiet-bi-van-phong/may-scan-fujitsu-scanner-sp1125/) | 10.800.000đ
+- [Máy Fujitsu Scanner SP1130 (đứng, 2mặt)](thiet-bi-van-phong/may-fujitsu-scanner-sp1130-dung-2mat/) | 12.500.000đ
+- [Fujitsu Scanner S1300i ( dạng đứng , 2 mặt )](thiet-bi-van-phong/fujitsu-scanner-s1300i-dang-dung-2-mat-/) | 6.500.000đ
+- [Máy quét hai mặt Fujitsu Scanner fi-7160](thiet-bi-van-phong/may-quet-hai-mat-fujitsu-scanner-fi7160/) | 26.779.000đ
+- [Máy Fujitsu Scanner iX1500 (dạng đứng)](thiet-bi-van-phong/may-fujitsu-scanner-ix1500-dang-dung/) | 15.050.000đ
+- [MÁY QUÉT FUJITSU SCANNER FI-65F](thiet-bi-van-phong/may-quet-fujitsu-scanner-fi65f/) | 8.400.000đ
+- [Máy Scan Fujitsu Scanner ix100](thiet-bi-van-phong/may-scan-fujitsu-scanner-ix100/) | 6.850.000đ
+- [MÁY QUÉT CÁ NHÂN CẦM TAY FUJITSU SCANNER S1100I](thiet-bi-van-phong/may-quet-ca-nhan-cam-tay-fujitsu-scanner-s1100i/) | 3.590.000đ
+- [Điện thoại hội nghị Yealink CP960](thiet-bi-van-phong/dien-thoai-hoi-nghi-yealink-cp960/) | 12.890.000đ
+- [Tai nghe tổng đài viên Jabra Biz 1500 Mono USB](thiet-bi-van-phong/tai-nghe-tong-dai-vien-jabra-biz-1500-mono-usb/) | 1.790.000đ
+- [Dinstar UC2000-VF-16G-B](thiet-bi-van-phong/dinstar-uc2000vf16gb/) | 30.349.000đ
+- [Dinstar UC2000-VE-8G-B](thiet-bi-van-phong/dinstar-uc2000ve8gb/) | 16.349.000đ
+- [Dinstar UC2000-VE-4G-B](thiet-bi-van-phong/dinstar-uc2000ve4gb/) | Liên Hệ
+- [Gateway chuyển đổi Dinstar MTG200-1E1](thiet-bi-van-phong/gateway-chuyen-doi-dinstar-mtg2001e1/) | 15.789.000đ
+- [Gateway chuyển đổi Dinstar DAG1000-160](thiet-bi-van-phong/gateway-chuyen-doi-dinstar-dag1000160/) | 14.979.000đ
+- [Gateway chuyển đổi Dinstar DAG1000-8O](thiet-bi-van-phong/gateway-chuyen-doi-dinstar-dag10008o/) | 7.749.000đ
+- [IP Phone Grandstream GXP 1625](thiet-bi-van-phong/ip-phone-grandstream-gxp-1625/) | 1.045.000đ
+- [IP Phone Grandstream GXP 1620](thiet-bi-van-phong/ip-phone-grandstream-gxp-1620/) | 949.000đ
+- [IP Phone Grandstream GXP 1615](thiet-bi-van-phong/ip-phone-grandstream-gxp-1615/) | 980.000đ
+- [Điện Thoại IP Phone Grandstream GXP1610](thiet-bi-van-phong/ip-phone-grandstream-gxp-1610/) | 910.000đ
+- [Gateway Dinstar DAG1000-4O](thiet-bi-van-phong/gateway-dinstar-dag1000-4o/) | 3.449.000đ
+- [Điện thoại bàn IP Yealink T33G](thiet-bi-van-phong/dien-thoai-ban-ip-yealink-t33g/) | 2.300.000đ
+- [Analog VoIP Gateway Dinstar DAG1000-4S](thiet-bi-van-phong/analog-voip-gateway-dinstar-dag1000-4s/) | 2.649.000đ
+- [Analog VoIP Gateway Dinstar DAG1000-8S](thiet-bi-van-phong/analog-voip-gateway-dinstar-dag1000-8s/) | 5.350.000đ
+- [Analog VoIP Gateway Dinstar DAG1000-2S](thiet-bi-van-phong/analog-voip-gateway-dinstar-dag1000-2s/) | 1.350.000đ
+- [Điện Thoại IP Phone Newrock NRP2000/W](thiet-bi-van-phong/dien-thoai-ip-phone-newrock-nrp2000-w/) | 1.280.000đ
+- [Bàn mở rộng điện thoại Yealink EXP20](thiet-bi-van-phong/ban-mo-rong-dien-thoai-yealink-exp20/) | 1.849.000đ
+- [Điện Thoại bàn IP Phone Yealink SIP-T29G](thiet-bi-van-phong/dien-thoai-ban-ip-phone-yealink-sipt29g/) | 4.650.000đ
+- [Điện Thoại bàn IP Phone Yealink SIP-T27G](thiet-bi-van-phong/dien-thoai-ban-ip-phone-yealink-sipt27g/) | 2.690.000đ
+- [Điện Thoại Dect Yealink W53H](thiet-bi-van-phong/dien-thoai-dect-yealink-w53h/) | 2.400.000đ
+- [Điện Thoại Dect Yealink W53P](thiet-bi-van-phong/dien-thoai-dect-yealink-w53p/) | 2.590.000đ
+- [Điện Thoại bàn IP Phone Yealink SIP-T23G](thiet-bi-van-phong/dien-thoai-ban-ip-phone-yealink-sipt23g/) | 1.589.000đ
+- [Điện Thoại Yealink SIP-T31](thiet-bi-van-phong/dien-thoai-yealink-sip-t31/) | 1.089.000đ
+- [Điện thoại bàn Yealink SIP-T30](thiet-bi-van-phong/dien-thoai-ban-yealink-sipt30/) | 910.000đ
+- [Máy Scan Epson WorkForce DS-780N (Sheet-fed, 2 mặt, USB & LAN, 45ppm, ADF 100 tờ)](thiet-bi-van-phong/may-scan-ds780n/) | 26.249.000đ
+- [Máy scan Epson DS-530 (Sheet-fed, 2 mặt, USB, 35ppm, ADF 50 tờ)](thiet-bi-van-phong/may-scan-epson-ds530/) | 8.650.000đ
+- [Máy scan Epson DS-310 (Sheet-fed, 2 mặt, USB, 25ppm, ADF 20 tờ)](thiet-bi-van-phong/may-scan-epson-ds-310/) | 7.849.000đ
+- [Máy scan Expression 12000XL](thiet-bi-van-phong/may-scan-expression-12000xl/) | 143.100.000đ
+- [Máy scan Epson Perfection V850 Pro (Phẳng, USB, 6400 x 9600 dpi, 12s)](thiet-bi-van-phong/may-scan-perfection-v850-thay-v800/) | Liên Hệ
+- [Máy scan Epson V370](thiet-bi-van-phong/may-scan-epson-v370/) | Liên Hệ
+- [Decal nhiệt (60x40)mm x 30m, 1 tem ngang](thiet-bi-van-phong/decal-nhiet-60x40mm-x-30m/) | 90.800đ
+- [Decal nhiệt  (50x30)mm x 30m,1 tem (Tem trà sữa)](thiet-bi-van-phong/decal-nhiet-50x30mm-x-30m/) | 90.200đ
+- [Decal in mã vạch (102x152)mm x 100m](thiet-bi-van-phong/decal-in-ma-vach-102x152mm-x-100m/) | 200.000đ
+- [Decal in mã vạch (80x40)mm x 100m](thiet-bi-van-phong/decal-in-ma-vach-80x40mm-x-100m/) | 80.000đ
+- [Decal in mã vạch (100x100)mm x 50m](thiet-bi-van-phong/giay-decal-in-ma-vach-100x100mm/) | 85.000đ
+- [Decal in mã vạch (102x152)mm x 50m, 1 tem/ hàng](thiet-bi-van-phong/decal-thuong-102x152mm-cuon-50m/) | 100.000đ
+- [Decal in mã vạch (35x 22)mm x 50m, 3 tem 1 hàng](thiet-bi-van-phong/decal-in-ma-vach-35x-22mm-x-50m-3-tem-1-hang/) | 100.000đ
+- [Đầu đọc thẻ từ Apos A2](thiet-bi-van-phong/dau-doc-the-tu-apos-a2/) | 999.000đ
+- [Máy quét mã vạch 1D Zebex Z3100 có dây](thiet-bi-van-phong/may-quet-ma-vach-1d-zebex-z-3100-co-day/) | 1.080.000đ
+- [Máy quét mã vạch Datalogic QW2120 (1D/ Có dây)](thiet-bi-van-phong/may-quet-ma-vach-1d-datalogic-qw2120-co-day/) | Liên Hệ
+- [Máy quét mã vạch không dây 2D SYMBOL DS6878](thiet-bi-van-phong/may-quet-ma-vach-khong-day-2d-symbol-ds6878/) | 8.250.000đ
+- [Máy quét mã vạch không dây Symbol LI4278](thiet-bi-van-phong/may-quet-ma-vach-khong-day-symbol-li4278/) | 5.340.000đ
+- [Máy quét mã vạch 2D Symbol DS 9208 để bàn](thiet-bi-van-phong/may-quet-ma-vach-2d-symbol-ds-9208-de-ban/) | 3.110.000đ
+- [Máy quét mã vạch 2D Symbol DS4308 có dây](thiet-bi-van-phong/may-quet-ma-vach-2d-symbol-ds4308-co-day/) | 3.058.000đ
+- [Máy quét mã vạch 2D Honeywell Youjie HF600 để bàn](thiet-bi-van-phong/may-quet-ma-vach-2d-honeywell-youjie-hf600-de-ban/) | 2.790.000đ
+- [Máy quét mã vạch Argox AR-3000 1D](thiet-bi-van-phong/may-quet-ma-vach-argox-ar3000-1d/) | 1.155.000đ
+- [MÁY ĐỌC MÃ VẠCH KHÔNG DÂY AR-3201 AS-8520](thiet-bi-van-phong/may-doc-ma-vach-khong-day-ar-3201-as-8520/) | Liên Hệ
+- [Máy quét mã vạch 2D Honeywell 1900GHD Xenon có dây](thiet-bi-van-phong/may-quet-ma-vach-2d-honeywell-1900ghd-xenon-co-day/) | Liên Hệ
+- [Máy quét mã vạch HONEYWELL 1250G](thiet-bi-van-phong/may-quet-ma-vach-honeywell-1250g/) | 1.845.000đ
+- [Máy quét ảnh Epson Per V39](thiet-bi-van-phong/may-quet-anh-epson-per-v39/) | Liên Hệ
+- [Điện thoại không dây Panasonic KXTGC212CX](thiet-bi-van-phong/dien-thoai-khong-day-panasonic-kxtgc212cx/) | Liên Hệ
+- [Điện thoại IP Grandstream GXP1620](thiet-bi-van-phong/dien-thoai-ip-grandstream-gxp1620/) | 1.000.000đ
+- [Điện thoại Yealink Sip-T19PE2](thiet-bi-van-phong/dien-thoai-yealink-sipt19pe2/) | 1.130.000đ
+- [Điện thoại Yealink T19E2](thiet-bi-van-phong/dien-thoai-yealink-t19e2/) | 940.000đ
+- [Điện thoại KX-TSC11](thiet-bi-van-phong/dien-thoai-kx-tsc11/) | 620.000đ
+- [Điện thoại panasonic KXTS880](thiet-bi-van-phong/dien-thoai-panasonic-kxts880/) | Liên Hệ
+- [Điện thoại panasonic KXTS560](thiet-bi-van-phong/dien-thoai-panasonic-kxts560/) | Liên Hệ
+- [Máy chấm công vân tay Ronald Jack X628pro chính hãng](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-x628pro-chinh-hang/) | 2.990.000đ
+- [Máy chấm công Hikvision DS-K1T804AMF (Vân tay + Thẻ)](thiet-bi-van-phong/may-cham-cong-hikvision-ds-k1t804amf/) | 1.850.000đ
+- [Máy chấm công Hikvision DS-K1T804BMF (Vân tay/ thẻ)](thiet-bi-van-phong/may-cham-cong-hikvision-ds-k1t804bmf/) | 1.850.000đ
+- [Máy chấm công Hikvision DS-K1T341AMF (Nhận diện khuôn mặt)](thiet-bi-van-phong/may-cham-cong-hikvision-ds-k1t341amf/) | 4.310.000đ
+- [Máy chấm công Hikvision DS-K1A8503MF (Vân Tay + Card Mifare)](thiet-bi-van-phong/may-cham-cong-hikvision-dsk1a8503mfvan-tay-card-mifare/) | 1.320.000đ
+- [Máy chấm công vân tay Hikvision DS-K1A8503F](thiet-bi-van-phong/may-cham-cong-van-tay-hikvision-dsk1a8503f/) | 1.550.000đ
+- [Máy chấm công vân tay Hikvision DS-K1T8003F](thiet-bi-van-phong/may-cham-cong-van-tay-hikvision-ds-k1t8003f/) | 1.250.000đ
+- [Máy chấm công vân tay DS-K1T804AF](thiet-bi-van-phong/may-cham-cong-van-tay-ds-k1t804af/) | Liên Hệ
+- [Máy chấm công nhận diện khuôn mặt Hikvision DS-K1TV41MF](thiet-bi-van-phong/may-cham-cong-nhan-dien-khuon-mat-hikvision-ds-k1tv41mf/) | 3.750.000đ
+- [Máy chấm công nhận diện khuôn mặt DS-K1T331](thiet-bi-van-phong/may-cham-cong-nhan-dien-khuon-mat-ds-k1t331/) | Liên Hệ
+- [Máy chấm công Hikvision DS-K1T331W (Nhận diện khuôn mặt + Kết nối Wifi)](thiet-bi-van-phong/may-cham-cong-hikvision-ds-k1t331w/) | 3.290.000đ
+- [Máy in hóa đơn Xprinter P103](thiet-bi-van-phong/may-in-hoa-don-xprinter-p103/) | 1.470.000đ
+- [Máy in hóa đơn Xprinter XP-K300L (USB + LAN + COM)](thiet-bi-van-phong/may-in-hoa-don-xp-k300l/) | 1.870.000đ
+- [Máy chấm công Gigata FA 113](thiet-bi-van-phong/may-cham-cong-gigata-fa-113/) | 7.380.000đ
+- [Máy chấm công vân tay RONALD JACK RJ550](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-rj550/) | 2.690.000đ
+- [Máy chấm công khuôn mặt và vân tay RONALD JACK IFACE 05](thiet-bi-van-phong/may-cham-cong-khuon-mat-va-van-tay-ronald-jack-iface-05/) | 6.900.000đ
+- [Máy chấm công bằng khuôn mặt và vân tay IFACE 800](thiet-bi-van-phong/may-cham-cong-bang-khuon-mat-va-van-tay-iface-800/) | 6.900.000đ
+- [Máy chấm công bằng khuôn mặt vân tay IFACE 402](thiet-bi-van-phong/may-cham-cong-bang-khuon-mat-van-tay-iface-402/) | 7.350.000đ
+- [Nút điều khiển cửa từ xa MITA K2S REMOTE](thiet-bi-van-phong/nut-dieu-khien-cua-tu-xa-mita-k2s-remote/) | 800.000đ
+- [Nút nhấn mở cửa MITA 2020i](thiet-bi-van-phong/nut-nhan-mo-cua-mita-2020i/) | 180.000đ
+- [NÚT NHẤN MỞ CỬA MITA 2020](thiet-bi-van-phong/nut-nhan-mo-cua-mita-2020/) | 130.000đ
+- [Đầu đọc phụ bằng thẻ cảm ứng KR201/202](thiet-bi-van-phong/dau-doc-phu-bang-the-cam-ung-kr201202/) | Liên Hệ
+- [ĐẦU ĐỌC THẺ GIGATA CR10M](thiet-bi-van-phong/dau-doc-the-gigata-cr10m/) | 950.000đ
+- [ĐẦU ĐỌC THẺ GIGATA CR10E](thiet-bi-van-phong/dau-doc-the-gigata-cr10e/) | Liên Hệ
+- [Thiết bị kiểm soát cửa Ronald Jack SA 33E](thiet-bi-van-phong/thiet-bi-kiem-soat-cua-ronald-jack-sa-33e/) | 600.000đ
+- [Thiết bị kiểm soát cửa độc lập bằng thẻ Ronald Jack SA-32E](thiet-bi-van-phong/thiet-bi-kiem-soat-cua-doc-lap-bang-the-ronald-jack-sa32e/) | 500.000đ
+- [Thiết bị kiểm soát cửa độc lập bằng thẻ RONALD JACK SA-31E](thiet-bi-van-phong/thiet-bi-kiem-soat-cua-doc-lap-bang-the-ronald-jack-sa31e/) | 400.000đ
+- [Kiểm soát cửa độc lập bằng vân tay thẻ  ZK R6](thiet-bi-van-phong/kiem-soat-cua-doc-lap-bang-van-tay-the-zk-r6/) | 1.580.000đ
+- [Kiểm soát cửa độc lập bằng vân tay thẻ MITA F02](thiet-bi-van-phong/kiem-soat-cua-doc-lap-bang-van-tay-the-mita-f02/) | 1.500.000đ
+- [Kiểm soát cửa độc lập bằng vân tay thẻ MITA F01](thiet-bi-van-phong/kiem-soat-cua-doc-lap-bang-van-tay-the-mita-f01/) | 1.800.000đ
+- [Máy chấm công bằng thẻ cảm ứng S400C](thiet-bi-van-phong/may-cham-cong-bang-the-cam-ung-s400c/) | 3.050.000đ
+- [Máy chấm công bằng thẻ cảm ứng S550](thiet-bi-van-phong/may-cham-cong-bang-the-cam-ung-s550/) | 3.350.000đ
+- [Đầu đọc phụ bằng vân tay MITA SR-900](thiet-bi-van-phong/dau-doc-phu-bang-van-tay-mita-sr-900/) | 1.800.000đ
+- [Máy chấm công Kiểm Soát cửa bằng Vân tay cảm ứng 5000AID](thiet-bi-van-phong/may-cham-cong-kiem-soat-cua-bang-van-tay-cam-ung-5000aid/) | 4.100.000đ
+- [Máy chấm công kiểm soát cửa bằng vân tay Ronald Jack F-708](thiet-bi-van-phong/may-cham-cong-kiem-soat-cua-bang-van-tay-ronald-jack-f708/) | 3.390.000đ
+- [Máy chấm công Kiểm Soát cửa bằng Vân tay TITA 9X](thiet-bi-van-phong/may-cham-cong-kiem-soat-cua-bang-van-tay-tita-9x/) | 3.290.000đ
+- [Máy chấm công Kiểm Soát cửa bằng Vân tay MITA F09](thiet-bi-van-phong/may-cham-cong-kiem-soat-cua-bang-van-tay-mita-f09/) | 4.549.000đ
+- [Máy chấm công Kiểm Soát cửa bằng Vân tay cảm ứng MITA F08](thiet-bi-van-phong/may-cham-cong-bang-van-tay-cam-ung-mita-f08/) | 4.439.000đ
+- [MÁY CHẤM CÔNG KHUÔN MẶT BÀN TAY VÂN TAY GIGATA FA1-P](thiet-bi-van-phong/may-cham-cong-khuon-mat-ban-tay-van-tay-gigata-fa1-p/) | 8.449.000đ
+- [Máy Chấm Công Lòng bàn tay, Vân Tay RONALD JACK GT 810](thiet-bi-van-phong/may-cham-cong-long-ban-tay-van-tay-ronald-jack-gt-810/) | 4.950.000đ
+- [Máy chấm công vân tay thẻ cảm ứng Ronald Jack TFT 900H](thiet-bi-van-phong/may-cham-cong-van-tay-the-cam-ung-ronald-jack-tft-900h/) | 11.350.000đ
+- [Máy chấm công vân tay, thẻ cảm ứng  Ronald Jack TFT 900](thiet-bi-van-phong/may-cham-cong-van-tay-the-cam-ung-ronald-jack-tft-900/) | 8.990.000đ
+- [Máy chấm công vân tay, thẻ cảm ứng Ronald Jack TFT 600](thiet-bi-van-phong/may-cham-cong-van-tay-the-cam-ung-ronald-jack-tft-600/) | 6.350.000đ
+- [Máy chấm công Vân Tay kiểm soát cửa GIGATA S810](thiet-bi-van-phong/may-cham-cong-van-tay-kiem-soat-cua-gigata-s810/) | 4.990.000đ
+- [Máy chấm công vân tay thẻ cảm ứng MITA 8683](thiet-bi-van-phong/may-cham-cong-van-tay-the-cam-ung-mita-8683/) | 5.790.000đ
+- [Máy chấm công vân tay thẻ cảm ứng  RONALD JACK 3000TID](thiet-bi-van-phong/may-cham-cong-van-tay-the-cam-ung-ronald-jack-3000tid/) | 3.090.000đ
+- [Máy chấm công vân tay thẻ cảm ứng  RONALD JACK 3000TC](thiet-bi-van-phong/may-cham-cong-van-tay-the-cam-ung-ronald-jack-3000tc/) | 3.190.000đ
+- [Máy chấm công Vân Tay, thẻ thế hệ mới GRANDING GT100](thiet-bi-van-phong/may-cham-cong-van-tay-the-the-he-moi-granding-gt100/) | 3.490.000đ
+- [Máy chấm công vân tay RONALD JACK 6869](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-6869/) | 3.490.000đ
+- [Máy chấm công vân tay, thẻ cảm ứng RONALD JACK 6868](thiet-bi-van-phong/may-cham-cong-van-tay-the-cam-ung-ronald-jack-6868/) | 3.750.000đ
+- [Máy chấm công vân tay Ronald Jack 5000T-C (Chấm Công Bằng Vân Tay + Kết Nối Bằng Wifi)](thiet-bi-van-phong/may-cham-cong-van-tay-co-wifi-ronald-jack-5000t-c/) | 3.750.000đ
+- [Máy chấm công Vân Tay thế hệ mới GIGATA 879C](thiet-bi-van-phong/may-cham-cong-van-tay-the-he-moi-gigata-879c/) | 4.150.000đ
+- [Máy chấm công Vân Tay thế hệ mới GIGATA S800](thiet-bi-van-phong/may-cham-cong-van-tay-the-he-moi-gigata-s800/) | 4.090.000đ
+- [Máy chấm công Vân Tay, Thẻ, Kiểm soát cửa  GIGATA T8A](thiet-bi-van-phong/may-cham-cong-van-tay-the-kiem-soat-cua-gigata-t8a/) | 2.650.000đ
+- [Máy chấm công vân tay và thẻ GIGATA T8 chính hãng](thiet-bi-van-phong/may-cham-cong-van-tay-va-the-gigata-t8-chinh-hang/) | 2.550.000đ
+- [Máy in nhiệt EPSON TM-T82III (USB+Parallel)](thiet-bi-van-phong/may-in-nhiet-epson-tm-t82iii-usbparallel/) | 3.839.000đ
+- [Máy in nhiệt EPSON TM-T82III (USB + RS232)](thiet-bi-van-phong/may-in-nhiet-epson-tm-t82iii-usb-rs232/) | 3.899.600đ
+- [Máy chấm công vân tay HIKVISION DS-K1T8003MF](thiet-bi-van-phong/may-cham-cong-van-tay-hikvision-ds-k1t8003mf/) | 1.449.000đ
+- [Máy in nhiệt EPSON TM-T81III (K80/ LAN)](thiet-bi-van-phong/may-in-nhiet-epson-tm-t81iii-lan/) | 2.736.800đ
+- [Máy in nhiệt Epson TM-M30 (USB+LAN+BT)](thiet-bi-van-phong/may-in-nhiet-epson-tm-m30-usblanbt/) | 8.990.000đ
+- [Máy in nhiệt EPSON TM-H6000V - USB](thiet-bi-van-phong/may-in-nhiet-epson-tmh6000v-usb/) | 20.700.000đ
+- [Máy in hóa đơn nhiệt Xprinter Q260 (USB+LAN+COM)](thiet-bi-van-phong/may-in-hoa-don-nhiet-xprinter-q260/) | 2.250.000đ
+- [Máy in hóa đơn Xprinter A160M](thiet-bi-van-phong/may-in-hoa-don-xprinter-a160m/) | 1.150.000đ
+- [Máy in hóa đơn Xprinter XP-F260H](thiet-bi-van-phong/may-in-hoa-don-xprinter-xpf260h/) | 1.770.000đ
+- [Máy in di động Xprinter XP-P101](thiet-bi-van-phong/may-in-di-dong-xprinter-xp-p101/) | 1.580.000đ
+- [Máy In Brother QL-810W](thiet-bi-van-phong/may-in-ql810w/) | 5.550.000đ
+- [Máy in hóa đơn EPSON TM-T81 III (K80/ USB, RSS232)](thiet-bi-van-phong/may-in-hoa-don-epson-tm-t81-iii/) | 2.090.000đ
+- [Máy chấm công khuôn mặt Ronald Jack FA-210](thiet-bi-van-phong/may-cham-cong-khuon-mat-ronald-jack-fa-210/) | 4.250.000đ
+- [Máy chấm công vân tay Ronald Jack 5000 AID](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-5000-aid/) | 5.000.000đ
+- [Máy chấm công vân tay Ronald Jack 4000TID-C](thiet-bi-van-phong/may-cham-cong-van-tay-ronald-jack-4000tid-c/) | 3.190.000đ
+- [Điện thoại IP Grandstream GRP 2601P](thiet-bi-van-phong/dien-thoai-ip-grandstream-grp-2601p/) | 1.600.000đ
+- [Điện thoại IP Grandstream GRP2601](thiet-bi-van-phong/dien-thoai-ip-grandstream-grp2601/) | 1.090.000đ
+- [Bộ Chuyển Đổi USB Nano Bluetooth 4.0 UB400](thiet-bi-van-phong/bo-chuyen-doi-usb-nano-bluetooth-40-ub400/) | 149.000đ
+- [Bộ Mở Rộng Sóng Wi-Fi TP-LINK TL-WA860RE](thiet-bi-van-phong/bo-mo-rong-song-wi-fi-tp-link-tl-wa860re/) | 455.000đ
+- [Cáp chuyển Mini DisplayPort to VGA Unitek Y-6327WH](thiet-bi-van-phong/cap-chuyen-mini-displayport-to-vga-unitek-y6327wh/) | 280.000đ
+- [Cáp chuyển đổi Mini Displayport to VGA + HDMI Unitek Y-6328BK](thiet-bi-van-phong/cap-chuyen-doi-mini-displayport-to-vga-hdmi-unitek-y-6328bk/) | 350.000đ
+- [Cáp USB type C sang LAN 1Gbps Cao Cấp Ugreen 50307 tương thích với Mac/HP/Dell...](thiet-bi-van-phong/cap-usb-type-c-sang-lan-1gbps-cao-cap-ugreen-50307/) | 435.000đ
+- [Cáp USBto LAN Kingmaster KM005 (2.0)](thiet-bi-van-phong/cap-usb-2-0-to-lan-kingmaster-km005/) | 175.000đ
+- [Cáp USB máy in Kingmaster KM043 3m](thiet-bi-van-phong/cap-usb-may-in-kingmaster-km043-3m/) | 120.000đ
+- [Cáp chuyển HDMI sang VGA + Audio Unitek Y6333](thiet-bi-van-phong/cap-chuyen-hdmi-sang-vga-audio-unitek-y6333/) | 290.000đ
+- [Cáp chuyển HDMI sang VGA Kingmaster H121B](thiet-bi-van-phong/cap-chuyen-hdmi-sang-vga-kingmaster-h121b/) | 125.000đ
+- [Cáp chuyển HDMI ra VGA Ztek ZY053K 0.2m](thiet-bi-van-phong/cap-chuyen-hdmi-ra-vga-ztek-zy053k-02m/) | 135.000đ
+- [Cáp chuyển HDMI ra VGA M-Pard MH 302 1.8m](thiet-bi-van-phong/cap-chuyen-hdmi-ra-vga-m-pard-mh-302-1-8m/) | 190.000đ
+- [Cáp tín hiệu HDMI Kingmaster 1.4V (1,5m) KH401](thiet-bi-van-phong/cap-tin-hieu-hdmi-kingmaster-1-4v-15m-kh401/) | 48.000đ
+- [Cáp tín hiệu HDMI 5M Unitek 5M19A](thiet-bi-van-phong/cap-tin-hieu-hdmi-5m-unitek-5m19a/) | 150.000đ
+- [Cáp tín hiệu HDMI 5m Unitek YC140](thiet-bi-van-phong/cap-tin-hieu-hdmi-5m-unitek-yc140/) | 140.000đ
+- [CÁP TÍN HIỆU HDMI 2M UNITEK YC138](thiet-bi-van-phong/cap-tin-hieu-hdmi-2m-unitek-yc138/) | 90.000đ
+- [CÁP TÍN HIỆU HDMI 1.5M UNITEK YC137](thiet-bi-van-phong/cap-tin-hieu-hdmi-15m-unitek-yc137/) | 75.000đ
+- [Cáp tín hiệu HDMI 3m Unitek YC139](thiet-bi-van-phong/cap-tin-hieu-hdmi-3m-unitek-yc139/) | 115.000đ
+- [Cáp tín hiệu VGA Kingmaster 5m Full HD 1920*1080](thiet-bi-van-phong/cap-tin-hieu-vga-kingmaster-5m-full-hd-19201080/) | 80.000đ
+- [Cáp tín hiệu VGA Kingmaster 1.5m Full HD 1900*1080](thiet-bi-van-phong/cap-tin-hieu-vga-kingmaster-15m-full-hd-19001080/) | 47.000đ
+- [Bộ phát Wifi không dây TP-Link M7300 (150Mbps)](thiet-bi-van-phong/bo-phat-wifi-khong-day-tplink-m7300-150mbps/) | 1.090.000đ
+- [Bộ phát WIFI gắn tường RG-AP110-L tốc độ 300Mbps Ruijie](thiet-bi-van-phong/bo-phat-wifi-gan-tuong-rg-ap110-l-toc-do-300mbps-ruijie/) | 770.000đ
+- [Chuyển đổi quang điện Media Converter APTEK AP110-20-PoE](thiet-bi-van-phong/chuyen-doi-quang-dien-media-converter-aptek-ap110-20-poe/) | 1.180.000đ
+- [Router wifi chuẩn AC1900 APTEK A196GU](thiet-bi-van-phong/router-wifi-chuan-ac1900-aptek-a196gu/) | Liên Hệ
+- [Switch 8 port PoE APTEK SF1082FP](thiet-bi-van-phong/switch-8-port-poe-aptek-sf1082fp/) | 1.250.000đ
+- [Adapter APTEK AP-PoE 48-GE Gigabit Ethernet](thiet-bi-van-phong/adapter-aptek-ap-poe-48-ge-gigabit-ethernet/) | Liên Hệ
+- [Adapter APTEK AP-PoE 48-FE Fast Ethernet](thiet-bi-van-phong/adapter-aptek-ap-poe-48-fe-fast-ethernet/) | Liên Hệ
+- [Module quang SFP APTEK APSM1185](thiet-bi-van-phong/module-quang-sfp-aptek-apsm1185/) | Liên Hệ
+- [Module quang SFP APTEK APS1113-20-SC](thiet-bi-van-phong/module-quang-sfp-aptek-aps1113-20-sc/) | 295.000đ
+- [Module quang SFP APTEK APS1135-20](thiet-bi-van-phong/module-quang-sfp-aptek-aps1135-20/) | 295.000đ
+- [Module quang SFP APTEK APS1115-20](thiet-bi-van-phong/module-quang-sfp-aptek-aps1115-20/) | 325.000đ
+- [Module quang SFP APTEK APS1113-20](thiet-bi-van-phong/module-quang-sfp-aptek-aps1113-20/) | 275.000đ
+- [APTEK APM110 - Chuyển đổi quang điện Media Converter Gigabit](thiet-bi-van-phong/aptek-apm110-chuyen-doi-quang-dien-media-converter-gigabit/) | 545.000đ
+- [APTEK AP110-20S - Chuyển đổi quang điện Media Converter](thiet-bi-van-phong/aptek-ap110-20s-chuyen-doi-quang-dien-media-converter/) | 435.000đ
+- [APTEK AP110-20 - Chuyển đổi quang điện Media Converter](thiet-bi-van-phong/aptek-ap110-20-chuyen-doi-quang-dien-media-converter/) | 545.000đ
+- [APTEK AP1113-20A - Chuyển đổi quang điện Media Converter Gigabit (A)](thiet-bi-van-phong/aptek-ap1113-20a-chuyen-doi-quang-dien-media-converter-gigabit-a/) | 545.000đ
+- [Cáp mạng Dintek CAT6 UTP 100m/box (1101-04023)](thiet-bi-van-phong/cap-mang-dintek-cat6-utp-100m-box-1101-04023/) | 1.790.000đ
+- [Cáp mạng Dintek CAT6A S-FTP 305m (1105-06008)](thiet-bi-van-phong/cap-mang-dintek-cat6a-s-ftp-305m-1105-06008/) | 7.280.000đ
+- [Cáp mạng Dintek CAT6 UTP 305m/box (1101-04004)](thiet-bi-van-phong/cap-mang-dintek-cat6-utp-305m-box-1101-04004/) | 3.690.000đ
+- [Kềm tuốt sợi quang chuyên dụng Dintek (6101-06001)](thiet-bi-van-phong/kem-tuot-soi-quang-chuyen-dung-dintek-6101-06001/) | 420.000đ
+- [F Tool Dintek - Dụng cụ nhấn 4 đôi cáp vào ổ cắm dạng ngang (6103-01006)](thiet-bi-van-phong/f-tool-dintek-6103-01006-dung-cu-nhan-4-doi-cap-vao-o-cam-dang-ngang/) | Liên Hệ
+- [E Tool Dintek - Dụng cụ nhấn cáp 1 lúc 4 đối vào ổ cắm mạng Keystone Jack (6103-01005)](thiet-bi-van-phong/e-tool-dintek-dung-cu-nhan-cap-1-luc-4-doi-vao-o-cam-mang-keystone-jack-6103-01005/) | Liên Hệ
+- [Dụng cụ nhấn cáp Dintek Punch down tool (6103-01001)](thiet-bi-van-phong/dung-cu-nhan-cap-dintek-punch-down-tool-6103-01001/) | 650.000đ
+- [Router cân bằng tải Vigor2912Fn Fiber Wireless VPN Router](thiet-bi-van-phong/router-can-bang-tai-vigor2912fn-fiber-wireless-vpn-router/) | 2.290.000đ
+- [Router wifi DrayTek VigorAP 1000C](thiet-bi-van-phong/router-wifi-draytek-vigorap-1000c/) | 5.950.000đ
+- [Router wifi DrayTek VigorAP 903](thiet-bi-van-phong/router-wifi-draytek-vigorap-903/) | 3.050.000đ
+- [Router Wifi Linksys E5600 N300 - E1700 2 ăng ten Wireless Router hoạt động ở băng tầng 2.4GHz(chuẩn B/G/N)](thiet-bi-van-phong/router-wifi-linksys-e5600-n300-e1700-2-ang-ten-wireless-router-hoat-dong-o-bang-tang-2-4ghzchuan-b-g-n/) | 1.490.000đ
+- [Router wifi Asus N12+ 2 Ăng-ten 300 MBs](thiet-bi-van-phong/router-wifi-asus-n12-2-ang-ten-300-mbs/) | 550.000đ
+- [Router wifi Asus AC1200 V2 4 Ăng-ten AC1200 Wireless Dual Band 400+867Mbps](thiet-bi-van-phong/router-wifi-asus-ac1200-v2-4-ang-ten-ac1200-wireless-dual-band-400867mbps/) | 1.290.000đ
+- [Router wifi Totolink A6004NS 6 Ăngten 5dBi - AC1900 Wireless Dual Band Gigabit NAS Router](thiet-bi-van-phong/router-wifi-totolink-a6004ns-6-angten-5dbi-ac1900-wireless-dual-band-gigabit-nas-router/) | 3.900.000đ
+- [ROUTER wifi TP-Link Archer C58HP 3 ăngten công suất cao - Chuẩn AC1350 - 5 Ports 10/100M](thiet-bi-van-phong/router-wifi-tp-link-archer-c58hp-3-angten-cong-suat-cao-chuan-ac1350-5-ports-10-100m/) | 1.490.000đ
+- [ROUTER wifi TP-Link Archer C7 3 ăngten - Gigabit AC1750  - 5 Ports Gigabits LAN](thiet-bi-van-phong/router-wifi-tp-link-archer-c7-3-angten-gigabit-ac1750-5-ports-gigabits-lan/) | 1.990.000đ
+- [ROUTER wifi TP-Link Archer C6 4 ăngten - MU-MIMO Gigabit AC1350 - 5 Ports Gigabits](thiet-bi-van-phong/router-wifi-tp-link-archer-c6-4-angten-mu-mimo-gigabit-ac1350-5-ports-gigabits/) | 950.000đ
+- [Bộ kích sóng wifi Toto Link EX200 300Mbps](thiet-bi-van-phong/bo-kich-song-wifi-toto-link-ex200-300mbps/) | Liên Hệ
+- [Bộ phát Wi-Fi Deco M5 AC1300 (2-pack)](thiet-bi-van-phong/bo-phat-wi-fi-deco-m5-ac1300-2-pack/) | 2.870.000đ
+- [Thiết bị thu phát Nano Station AC Loco (NS-5ACL)](thiet-bi-van-phong/thiet-bi-thu-phat-nano-station-ac-loco-ns-5acl/) | 2.050.000đ
+- [Bộ thu phát UniFi Switch US-24](thiet-bi-van-phong/bo-thu-phat-unifi-switch-us24/) | 5.529.000đ
+- [Bộ thu phát UniFi Switch US-08-150W](thiet-bi-van-phong/bo-thu-phat-unifi-switch-us08150w/) | 5.449.000đ
+- [Bộ thu phát UBIQUITI UniFi AP-AC-HD](thiet-bi-van-phong/bo-thu-phat-ubiquiti-unifi-ap-ac-hd/) | 8.650.000đ
+- [Bộ thu phát UBIQUITI UniFi AP AC PRO](thiet-bi-van-phong/bo-thu-phat-ubiquiti-unifi-ap-ac-pro/) | 4.390.000đ
+- [Bộ thu phát UBIQUITI UniFi AP-AC -LR](thiet-bi-van-phong/bo-thu-phat-ubiquiti-unifi-ap-ac-lr/) | 3.435.000đ
+- [UBIQUITI UniFi AC In-Wall](thiet-bi-van-phong/ubiquiti-unifi-ac-in-wall/) | 3.450.000đ
+- [Bộ thu phát UBIQUITI UniFi AP-AC - Lite](thiet-bi-van-phong/bo-thu-phat-ubiquiti-unifi-ap-ac-lite/) | Liên Hệ
+- [Dây điện thoại sino inside 2Px0.5 (200m)](thiet-bi-van-phong/day-dien-thoai-sino-inside-2px0-5-200m/) | Liên Hệ
+- [Cáp đồng trục alantek RG6 ( 305m/lô )](thiet-bi-van-phong/cap-dong-truc-alantek-rg6/) | 2.000.000đ
+- [Máy Fax Laser Canon L170](thiet-bi-van-phong/may-fax-laser-canon-l170/) | 6.950.000đ

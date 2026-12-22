@@ -1,0 +1,69 @@
+# Danh sách sản phẩm: VGA - Card Màn Hình
+
+- **Danh mục gốc:** https://www.dinhvangcomputer.vn/vga-card-man-hinh/
+- **Tổng số sản phẩm trên web:** 60
+- **Số sản phẩm thu thập thực tế:** 60
+- **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
+
+> Base URL: `https://www.dinhvangcomputer.vn/vga-card-man-hinh/` | Mặc định: BH 12T | Còn hàng
+
+- [NVIDIA T600 4GB 4mDP GFX 340K9AA](vga-card-man-hinh/nvidia-t600-4gb-4mdp-gfx-340k9aa/) | 5.460.000đ
+- [VGA GIGABYTE GeForce RTX 3060 GAMING OC 12G (GV-N3060GAMING OC-12GD)](vga-card-man-hinh/vga-gigabyte-geforce-rtx-3060-gaming-oc-12g/) | Liên Hệ
+- [VGA Gigabyte GTX 1650 D6 OC-4G (4GB GDDR6, 128-bit, DP+HDMI+DP)](vga-card-man-hinh/vga-gigabyte-gtx-1650-d6-oc-4g/) | Liên Hệ
+- [VGA BIOSTAR RX550 4GB (4GB GDDR5, 128-bit, DVI-D+HDMI+DP)](vga-card-man-hinh/vga-man-hinh-biostar-rx550-4gb/) | Liên Hệ
+- [VGA SAPPHIRE PULSE Radeon RX 6600 8GB GDDR6](vga-card-man-hinh/vga-sapphire-pulse-radeon-rx-6600-8gb-gddr6/) | Liên Hệ
+- [VGA GIGABYTE AORUS GeForce RTX 3070 Ti MASTER 8G (GV-N307TAORUS M-8GD)](vga-card-man-hinh/vga-gigabyte-aorus-geforce-rtx-3070-ti-master-8g/) | Liên Hệ
+- [CARD MÀN HÌNH MSI RX 580 ARMOR 8G OC (8GB GDDR5, 256-BIT, DVI+HDMI+DP, 1×8-PIN)](vga-card-man-hinh/card-man-hinh-msi-rx-580-armor-8g-oc/) | Liên Hệ
+- [Card màn hình GIGABYTE GeForce GTX 1650 4GB GDDR5 OC (GV-N1650OC-4GD)](vga-card-man-hinh/card-man-hinh-gigabyte-geforce-gtx-1650-4gb-gddr5-oc/) | 7.800.000đ
+- [VGA Gigabyte GeForce GTX 1660 OC 6GB (GV-N1660OC-6GD)](vga-card-man-hinh/vga-gigabyte-geforce-gtx-1660-oc-6gb/) | 10.700.000đ
+- [Card màn hình ASUS TUF GTX 1660-6G GAMING (6GB GDDR6, 192-bit, DVI+HDMI+DP)](vga-card-man-hinh/card-man-hinh-asus-tuf-gtx-16606g-gaming-6gb-gddr6-192bit-dvihdmidp/) | 14.800.000đ
+- [Card màn hình Gigabyte GeForce GTX N1650 4GB Gaming (GV-N1650GAMING OC-4GD)](vga-card-man-hinh//card-man-hinh-gigabyte-geforce-gtx-n1650-4gb-gaming/) | 4.200.000đ
+- [VGA Colorful GeForce® GT 1030 4G-V – 4GB GDDR5](vga-card-man-hinh/colorful-geforce-gt-1030-4g-v-4gb-gddr5/) | 3.800.000đ
+- [VGA Gigabyte 2GB GV-N1030D4-2GL](vga-card-man-hinh/vga-gigabyte-2gb-gvn1030d42gl/) | 2.490.000đ
+- [Card màn hình VGA Gigabyte GeForce GTX 1660 Ti OC 6G (GV-N166TOC-6GD)](vga-card-man-hinh/card-man-hinh-vga-gigabyte-geforce-gtx-1660-ti-oc-6g/) | Liên Hệ
+- [Card màn hình Colorful GTX1050Ti NB 4G-V](vga-card-man-hinh/card-man-hinh-colorful-gtx1050ti-nb-4g-v/) | 3.990.000đ
+- [Card màn hình MSI RX 5500 XT MECH 4G OC](vga-card-man-hinh/card-man-hinh-msi-rx-5500-xt-mech-4g-oc/) | 4.750.000đ
+- [Card màn hình MSI RTX 2080 VENTUS OC](vga-card-man-hinh/card-man-hinh-msi-rtx-2080-ventus-oc/) | Liên Hệ
+- [Card màn hình MSI RTX 2070 Super VENTUS OC](vga-card-man-hinh/card-man-hinh-msi-rtx-2070-super-ventus-oc/) | Liên Hệ
+- [Card màn hình MSI RTX 2060 VENTUS XS OCV1](vga-card-man-hinh/card-man-hinh-msi-rtx-2060-ventus-xs-ocv1/) | Liên Hệ
+- [Card màn hình MSI GTX 1660 Ti VENTUS XS OC](vga-card-man-hinh/card-man-hinh-msi-gtx-1660-ti-ventus-xs-oc/) | Liên Hệ
+- [Card màn hình MSI GTX 1660 SUPER VENTUS XS OC 6GB](vga-card-man-hinh/card-man-hinh-msi-gtx-1660-super-ventus-xs-oc-6gb/) | 6.625.000đ
+- [Card màn hình MSI GTX 1660 6GB VENTUS XS OC](vga-card-man-hinh/card-man-hinh-msi-gtx-1660-6gb-ventus-xs-oc/) | Liên Hệ
+- [Card màn hình MSI GTX 1650 Super GAMING X 4GB](vga-card-man-hinh/card-man-hinh-msi-gtx-1650-super-gaming-x-4gb/) | 6.090.000đ
+- [Card màn hình MSI GTX 1650 SUPER VENTUS XS OC 4GB](vga-card-man-hinh/card-man-hinh-msi-gtx-1650-super-ventus-xs-oc-4gb/) | 7.300.000đ
+- [Card màn hình MSI GTX 1650 Gaming X 4GB](vga-card-man-hinh/card-man-hinh-msi-gtx-1650-gaming-x-4gb/) | 6.900.000đ
+- [Card màn hình MSI GTX 1650 D6 VENTUS XS OC 4GB](vga-card-man-hinh/card-man-hinh-msi-gtx-1650-d6-ventus-xs-oc-4gb/) | 7.010.000đ
+- [Card màn hình MSI GTX 1650 D6 AERO ITX 4G OCV1](vga-card-man-hinh/card-man-hinh-msi-gtx-1650-d6-aero-itx-4g-ocv1/) | 6.050.000đ
+- [Card màn hình MSI GT710 1GD3H LP](vga-card-man-hinh/card-man-hinh-msi-gt710-1gd3h-lp/) | Liên Hệ
+- [Card màn hình GIGABYTE Radeon RX 5700 XT GAMING OC 8G (GV-R57XTGAMING OC-8GD)](vga-card-man-hinh/card-man-hinh-gigabyte-radeon-rx-5700-xt-gaming-oc-8g-gv-r57xtgaming-oc-8gd/) | Liên Hệ
+- [Card màn hình GIGABYTE Radeon RX 5700 GAMING OC 8G (GV-R57GAMING OC-8GD)](vga-card-man-hinh/card-man-hinh-gigabyte-radeon-rx-5700-gaming-oc-8g/) | Liên Hệ
+- [Card màn hình GIGABYTE Radeon RX 5600 XT GAMING OC 6G (GV-R56XTGAMING OC-6GD)](vga-card-man-hinh/card-man-hinh-gigabyte-radeon-rx-5600-xt-gaming-oc-6g-gv-r56xtgaming-oc-6gd/) | Liên Hệ
+- [VGA GIGABYTE Radeon RX 5500 XT OC 4G Chính Hãng DVC](vga-card-man-hinh/vga-gigabyte-radeon-rx-5500-xt-oc-4g-chinh-hang-dvc/) | 5.290.000đ
+- [Card màn hình NVIDIA Quadro RTX 4000 8GB GDDR6](vga-card-man-hinh/card-man-hinh-nvidia-quadro-rtx-4000-8gb-gddr6/) | 22.108.000đ
+- [Card màn hình GIGABYTE VGA LEADTEK NVIDIA Quadro P1000 4GB GDDR5](vga-card-man-hinh/card-man-hinh-gigabyte-vga-leadtek-nvidia-quadro-p1000-4gb-gddr5/) | 8.090.000đ
+- [Card màn hình NVIDIA Quadro P620 2GB GDDR5](vga-card-man-hinh/card-man-hinh-nvidia-quadro-p620-2gb-gddr5/) | 4.249.000đ
+- [Card màn hình GIGABYTE RTX 2070 Super 8G GDDR6 Winforce OC (GV-N207SWF3OC-8GC)](vga-card-man-hinh/card-man-hinh-gigabyte-rtx-2070-super-8g-gddr6-winforce/) | 14.913.000đ
+- [Card đồ họa VGA GA - 8GB - N206S AORUS 8GC](vga-card-man-hinh/card-do-hoa-vga-ga-8gb-n206s-aorus-8gc/) | 12.849.000đ
+- [Card màn hình GIGABYTE VGA GV-N165SOC-4GD](vga-card-man-hinh/card-man-hinh-gigabyte-vga-gv-n165soc-4gd/) | 4.249.000đ
+- [Card màn hình GIGABYTE GeForce GTX 1650 SUPER WINDFORCE OC 4G (GV-N165SWF2OC-4GD)](vga-card-man-hinh/gigabyte-geforce-gtx-1650-super/) | 4.549.000đ
+- [Card màn hình GIGABYTE GV-N1656WF2OC-4GD](vga-card-man-hinh/card-man-hinh-gigabyte-gv-n1656wf2oc-4gd/) | 3.868.000đ
+- [Card màn hình GIGABYTE GeForce GTX 1650 D6 WINDFORCE 4G (GV-N1656WF2-4GD)](vga-card-man-hinh/card-man-hinh-gigabyte-geforce-gtx-1650-d6-windforce-4g-gv-n1656wf2-4gd/) | 3.989.000đ
+- [Card màn hình GIGABYTE GeForce GT 1030 2GB GDDR5 OC (GV-N1030OC-2GI)](vga-card-man-hinh/card-man-hinh-gigabyte-geforce-gt-1030-2gb-gddr5-oc/) | Liên Hệ
+- [Card màn hình GIGABYTE GeForce GT 730 2GB GDDR5 (N730D5-2GI)](vga-card-man-hinh/card-man-hinh-gigabyte-geforce-gt-730-2gb-gddr5-n730d5-2gi/) | 2.380.000đ
+- [Card màn hình ASUS GeForce GTX 1650 4GB GDDR5 ROG Strix OC (ROG-STRIX-GTX 1650-O4G-GAMING)](vga-card-man-hinh/card-man-hinh-rog-strix-gtx-1650-o4g-gaming/) | Liên Hệ
+- [Card đồ họa VGA TUF Gaming GeForce GTX 1650 4GB GDDR6](vga-card-man-hinh/card-do-hoa-gaming-gtx-1650-4gb-gddr6/) | 8.590.000đ
+- [Card màn hình ASUS GeForce GTX 1650 4GB GDDR5 DUAL (DUAL-GTX1650-4G)](vga-card-man-hinh/card-man-hinh-asus-geforce-gtx-1650-4gb-gddr5-dual-dual-gtx1650-4g/) | Liên Hệ
+- [Card đồ họa gaming ASUS GeForce GTX 1050Ti 4GB GDDR5 Cerberus OC](vga-card-man-hinh/card-do-hoa-gaming-asus-geforce-gtx-1050ti-4gb-gddr5-cerberus-oc/) | Liên Hệ
+- [Card đồ họa gaming GTX 1050 Ti 4GB GDDR5](vga-card-man-hinh/card-do-hoa-gaming-gtx-1050-ti-4gb-gddr5/) | 3.490.000đ
+- [Card màn hình GTX 1650 D6 - N1656D6- 4GD](vga-card-man-hinh/gtx-1650-d6-n1656d6-4gd/) | 3.750.000đ
+- [VGA GEFORCE GTX 1050 3GB GIGABYTE GDDR5 OC (N1050OC-3GD)](vga-card-man-hinh/card-man-hinh-gigabyte-geforce-gtx-1050-3gb-gddr5-oc/) | 3.430.000đ
+- [Card màn hình NVIDIA Quadro P2200 5GB GDDR5X](vga-card-man-hinh/card-man-hinh-nvidia-quadro-p2200-5gb-gddr5x/) | 10.890.000đ
+- [Card màn hình ASUS PH-GT1030-O2G (2GB GDDR5, 64-bit, DVI+HDMI)](vga-card-man-hinh/card-man-hinh-asus-ph-gt1030-o2g/) | 2.780.000đ
+- [Card màn hình Gigabyte 4GB N105TOC-4GD](vga-card-man-hinh/card-man-hinh-gigabyte-4gb-n105toc4gd/) | 4.599.000đ
+- [Card màn hình Gigabyte 4GB N105TD5-4GD](vga-card-man-hinh/card-man-hinh-gigabyte-4gb-n105td54gd/) | 4.719.900đ
+- [Card màn hình GIGABYTE GTX1650 SUPER N165SOC-4GD](vga-card-man-hinh/card-man-hinh-gigabyte-gtx1650-super-n165soc4gd/) | 4.660.000đ
+- [Card màn hình GIGABYTE GV-N710D3-2GL](vga-card-man-hinh/card-man-hinh-gigabyte-gv-n710d3-2gl/) | 1.399.000đ
+- [Card màn hình GIGABYTE N710D5-1GL](vga-card-man-hinh/card-man-hinh-gigabyte-n710d5-1gl/) | 1.300.000đ
+- [Card màn hình Gigabyte GeForce GT 710 GV-N710D5-2GIL 2GB](vga-card-man-hinh/card-man-hinh-gigabyte-geforce-gt-710-gv-n710d5-2gil-2gb/) | Liên Hệ
+- [Card màn hình VGA GIGABYTE GeForce GTX 1660 SUPER GAMING OC 6G (GV-N166SGAMING OC-6GD)](vga-card-man-hinh/card-man-hinh-vga-gigabyte-geforce-gtx-1660-super-gaming-oc-6g/) | Liên Hệ
+- [Card màn hình Gigabyte 2GB N1030OC-2GI](vga-card-man-hinh/card-man-hinh-gigabyte-2gb-n1030oc2gi/) | 2.299.000đ
