@@ -1,0 +1,266 @@
+{
+  ".gemini/settings.json": {
+    "mtime": 1797384106.0,
+    "seen": 1797495571.037391,
+    "ast_hash": "42b4facc97c1cdc583630457c469c295",
+    "semantic_hash": ""
+  },
+  "GEMINI.md": {
+    "mtime": 1797384106.0,
+    "seen": 1797495571.037391,
+    "ast_hash": "83002ea5db332b40a385c8bc35c52169",
+    "semantic_hash": ""
+  },
+  "SKILL.md": {
+    "mtime": 1797836831.9379282,
+    "seen": 1797837730.640061,
+    "ast_hash": "972add0c28b725dbcdacf2b9222823db",
+    "semantic_hash": ""
+  },
+  "scripts/auto_scraper.py": {
+    "mtime": 1797818842.7940693,
+    "seen": 1797818867.8007936,
+    "ast_hash": "f11c7add233c1a9ce3e0e0675fbf62d5",
+    "semantic_hash": ""
+  },
+  "scripts/build_graph_finalize.py": {
+    "mtime": 1797386166.0,
+    "seen": 1797574197.0406084,
+    "ast_hash": "be802b06ca0c4eb08193646139f46743",
+    "semantic_hash": ""
+  },
+  "scripts/check_links.py": {
+    "mtime": 1797843626.8132484,
+    "seen": 1797843665.5752554,
+    "ast_hash": "ca7a141aa2ecee59b3640eadf362d953",
+    "semantic_hash": ""
+  },
+  "data/01_Trang_chu.md": {
+    "mtime": 1797494666.9089038,
+    "seen": 1797574197.0406084,
+    "ast_hash": "c0a499b2641b0e6d8eb861ac0dcc4122",
+    "semantic_hash": ""
+  },
+  "data/03_Chinh_sach_va_huong_dan.md": {
+    "mtime": 1797816317.0437462,
+    "seen": 1797816368.0919387,
+    "ast_hash": "8fa3ab19083621c30c63dfaef43cc78d",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_camera_quan_sat_bao_dong.md": {
+    "mtime": 1797818863.729998,
+    "seen": 1797818867.8007936,
+    "ast_hash": "5b2f27b84b46eb0fe2299876afb175f1",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_case_vo_may_tinh.md": {
+    "mtime": 1797818863.729998,
+    "seen": 1797818867.8007936,
+    "ast_hash": "f6b7b8fef0d0fb5ffee5e650ecdce062",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_cpu_bo_vi_xu_ly.md": {
+    "mtime": 1797818863.729998,
+    "seen": 1797818867.8007936,
+    "ast_hash": "68b1e78d1248132619441aaa4ecd91a5",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_dich_vu.md": {
+    "mtime": 1797815197.0494351,
+    "seen": 1797815204.9558485,
+    "ast_hash": "1fa1d6c7d6272c570b8fd0b5b70ddbb2",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_do_choi_cong_nghe.md": {
+    "mtime": 1797815192.37278,
+    "seen": 1797815204.9558485,
+    "ast_hash": "a0484005d2626713e4a5f7114ec2a3b1",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_gaming_gear.md": {
+    "mtime": 1797818863.729998,
+    "seen": 1797818867.8007936,
+    "ast_hash": "9d60d022f52f73210aa38c4191d5a7b2",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_hdd_ssd_nas.md": {
+    "mtime": 1797818863.729998,
+    "seen": 1797818867.8007936,
+    "ast_hash": "b4d601a72d5de25f0aa0d046728973ee",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_kiosk.md": {
+    "mtime": 1797814920.97532,
+    "seen": 1797815204.9558485,
+    "ast_hash": "fdb69b69cedf830b649723cf3cc5cb91",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_laptop.md": {
+    "mtime": 1797818863.7380335,
+    "seen": 1797818867.8007936,
+    "ast_hash": "8f60a8221a358ba344a15c741008a00d",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_mainboard.md": {
+    "mtime": 1797818863.7380335,
+    "seen": 1797818867.8007936,
+    "ast_hash": "0c95c23663c45a0e70283d97a332db8f",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_man_hinh_may_tinh.md": {
+    "mtime": 1797818863.7472222,
+    "seen": 1797818867.8007936,
+    "ast_hash": "47908285419e96bbc952cb1f265b3eb0",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_may_in.md": {
+    "mtime": 1797835120.1630056,
+    "seen": 1797835164.085914,
+    "ast_hash": "56b3634cbfe7120600f0ad7533d6b038",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_may_tinh_de_ban_pc_server.md": {
+    "mtime": 1797818863.7537985,
+    "seen": 1797818867.8007936,
+    "ast_hash": "84e8952bd0564efc034b5f870a8eee5f",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_psu_nguon_may_tinh.md": {
+    "mtime": 1797818863.7558007,
+    "seen": 1797818867.8007936,
+    "ast_hash": "c476b3c5c1b53df0c9cfa024c4f215f8",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_qua_tang_tet.md": {
+    "mtime": 1797818863.7558007,
+    "seen": 1797818867.8007936,
+    "ast_hash": "f30acfacb978b3a4bf859b85e250ec99",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_ram_bo_nho_trong.md": {
+    "mtime": 1797815144.5739264,
+    "seen": 1797815204.9558485,
+    "ast_hash": "5aa031521f9b4ab3c29280f9337deb7e",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_thiet_bi_cu_thanh_ly.md": {
+    "mtime": 1797818863.7558007,
+    "seen": 1797818867.8007936,
+    "ast_hash": "2884e6ad2e91c364987cb6e2027ac0ff",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_thiet_bi_mang.md": {
+    "mtime": 1797818863.7558007,
+    "seen": 1797818867.8007936,
+    "ast_hash": "a64dd9111a580b32527289717c0462b6",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_thiet_bi_van_phong.md": {
+    "mtime": 1797818863.767242,
+    "seen": 1797818867.8007936,
+    "ast_hash": "58eec2db14d646f9fc5890056fa62d54",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_van_phong_pham.md": {
+    "mtime": 1797815102.47861,
+    "seen": 1797815204.9558485,
+    "ast_hash": "da166a059df237aac51b46b3d60da681",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_vga_card_man_hinh.md": {
+    "mtime": 1797818863.767242,
+    "seen": 1797818867.8007936,
+    "ast_hash": "94f83f8ae146020fdc3557c038abb619",
+    "semantic_hash": ""
+  },
+  "logs/changes_log.txt": {
+    "mtime": 1797815201.6404023,
+    "seen": 1797815204.9558485,
+    "ast_hash": "5fc1025e6cdc2134132b864ab9ddc152",
+    "semantic_hash": ""
+  },
+  "data/Danh_sach_ai_agent_computer.md": {
+    "mtime": 1797814630.601288,
+    "seen": 1797815204.9558485,
+    "ast_hash": "79c0a8cb5b69b13d9dfaf5a0c380f466",
+    "semantic_hash": ""
+  },
+  "scripts/search_product.py": {
+    "mtime": 1797582125.2768393,
+    "seen": 1797582148.9699528,
+    "ast_hash": "66dc6102dc9f8bcd022e44fa1d14c7ca",
+    "semantic_hash": ""
+  },
+  "scripts/rag_agent.py": {
+    "mtime": 1797583554.2543952,
+    "seen": 1797583576.4012377,
+    "ast_hash": "44b39e15e2152b7cb1da9563eae1162c",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797824073.7100961,
+    "seen": 1797825885.5281203,
+    "ast_hash": "34907a814f4e8f9e7df433d9fd9d9614",
+    "semantic_hash": ""
+  },
+  "UPLOAD_GUIDE.md": {
+    "mtime": 1797828232.9384353,
+    "seen": 1797828235.6503427,
+    "ast_hash": "b4a3039a4a6934e26c7b5fc93b37bc18",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1797824034.2493296,
+    "seen": 1797825885.5281203,
+    "ast_hash": "b64b1227223b57af6ce98245fadf5bf4",
+    "semantic_hash": ""
+  },
+  "f12_sync_test.json": {
+    "mtime": 1797836241.8184557,
+    "seen": 1797836553.774463,
+    "ast_hash": "64b21859b2c2dacfb7018dc22613a2f0",
+    "semantic_hash": ""
+  },
+  "scripts/generate_csv.py": {
+    "mtime": 1797828354.8222146,
+    "seen": 1797828359.427244,
+    "ast_hash": "291160ed64aae25e97af4b32262c6bb5",
+    "semantic_hash": ""
+  },
+  "scripts/web_publisher.py": {
+    "mtime": 1797846544.7388353,
+    "seen": 1797846547.4162357,
+    "ast_hash": "a8e06d43510f1feb2305a6ba769e6ae8",
+    "semantic_hash": ""
+  },
+  "scripts/publish_all.py": {
+    "mtime": 1797842740.649309,
+    "seen": 1797843665.5752554,
+    "ast_hash": "39e1fb80663b33f432631c4d85058fda",
+    "semantic_hash": ""
+  },
+  "link_loi.txt": {
+    "mtime": 1797843963.4121256,
+    "seen": 1797845600.503436,
+    "ast_hash": "b8b7240a8a514851ec7c407751045e81",
+    "semantic_hash": ""
+  },
+  "scripts/clear_mockapi.py": {
+    "mtime": 1797845034.9712539,
+    "seen": 1797845600.503436,
+    "ast_hash": "a07c1a850ab1ada53bb1d6530cbcb22f",
+    "semantic_hash": ""
+  },
+  "scripts/publish_ai_agent.py": {
+    "mtime": 1797845236.4753838,
+    "seen": 1797845600.503436,
+    "ast_hash": "b1c97616e98dbc09a643d246bd22e61b",
+    "semantic_hash": ""
+  },
+  "product_cards.html": {
+    "mtime": 1797846187.6385047,
+    "seen": 1797846193.4765084,
+    "ast_hash": "262f4e87ca5447679a62798ffa889595",
+    "semantic_hash": ""
+  }
+}

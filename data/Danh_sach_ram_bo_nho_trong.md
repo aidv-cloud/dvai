@@ -1,0 +1,111 @@
+# Danh sách sản phẩm: RAM - Bộ Nhớ Trong
+
+- **Danh mục gốc:** https://www.dinhvangcomputer.vn/ram-bo-nho-trong/
+- **Tổng số sản phẩm trên web:** 102
+- **Số sản phẩm thu thập thực tế:** 102
+- **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
+
+> Base URL: `https://www.dinhvangcomputer.vn/ram-bo-nho-trong/` | Mặc định: BH 12T | Còn hàng
+
+- [Ram PC Kingston 8GB DDR4 bus 3200](ram-bo-nho-trong/ram-kingston-8gb-3200/) | Liên Hệ
+- [Bộ nhớ RAM Asustor 32GB ECC UDIMM DDR4 288Pin AS-32GECD4-U](ram-bo-nho-trong/bo-nho-ram-asustor-32gb-ecc-udimm-ddr4-288pin-as32gecd4u/) | 13.800.000đ
+- [Bộ nhớ RAM Asustor 48GB ECC DDR5 SODIMM AS-48GECD5](ram-bo-nho-trong/bo-nho-ram-asustor-48gb-ecc-ddr5-sodimm-as48gecd5/) | 18.300.000đ
+- [Bộ nhớ RAM Asustor 32GB ECC DDR5 SODIMM AS-32GECD5](ram-bo-nho-trong/bo-nho-ram-asustor-32gb-ecc-ddr5-sodimm-as32gecd5/) | 15.300.000đ
+- [Bộ nhớ RAM Asustor 16GB DDR5 ECC SODIMM AS-16GECD5](ram-bo-nho-trong/bo-nho-ram-asustor-16gb-ddr5-ecc-sodimm-as16gecd5/) | 9.200.000đ
+- [Bộ nhớ RAM Asustor 48GB DDR5 SODIMM AS-48GD5](ram-bo-nho-trong/bo-nho-ram-asustor-48gb-ddr5-sodimm-as48gd5/) | Liên Hệ
+- [Bộ nhớ RAM Asustor 32GB DDR5 SODIMM AS-32GD5](ram-bo-nho-trong/bo-nho-ram-asustor-32gb-ddr5-sodimm-as32gd5/) | 11.300.000đ
+- [Bộ nhớ RAM Asustor 16GB DDR5 SODIMM AS-16GD5](ram-bo-nho-trong/bo-nho-ram-asustor-16gb-ddr5-sodimm-as16gd5/) | 8.300.000đ
+- [Bộ nhớ RAM Asustor 8GB DDR5 SODIMM AS-8GD5](ram-bo-nho-trong/bo-nho-ram-asustor-8gb-ddr5-sodimm-as8gd5/) | 5.200.000đ
+- [Bộ nhớ RAM Asustor 16GB DDR4 ECC SODIMM AS-16GECD4](ram-bo-nho-trong/bo-nho-ram-asustor-16gb-ddr4-ecc-sodimm-as16gecd4/) | 8.000.000đ
+- [Bộ nhớ RAM Asustor 8GB DDR4 ECC SODIMM AS-8GECD4](ram-bo-nho-trong/bo-nho-ram-asustor-8gb-ddr4-ecc-sodimm-as8gecd4/) | 4.600.000đ
+- [Bộ nhớ RAM Asustor 32GB DDR4 SODIMM AS-32GD4](ram-bo-nho-trong/bo-nho-ram-asustor-32gb-ddr4-sodimm-as32gd4/) | 11.100.000đ
+- [Bộ nhớ RAM Asustor 16GB DDR4 SODIMM AS-16GD4](ram-bo-nho-trong/bo-nho-ram-asustor-16gb-ddr4-sodimm-as16gd4/) | 6.200.000đ
+- [Bộ nhớ RAM Asustor 8GB DDR4 SODIMM AS-8GD4](ram-bo-nho-trong/bo-nho-ram-asustor-8gb-ddr4-sodimm-as8gd4/) | Liên Hệ
+- [RAM Asustor 4GB DDR4 SODIMM AS-4GD4](ram-bo-nho-trong/ram-asustor-4gb-ddr4-sodimm-as4gd4/) | 1.800.000đ
+- [Ram Dell 16GB - 2RX8 DDR4 RDIMM 3200MHz](ram-bo-nho-trong/ram-dell-16gb-2rx8-ddr4-rdimm-3200mhz/) | Liên Hệ
+- [Ram Dell 08GB DDR4 RDIMM 3200MHz](ram-bo-nho-trong/ram-dell-08gb-ddr4-rdimm-3200mhz/) | Liên Hệ
+- [Ram Micron 16GB DDR5 5600  ECC UDIMM  For T160/T360/R260/R360](ram-bo-nho-trong/ram-micron-16gb-ddr5-5600-ecc-udimm-for-t160t360r260r360/) | Liên Hệ
+- [RAM Dell 16GB DDR5 5600 UDIMM  For T160/T360/R260/R360](ram-bo-nho-trong/ram-dell-16gb-ddr5-5600-udimm-for-t160t360r260r360/) | Liên Hệ
+- [RAM Dell 16GB DDR4 3200 UDIMM  For T150/T350/R250/R350](ram-bo-nho-trong/ram-dell-16gb-ddr4-3200-udimm-for-t150t350r250r350/) | Liên Hệ
+- [RAM DELL 08GB DDR4 3200 UDIMM  For T150/T350/R250/R350](ram-bo-nho-trong/ram-dell-08gb-ddr4-3200-udimm-for-t150t350r250r350/) | Liên Hệ
+- [Ram Samsung 64GB DDR5 5600 ECC RDIMM For R660xs/R760xs/R760](ram-bo-nho-trong/ram-samsung-64gb-ddr5-5600-ecc-rdimm-for-r660xsr760xsr760/) | Liên Hệ
+- [Ram Samsung 32GB DDR5 5600 ECC RDIMM For R660xs/R760xs/R760](ram-bo-nho-trong/ram-samsung-32gb-ddr5-5600-ecc-rdimm-for-r660xsr760xsr760/) | Liên Hệ
+- [Ram Kingston 32GB DDR5 4800MT/s ECC RDIMM](ram-bo-nho-trong/ram-kingston-32gb-ddr5-4800mts-ecc-rdimm/) | Liên Hệ
+- [Ram Samsung  64GB DDR4-3200 ECC RDIMM](ram-bo-nho-trong/ram-samsung-64gb-ddr43200-ecc-rdimm/) | Liên Hệ
+- [Ram Samsung 32GB DDR4-3200 ECC RDIMM](ram-bo-nho-trong/ram-samsung-32gb-ddr43200-ecc-rdimm/) | Liên Hệ
+- [Ram Samsung 16GB DDR4-3200 ECC RDIMM](ram-bo-nho-trong/ram-samsung-16gb-ddr43200-ecc-rdimm/) | Liên Hệ
+- [Ram Dell 16GB DDR5 5600 ECC RDIMM For R660xs/R760xs/R760](ram-bo-nho-trong/ram-dell-16gb-ddr5-5600-ecc-rdimm-for-r660xsr760xsr760/) | Liên Hệ
+- [Ram Samsung 32GB DDR4-3200 ECC UDIMM](ram-bo-nho-trong/ram-samsung-32gb-ddr43200-ecc-udimm/) | Liên Hệ
+- [Ram Samsung 16GB DDR4-3200 ECC UDIMM](ram-bo-nho-trong/ram-samsung-16gb-ddr43200-ecc-udimm/) | Liên Hệ
+- [HPE 32GB 2R x8 DDR5-5600 CAS-46-45-45 EC8 Registered Smart Memory Kit For Gen11 - P64706-B21](ram-bo-nho-trong/hpe-32gb-2r-x8-ddr55600-cas464545-ec8-registered-smart-memory-kit-for-gen11-p64706b21/) | Liên Hệ
+- [Bộ nhớ HPE 32GB 2Rx4 PC4-3200AA-R Smart Kit For DL360 Gen10/DL380 Gen10 Plus - P06033-B21](ram-bo-nho-trong/bo-nho-hpe-32gb-2rx4-pc43200aar-smart-kit-for-dl360-gen10dl380-gen10-plus-p06033b21/) | Liên Hệ
+- [Bộ nhớ HPE 16GB 1Rx4 PC4-3200AA-R Smart Kit For DL 360 Gen10/DL380 Gen10 Plus - P06029-B21](ram-bo-nho-trong/bo-nho-hpe-16gb-1rx4-pc43200aar-smart-kit-for-dl360-gen10dl380-gen10-plus/) | Liên Hệ
+- [Bộ nhớ HPE 16GB 2Rx8 PC4-3200AA-R Smart Kit For DL360 Gen10/DL380 Gen10 Plus - P06031-B21](ram-bo-nho-trong/bo-nho-hpe-16gb-2rx8-pc43200aar-smart-kit-for-dl360-gen10dl380-gen10-plus/) | Liên Hệ
+- [HPE 32GB (1x32GB) Dual Rank x4 DDR4-2933 CAS-21-21-21 - P00924-B21](ram-bo-nho-trong/hpe-32gb-1x32gb-dual-rank-x4-ddr42933-cas212121-p00924b21/) | Liên Hệ
+- [HPE RAM 16GB (1x16GB) Single Rank x4 DDR4-2933 Registered Smart P00920-B21](ram-bo-nho-trong/hpe-ram-16gb-1x16gb-single-rank-x4-ddr42933-registered-smart-p00920b21/) | Liên Hệ
+- [HPE DL38X Gen10 Plus Maximum Performance Fan Kit P14608-B21](ram-bo-nho-trong/hpe-dl38x-gen10-plus-maximum-performance-fan-kit-p14608b21/) | Liên Hệ
+- [HP 16GB DDR4-2933 (1x16GB) ECC RegRAM 5YZ54AA](ram-bo-nho-trong/hp-16gb-ddr42933-1x16gb-ecc-regram-5yz54aa/) | Liên Hệ
+- [HP 8GB DDR4-2933 (1x8GB) ECC RegRAM 5YZ56AA](ram-bo-nho-trong/hp-8gb-ddr42933-1x8gb-ecc-regram-5yz56aa/) | Liên Hệ
+- [Ram Laptop Kingmax 8GB DDR4 3200Mhz (Upgrate Dell Latitude 3420 from 8GB to 16 GB)](ram-bo-nho-trong/ram-laptop-kingmax-8gb-ddr4-3200mhz/) | Liên Hệ
+- [Ram Laptop Lexar (LD4AS008G-H3200GN) 8GB (1x8GB) DDR4 3200Mhz](ram-bo-nho-trong/ram-laptop-lexar-ld4as008g-h3200gn-8gb-1x8gb-ddr4-3200mhz/) | Liên Hệ
+- [RAM LAPTOP ADATA PREMIER DDR4 16G 3200 (AD4S320016G22-SGN)](ram-bo-nho-trong/ram-laptop-adata-premier-ddr4-16g-3200-ad4s320016g22sgn/) | Liên Hệ
+- [RAM LAPTOP ADATA PREMIER DDR4 8G 3200 (AD4S32008G22-SGN)](ram-bo-nho-trong/ram-laptop-adata-premier-ddr4-8g-3200-ad4s32008g22sgn/) | Liên Hệ
+- [RAM ADATA DDR5 XPG LANCER 32GB (2*16G) 6000Mhz RGB (AX5U6000C4016G-DCLARBK)](ram-bo-nho-trong/ram-adata-ddr5-xpg-lancer-32gb-216g-6000mhz-rgb-ax5u6000c4016gdclarbk/) | Liên Hệ
+- [RAM ADATA DDR5 XPG LANCER 32GB (2*16G) 5200 RGB (AX5U5200C3816G-DCLARBK)](ram-bo-nho-trong/ram-adata-ddr5-xpg-lancer-32gb-216g-5200-rgb-ax5u5200c3816gdclarbk/) | Liên Hệ
+- [RAM ADATA DDR5 16GB 4800 MT/s (AD5U480016G-S)](ram-bo-nho-trong/ram-adata-ddr5-16gb-4800-mts-ad5u480016gs/) | Liên Hệ
+- [RAM ADATA DDR5 8GB 4800 MT/s (AD5U48008G-S)](ram-bo-nho-trong/ram-adata-ddr5-8gb-4800-mts-ad5u48008gs/) | Liên Hệ
+- [RAM ADATA XPG D60 DDR4 16GB 3200 GREY RGB (AX4U320016G16A-ST60)](ram-bo-nho-trong/ram-adata-xpg-d60-ddr4-16gb-3200-grey-rgb-ax4u320016g16ast60/) | Liên Hệ
+- [RAM ADATA XPG D60 DDR4 8GB 3200 GREY RGB (AX4U32008G16A-ST60)](ram-bo-nho-trong/ram-adata-xpg-d60-ddr4-8gb-3200-grey-rgb-ax4u32008g16ast60/) | Liên Hệ
+- [RAM ADATA XPG D50 ROG-CERTIFIED DDR4 16GB (2*8G) 3600 DARK SILVER RGB (AX4U36008G17H-DC50R)](ram-bo-nho-trong/ram-adata-xpg-d50-rogcertified-ddr4-16gb-28g-3600-dark-silver-rgb-ax4u36008g17hdc50r/) | Liên Hệ
+- [RAM ADATA XPG D50 DDR4 16GB (2*8G) 3200 TUNGSTEN GREY RGB (AX4U32008G16A-DT50)](ram-bo-nho-trong/ram-adata-xpg-d50-ddr4-16gb-28g-3200-tungsten-grey-rgb-ax4u32008g16adt50/) | Liên Hệ
+- [RAM ADATA XPG D50 DDR4 8GB 3200 White Version RGB (AX4U32008G16A-SW50)](ram-bo-nho-trong/ram-adata-xpg-d50-ddr4-8gb-3200-white-version-rgb-ax4u32008g16asw50/) | Liên Hệ
+- [RAM ADATA XPG D50 DDR4 8GB 3200 GREY RGB (AX4U32008G16A-ST50)](ram-bo-nho-trong/ram-adata-xpg-d50-ddr4-8gb-3200-grey-rgb-ax4u32008g16ast50/) | Liên Hệ
+- [RAM ADATA XPG D41 DDR4 16GB 3200 GREY RGB (AX4U320016G16A-ST41)](ram-bo-nho-trong/ram-adata-xpg-d41-ddr4-16gb-3200-grey-rgb-ax4u320016g16ast41/) | Liên Hệ
+- [RAM ADATA XPG D41 DDR4 8GB 3200 RED RGB (AX4U32008G16A-SR41)](ram-bo-nho-trong/ram-adata-xpg-d41-ddr4-8gb-3200-red-rgb-ax4u32008g16asr41/) | Liên Hệ
+- [RAM ADATA XPG D30 DDR4 16GB 3200 RED (AX4U320016G16A-SB30)](ram-bo-nho-trong/ram-adata-xpg-d30-ddr4-16gb-3200-red-ax4u320016g16asb30/) | Liên Hệ
+- [RAM ADATA XPG D20 DDR4 8GB 3200 BLACK (AX4U32008G16A-CBK20)](ram-bo-nho-trong/ram-adata-xpg-d20-ddr4-8gb-3200-black-ax4u32008g16acbk20/) | Liên Hệ
+- [RAM ADATA XPG D20 DDR4 8GB 3200 GREY (AX4U32008G16A-CTG20)](ram-bo-nho-trong/ram-adata-xpg-d20-ddr4-8gb-3200-grey-ax4u32008g16actg20/) | Liên Hệ
+- [RAM ADATA XPG D10 DDR4 32GB (1*16GB) 3200 RED (AX4U320016G16A-DR10)](ram-bo-nho-trong/ram-adata-xpg-d10-ddr4-32gb-116gb-3200-red-ax4u320016g16adr10/) | Liên Hệ
+- [RAM ADATA XPG D10 DDR4 16GB 3200 RED (AX4U3200716G16A-SR10)](ram-bo-nho-trong/ram-adata-xpg-d10-ddr4-16gb-3200-red-ax4u3200716g16asr10/) | Liên Hệ
+- [RAM ADATA XPG D10 DDR4 16GB 3200 BLACK (AX4U320016G16A-SB10)](ram-bo-nho-trong/ram-adata-xpg-d10-ddr4-16gb-3200-black-ax4u320016g16asb10/) | Liên Hệ
+- [RAM ADATA XPG D10 DDR4 16GB (2*8GB) 3200 BLACK AX4U32008G16A-DB10 [RAM KIT 16]](ram-bo-nho-trong/ram-adata-xpg-d10-ddr4-16gb-28gb-3200-black-ax4u32008g16adb10-ram-kit-16/) | Liên Hệ
+- [RAM ADATA XPG HUNTER DDR4 8GB 3200 BLACK](ram-bo-nho-trong/ram-adata-xpg-hunter-ddr4-8gb-3200-black/) | Liên Hệ
+- [RAM ADATA PREMIER DDR4 8GB 2666 AD4U26668G19-SGN](ram-bo-nho-trong/ram-adata-premier-ddr4-8gb-2666-ad4u26668g19sgn/) | Liên Hệ
+- [RAM ADATA PREMIER DDR4 4GB 2666 AD4U26664G19-SGN](ram-bo-nho-trong/ram-adata-premier-ddr4-4gb-2666-ad4u26664g19sgn/) | Liên Hệ
+- [RAM Kingmax 16Gb / 2666](ram-bo-nho-trong/ram-kingmax-16gb-2666/) | Liên Hệ
+- [RAM Kingston 16Gb /3200 FURY](ram-bo-nho-trong/ram-kingston-16gb-3200-fury/) | Liên Hệ
+- [RAM Kingston 16Gb / 2666 FURY](ram-bo-nho-trong/ram-kingston-16gb-2666-fury/) | Liên Hệ
+- [RAM Kingston 8Gb / 3200 FURY](ram-bo-nho-trong/ram-kingston-8gb-3200-fury/) | Liên Hệ
+- [RAM Kingmax 8Gb / 2666](ram-bo-nho-trong/ram-kingmax-8gb-2666/) | Liên Hệ
+- [RAM G.SKill 8Gb / 2666 Aegis](ram-bo-nho-trong/ram-gskill-8gb-2666-aegis/) | Liên Hệ
+- [RAM Kingmax 4Gb / 2666](ram-bo-nho-trong/ram-kingmax-4gb-2666/) | Liên Hệ
+- [RAM Corsair 8Gb / 3200 Vengeance CMK C16](ram-bo-nho-trong/ram-corsair-8gb-3200-vengeance-cmk-c16/) | Liên Hệ
+- [RAM Corsair 8Gb / 3000 Vengeance CMK C16](ram-bo-nho-trong/ram-corsair-8gb-3000-vengeance-cmk-c16/) | Liên Hệ
+- [RAM Kingston 4Gb / 2666](ram-bo-nho-trong/ram-kingston-4gb-2666/) | Liên Hệ
+- [RAM desktop Kingmax DDR4 8G 2666MHz](ram-bo-nho-trong/ram-desktop-kingmax-ddr4-8g-2666mhz/) | Liên Hệ
+- [RAM desktop KINGMAX 4GB DDR4 2666MHz](ram-bo-nho-trong/ram-desktop-kingmax-4gb-ddr4-2666mhz/) | Liên Hệ
+- [RAM Desktop Kingston 16Gb DDR4 2666MHz FURY](ram-bo-nho-trong/ram-desktop-kingston-16gb-ddr4-2666mhz-fury/) | Liên Hệ
+- [RAM Desktop Kingston 4Gb DDR4 2400MHz](ram-bo-nho-trong/ram-desktop-kingston-4gb-ddr4-2400mhz/) | Liên Hệ
+- [RAM Desktop Kingston 4Gb DDR4 2666MHz](ram-bo-nho-trong/ram-desktop-kingston-4gb-ddr4-2666mhz/) | Liên Hệ
+- [RAM Desktop G.SKill 8Gb DDR4 2666MHz - Aegis](ram-bo-nho-trong/ram-desktop-gskill-8gb-ddr4-2666mhz-aegis/) | Liên Hệ
+- [RAM Desktop G.SKill 4Gb DDR4 2400MHz](ram-bo-nho-trong/ram-desktop-gskill-4gb-ddr4-2400mhz/) | Liên Hệ
+- [RAM Desktop Kingston 8Gb DDR3 1600MHz](ram-bo-nho-trong/ram-desktop-kingston-8gb-ddr3-1600mhz/) | Liên Hệ
+- [RAM Desktop Kingston 4Gb DDR3 1600MHz](ram-bo-nho-trong/ram-desktop-kingston-4gb-ddr3-1600mhz/) | Liên Hệ
+- [Ram Laptop Kingmax DDR4 16GB 2666MHz](ram-bo-nho-trong/ram-laptop-kingmax-ddr4-16gb-2666mhz/) | Liên Hệ
+- [RAM Laptop Kingston 16GB 2666MHz DDR4](ram-bo-nho-trong/ram-laptop-kingston-16gb-2666mhz-ddr4/) | Liên Hệ
+- [RAM laptop Kingston 4Gb DDR4 2400MHz](ram-bo-nho-trong/ram-laptop-kingston-4gb-ddr4-2400mhz/) | Liên Hệ
+- [RAM laptop Kingston 8Gb DDR3 1600MHZ](ram-bo-nho-trong/ram-laptop-kingston-8gb-ddr3-1600mhz/) | Liên Hệ
+- [RAM Laptop KINGSTON 4GB DDR3 1600MHz](ram-bo-nho-trong/ram-laptop-kingston-4gb-ddr3-1600mhz/) | Liên Hệ
+- [Ram Desktop Kingmax 16Gb 2666](ram-bo-nho-trong/ram-desktop-kingmax-16gb-2666/) | Liên Hệ
+- [Ram Laptop Kingmax 4GB 1600](ram-bo-nho-trong/ram-laptop-kingmax-4gb-1600/) | Liên Hệ
+- [Ram Laptop Kingmax 4GB 2400](ram-bo-nho-trong/ram-laptop-kingmax-4gb-2400/) | Liên Hệ
+- [Ram Desktop Corsair 16GB 3000](ram-bo-nho-trong/ram-desktop-corsair-16gb-3000/) | Liên Hệ
+- [Ram Desktop Kingmax 4GB 1600](ram-bo-nho-trong/ram-desktop-kingmax-4gb-1600/) | Liên Hệ
+- [Ram Desktop kingmax 4GB 2400](ram-bo-nho-trong/ram-desktop-kingmax-4gb-2400/) | Liên Hệ
+- [RAM Desktop Kingston 8GB DDR4 2666 MHz NB](ram-bo-nho-trong/ram-desktop-kingston-8gb-ddr4-2666-mhz-nb/) | Liên Hệ
+- [RAM Laptop KINGMAX 8GB DDR3 1600MHz](ram-bo-nho-trong/ram-laptop-kingmax-8gb-ddr3-1600mhz/) | Liên Hệ
+- [RAM Laptop KINGSTON 8GB DDR4 2666MHz](ram-bo-nho-trong/ram-laptop-kingston-8gb-ddr4-2666mhz/) | Liên Hệ
+- [RAM Desktop Kingston 8GB DDR4 2400MHz NB](ram-bo-nho-trong/ram-desktop-kingston-8gb-ddr4-2400mhz-nb/) | Liên Hệ
+- [RAM Desktop KINGMAX 8GB DDR4 2400MHz NB](ram-bo-nho-trong/ram-desktop-kingmax-8gb-ddr4-2400mhz-nb/) | Liên Hệ
+- [RAM Laptop KINGMAX 8GB DDR4 2400MHz Giá Tốt](ram-bo-nho-trong/ram-laptop-kingmax-8gb-ddr4-2400mhz/) | Liên Hệ
+- [RAM PC Kingston 4Gb DDR4 2666](ram-bo-nho-trong/ram-pc-kingston-4gb-ddr4-2666/) | Liên Hệ

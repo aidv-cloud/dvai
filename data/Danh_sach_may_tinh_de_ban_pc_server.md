@@ -1,0 +1,869 @@
+# Danh sách sản phẩm: Máy Tính Bàn, PC, Server
+
+- **Danh mục gốc:** https://www.dinhvangcomputer.vn/may-tinh-de-ban-pc-server/
+- **Tổng số sản phẩm trên web:** 861
+- **Số sản phẩm thu thập thực tế:** 860
+- **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
+
+> Base URL: `https://www.dinhvangcomputer.vn/may-tinh-de-ban-pc-server/` | Mặc định: BH 12T | Còn hàng
+
+- [Máy tính trạm Dell Pro Max Tower T2 FCT2250 71102148 (Thay thế cho 3680) (Ultra 7 265, 16GB DDR5, 512GB, HDD 2TB)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-pro-max-tower-t2-fct2250-71102148/) | 63.990.000đ
+- [PC Gigabyte AI TOP 100 Z890 AT1I9N9-0005 (Core Ultra 9 285K, 128GB, AORUS Gen4 7300 2TB AI TOP 100E 320GB, Win 11 Pro, 3Y)](may-tinh-de-ban-pc-server/pc-gigabyte-ai-top-100-z890-at1i9n90005/) | 259.790.000đ
+- [Máy tính để bàn MSI PRO DP80 AI A2G-084XVN 9S6-B20811-084 (Ultra 5 225, 16GB DDR5, 512GB SSD, 300W, NoOS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-msi-pro-dp80-ai-a2g084xvn-9s6b20811084/) | 19.790.000đ
+- [VP05 - PC Văn Phòng i5-14400, 16GB, 500GB](may-tinh-de-ban-pc-server/vp05-pc-van-phong-i514400-16gb-50gb/) | 14.242.800đ
+- [VP01 - PC Văn Phòng i3-12100, 8Gb, 256GB](may-tinh-de-ban-pc-server/vp01-pc-van-phong-i312100-8gb-256gb/) | 9.750.000đ
+- [VP04 - PC Văn Phòng i3-14100, 16GB, 256GB](may-tinh-de-ban-pc-server/vp04-pc-van-phong-i314100-16gb-256gb/) | 11.980.000đ
+- [VP06 - PC Văn Phòng i7-14700, 16GB, 512GB](may-tinh-de-ban-pc-server/vp06-pc-van-phong-i714700-16gb-500gb/) | 19.450.000đ
+- [VP15 – PC Văn Phòng Intel Core i5-14400, RAM 8GB, SSD 512GB, WiFi, Windows 11 Pro](may-tinh-de-ban-pc-server/vp15-pc-van-phong-intel-core-i514400-ram-8gb-ssd-512gb-wifi-windows-11-pro/) | 15.490.000đ
+- [VP14 – PC Văn Phòng Intel Core i5-12400, RAM 8GB, SSD 1TB, WiFi](may-tinh-de-ban-pc-server/vp14-pc-van-phong-intel-core-i512400-ram-8gb-ssd-1tb-wifi/) | 14.450.000đ
+- [VP13 - PC Văn Phòng Intel Core i5-14400, RAM 8GB, SSD 1TB, WiFi](may-tinh-de-ban-pc-server/vp13-pc-van-phong-intel-core-i514400-ram-8gb-ssd-1tb-wifi/) | Liên Hệ
+- [VP12 - PC Văn Phòng Intel Core i5-14400, RAM 16GB, SSD 512GB](may-tinh-de-ban-pc-server/vp12-pc-van-phong/) | 12.990.000đ
+- [VP11 - PC Văn Phòng Ryzen 5 5600GT, RAM 8GB, SSD NVMe 256GB](may-tinh-de-ban-pc-server/vp11-pc-van-phong/) | 10.940.000đ
+- [VP10 - PC Văn Phòng Ryzen 3 3200G, RAM 8GB, SSD NVMe 256GB](may-tinh-de-ban-pc-server/vp10-pc-van-phong-ryzen-3-3200g-ram-8gb-ssd-nvme-256gb/) | 7.650.000đ
+- [VP09 - PC Văn Phòng Core Ultra 5-225, Ram 16GB, SSD 512GB,Main B860M, Màn Hình 21,5 inch](may-tinh-de-ban-pc-server/vp09-pc-van-phong-core-ultra-5225-ram-16gb-ssd-512gbmain-b860m-man-hinh-215-inch/) | 20.590.000đ
+- [VP07 - PC Văn Phòng i3-14100  (Ram 8GB, SSD 256GB, Main H610M, Màn Hình 22inch FHD)](may-tinh-de-ban-pc-server/vp07-pc-van-phong-i314100/) | 13.980.000đ
+- [VP08 - PC Văn Phòng i5-14400, Ram 8GB, SSD 256GB, Main H610M, Màn Hình 21.5 inch FHD](may-tinh-de-ban-pc-server/vp08-pc-van-phong-i514400-ram-8gb-ssd-256gb-main-h610m-man-hinh-24inch-fhd/) | 14.900.000đ
+- [VP00 - PC văn phòng (i3-10105, 8GB DDR4, SSD 256GB, Dsub VGA, HDMI)](may-tinh-de-ban-pc-server/vp00-pc-van-phong-i310105-8gb-ddr4-ssd-250gb-dsub-vga-hdmi/) | 9.950.000đ
+- [VP02 - PC Văn Phòng i5-12400, 8Gb, 256GB, Kèm Màn Hình 22inch](may-tinh-de-ban-pc-server/vp02-pc-van-phong-i512100-8gb-256gb/) | 11.350.000đ
+- [VP03 - PC Văn Phòng i7-12700, 16Gb, 500GB](may-tinh-de-ban-pc-server/vp03-pc-van-phong-i712100-16gb-500b/) | 18.800.000đ
+- [Máy chủ HPE ProLiant DL20 Gen10 Plus P44113-B21 (E-2314, 16GB-U, 2LFF, 290W PS Server, 3Y)](may-tinh-de-ban-pc-server/may-chu-hpe-proliant-dl20-gen10-plus-p44113b21-e2314-16gbu-2lff-290w-ps-server-3y/) | 54.000.000đ
+- [Máy Chủ HP HPE DL360 Gen10 Plus P28948-B21 (8SFF NC CTO, S4310, 16GB, MR416i-a, 500W, 4Y)](may-tinh-de-ban-pc-server/may-chu-hp-hpe-dl360-gen10-plus-p28948b21-8sff-nc-cto-s4310-16gb-mr416ia-500w-4y/) | 122.000.000đ
+- [Máy tính để bàn Dell Pro Tower QCT1250 42PROI3QCT1250 (i3-14100, 8GB, 512GB, Windows 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-tower-qct1250-42proi3qct1250/) | 17.950.000đ
+- [Máy tính để bàn Dell Pro Tower QCT1250 42PROU5QCT1250 (Intel Core Ultra 5 235, 16GB, 512GB, Integrated Graphics, Windows 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-tower-qct1250-u5-42prou5qct1250/) | 28.590.000đ
+- [DH01 - PC Đồ Họa i5-12400F, 16GB, 512GB, GTX3050 6G](may-tinh-de-ban-pc-server/dh01-pc-do-hoa-i512400f-16gb-500gb-gtx-3050-6g/) | 17.950.000đ
+- [DH02 - PC Đồ Họa i5 12400F, 16GB, 512GB, RTX 3060 8G](may-tinh-de-ban-pc-server/dh02-pc-do-hoa-i5-12400f-16gb-256gb-rtx-3060/) | 21.300.000đ
+- [DH03 - PC Đồ Họa i5-14400F, 16GB, 512GB, RTX 3050 6G](may-tinh-de-ban-pc-server/dh03-pc-do-hoa-i514400f-16gb-500gb-rtx-3050 6G/) | 18.834.200đ
+- [DH04 - PC Đồ Họa i7 12700F, RAM 16GB, SSD 512GB, RTX 4060 8G DDR6](may-tinh-de-ban-pc-server/dh04-pc-do-hoa-i7-12700f-ram-16gb-ssd-500gb-rtx-4060 8G/) | 27.590.000đ
+- [DH05 PC Đồ Hoạ i7-14700KF, 16GB, 512GB, RTX 3050 6G](may-tinh-de-ban-pc-server/dh05-pc-do-hoa-i713700kf-16gb-500gb-rtx-3050 6G/) | 249.790.000đ
+- [DH06 - PC Đồ Hoạ i7-14700K, 32GB, 500GB, RTX 4070](may-tinh-de-ban-pc-server/dh06-pc-do-hoa-i5-14700k-32gb-500gb-rtx-4070/) | 50.990.000đ
+- [DH07 - PC Đồ Họa i7-14700F, Ram 16GB, SSD 500GB, RTX 4060, Mainboard MSI PRO B760M-A](may-tinh-de-ban-pc-server/dh07-pc-do-hoa-i714700f-ram-16gb-ssd-500gb-rtx-5060-mainboard-msi-pro-b760ma/) | 31.890.000đ
+- [DH08 - PC Đồ Họa i5 14600F, Ram 16GB, SSD 500GB, RTX 3060, Main B760M](may-tinh-de-ban-pc-server/dh08-pc-do-hoa-d07-i5-14600f-ram-16gb-ssd-500gb-rtx-3060-main-b760m/) | 22.750.000đ
+- [DH09 - PC Đồ Hoạ i5-14400F, RAM 8GB, SSD 256GB, RTX 3050, Main B760M](may-tinh-de-ban-pc-server/dh09-pc-do-hoa-i514400f-ram-8gb-ssd-256gb-rtx-3050-main-b760m/) | 17.778.200đ
+- [DH10 - PC Đồ Hoạ i7-14700KF, Ram 32GB, SSD 500GB, RTX 3060, Main B760M](may-tinh-de-ban-pc-server/dh10-pc-do-hoa-i714700kf-ram-32gb-ssd-500gb-rtx-3060-main-b760m/) | 38.850.000đ
+- [DH11 - PC Đồ Hoạ i7-14700F, Ram 16GB, SSD 256GB, RTX 3050, Main B760M](may-tinh-de-ban-pc-server/dh11-pc-do-hoa-i714700f-ram-16gb-ssd-256gb-rtx-3050-main-b760m/) | 20.990.000đ
+- [DH12 - PC Đồ Hoạ i5-14700K, Ram 32GB, SSD 500GB, RTX 4070, Main B760M](may-tinh-de-ban-pc-server/dh12-pc-do-hoa-i514700k-ram-32gb-ssd-500gb-rtx-4070-main-b760m/) | 50.350.000đ
+- [DH13 - PC Đồ Hoạ Ultra AI A149 i9-14900K, Ram 64GB, SSD 1TB, RTX 5070 Ti, Main Z790](may-tinh-de-ban-pc-server/dh13-pc-do-hoa-ultra-ai-a149-i914900k-ram-64gb-ssd-1tb-rtx-5070-ti-main-z790/) | 66.850.000đ
+- [DH14 - PC Đồ Họa i5-14600K, Ram 16GB, SSD 500GB, RTX 3060, Main B760M](may-tinh-de-ban-pc-server/dh14-pc-do-hoa-i514600k-ram-16gb-ssd-500gb-rtx-3060-main-b760m/) | 22.390.000đ
+- [DH15 - PC Đồ Họa i7-14700K, Ram 32GB, SSD 1TB, RTX 5080, Main B760M Plus](may-tinh-de-ban-pc-server/dh15-pc-do-hoa-i714700k-ram-32gb-ssd-1tb-rtx-5080-main-b760m-plus/) | 71.850.000đ
+- [DH16 - PC Văn Phòng i9-14900K, Ram 64GB, SSD 2TB, RTX 5090 32GB, Main Z790](may-tinh-de-ban-pc-server/dh16-pc-van-phong-i914900k-ram-64gb-ssd-2tb-rtx-5090-32gb-main-z790/) | 142.590.000đ
+- [DH17 - PC Đồ Họa Core i7-12700KF, RAM 16GB DDR4, SSD NVMe Gen4 1TB, RTX 5060 8GB GDDR7, PSU 750W Bronze](may-tinh-de-ban-pc-server/dh17-pc-do-hoa-core-i712700kf/) | 33.426.000đ
+- [DH18 - PC Đồ Họa Core Ultra 7-265KF, RTX 5060 8GB, RAM DDR5, SSD 1TB](may-tinh-de-ban-pc-server/dh18-pc-do-hoa/) | 37.282.000đ
+- [DH19 - PC Đồ Họa Core Ultra 5 225, RTX 5060 8GB, RAM DDR5, SSD 1TB](may-tinh-de-ban-pc-server/dh19-pc-do-hoa-core-ultra-5-225-rtx-5060-8gb-ram-ddr5-ssd-1tb/) | 34.205.000đ
+- [G01 - PC Gaming i3-12100F, 256GB, 8GB, GTX 1650](may-tinh-de-ban-pc-server/g01-pc-gaming-i312100f-256gb-8gb-gtx-1650/) | Liên Hệ
+- [G02 - PC Gaming i5-12400, 256GB, 8GB, GTX 1650](may-tinh-de-ban-pc-server/g02-pc-gaming-i512400-256gb-8gb-gtx-1650/) | 11.750.000đ
+- [G03 - PC Gaming i3-12100F, 256GB, 8GB, RTX 3060](may-tinh-de-ban-pc-server/g03-pc-gaming-i312100f-256gb-8gb-rtx-3060/) | 14.250.000đ
+- [G04 - PC Gaming i5-12400F, 256GB, 8GB, RTX 4060](may-tinh-de-ban-pc-server/g04-pc-gaming-i512400f-256gb-8gb-rtx-4060/) | 19.250.000đ
+- [G05 - PC Gaming i5-12400F, 256GB, 8GB, RTX 3060](may-tinh-de-ban-pc-server/g05-pc-gaming-i512400f-256gb-8gb-rtx-3060/) | 17.250.000đ
+- [G06 - PC Gaming i7-12700F, 256GB, 8GB, RTX 4060](may-tinh-de-ban-pc-server/g06-pc-gaming-i712700f-256gb-8gb-rtx-4060/) | 23.150.000đ
+- [G07 - PC Gaming i5-14500, RTX 4060 8GB, RAM 32GB, SSD 500GB, 750W](may-tinh-de-ban-pc-server/g07-pc-gaming-i514500-rtx-4060-8gb-ram-32gb-ssd-500gb-750w/) | 25.950.000đ
+- [G08 - PC Gaming Ultra 5 245K, RTX 5070 Ti 16G, Ram 32GB DDR5, SSD 1TB, 850W](may-tinh-de-ban-pc-server/g08-pc-gaming-ultra-5-245k-rtx-5070-ti-16g-ram-32gb-ddr5-ssd-1tb-850w/) | 59.850.000đ
+- [G09 - PC Gaming Ultra 7 265K, RTX 5080 16G, Ram 64GB DDR5, SSD 1TB, 1000W](may-tinh-de-ban-pc-server/g09-pc-gaming-ultra-7-265k-rtx-5080-16g-ram-64gb-ddr5-ssd-1tb-1000w/) | 78.950.000đ
+- [G40 - PC Gaming Ryzen 7 7800X3D, RTX 5060 Ti, RAM 32GB DDR5](may-tinh-de-ban-pc-server/g40-pc-gaming/) | Liên Hệ
+- [G39 - PC Gaming Core i5-14600KF, RTX 5070 Ti 16GB, RAM 32GB DDR5](may-tinh-de-ban-pc-server/g39-pc-gaming/) | 61.350.000đ
+- [G38 - PC Gaming Core i5-14600KF, RTX 5060 Ti 16GB, RAM 32GB DDR5](may-tinh-de-ban-pc-server/g38-pc-gaming-core-i514600kf-rtx-5060-ti-16gb-ram-32gb-ddr5/) | 48.150.000đ
+- [G37 - PC Gaming Intel Core i5-14600K, RTX 5060 8GB, RAM DDR5 32GB](may-tinh-de-ban-pc-server/g37-pc-gaming-intel-core-i514600k-rtx-5060-8gb-ram-ddr5-32gb/) | Liên Hệ
+- [G36 - PC Gaming Intel Core i5-14600KF, RTX 5060 Ti 8GB, RAM DDR5, SSD 1TB](may-tinh-de-ban-pc-server/g36-pc-gaming-intel-core-i514600kf-rtx-5060-ti-8gb-ram-ddr5-ssd-1tb/) | 35.690.000đ
+- [G35 - PC Gaming Ryzen 5 5500, RTX 3050 6GB, RAM 16GB, SSD NVMe 512GB](may-tinh-de-ban-pc-server/g35-pc-gaming/) | 15.590.000đ
+- [G34 - PC Gaming Ryzen 5 5500, RX 6500 XT 4GB, RAM 16GB](may-tinh-de-ban-pc-server/g34-pc-gaming/) | 14.090.000đ
+- [G33 - PC Gaming Intel Core i5-14400F, RTX 5060 8GB GDDR7, RAM DDR5 16GB](may-tinh-de-ban-pc-server/g33-pc-gaming/) | 27.090.000đ
+- [G32 - PC Gaming Intel Core i5-14400F, RTX 5060 Ti 8GB, RAM DDR5 16GB](may-tinh-de-ban-pc-server/g32-pc-gaming-intel-core-i514400f-rtx-5060-ti-8gb-ram-ddr5-16gb/) | 32.250.000đ
+- [G31 - PC Gaming Intel Core i5-14400F, RTX 3060 8GB, RAM DDR5 16GB](may-tinh-de-ban-pc-server/g31-pc-gaming-intel-core-i514400f-rtx-3060-8gb-ram-ddr5-16gb/) | 25.890.000đ
+- [G30 - PC Gaming Intel Core i5-14400F, RTX 3060 8GB, RAM DDR5 16GB](may-tinh-de-ban-pc-server/g30-pc-gaming-intel-core-i514400f-rtx-3060-8gb-ram-ddr5-16gb/) | 24.890.000đ
+- [G29 - PC Gaming Intel Core i5-14400F, RTX 5060 Ti 8GB, RAM 16GB](may-tinh-de-ban-pc-server/g29-pc-gaming-intel-core-i514400f-rtx-5060-ti-8gb-ram-16gb/) | 29.190.000đ
+- [G28 - PC Gaming i3-12100F, RTX 3050 6GB, RAM DDR5 16GB, SSD NVMe 512GB](may-tinh-de-ban-pc-server/g28-pc-gaming/) | 17.890.000đ
+- [G27 - PC Gaming i3-12100F, RTX 3050 6GB, RAM 16GB, SSD NVMe 512GB](may-tinh-de-ban-pc-server/g27-pc-gaming-i312100f-rtx-3050-6gb-ram-16gb-ssd-nvme-512gb/) | 15.890.000đ
+- [G26 - PC Gaming Ryzen 5 7500F, RTX 3050 6GB, RAM DDR5 16GB](may-tinh-de-ban-pc-server/g26-pc-gaming/) | 21.450.000đ
+- [G25 - PC Gaming Intel Core i5-12400F, RTX 5060 8GB, RAM 16GB](may-tinh-de-ban-pc-server/g25-pc-gaming-intel-core-i512400f-rtx-5060-8gb-ram-16gb/) | 26.090.000đ
+- [G24 - PC Gaming Core Ultra 9 285K, RTX 5090 32GB, RAM 64GB DDR5](may-tinh-de-ban-pc-server/g24-pc-gaming-core-ultra-9-285k-rtx-5090-32gb-ram-64gb-ddr5/) | 317.330.000đ
+- [G23 - PC Gaming Core Ultra 9 285K, RTX 5090 32GB, RAM 64GB DDR5](may-tinh-de-ban-pc-server/g23-pc-gaming/) | 238.920.000đ
+- [G22 - PC Gaming Core Ultra 9 285K, RTX 5090 32GB, RAM 64GB DDR5](may-tinh-de-ban-pc-server/g22-pc-gaming-core-ultra-9-285k-rtx-5090-32gb-ram-64gb-ddr5/) | 272.120.000đ
+- [G22 - PC Gaming Core i7-14700F, RTX 5070 12GB, SSD 1TB](may-tinh-de-ban-pc-server/g22-pc-gaming-core-i714700f-rtx-5070-12gb-ssd-1tb/) | 58.420.000đ
+- [G21 - PC Gaming Core i7-14700F, RTX 5080 16GB, SSD 1TB](may-tinh-de-ban-pc-server/g21-pc-gaming-core-i714700f-rtx-5080-16gb-ssd-1tb/) | 82.720.000đ
+- [G20 - PC Gaming Intel Core i7-14700F, RTX 5060 8GB, RAM 16GB](may-tinh-de-ban-pc-server/g20-pc-gaming-intel-core-i714700f-rtx-5060-8gb-ram-16gb/) | 40.420.000đ
+- [G19 - PC Gaming Intel Core i7-14700F, RTX 5060 Ti 8GB, RAM 16GB](may-tinh-de-ban-pc-server/g19-pc-gaming-intel-core-i714700f-rtx-5060-ti-8gb-ram-16gb/) | 40.220.000đ
+- [G18 - PC Gaming Intel Core i7-14700F, RTX 5070 Ti 16GB, RAM DDR5](may-tinh-de-ban-pc-server/g18-pc-gaming-intel-core-i714700f-rtx-5070-ti-16gb-ram-ddr5/) | 76.120.000đ
+- [G17 - PC Gaming i5-14400F RTX 5060 8GB, RAM 16GB DDR5](may-tinh-de-ban-pc-server/g17-pc-gaming/) | 31.340.000đ
+- [G16 - PC Gaming i5-12400F, RTX 5050 8GB, 16GB RAM, SSD 256GB](may-tinh-de-ban-pc-server/g16-pc-gaming/) | 23.320.000đ
+- [G15 - PC Gaming Core i5-12400F RX 6500 XT 4GB, RAM 16GB, SSD 256GB](may-tinh-de-ban-pc-server/g15-pc-gaming/) | 17.920.000đ
+- [G14 - PC Gaming Core i5-12400F, RTX 5060 Ti 8GB, RAM 16GB DDR4, SSD NVMe 256GB](may-tinh-de-ban-pc-server/g14-pc-gaming/) | 29.520.000đ
+- [G13 - PC Gaming Core i5-12400F, RTX 5060 8GB, RAM 16GB, SSD 256GB](may-tinh-de-ban-pc-server/g13-pc-gaming/) | 24.620.000đ
+- [G12 - PC Gaming i9-14900K, RTX 4080 Super 16GB, Ram 64GB, SSD 1TB, 1000W](may-tinh-de-ban-pc-server/g12-pc-gaming-i914900k-rtx-4080-super-16gb-ram-64gb-ssd-1tb-1000w/) | 71.950.000đ
+- [G11 - PC Gaming i3-14100F, RTX 3050 6G, Ram 16GB DDR4, SSD 500GB, 650W, Win 11](may-tinh-de-ban-pc-server/g11-pc-gaming-i314100f-rtx-3050-6g-ram-16gb-ddr4-ssd-500gb-650w-win-11/) | 12.750.000đ
+- [G10 - PC Gaming i5-14400F, RTX 4070 12G, Ram 32GB DDR5, SSD 500G, 750W](may-tinh-de-ban-pc-server/g10-pc-gaming-i514400f-rtx-4070-12g-ram-32gb-ddr5-ssd-500g-750w/) | 37.950.000đ
+- [Máy tính để bàn Dell Tower ECT1250 TFPC81 (i5-14400, 8GB, 512GB SSD, KB Copilot, M, Win 11SL, Pro, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-tower-ect1250-tfpc81/) | 23.250.000đ
+- [G62 - PC Gaming Core Ultra 7 265KF, RTX 5060 Ti 8GB GDDR7, RAM DDR5](may-tinh-de-ban-pc-server/g62-pc-gaming/) | 29.650.000đ
+- [G61 - PC Gaming Ryzen 9 9950X3D RTX 5070 12GB, RAM 32GB DDR5](may-tinh-de-ban-pc-server/g61-pc-gaming/) | 66.750.000đ
+- [G60 - PC Gaming Ryzen 7 9800X3D RTX 5070 12GB, RAM 32GB DDR5](may-tinh-de-ban-pc-server/g60-pc-gaming/) | 63.190.000đ
+- [G59 - PC Gaming Ryzen 7 9800X3D RTX 5070 12GB, RAM 32GB DDR5](may-tinh-de-ban-pc-server/g59-pc-gaming/) | 63.190.000đ
+- [G58 - PC Gaming Ryzen 5 7600, RX 7600 8GB, RAM DDR5 6000MHz](may-tinh-de-ban-pc-server/g58-pc-gaming-ryzen-5-7600-rx-7600-8gb-ram-ddr5-6000mhz/) | 26.250.000đ
+- [G57 - PC Gaming Ryzen 9 9950X3D, RTX 5070 12GB, RAM 32GB DDR5](may-tinh-de-ban-pc-server/g57-pc-gaming/) | 68.550.000đ
+- [G56 - PC Gaming Ryzen 9 9950X3D RTX 5070 12GB, RAM 32GB DDR5](may-tinh-de-ban-pc-server/g56-pc-gaming/) | 68.550.000đ
+- [G55 - PC Gaming Core Ultra 5 245KF, RTX 5060 Ti 8GB GDDR7, RAM DDR5 16GB](may-tinh-de-ban-pc-server/g55-pc-gaming/) | 29.090.000đ
+- [G54 - PC Gaming Ryzen 5 5600X RX 7600 8GB, RAM 16GB DDR4](may-tinh-de-ban-pc-server/g54-pc-gaming/) | 20.390.000đ
+- [G53 - PC Gaming Core Ultra 5 225F, RTX 3050 6GB, RAM DDR5 16GB, SSD NVMe 512GB](may-tinh-de-ban-pc-server/g53-pc-gaming/) | 23.290.000đ
+- [G52 - PC Gaming Core Ultra 5 225F RTX 5050 8GB, RAM DDR5 16GB](may-tinh-de-ban-pc-server/g52-pc-gaming/) | 27.390.000đ
+- [G51 - PC Gaming Core i7-14700KF RTX 5060 Ti 16GB, RAM 32GB DDR5](may-tinh-de-ban-pc-server/g51-pc-gaming/) | 53.650.000đ
+- [G50 - PC Gaming Core i7-14700KF RTX 5070 12GB, RAM 32GB DDR5](may-tinh-de-ban-pc-server/g50-pc-gaming/) | 59.190.000đ
+- [G49 - PC Gaming Core i9-14900K RTX 5080 16GB, RAM 64GB DDR5](may-tinh-de-ban-pc-server/g49-pc-gaming/) | Liên Hệ
+- [G48 - PC Gaming Ryzen 7 7700, RX 9060 XT 8GB, RAM DDR5 16GB, SSD 512GB](may-tinh-de-ban-pc-server/g48-pc-gaming/) | Liên Hệ
+- [G47 - PC Gaming Ryzen 7 7700, RTX 5060 8GB GDDR7, RAM DDR5](may-tinh-de-ban-pc-server/g47-pc-gaming/) | 28.350.000đ
+- [G46 - PC Gaming Intel Core Ultra 7 265KF, RTX 5070 12GB, RAM 32GB DDR5](may-tinh-de-ban-pc-server/g46-pc-gaming/) | 56.250.000đ
+- [G45 - PC Gaming Core i7-14700KF, RTX 5060 Ti 16GB, RAM 32GB DDR5](may-tinh-de-ban-pc-server/g45-pc-gaming/) | 56.250.000đ
+- [G44 - PC Gaming Core i7-14700KF, RTX 5060 Ti 16GB, RAM DDR5 32GB](may-tinh-de-ban-pc-server/g44-pc-gaming-core-i714700kf-rtx-5060-ti-16gb-ram-ddr5-32gb/) | 55.090.000đ
+- [G43 - PC Gaming Ryzen 7 7800X3D, RTX 5070 12GB, RAM DDR5 16GB, SSD 1TB](may-tinh-de-ban-pc-server/g43-pc-gaming/) | 48.690.000đ
+- [G42 - PC Gaming Ryzen 7 7800X3D, RX 9060 XT 16GB, 16GB DDR5](may-tinh-de-ban-pc-server/g42-pc-gaming/) | Liên Hệ
+- [G41 - PC Gaming Ryzen 7 7800X3D, RTX 3060 8GB, RAM DDR5 16GB](may-tinh-de-ban-pc-server/g41-pc-gaming/) | 29.250.000đ
+- [Máy tính để bàn HP ProOne 240 G10 AIO AY2G5PT (Core i5-125U, 16GB DDR4, 512GB SSD, 23.8 inch FHD IPS, WiFi, Bluetooth, Windows 11 SL, Màu Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-240-g10-aio-ay2g5pt-core-i5125u-16gb-ddr4-512gb-ssd-238-inch-fhd-ips-wifi-bluetooth-windows-11-sl-mau-den/) | 27.900.000đ
+- [Máy tính để bàn HP Elite Mini 600 G9 73D04PA (i5-12500, 8GB RAM, SSD 256GB, Win 11 Home, 03Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elite-mini-600-g9-73d04pa-i512500-8gb-ram-ssd-256gb-win-11-home-intel-uhd-graphics-770/) | 15.250.000đ
+- [Server HPE ProLiant DL380 Gen11 8SFF NC CTO SVR RAIL KIT_P52534-B21 (XEON-S 4510, 32GB RAM, MR408I-O, 1G 4P BASE-T, 800W PS)](may-tinh-de-ban-pc-server/server-hpe-proliant-dl380-gen11-8sff-nc-cto-svr-rail-kitp52534b21/) | Liên Hệ
+- [Máy tính trạm Workstation Dell Precision T3680 71062658 (I9 14900, 32Gb, 2Tb HDD, 256Gb SSD, Nvidia T1000 8GB, DVDRW, Key, Mouse, NoOS, 3Y)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-precision-t3680-71062658/) | 65.990.000đ
+- [Máy Chủ HPE ProLiant ML30 Gen10 Plus 4LFF P44720-371](may-tinh-de-ban-pc-server/may-chu-hpe-proliant-ml30-gen10-plus-4lff-p44720371/) | 41.015.000đ
+- [Máy tính trạm Workstation Dell Precision 3680 Tower 71058808 (i7-14700, 16GB DDR5, 256GB SSD, 4TB HDD, VGA T400 4GB, KB_ M, 300W PSU, Non OS, 3Y WTY)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-precision-3680-tower-71058808/) | Liên Hệ
+- [Máy tính trạm Workstation Asus E500 G9-1470K003Z (i7-14700K, 16GB, 512GB SSD, DVDRW, NoOS, Key, Mouse, 3Y)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-asus-e500-g91470k003z/) | 40.000.000đ
+- [Máy tính trạm Workstation Lenovo ThinkStation P3 Tower 30GS00G7VA (I7 14700, 16GB, 512GB SSD, Nvidia T400 4GB, Key+Mouse, NoOS, 3Y)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-lenovo-thinkstation-p3-tower-30gs00g7va/) | 37.590.000đ
+- [Máy tính trạm Workstation Lenovo ThinkStation P3 Tower 30GS00G6VA (I7 14700, 16GB, 512GB SSD, Key+Mouse, NoOS, 3Y)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-lenovo-thinkstation-p3-tower-30gs00g6va/) | 35.980.000đ
+- [Máy tính để bàn All in one Lenovo ThinkCentre neo 50a 24 Gen5 12SC0026VA (Intel Core i7-13620H, 16GB, 512GB, Intel UHD, 23.8 inch FHD IPS, NoOS, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-all-in-one-lenovo-thinkcentre-neo-50a-24-gen5-12sc0026va/) | 17.875.000đ
+- [Máy Tính Lenovo ThinkCentre Neo 50s Gen 5 12XD002LVA (i7-14700, Ram 16GB, 512GB SSD, Intel UHD Graphics 770, 1Y, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-gen-5-12xd002lva/) | 24.990.000đ
+- [Máy tính để bàn Lenovo ThinkCentre Neo 50T G5 12UB0028VA (I7 13700, 16GB, 512GB SSD, Wifi + BT, Key, Mouse, NoOS, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-g5-12ub0028va/) | 20.980.000đ
+- [Máy tính để bàn Lenovo ThinkCentre neo 50T Gen 5 12UB0004VA (i5-14400, 8GB DDR5, 512GB, Intel UHD 730, NoOS, 1Yr)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen-5-12ub0004va/) | 15.890.000đ
+- [Máy tính để bàn Lenovo ThinkCentre Neo 50T Gen 5 12UB0020VA (i3-13100, 8GB, 256Gb, Intel UHD Graphics 730, WL, BT, KB, M, NoOS, 1Y, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen-5-12ub0020va-i313100-8gb-256gb-intel-uhd-graphics-730-wl-bt-kb-m-noos-1y-den/) | 11.890.000đ
+- [Máy tính để bàn Mini PC MSI Cubi 5 12M 936-B0A811-413 (i3-1215U,  Intel UHD Graphics, 65W)](may-tinh-de-ban-pc-server/may-tinh-de-ban-mini-pc-msi-cubi-5-12m-936b0a811413/) | 7.950.000đ
+- [PC Asus P500MV-05210H002W (Core 5 210H, 8GB, 512GB SSD, Wifi + BT, Key, Mouse, Win11, 2Y)](may-tinh-de-ban-pc-server/pc-asus-p500mv05210h002w/) | 18.880.000đ
+- [Máy tính để bàn Dell Pro Slim Plus QBS1250-71075202 (Core Ultra 7, 16GB, 512GB SSD, Intel Graphics, Win 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-slim-plus-qbs125071075202/) | 28.750.000đ
+- [Máy tính để bàn Dell AIO EC24250 DR93T7 (Core7-150U, Ram 16GD4, 512GB SSD, 23.8FHD, W11+OFFICE2024)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-aio-ec24250-dr93t7/) | 28.890.000đ
+- [Máy tính để bàn Dell Tower ECT1250 DT-U5-16-512G (Ultra 5-225, 16GB, SSD 512GB,  Win11 Home, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-tower-ect1250/) | 28.850.000đ
+- [Máy Tính bàn All in One Dell EC24250 DR93T5 (i5-1334U, Ram 8G DD5, 512GB SSD, 23.8FHD, W11SL+OFFICE2024, 1Yr)](may-tinh-de-ban-pc-server/may-tinh-ban-all-in-one-dell-ec24250-dr93t5/) | 23.900.000đ
+- [Máy Tính bàn All in One Dell EC24250 DR93T51 (i5-1334U, Ram 16GB, 1T SSD, 23.8FHD, W11SL+OFFICE2024, 1yr)](may-tinh-de-ban-pc-server/may-tinh-ban-all-in-one-dell-ec24250-dr93t51/) | 24.149.000đ
+- [Máy Tính All in One Dell EC24250 42AIOEC24250-3 (i5 1334U, 16GB DDR5, 1TB SSD, 23.8inch FHD, Win11 Home, Microsoft Office Home , 1Yrs )](may-tinh-de-ban-pc-server/may-tinh-all-in-one-dell-ec24250-42aioec242503/) | Liên Hệ
+- [Máy Tính Lenovo ThinkCentre NEO 50T Gen 5 12UB0008VA (i7-14700, Ram 16GB, SSD 512GB, Intel UHD Graphics 730)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen-5-12ub0008va/) | 22.960.000đ
+- [Máy tính để bàn HP Pro Tower 400 G9 9H1T1PT (i3-13100, 8GB DDR5, 512GB SSD, Intel Graphics, Win 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-400-g9--9h1t1pt/) | 16.450.000đ
+- [Máy tính để bàn HP Pro Tower 400 G9 9H1T0PT (i3-13100, 8GB RAM, 256GB SSD, Intel Graphics, Win 11 Home 64-bit)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-400-g9-9h1t0pt/) | Liên Hệ
+- [Máy tính để bàn Lenovo ThinkCentre Neo 50s Gen 5 12XF001VVA (Intel Core i5-13400, 8GB, 512GB, Intel UHD 730, Wifi 6, BT, KB/M, NoOS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-gen-5-12xf001vva/) | Liên Hệ
+- [Máy Tính Để Bàn HP M01-F3006d 8C5S2PA (i5-13400, 8GB, 512GB SSD, Win11 Home 64, 01Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-m01f3006d-8c5s2pa/) | Liên Hệ
+- [Máy Tính Để Bàn Dell OptiPlex 7020 SFF (i5-14500, 16GB DDR5, 512GB SSD, Win11Home, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020-sff-s70201450016512w/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Inspiron 3030T (i7-14700, 16GB DDR5, 512GB SSD, W11SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030t-i714700-16gb-ddr5-512gb-ssd/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 9E816PT (i7-12700, 8GB RAM, 512GB SSD, Win11 Home 64, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-9e816pt/) | 24.490.000đ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 72U97PA (i7-12700, 8GB RAM, 512GB SSD, Win 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-72u97pa/) | 19.490.000đ
+- [Máy tính để bàn Dell Pro Tower QBT1250 42PROU7QBT1250 ( Core Ultra 7, 8GB DDR5 Ram, 512GB SSD, Intel Graphics, WIN 11, 3Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-tower-qbt1250-42prou7qbt1250/) | 34.050.000đ
+- [Máy tính để bàn HP ProOne 240 G10 AIO - B92FVAT (Core i5-1334U, 8GB Ram, 512GB SSD, 23.8 inch FHD, Wifi, Bluetooth, Bàn phím chuột không dây, Win11SL, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-240-g10-aio-b92fvat/) | Liên Hệ
+- [Máy Tính Để Bàn HP 280 Pro G9 PCI C46BJAT ( i7-14700, 16 GB RAM, SSD 512GB, Intel Graphics, Win 11 Home, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-pci-c46bjat/) | 32.750.000đ
+- [Máy Tính Để Bàn HP 280 Pro G9 PCI AY1Z0PT ( i7-14700, 8 GB RAM, SSD 512GB, Intel Graphics, Win 11 Home, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-pci-ay1z0pt/) | 24.000.000đ
+- [Máy tính để bàn ASUS AIO P440VAK-WPC043W (i5-13420H, Ram 8GD5, 512G-SSD, 23.8FHD, W11H, 2Y-OSS, Trắng)](may-tinh-de-ban-pc-server/may-tinh-de-ban-asus-aio-p440vakwpc043w/) | 22.750.000đ
+- [Máy tính trạm Workstation Dell Precision 3680 Tower 71058809 (i5-14600, Ram 16GB, SSD 256GB, HDD 2TB, 500W, 3Y)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-precision-3680-tower-71058809/) | Liên Hệ
+- [Máy Tính Để Bàn HP EliteDesk 800 G9 SFF AW1F6PT (i7-14700, 16GB RAM, 512GB SSD, Win 11 Pro 64, 3Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-800-g9-sff-aw1f6pt/) | 28.445.000đ
+- [Máy Tính Để Bàn HP 280 Pro G9 SFF 9H9C4PT (G7400, 4GB, 256GB SSD, Win 11 Home 64, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-9h9c4pt/) | 8.190.000đ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 PCI AY1Y3PT (I5-14500, 16GB RAM, 512GB SSD, Win11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-pci-ay1y3pt/) | 25.490.000đ
+- [Máy tính để bàn HP Pro Tower 280 G9 PCI B91LVAT (i3-13100, 8GB, 256GB, Intel UHD Graphics 730, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-pci-b91lvat/) | 18.790.000đ
+- [Máy chủ Dell PowerEdge T160 (Intel Xeon 6315P 2.8G, 16GB, 2TB, iDRAC9, PSU 300W, 3Y)](may-tinh-de-ban-pc-server/may-chu-dell-t160-intel-xeon-6315p-28g-16gb-2tb-idrac9-psu-300w-3y/) | 80.900.000đ
+- [Máy tính để bàn Dell OptiPlex Tower 7020MT-M7020-14500-08512W (i5-14500-vPro, 8GB, 512GB, No DVD_RW, Wifi, Win 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-tower-7020mtm70201450008512w/) | 22.400.000đ
+- [Máy Trạm Workstation Dell Precision 3660 Tower i5 (i5-12600, 8GB RAM, 256GB SSD, NVIDIA T400 4GB, Ubuntu)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-3660-tower/) | Liên Hệ
+- [Máy tính để bàn Apple Mac mini M4 (CPU 10 Core, GPU 10 Core, 24GB, 512GB, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m4-24gb-512gb/) | 33.990.000đ
+- [Máy tính để bàn Apple Mac mini M4 (CPU 10 Core, GPU 10 Core, 16GB, 256GB, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m4-16gb-256gb/) | 21.990.000đ
+- [Máy tính để bàn Apple Mac Studio M5 Max (CPU 18 lõi, GPU 32 lõi, 36GB, 512GB, macOS) – 2026](may-tinh-de-ban-pc-server/may-tinh-apple-mac-studio-m5-max-36gb-512gb/) | 69.990.000đ
+- [Máy tính All-in-One Apple iMac 24 M6 (CPU 10 Core, GPU 10 Core, 16GB, 256GB, màn hình 4.5K, macOS) – 2026](may-tinh-de-ban-pc-server/may-tinh-apple-imac-24-m6-16gb-256gb/) | 41.490.000đ
+- [Máy tính để bàn Apple Mac mini M6 (CPU 12 Core, GPU 12 Core, 16GB, 512GB, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m6-16gb-512gb/) | 30.490.000đ
+- [Máy tính để bàn Apple Mac mini M6 (CPU 12 Core, GPU 12 Core, 24GB, 256GB, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m6-24gb-256gb/) | 30.490.000đ
+- [Máy tính Apple Mac mini M6 (CPU 12 Core, GPU 12 Core, 16GB, 256GB, Wi-Fi 7, macOS) – 2026](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m6/) | 24.190.000đ
+- [Máy tính để bàn All in one Asus P440VAK-WPC078W (Intel Core 5 210H, 8GB DDR5, SSD 512GB, 23.8 inch, Windows 11 Home, Trắng)](may-tinh-de-ban-pc-server/may-tinh-de-ban-all-in-one-asus-p440vakwpc078w/) | 22.885.000đ
+- [Máy tính trạm  Workstation Dell Pro Max Tower T2 FCT2250 (Core Ultra 5 235, 16GB DDR5, SSD 256GB + HDD 2TB) Thay thế cho 3680](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-pro-max-tower-t2-fct2250/) | 59.950.000đ
+- [Máy tính trạm Workstation Dell Pro Max Tower T2 FCT2250 71102147 (Thay thế cho 3680) (Core Ultra 7 265, 16GB DDR5, SSD 512GB. 2 TB HDD, NVIDIA A1000 8 GB, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-pro-max-tower-t2-fct2250-71102147/) | 84.490.000đ
+- [Máy tính để bàn đồng bộ Dell Pro Slim Essential QVS1260 _71085899 (Core i3-14100, 8GB DDR5, 512GB, Wi-Fi 6, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dong-bo-dell-pro-slim-essential-qvs1260-71085899/) | 18.690.000đ
+- [PC để bàn HP Pro Tower 280 G9 PCI_CU3B3AT (Core i3-12100, 8GB DDR5, 256GB, Windows 11 Home)](may-tinh-de-ban-pc-server/pc-de-ban-hp-pro-tower-280-g9-pcicu3b3at/) | 18.490.000đ
+- [Máy bộ PC Dell Tower ECT1250 TFPC85 (Core i7-14700, 16GB DDR5, 1TB, Windows 11 Home)](may-tinh-de-ban-pc-server/may-bo-pc-dell-tower-ect1250-tfpc85/) | 37.190.000đ
+- [Máy tính để bàn ASUS ExpertCenter_P500SV-07240H002W (Core 7 240H, 16GB DDR5, 512GB, Wi-Fi 6, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-asus-expertcenterp500sv07240h002w/) | 29.750.000đ
+- [Máy bộ PC Asus NUC 15 Pro RNUC15CRHC500000I (Intel Core 5 210H, 2xDDR5 5600MHz, 2xSSD M.2)](may-tinh-de-ban-pc-server/may-bo-pc-asus-nuc-15-pro-rnuc15crhc500000i/) | 11.790.000đ
+- [Máy tính để bàn đồng bộ HP Prodesk 4 G1i Tower C3UB0PT (Intel Core Ultra 5 235, 16GB DDR5, 512GB, Wi-Fi 6E, Bluetooth 5.3, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dong-bo-hp-prodesk-4-g1i-tower-c3ub0pt/) | 29.950.000đ
+- [Máy trạm HP Z2 SFF G9 Workstation 855B9PA (i7-12700, 16GB DDR5, 512GB SSD, Windows 11 Pro, KB Mouse, 3Y, Đen)](may-tinh-de-ban-pc-server/may-tram-hp-z2-sff-g9-workstation-855b9pa/) | 35.990.000đ
+- [PC Mini Gigabyte AI TOP ATOM 4TB GEN 5 ATAGB10-9000 (20-core Arm, 128GB LPDDR5x, NVIDIA Blackwell Architecture, SSD Gen5 4TB, 240W)](may-tinh-de-ban-pc-server/pc-mini-gigabyte-ai-top-atom-4tb-gen-5-atagb109000/) | 159.000.000đ
+- [Máy tính để bàn HP EliteDesk 8 SFF G1i C3UR0PT (Intel Core Ultra 5 235, 16GB DDR5 5600MHz, SSD 512GB NVMe, WiFi 7, Bluetooth 5.4, Windows 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-8-sff-g1i-c3ur0pt/) | Liên Hệ
+- [Máy bộ HP EliteDesk 8 Mini G1i C3UN3PT (Intel Core Ultra 7-265, RAM 16GB DDR5, SSD 512GB NVMe, Windows 11 Home, WiFi 7, Bluetooth 5.4)](may-tinh-de-ban-pc-server/may-bo-hp-elitedesk-8-mini-g1i-c3un3pt/) | 34.050.000đ
+- [Máy tính để bàn HP EliteDesk Mini 800 G9 B6ZG6PT (Intel Core i7-14700, RAM 8GB DDR5 5600MHz, SSD 512GB NVMe, WiFi 6E, Bluetooth 5.3, Windows 11 Home SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-mini-800-g9-b6zg6pt/) | 26.560.000đ
+- [Máy bộ HP EliteDesk 8 Mini G1i C3UK4PT (Intel Core Ultra 5 235, 16GB DDR5, 512GB SSD, WiFi 7, Bluetooth 5.4, Windows 11 Home)](may-tinh-de-ban-pc-server/may-bo-hp-elitedesk-8-mini-g1i-c3uk4pt/) | 30.020.000đ
+- [Máy tính để bàn HP Elite Desk Mini 800 G9 B6ZG2PT (Intel Core i5 14500, 8GB DDR5 4800MHz, SSD 512GB, Windows 11 Home, 3Y Onsite)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-mini-800-g9-b6zg2pt/) | 25.450.000đ
+- [Máy tính để bàn HP ProDesk 4 Mini G1i C3TW6PT (Intel Core Ultra 5 225T, 8GB DDR5, 512GB PCIe NVMe SSD, WiFi 6E, Bluetooth 5.3, Windows 11 Home SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-4-mini-g1i-c3tw6pt/) | 23.880.000đ
+- [Máy tính để bàn HP Pro Mini 400 G9 AZ8Q5PT (Intel Core i3 14100T, 8GB DDR5, 256GB, WiFi 6, Bluetooth 5.3, Windows 11 Home SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-mini-400-g9-az8q5pt/) | 16.390.000đ
+- [Máy tính để bàn HP Pro Mini 260 G9 BE0C7AT (Intel Core i5-1334U, 8GB, 256GB, WiFi 6, Bluetooth 5.3, Windows 11 Home, Mini PC)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-mini-260-g9-be0c7at/) | 26.100.000đ
+- [Máy tính để bàn HP Pro SFF 400 G9 C46D3AT (i7-14700, 16GB, 512GB, WiFi 6, Bluetooth 5.3, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-sff-400-g9-c46d3at/) | 29.990.000đ
+- [Máy tính để bàn Lenovo ThinkCentre Neo 50S G6 13DM003LVA (Core Ultra 5 225, 8GB, 512GB, Wifi + BT, Key/ Mouse, NoOS, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-g6-13dm003lva/) | 21.850.000đ
+- [Máy tính để bàn Lenovo ThinkCentre Neo 50S G6 13DM003MVA (Core Ultra 5 225, 16GB, 512GB, Wifi + BT, Key/ Mouse, NoOS, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-g6-13dm003mva/) | 25.020.000đ
+- [Máy tính để bàn Lenovo ThinkCentre neo 50t Gen 6 13BB0006VA (Intel Core Ultra 5 225, 16GB, 512GB, Intel Graphics, Đen, NoOS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen-6-13bb0006va/) | Liên Hệ
+- [Máy tính để bàn HP ProDesk 2 Tower G1a BD5X7PT (Ryzen 5 8500G, 8GB DDR5, 256GB, WiFi 6, Bluetooth 5.4, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-2-tower-g1a-bd5x7pt/) | 15.990.000đ
+- [Máy tính để bàn HP 280 Pro G9 SFF AY2F9PT (i5-14500, 8GB, 512GB, WiFi 6, Bluetooth 5.3, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-ay2f9pt/) | 16.880.000đ
+- [Máy tính để bàn HP 280 Pro G9 SFF B91YFAT (Intel Core i5-13500, 8GB DDR4, 512GB NVMe, WiFi 6 + Bluetooth 5.3)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-b91yfat/) | 19.790.000đ
+- [HP EliteOne 840 G9 All-in-One Touchscreen B01QRPT (Intel Core i7-14700, 16GB DDR5, 512GB SSD, 23.8 inch FHD Touch, Windows 11 Home SL, 3Y Onsite)](may-tinh-de-ban-pc-server/hp-eliteone-840-g9-allinone-touchscreen-b01qrpt/) | 36.390.000đ
+- [Máy tính HP ProStudio 4 G1i 24 AIO C3UG3PT (Intel Core U7 265T, 8GB DDR5 5600, 512GB, 23.8 inch, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-hp-prostudio-4-g1i-24-aio-c3ug3pt/) | 35.450.000đ
+- [Máy tính để bàn HP ProOne 240 G10 AIO C03PMAT (i5 1334U, 16GB, SSD 512GB, 23.8 inch FHD, WiFi 6, Bluetooth 5.3, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-240-g10-aio-c03pmat/) | 25.490.000đ
+- [Máy tính trạm Dell Precision 3680 Tower T3680-14700K-4TB (i7-14700K, 16GB DDR5, 256GB SSD, 4TB HDD, Nvidia T400 4GB, 1000W, NoOS)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3680-tower-t368014700k4tb/) | Liên Hệ
+- [Máy tính để bàn Dell Slim ECS1250 2XDYF (Intel Core Ultra 7-265, 16GB, 1TB SSD, KB Copilot, M, Win 11SL, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-slim-ecs1250-2xdyf/) | Liên Hệ
+- [Máy tính để bàn Dell Pro Tower Essential QVT1260-14100-08512W (i3-14100, 8GB, 512GB, No DVD_RW/K/M, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-tower-essential-qvt12601410008512w/) | 19.490.000đ
+- [Máy tính trạm Dell Pro Max Tower T2 FCT2250 FCT2250U716512P (Intel Ultra 7 265, AMD Radeon Pro W7500, 16GB, 512GB, 500W, Linux)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-pro-max-tower-t2-fct2250-fct2250u716512p/) | 46.550.000đ
+- [Máy tính trạm Dell Pro Max Tower T2 FCT2250 (Intel Ultra 7 265, AMD Radeon Pro W7500, 16GB, 512GB, 500W, Linux)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-pro-max-tower-t2-fct2250/) | 46.350.000đ
+- [Máy tính để bàn Dell Tower ECT1250 TFPC82 (i7-14700, 16GB, 1TB, BT/KBCopilot, M/W11SL, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-tower-ect1250-tfpc82/) | 33.849.000đ
+- [Máy tính để bàn Dell Tower ECT1250 TFPC8 (i3-14100, 8GB, 512GB SSD, KB Copilot, M, Win 11SL, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-tower-ect1250-tfpc8/) | 20.590.000đ
+- [Máy Tính Để Bàn Lenovo ThinkCentre neo 30s Gen 5 13DG0002VA (Core I5-13420H, 16GB DDR5,  512GB, No OS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-30s-gen-5-13dg0002va-core-i513420h-16gb-ddr5-512gb-no-os/) | 20.880.000đ
+- [PC HP Omnidesk S03-0023d - C16DRPA (i3-13100, 8GB DDR5, 512GB SSD, UHD 730, Wi-Fi 6, Win 11)](may-tinh-de-ban-pc-server/pc-hp-omnidesk-s030023d-c16drpa/) | Liên Hệ
+- [PC HP Omnidesk S03-0042d - C16DVPA (Core i7-14700, RAM 16GB DDR5, SSD 512GB, Intel UHD 770, WiFi 6, Windows 11, Case SFF)](may-tinh-de-ban-pc-server/pc-hp-omnidesk-s030042d-c16dvpa/) | Liên Hệ
+- [Máy bộ Lenovo ThinkCentre Neo 50t Gen 5 12UB0000VA (i3-14100, 8GB DDR5, 256GB SSD, UHD 730, Wi-Fi 6)](may-tinh-de-ban-pc-server/may-bo-lenovo-thinkcentre-neo-50t-gen-5-12ub0000va/) | 14.390.000đ
+- [Máy tính để bàn Dell Optilex 7020SFF Plus (i5-14500, 16GB DDR5, 256GB SSD, UHD Graphics, 3Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optilex-7020sff-plus/) | Liên Hệ
+- [Máy tính để bàn Dell Tower ECT1250 TFPC812 (i5-14400, Ram 16GD5, 512G SSD/BT, KBCopilot, W11SL, 1Y,Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-tower-ect1250-tfpc812-i5/) | 26.999.000đ
+- [Máy tính để bàn HP Mini IP Conf wMTR i713700T 16GB/256PC - A1ZB6AW](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-mini-ip-conf-wmtr-i713700t-16gb256pc-a1zb6aw/) | 37.950.000đ
+- [Máy tính để bàn HP ProOne 440 G9 AIO - B94XJPT (i5-13500T, 8GB DDR4 3200, 512GB SSD, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-440-g9-aio-b94xjpt/) | 19.980.000đ
+- [Máy tính trạm Workstation HP Z8 Tower G5 3F0Q2AV-71032641 (XEON SILVER 4410Y, 16GB RAM, 1TB HDD, ARC PRO A40 6GB, LINUX, 1Y WTY)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-hp-z8-tower-g5-3f0q2av71032641/) | 140.990.000đ
+- [Máy tính trạm Workstation HP Z6 G5 Tower 57D37AV (Intel Xeon W5-3423, 16GB, 512GB SSD, Key, Mouse, NoOS, 3Y)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-hp-z6-g5-tower-57d37av/) | 97.290.000đ
+- [PC AIO SingPC M24Ei51282-W (i5 12400, 8GB RAM, 256GB SSD, 23.8Inch, Key, Mouse, Win 11 Pro, 2Y)](may-tinh-de-ban-pc-server/pc-aio-singpc-m24ei51282w/) | 16.900.000đ
+- [Máy bộ Mini Asus PC NUC 14 PRO Tall RNUC14RVHU500001I (U5- 125H, 2xNVMe, SATA, 2x HDMI 2.1, 2x DP 1.4a, VESA MOUNT)](may-tinh-de-ban-pc-server/may-bo-mini-asus-pc-nuc-14-pro-tall-rnuc14rvhu500001i-u5-125h-2xnvme-sata-2x-hdmi-21-2x-dp-14a-vesa-mount/) | 11.950.000đ
+- [Máy Trạm Workstation Dell Precision 5860 42PT586005 (Intel Xeon W3-2423, 16GB RAM, 512GB SSD, NVIDIA T1000 4GB, Win 11 Pro, 3Y)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-5860-42pt586005/) | 69.590.000đ
+- [Máy Trạm Dell Precision 3680 Tower 42PT3680D03 (i7 14700, RAM 16GB, SSD 256GB, HDD 2TB, T400 4GB, Ubuntu, 3Y)](may-tinh-de-ban-pc-server/may-tram-dell-precision-3680-tower-42pt3680d03/) | Liên Hệ
+- [Máy Trạm Workstation Dell Precision T3680 42PT3680D04 (I5-14600, 8GB RAM, 2TB HDD, 256GB SSD, Nvidia T400 4GB, NoOS, Key, Mouse)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-t3680-42pt3680d04/) | 31.490.000đ
+- [Máy Tính Để Bàn HP Z1 Tower G9 Workstation 7F0E3AV (i7-13700,16GB DDR5, 512GB SSD, Graphics, Keyboard & Mouse, PSU 550W, Linux)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-z1-tower-g9-workstation-7f0e3av/) | 34.850.000đ
+- [PC Mini Asus PN63 Barebone (i5-11300H, Wi-Fi 6, BT5.0, Vesa Mount, VGA port)](may-tinh-de-ban-pc-server/pc-mini-asus-pn63-barebone-i511300h-wifi-6-bt50-vesa-mount-vga-port/) | Liên Hệ
+- [PC Mini Asus PN63 Barebone (i5-1135G7, Intel 802.11AX, BT, Vesa Mount, VGA port)](may-tinh-de-ban-pc-server/pc-mini-asus-pn63-barebone-i31115g4-intel-80211axbt-25g-lan-intel-i225v/) | Liên Hệ
+- [PC Mini Asus PN63 Barebone (i3-1115G4, Intel 802.11AX,BT, 2.5G LAN, Intel I225V)](may-tinh-de-ban-pc-server/pc-mini-asus-pn63-barebone/) | Liên Hệ
+- [PC Mini Asus PN41 Barebone (Intel Pentium Silver N6005, Wi-Fi 6 802.11 AX, BT, 2.5G LAN)](may-tinh-de-ban-pc-server/pc-mini-asus-pn41-barebone-intel-pentium-silver-n6005-wifi-6-80211-ax-bt-25g-lan/) | 5.190.000đ
+- [PC Mini Asus PN50 S1 (AMD Ryzen 5 5500U, non-RAM, non-STORAGE, Wi-Fi6, BT5.0, 2.5G LAN)](may-tinh-de-ban-pc-server/pc-mini-asus-pn50-s1/) | 7.439.000đ
+- [PC Mini Asus PN50 S1 (AMD Ryzen 3 5300U, non-RAM, non-STORAGE, Wi-Fi6, BT5.0)](may-tinh-de-ban-pc-server/pc-mini-asus-pn50-s1-amd-ryzen-3-5300u-nonram-nonstorage-wifi6-bt50/) | 6.890.000đ
+- [PC Dell Workstation Precision 7920 Tower 42PT79D010 (Intel Xeon Bronze 3104, Ram 16GB, HDD 2TB, NVIDIA Quadro P2200 5GB, Ubuntu, 3Y)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-7920-tower-42PT79D010/) | 64.590.000đ
+- [PC Dell Workstation Precision 7920 Tower 42PT79D009 (Intel Xeon Bronze 3104, Ram 16GB, HDD 2TB, Nvidia T1000 8GB, Ubuntu, 3Y)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-7920-tower-42PT79D009/) | 65.090.000đ
+- [PC Mini Asus PN50 B5116MV (AMD Ryzen 5 4500U, non-RAM, non-STORAGE, Wi-Fi5, BT5.0, Gigabit LAN)](may-tinh-de-ban-pc-server/pc-mini-asus-pn50-b5116mv-amd-ryzen-5-4500u-nonram-nonstorage-wifi5-bt50-gigabit-lan/) | 7.950.000đ
+- [PC Dell Workstation Precision 7920 Tower 42PT79DW06 (Intel Xeon Silver 4112, Ram 16GB, HDD 2TB + SSD 256GB, Nvidia Quadro RTX5000 16GB, Win10 Pro, 3Y)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-7920-tower-42PT79DW06/) | Liên Hệ
+- [PC Dell Workstation Precision 7920 Tower 42PT79DW05 (Intel Xeon Silver 4112, Ram 32GB, HDD 1TB, Nvidia Quadro RTX5000 16GB, Win10 Pro, 3Y)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-7920-tower-42PT79DW05/) | 109.090.000đ
+- [PC Dell Workstation Precision 7920 Tower 42PT79D007 (Intel Xeon Bronze 3106, Ram 16GB, HDD 2TB, Nvidia RTX A4000 16GB, Win10 Pro, 3Y)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-7920-tower-42PT79D007/) | 83.590.000đ
+- [PC Dell Workstation Precision 7920 Tower 42PT79D006 (Intel Xeon Bronze 3104, Ram 32GB, HDD 2TB, Nvidia RTX A4000 16GB, Win10 Pro, 3Y)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-7920-tower-42pt79d006-intel-xeon-bronze-3104-ram-32gb-hdd-2tb-nvidia-rtx-a4000-16gb-win10-pro-3y/) | 81.690.000đ
+- [Máy Trạm HP Workstation Z6 G5 (W5-3433, 32GB, 512GB SSD M.2, VGA A2000 6GB, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z6-g5-w53433-32gb-512gb-ssd-m2-vga-a2000-6gb-linux-3y/) | 96.990.000đ
+- [Máy Trạm HP Workstation Z6 G5 (W5-3433, 32GB, 512GB SSD M.2, VGA T400 4GB, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z6-g5/) | 86.950.000đ
+- [Máy Trạm HP Workstation Z6 G5 (W5-3433, 32GB, 512GB SSD M.2, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z6-g5-w53433-32gb-512gb-ssd-m2-linux-3y/) | 82.190.000đ
+- [Máy Trạm HP Workstation Z4 G5 (W3-2435, 32GB, 512GB SSD M.2, VGA A2000 6GB, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z4-g5/) | 75.490.000đ
+- [Máy Trạm HP Workstation Z4 G5 (W3-2435, 32GB, 512GB SSD M.2, VGA T400 4GB, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z4-g5-57k36av/) | 79.000.000đ
+- [Máy Trạm HP Workstation Z4 G5 57K36AV (W3-2435, 32GB, 512GB SSD M.2, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z4-g5-57k36av-w32435-32gb-512gb-ssd-m2-linux-3y/) | 75.890.000đ
+- [Máy Trạm HP Workstation Z2 Tower G9 (i9-13900, 16GB RAM, 512GB SSD, VGA A2000 6GB, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z2-tower-g9-i913900-16gb-ram-512gb-ssd-vga-a2000-6gb-linux-3y/) | 50.990.000đ
+- [Máy Trạm HP Workstation Z2 Tower G9 (i9-13900, 16GB RAM, 512GB SSD, VGA T400 4GB, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z2-tower-g9-i913900-16gb-ram-512gb-ssd-vga-t400-4gb-linux-3y/) | 41.950.000đ
+- [Máy Trạm HP Workstation Z2 Tower G9 (i9-13900, 16GB RAM, 512GBSSD, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z2-tower-g9-i913900-16gb-ram-512gbssd-linux-3y/) | 38.490.000đ
+- [Máy Trạm HP Workstation Z2 Tower (i9-12900, 8GB RAM, 256GB SSD, VGA A2000 6GB, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z2-tower-g9-4N3U8AVG9-VA6G/) | Liên Hệ
+- [Máy Trạm HP Workstation Z2 Tower G9 9D602PT (i9-12900, 8GB RAM, 256GB SSD, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z2-tower-g9-9D602PT/) | Liên Hệ
+- [Máy Trạm HP Workstation Z2 Tower G9 (i5-12500, 8GB RAM, 256GB SSD, VGA A2000 6GB, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z2-tower-g9/) | Liên Hệ
+- [PC Dell Workstation Precision 3660 Tower 42PT3660D13 (i9-12900, 16GB RAM, 1TB SSD, Nvidia T400 4GB, Ubuntu, 3Y)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-3660-tower-42PT3660D13/) | Liên Hệ
+- [Máy Tính Để Bàn HP Prodesk 400 G9 72K98PA (i5-12500, 4GB RAM, 256GB SSD, Win 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-400-g9-72k98pa/) | Liên Hệ
+- [Máy Trạm Workstation Dell Precision 3660 Tower 71010146 (i7-12700, 16GB RAM, 1 TB HDD + 256 GB SSD, T400 4GB, Ubuntu)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-3660-tower-d30m001/) | Liên Hệ
+- [Máy Trạm Workstation Dell Precision 7920 Tower 42PT79D008 (Silver 4110, 16GB RAM, 2 TB, A4000, Windows 10 Pro)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-7920-tower-silver-4110/) | 89.990.000đ
+- [Máy Trạm Workstation Dell Precision 3660 Tower i9 (i9-12900, 16GB RAM, 1 TB HDD + 256 GB SSD, Nvidia RTX A2000 12GB, Ubuntu)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-3660-tower-i9-12900/) | Liên Hệ
+- [Máy Trạm Workstation Dell Precision 3660 Tower 71015680 (i9-12900, 16GB RAM, 1 TB HDD + 256 GB SSD, NVIDIA T400 4GB, Ubuntu)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-3660-tower-i9/) | Liên Hệ
+- [Máy bộ LikeNew HP 600/800 G1 SFF (i5 4590, Ram 8G, SSD240G B1)](may-tinh-de-ban-pc-server/may-bo-likenew-hp-600800-g1-sff-i5-4590-ram-8g-ssd240g-b1/) | Liên Hệ
+- [Máy Bộ LikeNew HP 600/800 G1 SFF (i3 4160, Ram 8G, SSD240G A1)](may-tinh-de-ban-pc-server/may-bo-likenew-hp-600800-g1-sff-i3-4160-ram-8g-ssd240g-a1/) | Liên Hệ
+- [Máy bộ LikeNew HP 600/800 G1 MT (i3 2100, Ram 4G, SSD120G A1)](may-tinh-de-ban-pc-server/may-bo-likenew-hp-600800-g1-mt-i3-2100-ram-4g-ssd120g-a1/) | Liên Hệ
+- [Máy bộ LikeNew HP 600/800 G1 MT (i7 4790, Ram 8G, SSD 240G F1)](may-tinh-de-ban-pc-server/may-bo-likenew-hp-600800-g1-mt-i7-4790-ram-8g-ssd-240g-f1/) | Liên Hệ
+- [Máy Tính Để Bàn HP Elitedesk 800 G9 SFF 6M7Q1PA (i5-12500, 8GB RAM, 256GB SSD, DVDRW, Intel Graphics,Wlan+BT, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-800-g9-sff-6m7q1pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pro SFF 400 G9 72L11PA (i5-12500, 8GB RAM, 512GB SSD, Intel Graphics, Wlan + BT, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-sff-400-g9-72l11pa/) | Liên Hệ
+- [Máy tính để bàn Apple Mac mini M5 Pro (CPU 15 lõi, GPU 16 lõi, 24GB, 512GB, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m5-pro-24gb-512gb/) | 47.990.000đ
+- [Máy tính All-in-One Apple iMac 24 inch M6 (CPU 12 lõi, GPU 12 lõi, 24GB, 512GB, 4.5K, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-imac-24-m6-24gb-512gb/) | 57.990.000đ
+- [Máy tính để bàn Apple Mac mini M4 (CPU 10 Core, GPU 10 Core, 16GB, 512GB, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m4-16gb-512gb/) | 27.490.000đ
+- [Máy Ghi Âm Philips VTR 7900 64GB (Bluetooth 5.3, Thu Âm HD, Micro 2 Kênh, Pin 820mAh)](may-tinh-de-ban-pc-server/may-ghi-am-philips-vtr-7900/) | 5.489.000đ
+- [VP53 – PC Văn Phòng AMD Ryzen 7 5700G, RAM DDR4 16GB, SSD 256GB, Wi-Fi](may-tinh-de-ban-pc-server/vp53-pc-van-phong/) | 13.190.000đ
+- [VP52 – PC Văn Phòng Intel Core i3-12100, RAM DDR4 8GB, SSD NVMe 256GB, Windows 11 Pro](may-tinh-de-ban-pc-server/vp52-pc-van-phong/) | 11.480.000đ
+- [VP51 – PC Văn Phòng Intel Core i5-14400F, RAM DDR4 16GB, SSD NVMe 256GB, RTX 3050](may-tinh-de-ban-pc-server/vp51-pc-van-phong/) | 20.580.000đ
+- [VP50 – PC Văn Phòng Intel Core i5-14400F, RAM DDR4 16GB, SSD NVMe 256GB, Radeon RX 6500 XT 4GB](may-tinh-de-ban-pc-server/vp50-pc-van-phong/) | 19.930.000đ
+- [VP49 – PC Văn Phòng Intel Core i5-14500, RAM DDR4 16GB, SSD NVMe 256GB, Wi-Fi, Windows 11 Pro](may-tinh-de-ban-pc-server/vp49-pc-van-phong/) | 18.680.000đ
+- [VP48 – PC Văn Phòng Intel Core i7-14700, RAM DDR4 16GB, SSD 256GB, Intel UHD Graphics 770](may-tinh-de-ban-pc-server/vp48-pc-van-phong/) | 19.290.000đ
+- [VP47 – PC Văn Phòng Intel Core i3-12100, RAM DDR4 8GB, SSD 256GB, Intel UHD Graphics 730](may-tinh-de-ban-pc-server/vp47-pc-van-phong/) | 9.690.000đ
+- [VP46 – PC Văn Phòng Intel Core i5-12400, RAM DDR4 8GB, SSD NVMe 256GB, Windows 11 Pro](may-tinh-de-ban-pc-server/vp46-pc-van-phong/) | 12.580.000đ
+- [VP45 – PC Văn Phòng Intel Core i5-12400, RAM DDR4 8GB, SSD 256GB, Intel UHD Graphics 730](may-tinh-de-ban-pc-server/vp45-pc-van-phong/) | 10.790.000đ
+- [VP44 – PC Văn Phòng AMD Ryzen 7 7700X, RAM DDR5 16GB, SSD NVMe 500GB, Wi-Fi](may-tinh-de-ban-pc-server/vp44-pc-van-phong/) | 25.730.000đ
+- [VP43 – PC Văn Phòng Intel Core i3-12100, RAM 8GB DDR4, SSD 256GB, Màn Hình VSP 22 Inch 120Hz](may-tinh-de-ban-pc-server/vp43-pc-van-phong/) | 10.790.000đ
+- [VP42 – PC Văn Phòng Intel Core i5-14400, RAM DDR4 16GB, SSD NVMe 256GB, Windows 11 Pro](may-tinh-de-ban-pc-server/vp42-pc-van-phong/) | 14.880.000đ
+- [VP41 – PC Văn Phòng Intel Core i7-14700, RAM DDR4 16GB, SSD NVMe 500GB, Wi-Fi](may-tinh-de-ban-pc-server/vp41-pc-van-phong/) | 24.630.000đ
+- [VP40 – PC Văn Phòng AMD Ryzen 5 5500GT, RAM DDR4 8GB, SSD 256GB, Windows 11 Pro](may-tinh-de-ban-pc-server/vp40-pc-van-phong/) | 10.990.000đ
+- [VP39 – PC Văn Phòng Intel Core Ultra 5 225, RAM DDR5 16GB, SSD NVMe 256GB, Màn Hình VSP 24 Inch](may-tinh-de-ban-pc-server/vp39-pc-van-phong/) | 15.590.000đ
+- [VP38 – PC Văn Phòng AMD Ryzen 5 5500GT, RAM 8GB DDR4, SSD 256GB, Radeon Graphics](may-tinh-de-ban-pc-server/vp38-pc-van-phong/) | 8.490.000đ
+- [VP37 – PC Văn Phòng Intel Core i3-14100, RAM DDR4 16GB, SSD 256GB](may-tinh-de-ban-pc-server/vp37-pc-van-phong/) | 11.290.000đ
+- [VP36 – PC Văn Phòng Intel Core i5-14400, RAM DDR4 16GB, SSD 256GB](may-tinh-de-ban-pc-server/vp36-pc-van-phong/) | 12.490.000đ
+- [VP35 – PC Văn Phòng AMD Ryzen 3 3200G, RAM 8GB DDR4, SSD NVMe 256GB, Wi-Fi](may-tinh-de-ban-pc-server/vp35-pc-van-phong/) | 10.250.000đ
+- [VP34 – PC Văn Phòng Intel Core i5-14400, RAM DDR4 16GB, SSD 240GB, Màn Hình MSI 24 Inch](may-tinh-de-ban-pc-server/vp34-pc-van-phong/) | 20.790.000đ
+- [VP33 – PC Văn Phòng Intel Core i3-14100, RAM 8GB, SSD 256GB, Màn Hình VSP 22 Inch 120Hz](may-tinh-de-ban-pc-server/vp33-pc-van-phong-intel/) | 10.490.000đ
+- [VP32 – PC Văn Phòng AMD Ryzen 5 3400G, RAM 8GB DDR4, SSD 256GB, Màn Hình VSP 22 Inch 120Hz](may-tinh-de-ban-pc-server/vp33-pc-van-phong/) | 10.490.000đ
+- [VP31 – PC Văn Phòng Intel Core i7-14700F, RAM DDR5 16GB, SSD 500GB, RTX 5060 Ti 16GB](may-tinh-de-ban-pc-server/vp31-pc-van-phong/) | 51.990.000đ
+- [VP30 – PC Văn Phòng AMD Ryzen 3 3200G, RAM 8GB, SSD 256GB, Màn Hình VSP 22 Inch 120Hz](may-tinh-de-ban-pc-server/vp30-pc-van-phong/) | 10.280.000đ
+- [VP29 – PC Văn Phòng Intel Core i5-14400, RAM 8GB, SSD 256GB, Màn Hình VSP 24 Inch 120Hz](may-tinh-de-ban-pc-server/vp29-pc-van-phong/) | 12.190.000đ
+- [VP28 – PC Văn Phòng Intel Core Ultra 5 225, RAM DDR5 16GB, SSD NVMe 256GB](may-tinh-de-ban-pc-server/vp28-pc-van-phong/) | 13.990.000đ
+- [VP27 – PC Văn Phòng Intel Core i5-12400, RAM 8GB, SSD 256GB, Màn Hình VSP 24 Inch 120Hz](may-tinh-de-ban-pc-server/vp27-pc-van-phong/) | 12.390.000đ
+- [VP26 – PC Văn Phòng AMD Ryzen 3 3200G, RAM 8GB DDR4, SSD 256GB, Radeon Vega 8](may-tinh-de-ban-pc-server/vp26-pc-van-phong/) | 6.990.000đ
+- [VP25 – PC Văn Phòng AMD Ryzen 5 5500GT, RAM 8GB DDR4, SSD 512GB, Windows 11 Pro Bản Quyền](may-tinh-de-ban-pc-server/vp25-pc-van-phong/) | 9.790.000đ
+- [VP24 – PC Văn Phòng AMD Ryzen 5 4600G, RAM 8GB DDR4, SSD 512GB](may-tinh-de-ban-pc-server/vp24-pc-van-phong/) | 8.390.000đ
+- [VP23 – PC Văn Phòng Intel Core i5-12400, RAM DDR5, SSD Tùy Chọn (Chưa RAM SSD), Wi-Fi](may-tinh-de-ban-pc-server/vp23-pc-van-phong/) | 9.390.000đ
+- [VP22 – PC Văn Phòng Intel Core i3-14100, RAM 8GB, SSD 512GB, Windows 11 Pro Bản Quyền](may-tinh-de-ban-pc-server/vp22-pc-van-phong/) | 10.590.000đ
+- [VP21 – PC Văn Phòng AMD Ryzen 5 8500G, RAM DDR5 16GB, SSD 512GB](may-tinh-de-ban-pc-server/vp21-pc-van-phong/) | 12.590.000đ
+- [VP20 – PC Văn Phòng Intel Core i5-12500, RAM DDR5, SSD (Chưa RAM SSD) Tùy Chọn, Wi-Fi](may-tinh-de-ban-pc-server/vp20-pc-van-phong/) | 9.790.000đ
+- [VP19 – PC Văn Phòng Intel Pentium Gold G6405, RAM 8GB DDR4, SSD 256GB](may-tinh-de-ban-pc-server/vp19-pc-van-phong/) | 6.890.000đ
+- [VP18 – PC Văn Phòng Intel Core i5-12400, RAM DDR5 16GB, SSD NVMe, Wi-Fi](may-tinh-de-ban-pc-server/vp18-pc-van-phong/) | 15.370.000đ
+- [VP17 – PC Văn Phòng Intel Core i5-12400, RAM DDR5 8GB, SSD NVMe, Wi-Fi](may-tinh-de-ban-pc-server/vp17-pc-van-phong/) | 14.270.000đ
+- [VP16 – PC Văn Phòng Intel Core i5-12400, RAM DDR5 8GB, SSD 512GB, Wi-Fi](may-tinh-de-ban-pc-server/vp16-pc-van-phong/) | 14.370.000đ
+- [Bộ Mini PC ASUS NUC 13 Pro Tall RNUC13ANHI5 (Core i5-1340P, 2xDDR4-3200, 3xNVMe, SATA, 2x HDMI 2.1/2x DP 1.4a, VESA MOUNT)](may-tinh-de-ban-pc-server/bo-mini-pc-asus-nuc-13-pro-tall-rnuc13anhi5/) | 10.120.000đ
+- [Máy tính bàn Dell OptiPlex Tower 7020 (i5 14500, 8GB DDR5, 512GB SSD, Windows 11 Home, ProSupport 2Yr)](may-tinh-de-ban-pc-server/may-tinh-ban-dell-optiplex-tower-7020-i5-14500-8gb-ddr5-512gb-ssd-windows-11-home-prosupport-2yr/) | Liên Hệ
+- [Máy tính trạm Dell Pro Max Tower T2 FCT2250 (Ultra 5 235, RAM 16GB, 256GB SSD, 2 TB HDD, NVIDIA A400 4GB | 500W, Linux, BH 3 Năm)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-pro-max-tower-t2-fct2250-ultra-5-235/) | 53.990.000đ
+- [Máy tính trạm Dell Pro Max Tower T2 FCT2250 (Ultra 9 285, RAM 32GB, 1TB SSD, NVIDIA RTX PRO 2000, Ubuntu 24.04 LTS, BH 3 Năm)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-pro-max-tower-t2-fct2250-ultra-9-285-ram-32gb/) | 111.500.000đ
+- [Máy tính trạm Dell Pro Max Tower T2 FCT2250 (Ultra 9 285, RAM 16 GB, 1TB SSD, NVIDIA RTX A400 4 GB, Windows 11 Pro, 3Yrs ProSupport)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-pro-max-tower-t2-fct2250-ultra-9-285-ram-16-gb-1tb-ssd-nvidia-rtx-a400-4-gb-windows-11-pro-3yrs-prosupport/) | 79.990.000đ
+- [Máy tính trạm Dell Pro Max Tower T2 FCT2250 (Ultra 7 265, Ram 16 GB, SSD 512 GB, HDD 2 TB, NVIDIA RTX A400 4 GB, Ubuntu Linux 22.04, 3Yrs ProSupport)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-pro-max-tower-t2-fct2250-ultra-7-265-ram-16-gb-ssd-512-gb-hdd-2-tb-nvidia-rtx-a400-4-gb-ubuntu-linux-2204-3yrs-prosupport/) | 65.950.000đ
+- [Máy tính trạm Dell Pro Max Tower T2 FCT2250 (Ultra 9 285, RAM 16 GB, 1TB SSD, NVIDIA RTX A400 4 GB GDDR6, Windows 11 Pro, 3Yrs ProSupport)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-pro-max-tower-t2-fct2250-ultra-9-285-ram-16-gb-1tb-ssd-nvidia-rtx-a400-4-gb-gddr6-windows-11-pro-3yrs-prosupport/) | 79.490.000đ
+- [Máy tính để bàn Dell Slim ECS1 250 71100498 (i5-14400, 8GB, 512GB SSD , Intel UHD Graphics 730, Win 11 Home, BH 2 Năm)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-slim-ecs1-250-71100498/) | 22.190.000đ
+- [Máy tính để bàn Dell Pro Slim Essential QVS1260 QVS1260-14500- 16512U-2Y (Intel Core i5-14500, 16GB, 512GB SSD, Ubuntu, BH 2 năm)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-slim-essential-qvs1260-14500-16512u-2y/) | 27.480.000đ
+- [Máy Tính Để Bàn HP ProDesk 2 SFF G1i CU3A5AT (Core i5-14500, RAM 16GB, SSD 512GB,W11SL, BH 1 năm)](may-tinh-de-ban-pc-server/hp-prodesk-2-sff-g1i-cu3a5at/) | 26.490.000đ
+- [Máy tính trạm HP Z2 Tower G1 D73N2PT (Ultra 7 265, RAM 32 GB, SSD 1 TB, NVIDIA RTX 2000 Ada 16GB, Win 11 Pro, 1Yr)](may-tinh-de-ban-pc-server/may-tinh-tram-hp-z2-tower-g1-d73n2pt/) | 106.000.000đ
+- [Máy tính trạm HP Z2 Tower G1 D73MMPT (Ultra 9 285, RAM 64 GB, SSD 1 TB, NVIDIA RTX 2000 Ada 16GB, Win 11 Pro, 1Yr)](may-tinh-de-ban-pc-server/may-tinh-tram-hp-z2-tower-g1-d73mmpt/) | 145.550.000đ
+- [HP Z2 Tower G1i B04F6AV (Ultra 5 235 vPro Enterprise, RAM 16 GB, SSD 512 GB. Wi-Fi + Bluetooth 5.3, 3Yrs Onsite)](may-tinh-de-ban-pc-server/hp-z2-tower-g1i-b04f6av/) | 48.900.000đ
+- [Máy tính trạm HP Z2 Tower G1i B04F6AV (Ultra 7 265 vPro Enterprise, RAM 16 GB, SSD 512 GB, Nguồn 500W, 3Yrs Onsite)](may-tinh-de-ban-pc-server/may-tinh-tram-hp-z2-tower-g1i-b04f6av/) | 54.490.000đ
+- [Máy Tính Bàn HP Pro Tower 280 G9 PCI C46A7AT (Core i3-14100, 8GB DDR5, 256GB SSD, Intel Graphics, Win 11 Home 64, Bảo Hành 12 Tháng)](may-tinh-de-ban-pc-server/may-tinh-ban-hp-pro-tower-280-g9-pci-c46a7at-core-i314100/) | 18.999.000đ
+- [Máy tính để bàn HP Pro Tower 280 G9 PCI C46A8AT (Intel Core i3-14100, 8GB DDR5, 512GB SSD, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-pci-c46a8at-intel-core-i314100-8gb-ddr5-512gb-ssd-win-11-home/) | 20.490.000đ
+- [Máy tính trạm Dell Pro Max Tower T2 FCT2250 71101467 (Core Ultra 5-235, 16GB, SSD 512GB, RTX A400 4GB, 500W, Ubuntu, BH 3 Năm)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-pro-max-tower-t2-fct2250-71101467/) | 57.490.000đ
+- [Máy tính trạm Workstation Dell Pro Max Tower T2 FCT2250 42DWS-ProMU901 (Thay thế cho 3680) (Core Ultra 9 285, 32GB DDR5, 1TB, Ubuntu 24.04, 500W)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-pro-max-tower-t2-fct2250-42dwspromu901/) | 111.789.000đ
+- [Máy Tính Để Bàn LikeNew Dell OptiPlex 3060 SFF (Core i3-8100, 8GB DDR4, 256GB, SFF, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-likenew-dell-optiplex-3060-sff-core-i38100-8gb-ddr4-256gb-sff-den/) | 5.300.000đ
+- [Máy Tính Để Bàn LikeNew Dell OptiPlex 3080 SFF (Intel Core i5-10400, 16GB DDR4, 512GB, SFF)](may-tinh-de-ban-pc-server/may-tinh-de-ban-likenew-dell-optiplex-3080-sff-intel-core-i510400-16gb-ddr4-512gb-sff/) | 10.400.000đ
+- [Máy Tính Để Bàn LikeNew  Dell OptiPlex 3080 SFF (Core i5-10400, 16GB DDR4, 256GB, Intel UHD Graphics)](may-tinh-de-ban-pc-server/may-tinh-de-ban-likenew-dell-optiplex-3080-sff/) | 9.400.000đ
+- [Máy Tính Để Bàn LikeNew Dell OptiPlex 3060 SFF A1B (Intel Core i3-9100, 8GB DDR4, 256GB, HDMI, DisplayPort, LAN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-likenew-dell-optiplex-3060-sff/) | 5.600.000đ
+- [Máy tính để bàn PC HP Pro Tower 280 G9 PCI C46B0AT (Core i5-14500, 8GB DDR5, SSD 512GB, Wi-Fi 6, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-pc-hp-pro-tower-280-g9-pci-c46b0at/) | 24.890.000đ
+- [Máy tính để bàn PC Dell Optiplex Tower 7020 (14500-3Y-NOVPRO)](may-tinh-de-ban-pc-server/may-tinh-de-ban-pc-dell-optiplex-tower-7020/) | 25.250.000đ
+- [Máy tính để bàn đồng bộ HP Pro Tower 400 G9 C46CSAT (Intel Core i5-14500, 8GB DDR5-5600, SSD 512GB, Windows 11 Home Single Language)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dong-bo-hp-pro-tower-400-g9-c46csat/) | 24.190.000đ
+- [Máy tính để bàn HP S01-pF4010d AZ0F6PA (i5-14400, 16GB, 512GB, Intel UHD, Win 11, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-s01pf4010d-az0f6pa-i514400-16gb-512gb-intel-uhd-win-11-den/) | 22.945.000đ
+- [Máy Bộ MSI Mini CUBI NUC 1M_936-B0B111-411 (Intel Core 5 120U/ 36 tháng)](may-tinh-de-ban-pc-server/may-bo-msi-mini-cubi-nuc-1m936b0b111411/) | 10.479.000đ
+- [PC Mini GIGABYTE BRIX GB-BRU7-255H_6BXARH7SWMR (Intel Core Ultra 7 255H, 96GB, VESA, NoOS)](may-tinh-de-ban-pc-server/pc-mini-gigabyte-brix-gbbru7255h6bxarh7swmr/) | 16.790.000đ
+- [PC Mini GIGABYTE BRIX GB-BRU5-225H_6BXARH5SWMR (Intel Core Ultra 5 225H, USB4, HDMI 2.1, VESA, NoOS)](may-tinh-de-ban-pc-server/pc-mini-gigabyte-brix-gbbru5225h6bxarh5swmr/) | 12.990.000đ
+- [PC Mini GIGABYTE BRIX GB-BTIP-N250_6BXTWN2HWMR (Intel Processor N250, DDR5 4800MHz, VESA, NoOS)](may-tinh-de-ban-pc-server/pc-mini-gigabyte-brix-gbbtipn2506bxtwn2hwmr/) | 5.890.000đ
+- [Máy bộ Dell Tower ECT1250 71092470 (i3-14100, 8GB DDR5, 512GB, Windows 11 Home)](may-tinh-de-ban-pc-server/may-bo-dell-tower-ect1250-71092470/) | 18.300.000đ
+- [Máy tính để bàn LENOVO ThinkCentre neo 50s_12JH003CVA (Intel Core i7-13700, 16GB DDR4, 512GB SSD, Intel UHD Graphics 770, WiFi 6, Bluetooth 5.1, SFF)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s12jh003cva/) | 21.990.000đ
+- [Máy tính trạm Dell Precision 3680 Tower_42PT3680-14900RTX2000 (Intel Core i9-14900, 16GB DDR5 4400MHz, SSD 256GB + HDD 2TB)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3680-tower42pt368014900rtx2000/) | Liên Hệ
+- [Máy tính trạm Dell Precision 3680 Tower_T3680-14700-A400-NW (Intel Core i7-14700, 16GB DDR5, 256GB, 4TB, 3Y ProSupport)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3680-towert368014700a400nw/) | Liên Hệ
+- [Máy trạm HP Z1 Tower G9 7F0E3AV (i7 14700, Ram 16GB, SSD 512GB, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-z1-tower-g9-7f0e3av-i7-14700/) | 35.750.000đ
+- [PC Asus P500MV 03100U1200 (Core 3 100U, 8GB DDR5, 256GB SSD, 180W, No OS)](may-tinh-de-ban-pc-server/pc-asus-p500mv-03100u1200-core-3-100u-8gbddr5-256gb-ssd-180w-no-os/) | 18.500.000đ
+- [Máy trạm HP Z4 G5 Workstation Xeon W5-2445 57K36AV (Xeon W5-2445, 16GB DDR5, 512GB SSD PCIe Gen 4, NVIDIA A1000 8GB, Linux, 3Y WTY)](may-tinh-de-ban-pc-server/may-tram-hp-z4-g5-workstation-xeon-w52445-57k36av-xeon-w52445/) | 93.500.000đ
+- [Máy trạm HP Z4 G5 Tower Workstation 57K36AV (Intel Xeon W3-2423, 16GB DDR5 4800, 512GB SSD PCIe Gen4, 1125W PSU)](may-tinh-de-ban-pc-server/may-tram-hp-z4-g5-tower-workstation-57k36av-intel-xeon-w32423/) | 72.990.000đ
+- [Máy trạm HP Z4 G4 Workstation 4ZK76AV (Intel Core i9 10900X, 32GB RAM, 1TB SSD M.2, Intel X299, Windows 10 Pro)](may-tinh-de-ban-pc-server/may-tram-hp-z4-g4-workstation-4zk76av/) | 55.900.000đ
+- [Máy trạm HP Z2 Tower G9 Workstation 4N3U8AV (i7-14700, 8GB RAM, 256GB SSD, Intel Graphics, Linux, PSU 500W, Keyboard & Mouse, 3Y Warranty)](may-tinh-de-ban-pc-server/may-tram-hp-z2-tower-g9-workstation-4n3u8av-i714700/) | 32.990.000đ
+- [Máy trạm HP Z2 SFF G9 Workstation 855C0PA (Intel Core i5-12500, 8GB DDR5, 512GB SSD, Windows 11 Pro, KB Mouse)](may-tinh-de-ban-pc-server/may-tram-hp-z2-sff-g9-workstation-855c0pa/) | 28.990.000đ
+- [Máy trạm HP Z1 Toewer G1i Workstation AM5U3AV (Ultra 9 285, 5.60GHz, 65W CPU, 16GB DDR5, 1TB SSD, Windows 11 Home, 3Y Warranty)](may-tinh-de-ban-pc-server/may-tram-hp-z1-toewer-g1i-workstation-am5u3av-ultra-9-285/) | 45.900.000đ
+- [Máy tính trạm HP Z2 G9 Tower Workstation 4N3U8AV (Core i5-14500, 16GB RAM, 256GB SSD, Intel Graphics, USB Keyboard & Mouse, HDMI Port, Linux,3Y WTY)](may-tinh-de-ban-pc-server/may-tinh-tram-hp-z2-g9-tower-workstation-4n3u8av-core-i514500-16gb-ram-256gb-ssd/) | 27.590.000đ
+- [Máy trạm Dell Precision 3680 Tower CTO Base (Intel Core i7-14700, 16GB, 512GB SSD, Nvidia RTX A400 4GB GDDR6, 500W, KB+M, Ubuntu, 36M Pro+KYHD)](may-tinh-de-ban-pc-server/may-tram-dell-precision-3680-tower-cto-base/) | Liên Hệ
+- [Máy trạm HP Z1 Toewer G1i Workstation AM5U3AV (Intel Core Ultra 7-265, 16GB DDR5-4800, 1TB NVMe SSD, Intel UHD Graphics)](may-tinh-de-ban-pc-server/may-tram-hp-z1-toewer-g1i-workstation-am5u3av/) | 54.990.000đ
+- [Máy trạm HP Z1 Tower G9 Workstation 7F0E3AV (i9-14900 5.4GHz, 16GB DDR5 4800, 512GB, Tower, PSU 550W, FreeDOS, 3Y Warranty)](may-tinh-de-ban-pc-server/may-tram-hp-z1-tower-g9-workstation-7f0e3av-i914900/) | 42.490.000đ
+- [Máy trạm HP Z1 Tower G9 Workstation 7F0E3AV (Intel Core i9-13900, 16GB DDR5, 512GB SSD NVMe, Intel UHD 770)](may-tinh-de-ban-pc-server/may-tram-may-tram-hp-z1-tower-g9-workstation-7f0e3av/) | 42.990.000đ
+- [Máy tính để bàn HP EliteDesk 8 SFF G1i BK5N7PT (Intel Core Ultra 7 265 vPro, 16GB DDR5-5600, 512GB PCIe NVMe SSD, Windows 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-8-sff-g1i-bk5n7pt/) | 36.990.000đ
+- [Máy tính để bàn HP EliteDesk 805 G9 B16M1PT (AMD Ryzen 7 8700G, 16GB DDR5, SSD 512GB NVMe, Radeon 780M, Windows 11 Pro, SFF)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-805-g9-b16m1pt/) | 26.490.000đ
+- [Máy tính để bàn HP EliteDesk 805 G9 B16LYPT (AMD Ryzen™ 5 8600G, 16GB DDR5-5600, SSD 512GB NVMe, Radeon 760M, Windows 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-805-g9-b16lypt/) | 23.990.000đ
+- [Máy tính để bàn HP EliteDesk SFF 600 G9 B25LNPT (Intel Core i5-13500, RAM 8GB DDR5-4800, SSD 512GB, Windows 11 Pro, WiFi 6E)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-sff-600-g9-b25lnpt/) | 20.190.000đ
+- [Máy tính để bàn HP EliteDesk Tower 600 G9 8U8T0PA (Core i7-13700, RAM 8GB DDR5-4800, SSD 512GB NVMe, Windows 11 Home, Tower)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-tower-600-g9-8u8t0pa/) | 25.790.000đ
+- [Máy tính để bàn HP EliteDesk Tower 600 G9 8U8S9PA (Core i5 13500, RAM 8GB DDR5 4800, SSD 512GB NVMe, WiFi 6E, Bluetooth 5.3, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-tower-600-g9/) | 19.490.000đ
+- [Máy tính HP EliteDesk Mini 800 G9 9H090PT (Intel Core i7-13700, 8GB DDR5, 512GB NVMe SSD, WiFi 6, Bluetooth 5.2, Windows 11 Home SL)](may-tinh-de-ban-pc-server/may-tinh-hp-elitedesk-mini-800-g9-9h090pt/) | 22.990.000đ
+- [Máy tính để bàn HP Pro Mini 400 G9 C46D9AT (Intel Core i5-14500T, 8GB DDR5-4800, 512GB SSD NVMe, WiFi 6, Bluetooth 5.3, Windows 11 Home SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-mini-400-g9-c46d9at/) | 18.990.000đ
+- [Máy tính để bàn HP Pro Mini 400 G9 AZ8Q5PT (Intel Core i3-13100T, 8GB DDR4, 256GB SSD NVMe, WiFi 6, Bluetooth, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-mini-400-g9-az8q5pt-intel-core-i313100t-8gb-ddr4-256gb-ssd-nvme-wifi-6-bluetooth-windows-11-home/) | 15.990.000đ
+- [Máy tính để bàn HP Pro Mini 400 G9 9H1U7PT (Intel Core i5-13500T, 8GB DDR4, 512GB, WiFi 6 Bluetooth 5.2, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-mini-400-g9-9h1u7pt/) | 17.990.000đ
+- [Máy tính để bàn HP Pro SFF 400 G9 CS5L9AT (Intel Core i5-14500, 16GB, 512GB, WiFi 6 + Bluetooth 5.3, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-sff-400-g9-cs5l9at/) | 23.500.000đ
+- [Gigabyte Aorus Prime 3 AP3A5N6T-5103 (Ryzen 5 9500F, RTX 5060Ti 16GB, RAM 32GB DDR5, SSD 1TB Gen4)](may-tinh-de-ban-pc-server/gigabyte-aorus-prime-3-ap3a5n6t5103/) | 54.900.000đ
+- [Gigabyte AI Top 500 TRX50 (RTX 5090, 768GB DDR5 R-DIMM, Gen4 SSD 2TB + 1TB, TRX50 Chipset, AORUS 360 AIO)](may-tinh-de-ban-pc-server/gigabyte-ai-top-500-trx50/) | 602.600.000đ
+- [PC Gigabyte AI Top 100 Z890 AT1I9N9-0001 (Intel Core Ultra 9 285K, RTX 5090, 128GB DDR5, SSD Gen4 2TB + 320GB)](may-tinh-de-ban-pc-server/pc-gigabyte-ai-top-100-z890-at1i9n90001/) | Liên Hệ
+- [Máy tính để bàn HP Pro Tower 400 G9 AZ6E9PT (i5-14500, 16GB DDR5, 512GB, WiFi 6, Bluetooth 5.3, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-400-g9-az6e9pt/) | 20.700.000đ
+- [Máy tính để bàn HP 280 Pro G9 SFF B91YKAT (Intel Core i7-13700, 16GB, 512GB, Intel UHD 770, WiFi 6, Bluetooth 5.3, Windows 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-b91ykat/) | Liên Hệ
+- [Máy tính để bàn HP 280 Pro G9 SFF B91YJAT (i5-13500, 16GB DDR4, 512GB, Intel UHD 770, WiFi 6, Bluetooth 5.3, SFF)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-b91yjat/) | Liên Hệ
+- [Máy tính để bàn HP 280 Pro G9 SFF AY2F5PT (Intel Core i3-14100, 8GB DDR4, SSD 256GB PCIe NVMe, WiFi 6 + Bluetooth 5.3, Windows 11 Home SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-ay2f5pt/) | 13.690.000đ
+- [Máy tính để bàn HP OmniDesk M02-0031d C16DNPA (Core i7-14700, 32GB DDR5, SSD 512GB NVMe, Intel UHD Graphics, WiFi 6 Bluetooth 5.4, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-omnidesk-m020031d-c16dnpa/) | 25.900.000đ
+- [Máy tính để bàn HP OmniDesk M02-0032d C16DPPA (Core i5 14400, 32GB DDR5 4800, SSD 512GB NVMe, Intel UHD Graphics, WiFi 6 + Bluetooth 5.4, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-omnidesk-m020032d-c16dppa/) | 21.950.000đ
+- [Máy tính để bàn HP OmniDesk M02-0022d C16DZPA (Intel Core i5-14400, 16GB DDR5, SSD 512GB NVMe, WiFi 6, Bluetooth 5.4, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-omnidesk-m020022d-c16dzpa/) | 20.080.000đ
+- [Máy tính để bàn HP Elite SFF 600 G9 B25LRPT (Intel Core i5-13500, 16GB, 512GB, Intel UHD Graphics 770, Wi-Fi, Bluetooth 5.3 | Keyboard & Mouse, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elite-sff-600-g9-b25lrpt/) | 26.730.000đ
+- [Máy tính để bàn Mini PC MSI CUBI NUC 1M-293XVN 9S6-B0B111-293 (CORE 5-120U, 8GB DDR5, 500GB SSD, NonOS, WF/BT, KB &M, 3Y, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-mini-pc-msi-cubi-nuc-1m293xvn-9s6b0b111293/) | 14.300.000đ
+- [Máy tính để bàn Mini PC MSI NUC 9S6-B0B111-087 (Intel Core 5 120U, 16GB, 512GB, Win11 Home, WF/BT, 3Y, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-mini-pc-msi-nuc-9s6b0b111087/) | 16.390.000đ
+- [Máy tính để bàn MSI Mini PC Cubi 5 12M 412BVN 936-B0A811-412 (i5-1235U, 2 khe DDR4, 1 x M.2 SSD, 1 x 2.5 inhc HDD / SSD, 65W, NoOS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-msi-mini-pc-cubi-5-12m-412bvn-936b0a811412/) | 9.890.000đ
+- [Máy tính để bàn MSI Mini PC Cubi 5 12M 080VN B51235U8GS51X11PA (i5-1235U, 8GB DDR4, 512GB SSD, Intel UHD Graphics, Windows 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-msi-mini-pc-cubi-5-12m-080vn-b51235u8gs51x11pa/) | 18.690.000đ
+- [Máy tính để bàn mini PC MSI Cubi NUC 9S6-B0B111-088 (Core 3 100U, 8GB DDR5, 256GB SSD, Win11 Home, WF/BT, 3Y, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-mini-pc-msi-cubi-nuc-9s6b0b111088/) | 12.950.000đ
+- [Máy tính HP ProStudio 4 G1i 24 AIO C3UC2PT (Intel Core Ultra 5-225T, 8GB DDR5, 512GB, 23.8, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-hp-prostudio-4-g1i-24-aio-c3uc2pt/) | 27.990.000đ
+- [Máy tính HP ProOne 440 G9 AIO AZ6V9PT (Intel Core i3-14100T, 8GB DDR5, 256GB, 23.8 inch, WiFi 6E, Bluetooth 5.3)](may-tinh-de-ban-pc-server/may-tinh-hp-proone-440-g9-aio-az6v9pt/) | 18.480.000đ
+- [Máy tính HP ProOne 440 G9 AIO 8W8K9PA (Core i3, 8GB, 256GB, 23.8 inch, WiFi 6E, Bluetooth 5.3, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-hp-proone-440-g9-aio-8w8k9pa/) | Liên Hệ
+- [Máy trạm Dell Precision 5860 Tower 42DWS-5860W301 (Xeon W3-2423, RAM 16GB, SSD 512SSD, A1000 8GB, Windows 11 Pro, 3Y)](may-tinh-de-ban-pc-server/may-tram-dell-precision-5860-tower-42dws5860w301/) | 75.500.000đ
+- [Máy trạm Workstation Dell Precision T3680 T3680-14900-A1000 (I9 14900, 32GB, 256GB SSD + 4TB HDD, DVDRW, Nvidia RTX A1000 8GB, NoOS, 3Y)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-t3680-t368014900a1000/) | 68.850.000đ
+- [Máy trạm Dell Precision 3680 Tower T3680-14900-32256U (i9-14900,16GB,256GB SSD, 1TB SSD, NVIDIA T400 4GB GDDR6, Linux)](may-tinh-de-ban-pc-server/may-tram-dell-precision-3680-tower-t36801490032256u/) | Liên Hệ
+- [Máy trạm Dell Precision 3680 Tower T3680-14700-A1000 (i7 14700, Ram 16GB, SSD 512GB, VGA A1000, Ubuntu, 3Y)](may-tinh-de-ban-pc-server/may-tram-dell-precision-3680-tower-t368014700a1000/) | Liên Hệ
+- [Máy tính trạm Dell Precision 3680 Tower 71071484 (i9-14900, 32GB, 256GB SSD, 2TB HDD, KB/ M, PSU 500W, Ubuntu, 3Y WTY)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3680-tower-71071484/) | Liên Hệ
+- [Máy trạm Dell Precision 3680 Tower 71076126 (i9-14900, 16GB RAM, SSD 256GB, HDD 2TB, 500W, 3Y)](may-tinh-de-ban-pc-server/may-tram-dell-precision-3680-tower-71076126/) | Liên Hệ
+- [Máy tính trạm Workstation Dell Precision 3680 Tower 71083876 (i7-14700, 16GB, 512GB, Intel Graphics, KB/ M, 500W PSU, Ubuntu, 3Y WTY)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-precision-3680-tower-71083876/) | Liên Hệ
+- [Máy tính trạm Workstation Dell Precision 3680 Tower 42DWS-3680I701 (i7-14700, 16GB DDR5, 256GB SSD, 2TB HDD, 300W, Ubuntu, 3Yrs & KYHD)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-precision-3680-tower-42dws3680i701/) | Liên Hệ
+- [Máy tính trạm Workstation Dell Precision 3680 Tower 42DWS-3680I501 (i5 14600, 8GB DDR5, 256GB SSD, 2TB HDD, 300W, Keyboard KB216, Mouse MS116, Ubuntu, 3Yrs & KYHD)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-precision-3680-tower-42dws3680i501/) | Liên Hệ
+- [Máy tính trạm DELL Precision 3460 SFF 42PT3460DW1 (i9-12900, 8GB, 1TB HDD, Nvidia T600 4GB, Windows 10 Pro)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3460-sff-42pt3460dw1/) | 35.750.000đ
+- [Máy tính để bàn Dell Pro Slim QCS1250 71076104 (i3-14100, 8GB, 512GB, Windows 11 Home, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-slim-qcs1250-71076104/) | 17.850.000đ
+- [Máy tính để bàn Dell OptiPlex Tower 7020 M7020-14500-08512W (i5 14500 vPro, 8GB, 512GB, No DVD_RW, Wifi + Bluetooth, Win 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020-tower-m70201450008512w/) | 18.399.000đ
+- [Máy tính để bàn Dell Tower ECT1250 42TOWEULTRA-01 (Ultra 7-265, 16GB, 1TB, Intel Graphic, Mouse MS116/ Keyboard KB216, Wifi, Bluetooth, Windows 11, 1Yrs)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-tower-ect1250-42toweultra01/) | Liên Hệ
+- [Máy tính để bàn Dell Slim ECS1250 71066642 (i7-14700, 16GB, 512GB, Intel Graphics, ax+BT, KB, M, Win 11 Home, 1Y WTY)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-slim-ecs1250-71066642/) | 33.290.000đ
+- [Máy tính để bàn Dell Slim ECS1250 DS-14400-16-512G (Core i5-14400, 16GB, 512GB, Non DVD, Chuột, Bàn phím, Win 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-slim-ecs1250-ds1440016512g/) | 28.600.000đ
+- [Máy tính để bàn Dell Slim ECS1250 71066639 (Ultra 5 225, 16GB DDR5, 512GB SSD, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-slim-ecs1250-71066639/) | Liên Hệ
+- [Máy tính để bàn HP ProOne 240 G10 AIO AY2G4PT (Intel Core Ultra 5 125U,  8GB, 512GB, 23.8 inch, WiFi 6, Bluetooth 5.3, Camera 5MP)](may-tinh-de-ban-pc-server/may-tinh-hp-proone-240-g10-aio-ay2g4pt/) | 21.490.000đ
+- [Máy tính để bàn Dell Optilex 7020MT M7020-12700-08512W (i7-12700, RAM 8GB, SSD 512GB, Windows 11 Home, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optilex-7020mt-m70201270008512w/) | 21.490.000đ
+- [Máy tính để bàn Dell Optiplex 7020 SFF S7020-14500-16512U3 (I5-14500 Vpro, 16GB DDR5, 512GB SSD, KEY + MOUSE, UBUNTU, 3Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020-sff-s70201450016512u3/) | Liên Hệ
+- [Máy tính để bàn Dell OptiPlex 7020 SFF S7020-14500-16512W (i5-14500, 16GB DDR5, 512GB SSD, KB_M, 180W, Win11Home, 1Yr)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dong-bo-dell-optiplex-7020-sff-s70201450016512w/) | Liên Hệ
+- [Máy tính để bàn Dell OptiPlex SFF Plus 7020 S7020-14500-8512U (Intel Core i5-14500 vPro, 8GB DDR5, 512G SSD, No DVD_RW, Ubuntu, KYHD)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-sff-plus-7020-s7020-14500-8512u/) | 21.500.000đ
+- [Máy tính trạm Dell Precision 7960 Tower (Xeon W5-3423, 1 x 32GB DDR5, 512GB SSD, 2TB HDD, PSU 1400W, NO Graphics, Windows 11, 3year)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-7960-tower-xeon-w53423/) | 138.350.000đ
+- [Máy tính để bàn Dell Pro Slim Essential QVS1260 QVS1260-14400-16512W (i5-14400, 16GB DDR5, 512GB SSD,  No DVD, 180W Supply, Windows 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-slim-essential-qvs1260-qvs12601440016512w/) | 19.090.000đ
+- [Máy tính để bàn Dell Pro Slim Essential QVS1260 QVS1260-14400-16512U (i5-14400, 16GB DDR5, 512GB SSD,  No DVD, 180W Supply, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-slim-essential-qvs1260-qvs12601440016512u/) | 20.890.000đ
+- [Máy tính để bàn Dell Pro Slim Essential QVS1260 QVS1260-14400-08512W (i5-14400, 8GB DDR5, 512GB SSD,  No DVD, 180W Supply, Windows 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-slim-essential-qvs1260-qvs12601440008512w/) | 18.880.000đ
+- [Máy tính để bàn Dell Pro Slim Essential QVS1260 QVS1260-14400-08512U (i5-14400, 8GB DDR5, 512GB SSD,  No DVD, 180W Supply, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-slim-essential-qvs1260-qvs12601440008512u/) | 21.990.000đ
+- [Máy tính để bàn Dell Pro Tower Essential QVT1260-14100-08512U (i3-14100, 8GB, 512GB, No DVD_RW/K/M, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-tower-essential-qvt12601410008512u/) | 17.900.000đ
+- [Máy tính để bàn Dell Pro Tower Plus QBT1250 (Ultra 7 265 vPro, 16GB, 512GB, WiFi, Bluetooth, Keyboard KB216, Mouse MS116, Windows 11 Home, 3Yrs)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-tower-plus-qbt1250-ultra-7-265-vpro/) | 42.449.000đ
+- [Máy tính để bàn Dell Pro Tower Plus QBT1250 (Core Ultra 5 235, 16GB, 512GB, No Wifie, Keyboard KB216, Mouse MS116, Windows 11 Home, ProSupport 3Yrs & KYHD)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-tower-plus-qbt1250-core-ultra-5-235/) | 26.989.000đ
+- [Máy tính để bàn Dell Pro Tower QCT1250 42PROI5QCT1250 (i5-14500, 8GB, 512GB, Intel Graphics, KB, M, KYHD, Win 11 Home, ProSupport 2Yrs & KYHD)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-tower-qct1250-42proI5qct1250/) | 18.290.000đ
+- [Máy tính để bàn Dell Tower ECT1250 (Intel Core i7 14700, 16GB DDR5, 1TB SSD, Mouse MS116, Keyboard KB216, Wifi, Bluetooth, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-tower-ect1250-intel-core-i7-14700/) | 33.000.000đ
+- [Máy tính để bàn Dell Tower ECT1250 71069157 (i3-14100, 8GB, 512GB, Intel UHD Graphics 730, Win 11 Home, 1Y WTY)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-tower-ect1250-71069157/) | 16.100.000đ
+- [Máy tính để bàn HP S01-pF4010d AZ0F6PA (i5-14400, 8GB, 512GB, Intel UHD, Win 11, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-s01pf4010d-az0f6pa/) | 21.300.000đ
+- [Máy tính để bàn Dell Optilex 7020SFF Plus SP7020-14500-8512W-3Y (i5-14500, 8GB, 512GB, Windows 11 Home, 260W, 3Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optilex-7020sff-plus-sp7020145008512w3y/) | Liên Hệ
+- [Máy Tính để bàn Lenovo ThinkCentre Neo 50s Gen 5 12XD002EVA ( i3-14100, Ram 16GB, 512GB SSD, Intel UHD Graphics 730, 1Y, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-gen-5-12xd002eva/) | Liên Hệ
+- [Máy tính để bàn Dell Pro Tower QCT1250-71076109 (Core i5-14500 vPro, 8GB, 512GB SSD, Intel Graphics, Win 11 Home, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-pro-tower-qct125071076109-core-i514500-vpro-8gb-512gb-ssd-intel-graphics-win-11-home/) | 28.990.000đ
+- [Máy Tính Để Bàn HP 280 Pro G9 PCI B91M4AT ( i7-13700, 8 GB RAM, SSD 512GB, Intel Graphics, Win 11 Home SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-pci-b91m4at/) | 19.890.000đ
+- [Máy Tính Để Bàn Lenovo ThinkCentre M70T Gen 4 12DL000KVA (i7-13700, 8GB DDR5, 512GB SSD, Intel UHD Graphics, NoOs)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-m70t-gen-4-12dl000kva/) | Liên Hệ
+- [Máy Tính Để Bàn Lenovo ThinkCentre Neo 50T Gen 5 12UB0005VA (Core i5-14400, 8GB DDR5, 256GB, NoOS, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen-5-12ub0005va/) | Liên Hệ
+- [Máy Tính Để Bàn Lenovo ThinkCentre Neo 50T Gen 5 12UB0023VA (Core i3-13100, 8GB DDR5, 512GB, NoOS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen-5-12ub0023va/) | Liên Hệ
+- [Máy Tính Để Bàn Lenovo ThinkCentre neo 30s Gen 5 13DG0000VA (Core I5-13420H, 8GB DDR5, 256GB, No OS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-30s-gen-5-13dg0000va/) | 14.100.000đ
+- [Máy Tính Để Bàn Lenovo ThinkCentre neo 30s Gen 5 13DG0001VA (Core I5-13420H, 8GB DDR5, 512GB, No OS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-30s-gen-5-13dg0001va/) | 16.490.000đ
+- [Máy tính để bàn HP Pavilion TP01 -4018d 8X3R4PA (Core i3-13100, 8GB, 256GB SSD, Win11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pavilion-tp014018d/) | 10.490.000đ
+- [PC HP Pro Mini 400 G9 - B6RV8AT (i5-12500T, 8GB RAM, 512GB SSD, Windows 11 Home, Wi-Fi 6, Bluetooth 5.2Đen)](may-tinh-de-ban-pc-server/pc-hp-pro-mini-400-g9-b6rv8at/) | Liên Hệ
+- [PC HP Omnidesk S03-0025d - C16E0PA (Core i5-14400, 16GB DDR5, SSD 512GB, Intel UHD, Wi-Fi 6, Windows 11 Home)](may-tinh-de-ban-pc-server/pc-hp-omnidesk-s030025d-c16e0pa/) | 18.500.000đ
+- [PC HP Pro SFF 280 G9 - 9H9C6PT (Intel Core i7-12700, RAM 8GB DDR4, SSD 256GB, Intel UHD Graphics 770, WiFi + Bluetooth, Win 11 Home)](may-tinh-de-ban-pc-server/pc-hp-pro-sff-280-g9-9h9c6pt/) | 16.990.000đ
+- [PC HP M01-F4013d - AZ0F2PA (Intel Core i5-14400, RAM 8GB DDR4, SSD 512GB, VGA UHD 770, Wi-Fi 6 + BT 5.3, Windows 11 Home)](may-tinh-de-ban-pc-server/pc-hp-m01f4013d-az0f2pa/) | 14.190.000đ
+- [Máy tính để bàn HP Pro Tower 400 G9 AZ6F3PT (Intel Core i7-14700, 16GB DDR5, 512GB SSD, UHD Graphics 770, Wi-Fi 6, Win 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-400-g9-az6f3pt/) | 22.199.000đ
+- [Máy tính để bàn Dell Tower ECT1250 42TOWE14700-01 (i7-14700, 16GB DDR5, 1TB SSD, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-tower-ect1250-42towe1470001/) | 29.990.000đ
+- [Máy tính để bàn HP OmniDesk M02-0020d C16DMPA (i7-14700,16GB RAM, 512GB SSD, Intel Graphics, Win11 Home 64,1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-omnidesk-m020020d-c16dmpa/) | 27.990.000đ
+- [Máy tính để bàn HP Pro SFF 400 G9 BL9Y3AT (i7-13700, Ram 16GB DDR4, 512GB SSD, Windows 11 Home, 1Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-sff-400-g9-bl9y3at-i713700-ram-16gb-ddr4-512gb-ssd-windows-11-home-1year/) | 24.750.000đ
+- [Máy tính để bàn HP Pro SFF 400 G9 BM0B8AT (i5-13500, Ram 8GB DDR4, 512GB SSD, Windows 11 Home, 1Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-sff-400-g9-bm0b8at/) | 18.089.000đ
+- [Máy tính để bàn HP M01-F3021d A29H9PA (i3-13100, 8GB RAM, 256GB SSD, Intel Graphics, Win11 Home 64, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-m01f3021d-a29h9pa/) | 10.290.000đ
+- [PC Dell Tower ECT1250 DT-14700-16-512G  (i7-14700, Ram 16GB DDR5, SSD 512GB, Wifi,  Win11 Home, 1Y)](may-tinh-de-ban-pc-server/pc-dell-tower-ect1250-dt1470016512g/) | 29.550.000đ
+- [Máy chủ PowerEdge T160 (3x3.5, Intel Xeon E-2414 2.6G, 16GB Ram, 2TB HDD/iDRAC9, Basic 16G, RAID S160, Powercord, BC5720DP 1GbE LOM, DVD-ROM EXT, PSU 300W, 3Years)](may-tinh-de-ban-pc-server/may-chu-poweredge-t160/) | Liên Hệ
+- [Máy tính để bàn Dell Slim ECS1250 (i5 14400, Ram 16GB DDR5, 1TB SSD, Wifi, Bluetooth/ Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-slim-ecs1250/) | Liên Hệ
+- [Máy tính trạm Dell Precision 5860 Tower/ Intel Xeon W3-2423 (2.1GHz/ 16GB DDR5/ 512GB SSD/ NVIDIA T1000/ 750W/ Keyboard KB216/ Mouse MS116/ Windows 11 Pro/ ProSupport 42M & KYHD)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-5860-tower-intel-xeon-w32423/) | 68.569.200đ
+- [Máy tính trạm Dell Precision 3680 Tower/ Intel core i9 14900 (2.0GHz / 16GB: 2 x 8GB DDR5/ 256GB SSD/ 2TB HDD/ Nvidia RTX 2000 Ada, 16GB/ 500W PSU/ Keyboard KB216/ Mouse MS116/ Ubuntu 22.04/ 3Y & KYHD)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3680-tower-intel-core-i9-14900/) | Liên Hệ
+- [Máy tính trạm Dell Precision 3660 Tower CTO BASE/ Intel Core i9-12900 (2.4GHz to 5.1GHz/ 2x8GB ram/ 256GB SSD/ 1TB HDD/ Nvidia RTX A2000 12GB, 12GB, 4 mDP/ Mouse/ Keyboard/Ubuntu/ 3Yrs)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3660-tower-cto-base-intel-core-i912900/) | Liên Hệ
+- [Máy tính trạm Dell Precision 3680 Tower/ Intel Core i7 14700 (2.1 GHz to 5.4 GHz/Ubuntu 22.04/16GB DDR5/ 256GB SSD/ 2TB SATA/ NVIDIA T400/ 300W/ Keyboard KB216/ Mouse MS116/ProSupport 42M & KYHD)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3680-tower-intel-core-i7-14700/) | Liên Hệ
+- [Máy tính trạm Dell Precision 3680 Tower/ Intel Core i5 14600 (2.7GHz/ 8GB DDR5/ 256GB SSD/ 2TB SATA/ NVIDIA T400 4GB/ 300W/ Keyboard KB216/ Mouse MS116/ Ubuntu 22.04/ ProSupport 3Yrs & KYHD)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3680-tower-intel-core-i5-14600/) | Liên Hệ
+- [Máy Chủ Dell Poweredge R660 - Intel Xeon Silver 4510 (intel xeon silver 4510 2.4 ghz, 32 gb ram, 1.2tb hdd sas, perc h755, idrac9 enterprise, dp 1gbe lom)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r660-intel-xeon-silver-4510/) | 100.688.400đ
+- [Máy Chủ Dell Poweredge R360 - Intel Xeon E-2434 (intel xeon e-2434 3.4 ghz, 16 gb udimm, 1.2tb hdd sas, perc h355, idrac9 enterprise, dp 1gbe lom, dvd-rom, psu 600w)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r360-intel-xeon-e2434/) | 55.101.600đ
+- [Máy Chủ Dell Poweredge R260 - Intel Xeon E-2434 (intel xeon e-2434 3.4 ghz, 16 gb udimm, 2tb hdd sata, embedded sata, idrac9 basic, psu 450w, dvdram ext, 4yr prosupport)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r260-intel-xeon-e2434/) | 50.220.000đ
+- [Máy Chủ Dell PowerEdge T560 - Intel Xeon Silver 4510 (intel xeon silver 4510 2.4 ghz, 16 gb ram, 2tb hdd, perc h755, idrac9 enterprise, hp psu 1100w, dvdrw, 3yr prosupport)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-t560-intel-xeon-silver-4510/) | 114.793.200đ
+- [Máy Chủ Dell PowerEdge T360 - Intel Xeon E-2436 (intel xeon e-2436, 16 gb ram, 2tb hdd sata, perc h755, idrac9 enterprise, dvdrw, single power supply 600w)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-t360-intel-xeon-e2436/) | 65.080.800đ
+- [Máy Chủ Dell PowerEdge T160 (Intel Xeon E-2414 2.6 GHZ, 16 GB Ram, 2TB HĐ, Idrac9 Basic, PERC H755, Single Power Supply 300w)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-t160-intel-xeon-e2414-intel-xeon-e2414-26-ghz-16-gb-ram-2tb-hdd-idrac9-basic-perc-h755-single-power-supply-300w/) | 62.990.000đ
+- [Máy Chủ Dell PowerEdge T160 (Intel Xeon E-2414 2.6 GHZ, 16 GB Ram, 2TB HDD, Idrac9 Basic)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-t160--intel-xeon-e2414/) | 41.990.000đ
+- [HPE ProLiant DL380 Gen11 - P49145-B21 Standard Heat Sink Kit](may-tinh-de-ban-pc-server/hpe-proliant-dl380-gen11-p49145b21-standard-heat-sink-kit/) | 1.620.000đ
+- [Máy chủ HPE ProLiant DL380 Gen11 12LFF NC CTO SVR - P52533-B21 (intel xeon-s 4510, 32gb ram, mr416i-o, 1g 4p base-t, 800w ps, rail kit)](may-tinh-de-ban-pc-server/may-chu-hpe-proliant-dl380-gen11-12lff-nc-cto-svr-p52533b21/) | 117.158.400đ
+- [Máy chủ HPE ProLiant DL380 Gen11 8LFF NC CTO SVR - P52532-B21 (intel xeon-s 4510, 32gb ram, mr408i-o, 1g 4p base-t, 800w ps, rail kit)](may-tinh-de-ban-pc-server/may-chu-hpe-proliant-dl380-gen11-8lff-nc-cto-svr-p52532b21/) | Liên Hệ
+- [Máy chủ HPE ProLiant DL360 Gen11 8SFF NC CTO SVR - P52499-B21 (intel xeon-s 4510, 32gb ram, mr408i-o, 1g 4p base-t, 800w ps, rail kit)](may-tinh-de-ban-pc-server/may-chu-hpe-proliant-dl360-gen11-8sff-nc-cto-svr-p52499b21/) | 105.796.800đ
+- [Máy Tính Lenovo ThinkCentre NEO 50s SFF 12XD002DVA (i3-14100, 8GB, 512GB, Intel UHD 730)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-sff-gen-5-12xd002dva/) | 10.700.000đ
+- [Máy tính để bàn HP ProOne 240 G10 AIO - AY2G7PT (core u7-155u, 16gb ram, 512gb ssd, 23.8 fhd ips, wifi, bluetooth, bàn phím chuột không dây, win11sl, đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-240-g10-aio-ay2g7pt/) | Liên Hệ
+- [Máy tính để bàn HP Elite Tower 600 G9 9H098PT (i7-13700, Ram 16GB DDR5, 512GB SSD, Win 11 Home, 3Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elite-tower-600-g9-9h098pt/) | 22.190.000đ
+- [Máy tính để bàn HP Pro Tower 400 G9 BG8Q3AT (i5-13500, 16GB RAM, 512GB SSD, Win 11 SL, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-400-g9-bg8q3at/) | 17.885.000đ
+- [Máy tính để bàn HP Pro Tower 280 G9 B91LWAT (i5-13500, 8GB RAM, 512GB SSD, Intel Graphics, Win 11 Home 64, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-b91lwat/) | 20.500.000đ
+- [Máy tính để bàn HP Pro Tower 280 G9 9H1R9PT (i5-13500, 8GB RAM, 256GB SSD, Intel Graphics, Win 11 Home 64, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-9h1r9pt/) | 13.490.000đ
+- [Máy Tính Bàn HP Pro Tower 400 G9 B6RW3AT (i5-12500, 8GB RAM, 512GB SSD, Win 11 SL, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-400-g9-b6rw3at/) | 17.200.000đ
+- [Máy tính để bàn HP Pro Tower 280 G9 AM3N9AT (i5-12500, 8GB RAM, 512GB SSD, Intel Graphics, Win 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-am3n9at/) | Liên Hệ
+- [Máy tính để bàn HP Pro Tower 280 G9 - AM3P2AT (Core i5-12500, 8GB RAM, 256GB SSD, Intel Graphics, WiFi ax+BT, USB KB+Mouse, Win 11 Home 64, 1Y WTY)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-am3p2at/) | Liên Hệ
+- [Máy tính để bàn HP 280 Pro G9 SFF - AY2F6PT (Core i3-14100, 4C/8T, 3.5GHz, 8GB DDR5, 512GB SSD, Intel Graphics, WiFi ax+BT, Win 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-ay2f6pt/) | 12.540.000đ
+- [Máy tính để bàn HP Pro Tower 400 G9 BG8P9AT (i3-13100, 8GB RAM, 256GB SSD, Win 11 SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-400-g9-bg8p9at/) | 12.690.000đ
+- [Máy tính để bàn HP 280 Pro G9 SFF B6QS7AT (i3-12100, 8GB RAM, 256GB SSD, Intel Graphics, Win 11 Home 64-bit)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-b6qs7at/) | 11.390.000đ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 PCI AM3N7AT (i3-12100, 8GB RAM, 256GB SSD, Win 11 Home, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-pci-am3n7at/) | 10.490.000đ
+- [Máy tính để bàn HP S01-pF2035d 6L6W5PA (Intel G7400, 8GB DDR4, 256GB SSD, Win 11 SL, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-s01pf2035d-6l6w5pa/) | 8.390.000đ
+- [Máy tính để bàn Dell Slim ECS1250 71066641 (i5-14400, Ram 8GB, 512GB SSD, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-slim-ecs1250-71066641/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Optiplex 7020 SFF Plus (i5-14500 vPro, 8GB DDR5, 512GB SSD, UHD Graphics, Ubuntu, SP7020-14500-8512U-3Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020-sff-plus-sp7020145008512u3y/) | Liên Hệ
+- [Máy tính để bàn Dell Inspiron 3030T 71047524 (i3-14100, 8GB, 512GB SSD, UHD Graphics 730, Win 11 Home, 1 Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030t--71047524/) | Liên Hệ
+- [Máy tính để bàn Dell OptiPlex 7020 SFF 71050730 (i3-12100, 8GB, 512GB SSD, UHD Graphics 730, Win 11 Home, USB Keyboard & Mouse, 01 Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020-sff/) | Liên Hệ
+- [Máy tính để bàn Dell Optiplex 7020MT - M7020-12100-08512U (Core i3-12100, 8GB DDR5, SSD 512GB M.2 NVMe, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020mt-m70201210008512u/) | 12.690.000đ
+- [Máy tính để bàn HP ProOne 440 G9 AIO- 9H0B7PT (i5-13500T, 16GB DDR4, 512GB SSD, Màn hình 23.8)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-440-g9-aio-9h0b7pt/) | 23.004.000đ
+- [Máy tính để bàn HP 280 Pro G9 SFF- 72K95PA (i7-12700, 8GB DDR4, 512GB SSD, Wi-Fi/Bluetooth, KB/M, Windows 11 SL, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-72k95pa/) | 16.740.000đ
+- [Máy tính để bàn HP 280 Pro G5 SFF- 60H32PA (i7-10700 (8×2.9GHz), 8GB DDR4, 256GB SSD, Wi-Fi/Bluetooth, KB/M, Đen, Windows 11 SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g5-sff/) | Liên Hệ
+- [Máy tính để bàn HP 280 Pro G9 SFF- AY2G2PT (i7-14700, 8GB, 512GB SSD, Wi-Fi/Bluetooth, KB/M, Windows 11 SL, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff/) | 20.628.000đ
+- [Máy tính để bàn HP Elite Mini 800 G9- 8C2S5PA (i7-12700, 8GB DDR5 4800, 512GB SSD, Wireless Mouse & Keyboard, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elite-mini-800-g9-8c2s5pa/) | 19.008.000đ
+- [Máy tính để bàn HP ProDesk 400 G7 MT- 81S97PA (i5-10500, 8GB DDR4, 512GB SSD, Wi-Fi/Bluetooth, KB/M, Windows 11 SL, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-400-g7-mt-81s97pa/) | 11.556.000đ
+- [Máy tính để bàn HP Elite Mini 800 G9 - 73D24PA (Intel Core i5 12500/ 8GB DDR5 4800/ SSD 512GB/ USB Mousse & Keyboard/ W11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elite-mini-800-g9-73d24pa/) | 18.792.000đ
+- [Máy tính để bàn HP Pro Mini 260 G9 - 8U8T8PA (i5-1335U, 12GB (8+4GB) DDR4 3200, 256GB SSD, USB Mouse & Keyboard, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-mini-260-g9-8u8t8pa/) | Liên Hệ
+- [PC HP Pro Tower 400 G9 - 9E569PT (i3-12100, 8G, 256GSSD/ WL/ BT/ KB/ M, W11SL, đen)](may-tinh-de-ban-pc-server/pc-hp-pro-tower-400-g9-9e569pt/) | 10.476.000đ
+- [Máy tính để bàn HP Pro Mini 400 G9 – 73D16PA (i3-12100T, 8GB (2×4GB) DDR4 3200, 256GB SSD, USB Mouse & Keyboard, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-mini-400-g9-73d16pa-i312100t-8gb-24gb-ddr4-3200-256gb-ssd-usb-mouse-keyboard-windows-11-home/) | 9.612.000đ
+- [Máy tính để bàn HP 280 Pro G9 SFF - 9H1S3PT  (i3-13100 (4×3.4GHz), 8GB, 256GB SSD, WL/BT/KB/M, Windows 11 SL, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-9h1s3pt/) | Liên Hệ
+- [Máy tính để bàn HP Pro Mini 400 G9 - Z8Q5PT ( Intel Core i3 14100T/ 8GB DDR5 4800/ SSD 256GB/ W11H)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-mini-400-g9-z8q5pt/) | 12.636.000đ
+- [Máy tính để bàn HP Pro Mini 260 G9 9H092PT (i3-1315U, Ram 12GB, SSD 256GB, W11H)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-mini-260-g9-9h092pt/) | Liên Hệ
+- [PC AIO Lenovo ThinkCentre neo 50a 27 Gen 5 12SA001HVA (i7-13620H, 16GB, 512GB, 27 inch FHD, Intel UHD, NoOS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-all-in-one-lenovo-thinkcentre-neo-50a-27-gen-5-12sa001hva/) | 20.500.000đ
+- [Máy tính để bàn All in one Lenovo ThinkCentre neo 50a 24 Gen5 12SC0025VA (Intel Core i5-13420H, 16GB, 512GB, 23.8 inch FHD, NoOS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-all-in-one-lenovo-thinkcentre-neo-50a-24-gen5-12sc0025va/) | 17.500.000đ
+- [Máy tính để bàn Lenovo ThinkCentre Neo 50s Gen 5 12XD002FVA (i5-14400, DDR5 16GB, 512GB SSD, Intel UHD Graphics 730, KB - M, NoOS, 1Y, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-gen-5-12xd002fva/) | 14.940.000đ
+- [Máy tính để bàn Lenovo ThinkCentre Neo 50S G5 12XD002GVA (I5 14400, 8GB, 512GB SSD, Wifi + BT, Key, Mouse, NoOS, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-g5-12xd002gva/) | 14.190.000đ
+- [Máy tính để bàn Lenovo ThinkCentre Neo 50T Gen 5 12UB0022VA (I5 13400, 8GB, 512GB SSD, Wifi + BT, NoOS, Key, Mouse, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen-5-12ub0022va/) | 14.890.000đ
+- [Máy tính để bàn Lenovo ThinkCentre Neo 50s Gen 5 12XF001UVA (Intel Core i5-13400, 8GB, 256GB, Intel UHD 730, NoOS, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-gen-5-12xf001uva/) | 16.550.000đ
+- [Máy tính để bàn Lenovo ThinkCentre Neo 50s Gen 5 12XF001SVA (i3-13100, 8GB DDR5, SSD 512Gb, Intel® UHD Graphics 730, WL, BT, KB, M ,NoOS, 1Y, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-gen-5-12xf001sva/) | 11.980.000đ
+- [Máy tính để bàn Lenovo ThinkCentre Neo 50T Gen 5 12UB0001VA (Intel Core i3-14100, 8GB, 512GB, Intel UHD 730, NoOS, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen-5-12ub0001va/) | Liên Hệ
+- [Bộ Mini PC Asus NUC 14 PRO Tall RNUC14RVHI3 (i3- 100U, 2xNVMe, SATA, 2x HDMI 2.1 ,2x DP 1.4a, VESA MOUNT)](may-tinh-de-ban-pc-server/bo-mini-pc-asus-nuc-14-pro-tall-rnuc14rvhi3-i3-100u-2xnvme-sata-2x-hdmi-21-2x-dp-14a-vesa-mount/) | 10.890.000đ
+- [Máy tính để bàn Dell Inspiron 3030T MTI71035W1-16G-1T (Core i7-14700F, 16Gb DDR5, 1TB SSD, VGA RTX 3050,Wifi 6 - BT 5.2, KB_M, Windows 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030t-mti71035w116g1t/) | 35.890.000đ
+- [Máy tính để bàn Dell Inspiron 3030T MTI71027W1-16G-512G (Core i7-14700, 16Gb DDR5, 512GB SSD, Wifi 6 - BT 5.2, 180w,Windows 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030t-mti71027w116g512g/) | 28.290.000đ
+- [Máy tính để bàn Dell Vostro 3020 MT MTI72062W1-8G-512G (i7 13700, Intel B660, 8GB DDR4, 512GB SSD, WF_BT, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-3020-mt-mti72062w18g512g/) | Liên Hệ
+- [Máy tính để bàn Dell Vostro 3020 MT 42VT3020MT0006 (Core i7 13700, Intel B660, 8GB DDR4, 512GB SSD, WF_BT, Windows 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-3020-mt-42vt3020mt0006/) | Liên Hệ
+- [Máy tính để bàn Dell Inspiron 3030T MTI51015W1-8G-512G-2Y (i5-14400, 8GB DDR5, 512GB SSD, 180w, Windows 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030t-mti51015w18g512g2y/) | 17.590.000đ
+- [Máy tính để bàn Dell OptiPlex 7020 SFF S7020-14500-08512W (i5 - 14500, 8GB DDR5, 512GB SSD, KB_M, 180W, Win11, 1Yr)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020-sff-s70201450008512w/) | Liên Hệ
+- [Máy tính để bàn Dell Optiplex 7020 Tower M7020-14100-08512U (Core i3-14100, 8GB DDR5, 512GB SSD, KB_M, Ubuntu, 1Yr)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020-tower-m70201410008512u/) | 17.990.000đ
+- [Máy tính để bàn ASUS V500MV-31315U054W (I3-1315U, 8GB ,256GB ,KB&M ,WIFI ,W11, 2Y OSS ,BLACK)](may-tinh-de-ban-pc-server/may-tinh-de-ban-asus-v500mv31315u054w/) | Liên Hệ
+- [Máy tính để bàn ASUS V500MV-31315U053W (I3-1315U, 8GB, 512GB, KB&M ,WIFI ,W11 ,2Y OSS, BLACK)](may-tinh-de-ban-pc-server/may-tinh-de-ban-asus-v500mv31315u053w/) | Liên Hệ
+- [Máy tính để bàn ASUS V500MV-13420H137W (I5-13420H, 8GB, 512GB, KB&M, WIFI, W11,2Y OSS ,BLACK)](may-tinh-de-ban-pc-server/may-tinh-de-ban-asus-v500mv13420h137w/) | Liên Hệ
+- [Máy tính để bàn ASUS V500MV-13420H136W (I5-13420H, 16GB, 512GB ,KB&M, WIFI, W11, 2Y OSS, BLACK)](may-tinh-de-ban-pc-server/may-tinh-de-ban-asus-v500mv13420h136w/) | Liên Hệ
+- [Máy tính để bàn All in one Asus A3402WVAK-WPC104W (i5-1335U, 8GB, 512GB, 23.8 inch FHD, Win 11, Trắng)](may-tinh-de-ban-pc-server/may-tinh-de-ban-all-in-one-asus-a3402wvakwpc104w/) | 17.990.000đ
+- [Máy tính để bàn All in one Asus V440VAT-WPD042W (i5 13420H, 8GB, 512GB, 23.8 inch FHD Cảm ứng, CAM/MIC, WF6E/BT, WL_KB&M, W11H, 2Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-all-in-one-asus-v440vatwpd042w/) | 20.990.000đ
+- [Máy tính để bàn All in one Asus V440VAK-WPC165W (i5 13420H, 8GB, 512GB, Intel Graphic, 23.8 inch FHD, WIn 11, Trắng)](may-tinh-de-ban-pc-server/may-tinh-de-ban-all-in-one-asus-v440vakwpc165w/) | 16.890.000đ
+- [PC Asus P500MV-13420H106W (Core i5-13420H, 8GB, 512GB, WF6/BT5, KB/M, 180W, W11H, 2Y)](may-tinh-de-ban-pc-server/pc-asus-p500mv13420h106w-core-i513420h-8gb-512gb-wf6bt5-kbm-180w-w11h-2y/) | 21.400.000đ
+- [PC All in one SingPC M24Ei31282-W (Core i3 12100, 8GB, 256GB SSD, 23.8Inch, Windows 11 Pro, Trắng)](may-tinh-de-ban-pc-server/pc-all-in-one-singpc-m24ei31282w/) | Liên Hệ
+- [PC All In One SingPC M22Vi51282-W (i5-12400, 8GB, 256GB, 21.5 Inch FHD, WF, BT, Win11Pro)](may-tinh-de-ban-pc-server/pc-all-in-one-singpc-m22vi51282w/) | Liên Hệ
+- [PC All In One SingPC M22Vi31282-W (i3-12100, 8GB, 256GB, 21.5 Inch FHD, WF, BT, Win11Pro)](may-tinh-de-ban-pc-server/pc-all-in-one-singpc-m22vi31282w/) | Liên Hệ
+- [PC SingPC HI51282S0-W (i5 12400, 8GB, 256Gb SSD, DVDRW, Key, Mouse, Win 11 Pro, 2Y)](may-tinh-de-ban-pc-server/pc-singpc-hi51282s0w/) | Liên Hệ
+- [PC SingPC Hi31282S0-W (i3 12100, 8GB RAM, 256Gb SSD, DVDRW, Key, Mouse, Win 11 Pro, 2Y)](may-tinh-de-ban-pc-server/pc-singpc-hi31282s0w/) | Liên Hệ
+- [PC SingPC M7402S0-W (Pentium G7400, 4GB RAM, 256Gb SSD, DVDRW, Key, Mouse, Win 11 Pro, 2Y)](may-tinh-de-ban-pc-server/pc-singpc-m7402s0w/) | 8.950.000đ
+- [PC SingPC M6901S0-W (Celeron G6900, 4GB, 128Gb SSD, DVDRW, Key, Mouse, Win 11 Pro, 2Y)](may-tinh-de-ban-pc-server/pc-singpc-m6901s0w/) | 7.800.000đ
+- [Server Dell PowerEdge R760xs 8x3.5 42SVRDR760-S5A (Silver 4510, 16GB, 4TBSAS, PERC H755, 2 x 800W)](may-tinh-de-ban-pc-server/server-dell-poweredge-r760xs-8x35-42svrdr760s5a/) | Liên Hệ
+- [Server Dell PowerEdge R750 24x2.5 42SVRDR750-708 (Intel Xeon Silver 4310, Ram 32GB, HDD 1.2TB 10K, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r750-24x25-42svrdr750708/) | 157.820.000đ
+- [Server Dell PowerEdge R750 24x2.5 42SVRDR750-242 (Intel Xeon Silver 4310, Ram 16GB, HDD 1.2TB 10K, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r750-24x25-42svrdr750242/) | 155.392.000đ
+- [Server Dell PowerEdge R750xs 16x2.5 42SVRDR750-707 (Intel Xeon Silver 4310, Ram 16GB, HDD 1.2TB 10K, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r750xs-16x25-42svrdr750707/) | Liên Hệ
+- [Server Dell PowerEdge R750xs 12x3.5 42SVRDR750-04A (Intel Xeon Silver 4310, Ram 16GB, HDD 4TB 7.2K, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r750xs-12x35-42svrdr75004a/) | Liên Hệ
+- [Server Dell PowerEdge R750xs 8x3.5 42SVRDR750-01A (Intel Xeon Silver 4310, Ram 16GB, HDD 4TB 7.2K, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r750xs-8x35-42svrdr75001a/) | 112.898.000đ
+- [Server Dell PowerEdge T550 8x3.5 42SVRDT550-02A (Intel Xeon Silver 4310, Ram 16GB, HDD 4TB 7.2K, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-t550-8x35-42svrdt55002a/) | 112.318.000đ
+- [Server Dell PowerEdge R550 8x3.5 Silver 4310 42SVRDR550-01A (Intel Xeon Silver 4310, Ram 16GB, HDD 4TB 7.2K, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r550-8x35-silver-4310-42svrdr55001a/) | 111.068.000đ
+- [Server Dell PowerEdge R650xs 8x2.5 42SVRDR650-707 (Intel Xeon Silver 4310, Ram 16GB, HDD 1.2TB, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r650xs-8x25-42svrdr650707/) | 104.107.000đ
+- [Server Dell PowerEdge R650xs 8x2.5 42SVRDR650-01A (Intel Xeon Silver 4310, Ram 32GB, HDD 1.2TB 10K, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r650xs-8x25-42svrdr65001a/) | 107.137.000đ
+- [Server Dell PowerEdge R450 8x2.5 42SVRDR450-01A (Intel Xeon Silver 4310, Ram 16GB, HDD 1.2TB 10K, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r450-8x25-42svrdr45001a/) | 105.009.000đ
+- [Server Dell PowerEdge R450 8x2.5 42SVRDR450-702 (Intel Xeon Silver 4310, Ram 16GB, HDD 1.2TB 10K, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r450-8x25-42svrdr450702/) | 101.313.000đ
+- [Server Dell PowerEdge R450 4x3.5 42SVRDR450-7A2 (Intel Xeon Silver 4310, RAM 16GB, HDD 4TB 7.2K, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r450-4x35-42svrdr4507a2/) | 105.074.000đ
+- [Server Dell PowerEdge R350 8x2.5 HP/Perc 42SVRDR350-221 (Xeon E-2324G, Ram 8GB, HDD 1.2TB 10K, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r350-8x25-hpperc-42svrdr350221/) | Liên Hệ
+- [Server Dell PowerEdge R250 cabled 42SVRDR250-313 (Xeon E-2334, Ram 8GB, HDD 2TB, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r250-cabled-42svrdr250313/) | 44.387.000đ
+- [Server Dell PowerEdge R250 cabled 42SVRDR250-915 (Xeon E-2324G, Ram 8GB, HDD 2TB, DVDRW, 3Y)](may-tinh-de-ban-pc-server/server-dell-poweredge-r250-cabled-42svrdr250915/) | 42.106.000đ
+- [Máy chủ Dell PowerEdge R250 Hotplug 42SVRDR250-04A (Xeon E-2324G, Ram 8GB, HDD 4TB, 3Y)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r250-hotplug-42svrdr25004a/) | 51.444.000đ
+- [Máy Chủ Dell PowerEdge T150 42SVRDT150-05A (Xeon E-2334, Ram 8GB, HDD 2TB, DVDRW, 3Y)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-t150-42svrdt15005a/) | Liên Hệ
+- [Máy Chủ Server Dell PowerEdge T150 42SVRDT150-02B (Xeon E-2324G, RAM 16GB, HDD 2TB, DVDRW, 3Y)](may-tinh-de-ban-pc-server/may-chu-server-dell-poweredge-t150-42svrdt15002b/) | Liên Hệ
+- [Máy Chủ Sever Dell PowerEdge T150 42SVRDT150-01B (Xeon E-2324G, 8GB RAM, 1TB SSD, DVDRW, 300W, 4Yr)](may-tinh-de-ban-pc-server/may-chu-sever-dell-poweredge-t150-42svrdt15001b/) | Liên Hệ
+- [Máy tính để bàn Dell Optiplex 7020 SFF (i7-14700, 16Gb, 512Gb, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020-sff-i714700-16gb-512gb-ubuntu/) | Liên Hệ
+- [Máy tính để bàn Dell Optiplex 7020 SFF (I3-14100, 8GB, 512GB)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020-sff-i314100-8gb-512gb/) | Liên Hệ
+- [Máy tính để bàn Dell Optiplex 7020MT (i5-14500, 16GB, 512GB, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020mt-i514500-16gb-512gb-ubuntu/) | Liên Hệ
+- [Máy tính để bàn Dell Inspiron 3030MT T6FDR2 (I7-14700, 8GB RAM, 512GB SSD, Wifi + BT, Win11, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030mt-t6fdr2/) | Liên Hệ
+- [Máy tính để bàn Dell Inspiron 3030MT T6FDR1 (i3-14100, 8GB, 512GB SSD, Wifi + BT, Key, Mouse, Win11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030mt-t6fdr1/) | Liên Hệ
+- [Máy Tính Để Bàn HP 200 Pro G4 AIO 9E570PT (i3-1215U, 8GB, 256GB SSD, 21.5inch FHD, Win11 Home 64, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-200-pro-g4-aio-9e570pt/) | Liên Hệ
+- [Máy Tính HP Eliteone 840 G9 Non-Touch AiO 8W2Z2PA (i5-13500, 8GB, 512GB SSD, 23.8inch FHD, Win 11 Home, 3Y)](may-tinh-de-ban-pc-server/may-tinh-hp-eliteone-840-g9-nontouch-aio-8w2z2pa/) | 18.190.000đ
+- [Máy Tính Để Bàn HP M01-F3004d 8C5S0PA (i7-13700, 2x4GB RAM, 512GB SSD, Win11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-m01f3004d-8c5s0pa/) | 17.650.000đ
+- [Máy Tính Để Bàn HP M01-F3022d A29HBPA (i7-13700, 16GB RAM, 512GB SSD, Win11 Home 64, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-m01f3022d-a29hbpa/) | 19.190.000đ
+- [Máy Tính Để Bàn HP EliteDesk 800 G9 SFF AW1C3PT (i5-14500,16GB RAM, 512GB SSD, Win 11 Pro 64, 3Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-800-g9-sff-aw1c3pt/) | Liên Hệ
+- [Máy Tính Để Bàn HP 280 Pro G9 SFF 9E564PT (i5-12500, 8GB DDR4, 512GB SSD, WL, BT, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-9e564pt/) | 16.280.000đ
+- [Máy Tính Để Bàn HP Pro Tower 400 G9 9E823PT (I5-12500, 8GB RAM, 512GB SSD, Win11 64, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-400-g9-9e823pt/) | 19.490.000đ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 AT4J6PT (i5-12500, 8GB,512GB SSD, Win11 Home 64, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-at4j6pt/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 AT4J5PT (i5-12500, 8GB, 256GB SSD, Win11 Home 64, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-at4j5pt/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 PCI AY1X9PT (i3-14100, 8GB, 512GB SSD, Win 11 Home 64, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-pci-ay1x9pt/) | 15.390.000đ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 PCI AM3N8AT (i3-12100, 8GB, 512GB SSD, Win 11 Home 64, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-pci-am3n8at-i312100/) | 10.990.000đ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 PCI 9U3N7AT (I3-12100, 8GB RAM, 256GB SSD, Win 11 Home 64, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-pci-9u3n7at/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Inspiron 3030T (i7-14700F, 16Gb DDR5, SSD 1TB, VGA Nvidia RTX 3050 8Gb DDR6, Win11 SL, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030t-i714700f-16gb/) | Liên Hệ
+- [Máy tính để bàn Dell Optilex 7020MT (i7-12700, 8Gb DDR5, 512SSD, Ubuntu, 01Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optilex-7020mt-i712700/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Inspiron 3030S (i5-14400, 16GB DDR5, SSD 512GB, Win11 SL,  01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030s-i514400-16gb-ddr5/) | 15.939.000đ
+- [Máy Tính Để Bàn Dell Optilex 7010 SFF (i5-13500, 8Gb, 512GB SSD, Win 11SL, 2Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optilex-7010-sff-i513500-8gb/) | Liên Hệ
+- [Máy Tính Để Bàn Dell OptiPlex Tower 7020 71050731 (i5-12500, 8GB, 512GB SSD, Dell Keyboard and Mouse, Win11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-tower-7020-71050731/) | Liên Hệ
+- [Máy Tính Để Bàn Dell OptiPlex 7020 SFF (i5-12500, 8GB, 512GB SSD, Ubuntu, 01Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020-sff-i512500-8gb/) | Liên Hệ
+- [Máy Tính Để Bàn Dell OptiPlex 7020 SFF (i3-12100, 8GB, 512GB SSD, Win 11 Home, 01Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7020-sff-i312100/) | Liên Hệ
+- [Máy Tính Để Bàn Dell OptiPlex Tower 7020 42OT702001 (i3-14100, 8GB, 512GB SSD, Dell Keyboard and Mouse, Win11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-tower-7020-42ot702001/) | 13.912.000đ
+- [Máy Tính Để Bàn Dell OptiPlex Tower 7020 42OT702002 (i5-14500, 8 GB, 512GB SSD, Dell Keyboard and Mouse, Win11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-tower-7020-42ot702002/) | 21.390.000đ
+- [Máy Tính AIO Dell Inspiron 5430 42INAIO543003 (I7-150U, RAM 16GB, 512GB SSD, 23.8 Inch FHD, Win 11, Office)](may-tinh-de-ban-pc-server/may-tinh-aio-dell-inspiron-5430-42inaio543003/) | 28.590.000đ
+- [Máy Tính AIO Dell Inspiron 5430 42INAIO543002 (I5-120U, RAM 8GB, 512GB SSD, 23.8 Inch, Win 11, Office)](may-tinh-de-ban-pc-server/may-tinh-aio-dell-inspiron-5430-42inaio543002/) | 21.390.000đ
+- [Máy Tính AIO Dell Inspiron 5430 42INAIO543001 (I3-100U, RAM 8GB, 512GB SSD, 23.8 Inch, Win 11, Office)](may-tinh-de-ban-pc-server/may-tinh-aio-dell-inspiron-5430-42inaio543001/) | 17.690.000đ
+- [Máy Tính Để Bàn Dell Inspiron 3030S 42IN3030S14700 (i7-14700, 16GB RAM, 1TB SSD, Wifi + BT, Key, Mouse, Win11, 2Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030s-42in3030s14700/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Inspiron 3030S 42IN3030S14400 (i5-14400, 8GB RAM, 512GB SSD, Wifi + BT, Key, Mouse, Win11, 2Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030s-42in3030s14400/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Inspiron 3030S 42IN3030S14100 (i3-14100, 8GB RAM, 512GB SSD, Win11, 2Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030s-42in3030s14100/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 9H1S2PT (i5-13500, 16GB, 512GB SSD, Win11, 01Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-9h1s2pt/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 PCI AY1Y1PT (I5-14500, 8GB, 512GB SSD, Win11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-pci-ay1y1pt/) | 16.390.000đ
+- [BỘ PC OPS - ARIRANG 7400](may-tinh-de-ban-pc-server/bo-pc-ops-arirang-7400/) | Liên Hệ
+- [Máy Tính Trạm Dell Precision 5860 Tower (Intel Xeon W3-2423, 16Gb DDR5, 512SSD + 1TB HDD, VGA Nvidia T400 4GB GDDR6, Win 11P)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-5860-tower-intel-xeon-w32423-16gb-ddr5-512ssd-1tb/) | Liên Hệ
+- [Máy Tính Trạm Dell Precision 3660 Tower (i9-13900, 32GB, 256GB SSD, 1TB HDD, DVDRW, T1000 8GB, KB, M, 500W PSU, Ubuntu, 3Y WTY)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3660-tower-i913900-32gb-256gb-ssd-1tb-hdd-dvdrw-t1000-8gb-kb-m-500w-psu-ubuntu-3y-wty/) | Liên Hệ
+- [Máy Tính Trạm Dell Precision 3680 Tower (i9-14900, 32GB, 256GB SSD, 1TB, NVIDIA T1000 8GB, KB, M, 500W, Linux, 3Y WTY)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3680-tower-i914900-32gb-256gb-ssd-1tb-nvidia-t1000-8gb-kb-m-500w-linux-3y-wty/) | Liên Hệ
+- [Máy Tính Trạm Dell Precision 3680 Tower (i9-14900, 16GB, 256GB SSD, 1TB, Intel UHD Graphics 770, KB, M, 500W, Linux, 3Y WTY)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3680-tower-i914900-16gb-256gb-ssd-1tb/) | Liên Hệ
+- [Máy Tính Trạm Dell Precision 3680 Tower (i7-14700K, 16GB RAM, 256GB SSD, 1TB, Intel UHD Graphics 770, KB, M, 1000W, Linux, 3Y WTY)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3680-tower-i714700k-16gb-ram-256gb-ssd-1tb/) | Liên Hệ
+- [Máy Tính Trạm Dell Precision 3680 Tower (i7-14700, 16GB, 256GB SSD, 1TB, NVIDIA T400 4GB, KB, M, 300W, Linux, 3Y WTY)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3680-tower-i714700-16gb-256gb-ssd-1tb-nvidia-t400-4gb-kb-m-300w-linux-3y-wty/) | Liên Hệ
+- [Workstation Dell Precision 5860 Tower XCTO Base (Intel Xeon W3-2423, 16GB DDR5, NVIDIA T1000, 8 GB GDDR6, 512GB SSD, Windows 11 Pro)](may-tinh-de-ban-pc-server/workstation-dell-precision-5860-tower-xcto-base-intel-xeon-w32423-16gb-ddr5-nvidia-t1000-8-gb-gddr6-512gb-ssd-windows-11-pro/) | 75.500.000đ
+- [Workstation Dell Precision 5860 Tower XCTO Base (Intel Xeon W3-2423, 16GB DDR5, NVIDIA T1000, 8 GB GDDR6, 512GB SSD + 1 TB M.2 SSD, Windows 11 Pro)](may-tinh-de-ban-pc-server/dell-precision-5860-tower-xcto-base-intel-xeon-w32423-16gb-ddr5-nvidia-t1000-8-gb-gddr6/) | 67.390.000đ
+- [Workstation Dell Precision 3660 Tower 42PT3660D23 (i9-13900, 16GB DDR5, 256GB SSD + 1TB HDD, Nvidia RTX A2000 12GB, 12GB, Ubuntu 22.04)](may-tinh-de-ban-pc-server/workstation-dell-precision-3660-tower-42PT3660D23/) | Liên Hệ
+- [Máy tính để bàn Dell OptiPlex Tower 7010 (i3-13100, 8GB DDR4, 256GB SSD, 1Year Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-tower-7010-i313100-8gb-ddr4-256gb-ssd-1year-pro/) | Liên Hệ
+- [Máy Tính Trạm Dell Precision 7920 (Tower_Bronze 3204-16GB, 512GB SSF, 1HDD)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-7920-towerbronze-320416gb-512gb-ssf-1hdd/) | 72.389.000đ
+- [Máy chủ HPE ProLiant DL380 Gen10 Plus S4310 P55246-B21](may-tinh-de-ban-pc-server/may-chu-hpe-proliant-dl380-gen10-plus-s4310-p55246b21/) | 112.800.000đ
+- [Máy Chủ HPE ProLiant DL380 Gen 10 Silver 4310 P05172-B21](may-tinh-de-ban-pc-server/may-chu-hpe-proliant-dl380-gen-10-silver-4310-p05172b21/) | 131.500.000đ
+- [Máy Chủ HPE DL380 GEN10 8SFF P56961-B21](may-tinh-de-ban-pc-server/may-chu-hpe-dl380-gen10-8sff-p56961b21/) | 91.300.000đ
+- [Máy trạm Workstation Dell Precision 7920 Tower (Intel Xeon Bronze 3204, 1.9GHz/ 16GB (2x8GB), 512GB SSD, 3Yr )](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-7920-tower-intel-xeon-bronze-3204-19ghz-16gb-2x8gb-512gb-ssd-3yr-/) | 75.749.000đ
+- [Máy Chủ HPE DL380 Gen 10 8SFF P24841-B21](may-tinh-de-ban-pc-server/may-chu-server-hpe-dl380-gen-10-8sff-p24841b21/) | 90.750.000đ
+- [Máy trạm Workstation Dell Precision 5860 Tower W3-2423](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-5860-tower-w32423/) | 62.180.000đ
+- [Máy Tính Trạm Dell Precision 3660 (Tower i9-13900, 8GB, 256GB SSD, 1TB HDD, T400 4GB)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3660-tower-i913900-8gb-256gb-ssd-1tb-hdd-t400-4gb/) | Liên Hệ
+- [Máy Tính Trạm Workstation Dell Precision 5860 (Tower Xeon W3-2423, 16GB RAM, 512GB SSD)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-precision-5860-tower-xeon-w32423-16gb-ram-512gb-ssd/) | 60.400.000đ
+- [Precision 3660 Tower (i9 12900, 16GB, 256, 1HDD, UBT, T1000, 3Y)](may-tinh-de-ban-pc-server/precision-3660-tower-i912900-16gb-256-1hdd-ubt-t1000-3y/) | Liên Hệ
+- [Máy tính trạm Dell Precision 3660 Tower  (i7-13700, 16GB, 256GB SSD, 3Y)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3660-tower-i713700-16gb-256gb-ssd-3y/) | Liên Hệ
+- [Máy Tính Để Bàn HP Z2 Tower G9 Workstation 4N3U8AV (Core i9-12900, 8GB RAM, 256GB SSD, VGA A2000 6GB, Linux)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-z2-tower-g9-workstation-4n3u8av-core-i912900-8gb-ram-256gb-ssd-vga-a2000-6gb/) | Liên Hệ
+- [Máy Tính Trạm Workstation Dell Precision 3660 (Tower CTO, Base i7-12700, 8GB)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-precision-3660-tower-cto-base-i712700-8gb/) | Liên Hệ
+- [Máy Tính Để Bàn HP Z2 Tower G9 Workstation 4N3U8AV (Core i5-12500, 8GB RAM ,256GB SSD, VGA T400 4GB, Linux)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-z2-tower-g9-workstation-4n3u8av-core-i512500-8gb-ram-256gb-ssd-vga-t400-4gb/) | Liên Hệ
+- [Máy Tính Trạm Dell Precision 3660 (Tower, i5-12600, 8GB, 256GB SSD)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3660-tower-i512600-8gb-256gb-ssd/) | Liên Hệ
+- [Máy tính trạm Workstation Dell Precision 3660 Tower CTO BASE_42PT3660D09 (i9-12900, 16GB(2x8), 3Yr)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-precision-3660-tower-cto-base42pt3660d09-i912900-16gb2x8-3yr/) | Liên Hệ
+- [Máy Tính Trạm Dell Precision 5860 Tower (Xeon W3-2423, 16GB, 512GB SSD, 1TB HDD, DVDRW, T400 4GB)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-5860-tower-xeon-w32423-16gb-512gb-ssd-1tb-hdd-dvdrw-t400-4gb/) | 60.850.000đ
+- [Máy tính trạm Dell Precision 5860 Tower (16GB, 512GB SSD, 1TB HDD, DVDRW, T1000 8GB, KB, M, 750W PSU, Win 11 Pro, 3Y WTY)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-5860-tower-16gb-512gb-ssd-1tb-hdd-dvdrw-t1000-8gb-kb-m-750w-psu-win-11-pro-3y-wty/) | 63.709.000đ
+- [Precision Dell Precision 3660 Tower 70287698 (Intel Core i9-12900, 32GB, 256GB SSD, 3Yr ProSupport)](may-tinh-de-ban-pc-server/precision-dell-precision-3660-tower-70287698-intel-core-i912900-32gb-256gb-ssd-3yr-prosupport/) | Liên Hệ
+- [Máy Tính Trạm Dell Precision 3660 (Tower, i7-13900, 16GB, 256GB SSD)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3660-tower-i713900-16gb-256gb-ssd/) | 31.295.000đ
+- [Máy Tính Trạm Dell Precision 3660 Tower (i7-13700K, 16GB, 256GB SSD, 1TB, T400 4GB, Ubuntu, 3Y)](may-tinh-de-ban-pc-server/may-tinh-tram-workstation-dell-precision-3660-tower-intel-core-i713700k-16gb-256gb-ssd-3y-wty/) | 39.990.000đ
+- [Máy Tính Trạm Dell Precision 3660 (Tower, i9-13900, 16GB, 256GB SSD)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3660-tower-i913900-16gb-256gb-ssd/) | 39.235.000đ
+- [Máy tính trạm Dell Precision 3660 Tower (i9-13900, 32GB, 256GB SSD, 3Y)](may-tinh-de-ban-pc-server/may-tinh-tram-dell-precision-3660-tower-i913900-32gb-256gb-ssd-3y/) | 55.880.000đ
+- [Máy Tính Để Bàn HP M01-F3004d (Core i7-13400,8GB RAM,512GB SSD)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-m01f3004d-core-i7134008gb-ram512gb-ssd/) | 18.480.000đ
+- [Màn hình vi tính HP E27q G5 27 inch QHD Monitor,3Y WTY_6N6F2AA](may-tinh-de-ban-pc-server/man-hinh-vi-tinh-hp-e27q-g5-27-inch-qhd-monitor3y-wty6n6f2aa/) | 6.720.000đ
+- [Máy Tính Để Bàn HP M01-F3006d (Core i5-13400,8GB RAM,512GB SSD)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-m01f3006d-core-i5134008gb-ram512gb-ssd/) | 14.595.000đ
+- [Máy tính để bàn HP 200 Pro G4 AIO (Core i3-1215U,8GB RAM,256GB SSD,1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-200-pro-g4-aio-core-i31215u8gb-ram256gb-ssd1y/) | Liên Hệ
+- [Máy tính để bàn HP AIO 24-cb1025d (Core i5-1235U, 8GB RAM, 512GB SSD, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-aio-24cb1025d-core-i51235u-8gb-ram-512gb-ssd-1y/) | Liên Hệ
+- [Máy tính để bàn Dell Vostro 3020 SFF (Core i7-13700, 16GB DDR4 3200Mhz, SSD 512GB PCIe)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-3020-sff-core-i713700-16gb-ddr4-3200mhz-ssd-512gb-pcie/) | Liên Hệ
+- [Máy tính để bàn HP Eliteone 840 23.8 inch G9 AiO  (Core i5-13500, 8GB RAM, 512GB SSD, 3Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-eliteone-840-238-inch-g9-aio-core-i513500-8gb-ram-512gb-ssd-3y/) | 23.100.000đ
+- [Máy tính để bàn HP Pro Tower 280 G9 PCI  (Core i3 12100, 8GB RAM, 256GB SSD, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-pci-core-i3-12100-8gb-ram-256gb-ssd-1y/) | Liên Hệ
+- [Máy tính để bàn Dell Optiplex 7010 SFF (Core i5-13500, 8GB DDR4, SSD 256GB, 03Year ProSupport)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7010-sff-core-i513500-8gb-ddr4-ssd-256gb-03year-prosupport/) | Liên Hệ
+- [Máy tính để bàn Dell Vostro 3020 SFF (Core i5-13400, 16GB DDR4, 512GB SSD)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-3020-sff-core-i513400-16gb-ddr4-512gb-ssd/) | Liên Hệ
+- [Máy tính để bàn Dell Vostro 3020T 13th (Core i7-13700, 8GB DDR4 3200Mhz, SSD 512GB PCIe, 01Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-3020t-13th-core-i713700-8gb-ddr4-3200mhz-ssd-512gb-pcie-01year/) | Liên Hệ
+- [Máy tính để bàn Dell Inspiron 3020 (Core i5-13400, 8GB DDR4, 512GB SSD)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3020-core-i513400-8gb-ddr4-512gb-ssd/) | 14.280.000đ
+- [Máy tính để bàn Dell Vostro Desktop 3020SFF (Core i5-13400(10*2.5), 8GB DDR4, 512GB SSD, 01Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-desktop-3020sff-core-i5134001025-8gb-ddr4-512gb-ssd-01year/) | Liên Hệ
+- [Máy tính để bàn Dell Optiplex 7010 SFF (Core i5-13500, 8GB DDR4, SSD 256GB, 01Year ProSupport)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7010-sff-core-i513500-8gb-ddr4-ssd-256gb-01year-prosupport/) | Liên Hệ
+- [Máy tính để bàn Dell Optiplex 7010 Tower (i5-13500, 8GB, 256GB SSD)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7010-tower-i513500-8gb-256gb-ssd/) | Liên Hệ
+- [Máy tính để bàn Dell Optiplex 7010 Tower (Core i5-13500, 8GB (1x8GB) DDR4, SSD 256GB PCIe NVMe SSD, 1Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7010-tower-core-i513500-8gb-1x8gb-ddr4-256gb-pcie-nvme-ssd-1year/) | Liên Hệ
+- [Máy tính để bàn Dell Vostro SFF 3020 (i3-13100,8GB DDR4,SSD 512Gb M2 NVMe,1Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-sff-3020-13th-gen-intelr-coretm-i313100-processor-4core-12m-cache-34ghz-to-45ghz-8gb-ddr4-3200mhz-ssd/) | 11.865.000đ
+- [Máy Tính Để Bàn Dell OptiPlex 3000 SFF (i3-12100, 4GB DDR4, 256GB SSD)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-3000-sff-core-i312100-4gb-ddr4-256gb/) | Liên Hệ
+- [Máy tính để bàn Dell OptiPlex 3000 SFF, Core i3-12100, 4GB DDR4, 256GB SSD, DVDRW,No WL, Dell Optical Mouse & Keyboard, Ubuntu, 03Year Pro, Malaysia](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-3000-sff-core-i312100-4gb-ddr4-256gb-ssd-dvdrwno-wl-dell-optical-mouse-keyboard-ubuntu-03year-pro-malaysia/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Optiplex 7010 Tower (i5-12500, 8GB DDR4, 512GB SSD, Intel UHD Graphics 770)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7010-tower-i512500-8gb-ddr4-512gb-ssd-intel-uhd-graphics-770/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Optilex 7010 Tower (i3-12100, 8GB DDR4, 512GB SSD, Intel UHD Graphics, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optilex-7010-tower-i312100-8gb-ddr4-512gb-ssd/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Inspiron Small 3030S (i7-14700, 16GB DDR5, 1TB SSD, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-small-3030s-i714700-16gb-ddr5-1tb-ssd/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Inspiron Small 3030S (i5-14400, 8GB DDR5, 512GB SSD, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-small-3030s-i514400-8gb-ddr5-512gb-ssd/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Inspiron 3030S (i3-14100, 8GB DDR5, 512GB SSD, Windows 11 Home, 1Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3030s-core-i314100-8gb-ddr5-512gb-ssd/) | Liên Hệ
+- [Máy Tình Để Bàn HP Pavilion TP01-4019d 8X3R3PA (i5-13400, 8GB DDR4, 512GB SSD, WLax, BT5, KB, M, W11SL, BẠC)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pavilion-tp01-4019d-8x3r3pa/) | 15.200.000đ
+- [Máy Tính Để Bàn HP Pavilion TP01-4010d 8C5T2PA (i5-13400, 8GB DDR4, 256GB SSD, WLax, BT5, KB, M, W11SL, TRẮNG))](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pavilion-tp014010d-8c5t2pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP S01-pF3011d 8C5S7PA (i5-13400, 8GB DDR4, 512GB SSD, DVDWR, WLax, BT5, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-s01pf3011d-8c5s7pa/) | 14.930.000đ
+- [Máy Tính Để Bàn HP S01-pF3012d 8C5S8PA (i5-13400, 8GB DDR4, 256GB SSD, DVDWR, WLax, BT5, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-s01pf3012d-8c5s8pa/) | 14.133.000đ
+- [Máy Tính Để Bàn HP Pro Tower 400 G9 8U8H0PA (i7-13700,16GB RAM, 512GB SSD, WL, BT, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-400-g9-8u8h0pa/) | 19.770.000đ
+- [Máy Tính Để Bàn HP ProDesk 400 G7 MT 60U60PA (i7-10700, 8GB DDR4, 256GB SSD, Wlac, BT, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-400-g7-mt-60u60pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pro Tower 400 G9 9H1T5PT (i5-13500,16GB RAM, 512GB SSD, WL, BT, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-400-g9-9h1t5pt/) | 20.000.000đ
+- [Máy Tính Để Bàn HP Pro Tower 400 G9 9E818PT (i5- 12500, 8GB RAM, 256GB SSD, WL, BT, Mouse & Keyboard, W11SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-400-g9-9e818pt/) | 16.390.000đ
+- [Máy Tính Để Bàn HP Prodesk 400 G9 72K96PA (i3-12100, 4GB RAM, SSD 256GB, WL, BT, Mouse & Keyboard, W11H)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-400-g9-72k96pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP ProDesk 400 G7 MT 60U86PA i5-10505, 8GB DDR4, 512GB SSD, Wlac, BT,  KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-400-g7-mt-60u86pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP 280 Pro G9 SFF 72K94PA (i7-12700, 8GB DDR4, 256GB SSD, WL, BT, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-72k94pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP 280 Pro G9 SFF 9H1S9PT (i7-13700, 8GB DDR4, 512GB SSD, WL, BT, KB, M, W11SL, ÐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-9h1s9pt/) | 18.200.000đ
+- [Máy Tính Để Bàn HP 280 Pro G9 SFF 9H1S6PT (i5-13500, 16GB RAM, 512GB SSD, WL, BT, KM, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-9h1s6pt/) | 14.890.000đ
+- [Máy Tính Để Bàn HP 280 Pro G9 SFF 9H1S5PT (i5 -13500, 8G RAM, 512GB SSD, WL, BT, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-9h1s5pt/) | 14.300.000đ
+- [Máy Tính Để Bàn HP 280 Pro G9 SFF 8U8E1PA (i5-13500, 8GB RAM, 512GB SSD, WL, BT, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-8u8e1pa/) | 14.050.000đ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 9H9C3PT (i5-12500, 8GB RAM, 512GB SSD, Windows 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-9h9c3pt/) | Liên Hệ
+- [Máy Tính Để Bàn HP 280 Pro G9 9E812PT (i5-12500, 8GB RAM, 256GB SSD, Windows 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-9e812pt/) | Liên Hệ
+- [Máy Tính Để Bàn HP 280 Pro G9 SFF 72K91PA (i5-12500, 4GB DDR4, 256GB SSD, WL, BT, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-72k91pa-i512500-2-x-4gb-ddr4-256gb-ssd-wl-bt-kb-m-w11sl-den/) | Liên Hệ
+- [Máy TÍnh Để Bàn HP Pro Tower 280 G9 PCI 9H1U8PT (i3-13100, 8GB, 256GB SSD, Win 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-pci-9h1u8pt/) | Liên Hệ
+- [Máy Tính Để Bàn HP 280 Pro G9 SFF 8U8D8PA (i3 -13100, 8GB RAM, 256GB SSD, WL, BT,  KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-8u8d8pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP 280 Pro G9 SFF 9H9C5PT (i3-12100, 8GB DDR4, 256GB SSD, WL, BT, KB, M, W11SL, ÐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g9-sff-9h9c5pt/) | Liên Hệ
+- [Máy Tính Để Bàn HP ProOne 240 G10 AIO 8W309PA (i7-1355U, 16GB RAM, 512GB SSD, 23.8 Inch FHD IPS, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-240-g10-aio-8w309pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP ProOne 240 G10 AIO 8W310PA (i7-1355U, 8GB RAM, 512GB SSD, 23.8 inch FHD IPS, WL, BT, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-240-g10-aio-8w310pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP ProOne 240 G10 AIO 8W8K2PA (i7-1355U, 8GB RAM, 256GSSD, 23.8 Inch FHD IPS, W11SL, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-240-g10-aio-8w8k2pa/) | 21.350.000đ
+- [Máy Tính Để Bàn HP ProOne 240 G10 AIO 8W306PA (i3-N300, 8GB RAM, 512GB SSD, 23.8 Inch FHD IPS, WL, BT, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-240-g10-aio-8w306pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Eliteone 840 8W8J3PA (23.8 inch G9 AiO, Core i7-13700, 8GB RAM, 512GB SSD, Intel Graphics, 23.8 Inch FHD Touch, Webcam, Wlan ax+BT, WL Keyboard & Mouse, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-eliteone-840-8w8j3pa/) | 30.500.000đ
+- [Máy Tính Để Bàn HP ProOne 440 G9 AIO 6M7Q5PA (i3-12100T, 8GB DDR4, 512GB SSD, 23.8 Inch FHDT, DVDWR, IPS, WL, BT, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-440-g9-aio-6m7q5pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP ProOne 240 G10 AIO 8W8J9PA (i3-N300, 8GB RAM, 256GB SSD, 23.8 Inch FHD IPS, WL, BT, KB, M, W11SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-240-g10-aio-8w8j9pa/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Vostro 3020T 71031596 (i3-13100, 8GB RAM, 512GB SSD, Intel UHD Graphics 730, Win 11 Home, 1Y WTY)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-3020t-71031596/) | 12.990.000đ
+- [Máy tính để bàn HP Pro Tower 280 G9 9H9C2PT (i7-12700, 16GB RAM, 512GB SSD, Win11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-9h9c2pt/) | 21.050.000đ
+- [Máy Tính Để Bàn Lenovo ThinkCentre M70s Gen 4 12DN000LVA (i7-13700, 16GB RAM, 512GB SSD, WiFi & BL, UHD Graphics 730, NoOS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-m70s-gen-4-12dn000lva/) | 18.300.000đ
+- [Máy Tính Để Bàn Lenovo ThinkCentre Neo 50t Gen 4 12JBS05600 (i5-13400, 16GB RAM, 512GB SSD, Wifi & BL, UHD Graphics 730, NoOS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen-4-12jbs05600/) | 13.851.000đ
+- [Máy Tính Để Bàn Lenovo ThinkCentre neo 50s Gen 4 12JH0006VA (i5-13400, 8GB DDR4, 512GB SSD, WL, BT. KB, M, NoOS, 1Y, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-gen-4-12jh0006va/) | 12.650.000đ
+- [Máy Tính Để Bàn Lenovo ThinkCentre neo 50t Gen 4 12JB001DVA (i3-13100, 8GB DDR4, 256GB SSD, WL, BT, KB, No OS, Đen)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen-4-12jb001dva/) | 10.890.000đ
+- [Máy Tính Để Bàn Lenovo ThinkCentre M70s Gen 4 2DN000DVA (i3-13100, 8GB RAM, 256GB SSD, WiFi & BL, UHD Graphics 730, No OS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-thinkcentre-m70s-gen-4-2dn000dva/) | 9.700.000đ
+- [Máy Tính Để Bàn Lenovo ThinkCentre Neo 50s Gen 4 12JH00MXVA (I3-13100, 8GB RAM, 256GB SSD, Intel UHD Graphics 730, KB+M, NO OS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-gen-4-12jh00mxva/) | 9.700.000đ
+- [PC Asus NUC12WSH RNUC12WSHI300001I (i3 Alder Lake 1220P, DDR4, SSD NVMe, NoOS)](may-tinh-de-ban-pc-server/pc-asus-nuc12wsh-rnuc12wshi300001i/) | 8.200.000đ
+- [Máy Trạm Workstation Lenovo Thinkstation P5 Tower 30GA003EVA (Intel Xeon W3-2425, 16GB RAM, 512GB SSD, Nvidia T1000 8GB, None OS)](may-tinh-de-ban-pc-server/may-tram-lenovo-thinkstation-p5-tower-30ga003eva/) | Liên Hệ
+- [Máy Trạm Workstation Lenovo Thinkstation P3 Tower 30GS005AVA (i7-13700, 16GB DDR5-4400MHz, 512GB SSD, Intel UHD Graphics 770. None OS)](may-tinh-de-ban-pc-server/may-tram-workstation-lenovo-thinkstation-p3-tower-30gs005ava/) | 26.120.000đ
+- [MáyTính Bộ Dell Vostro 3020 SFF (i3-13100, 8GB DDR4, SSD 512Gb, Win11 SL)](may-tinh-de-ban-pc-server/maytinh-bo-dell-vostro-3020-sffi32004w18g512g/) | 11.590.000đ
+- [Máy Tính Để Bàn Dell OptiPlex SFF 7010 42OT701020 (i7-13700, Ram 8GB, SSD 512G, Intel UHD Graphics 770, 3Y)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-sff-7010-42ot701020/) | Liên Hệ
+- [Máy chủ HPE ProLiant DL20 Gen10+ P44114-B21 (E-2314, 16GB, 4SFF, 500W Server, 4Y)](may-tinh-de-ban-pc-server/may-chu-hpe-proliant-dl20-gen10-p44114b21/) | 56.190.000đ
+- [Máy Chủ HP HPE ProLiant ML30 Gen10 Plus P44723-B21 4LFF NHP CTO Svr (Xeon E-2324, 16GB, 1TB HDD)](may-tinh-de-ban-pc-server/may-chu-hp-hpe-proliant-ml30-gen10-plus-p44723b21-4lff-nhp-cto-svr-xeon-e2324-16gb-1tb-hdd/) | 34.990.000đ
+- [Máy Chủ HP HPE ProLiant ML30 Gen10 Plus P44723-B21 4LFF NHP CTO Svr (Xeon E-2314, 16GB, 1TB HDD)](may-tinh-de-ban-pc-server/may-chu-hp-hpe-proliant-ml30-gen10-plus-p44723b21-4lff-nhp-cto-svr/) | 34.590.000đ
+- [Máy Chủ HP HPE ProLiant ML30 Gen10 Plus P44718-371 (E-2314, 16GB, 3Y)](may-tinh-de-ban-pc-server/may-chu-hp-hpe-proliant-ml30-gen10-plus-p44718371/) | Liên Hệ
+- [PC All In One Asus E5402WH (i7-11700B, 8GB, 512GB SSD, 23.8 FHD, Touch, HM570, WiFi6, BT5, W11SL, Đen)](may-tinh-de-ban-pc-server/E5402WH/) | Liên Hệ
+- [PC All In One Asus A3402WB (i5-1235U, 8GB, 512G SSD, 23.8 FHD, WiFi6, BT5, W11H, Trắng)](may-tinh-de-ban-pc-server/pc-all-in-one-asus-a3402wb/) | Liên Hệ
+- [PC All In One Asus A3203WB (i5-1235U, 8GB, 512G SSD, 21.45 FHD, WiFi6, BT5, W11H, Trắng)](may-tinh-de-ban-pc-server/pc-all-in-one-asus-a3203wb-i51235u-8gb-512g-ssd-2145-fhd-wifi6-bt5-w11h-trang/) | Liên Hệ
+- [PC All In One Asus E5402WH (i5-11500B, 8GB, 512GB SSD, 23.8 FHD, Touch, HM570, WiFi6, BT5, W11SL, Đen)](may-tinh-de-ban-pc-server/pc-all-in-one-asus-e5402wh/) | Liên Hệ
+- [PC All In One Asus E5402WH (i5-11500B, 8GD4, 512GB SSD, TPM, 23.8FHD, HM570, WiFi6, BT5, W11H, Đen)](may-tinh-de-ban-pc-server/pc-all-in-one-asus-e5402wh-i511500b-8gd4-512gb-ssd-tpm-238fhd-hm570-wifi6-bt5-w11h-den/) | Liên Hệ
+- [PC All In One Asus E5202WH (I5-11500B, 8GB, 512GB SSD, 21.5 FHD, HM570, WiFi6, BT5, W11SL, Đen)](may-tinh-de-ban-pc-server/pc-all-in-one-asus-e5202wh/) | Liên Hệ
+- [PC All In One Asus M5401WU (R5-5500U, 8GD4, 512GB SSD, 23.8FHDT, WIFI5, BT, Đen, W10SL)](may-tinh-de-ban-pc-server/pc-all-in-one-asus-m5401wu/) | 19.930.000đ
+- [PC Asus A3202WB (i3-1215U, 8GB, 512G, 21.45 FHD, WiFi6, BT5, W11H, Trắng)](may-tinh-de-ban-pc-server/pc-asus-a3202wb-i31215u-8gb-512g-2145-fhd-wifi6-bt5-w11h-trang/) | Liên Hệ
+- [PC Asus A3202WB (i3-1215U, 4GB, 512G, 21.45 FHD, WiFi6, BT5, W11H, Trắng)](may-tinh-de-ban-pc-server/pc-asus-a3202wb/) | Liên Hệ
+- [PC Asus V222F (i3-10110U, 4GB, 256G SSD, 1T-HDD, 21.5 FHD, WiFi5, BT5, W11SL, Đen)](may-tinh-de-ban-pc-server/pc-asus-v222f-i310110u-4gb-256g-ssd-1thdd-215-fhd-wifi5-bt5-w11sl-den/) | Liên Hệ
+- [Máy Tính Để Bàn Lenovo ThinkCentre neo 50s Gen 3 11T000B0VA (i5-12400, 8GB RAM, 256GB SSD, Intel UHD Graphics 730, No OS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-gen-3-11t000b0va-i512400-8gb-ram-256gb-ssd-intel-uhd-graphics-730-no-os/) | 14.500.000đ
+- [Máy Tính Để Bàn HP Prodesk 400 G7 MT 60U82PA (i3-10105, Ram 4GB, 256GB SSD, Win 11 SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-400-g7-mt-60u82pa-i310105-ram-4gb-256gb-ssd-win-11-sl/) | Liên Hệ
+- [PC Asus A3203WB (i3-1215U, 8GB, 512G SSD, 21.45 FHD, WiFi6, BT5, W11H, Trắng)](may-tinh-de-ban-pc-server/pc-asus-a3203wb-i31215u-8gb-512g-ssd-2145-fhd-wifi6-bt5-w11h-trang/) | Liên Hệ
+- [PC Asus A3203WB (i3-1215U, 4GB, 512G SSD, 21.45 FHD, WiFi6, BT5, W11H)](may-tinh-de-ban-pc-server/pc-asus-a3203wb/) | Liên Hệ
+- [PC Asus V241E (i3-1115G4, 4GB, 512G-PCIE, 23.8 FHDT, WiFi5, BT5, W11SL, Đen)](may-tinh-de-ban-pc-server/pc-asus-v241e/) | Liên Hệ
+- [PC Asus E5402WH (i3-11100B, 4GD4, 512GB SSD, TPM, 23.8FHD, HM570, CAM, WiFi6, BT5, W11H, Đen)](may-tinh-de-ban-pc-server/pc-asus-e5402wh/) | Liên Hệ
+- [PC Asus E5202WHAK (i3-11100B, 4GB, 512GB SSD, 21.5FHD, HM570, WiFi6, BT5, W11SL, Đen)](may-tinh-de-ban-pc-server/pc-asus-e5202whak/) | Liên Hệ
+- [PC Asus ROG Strix G35DX (R7-5800X, 16GB, 1T-PCIE, WiFi6, BT5, LAN, W11SL, 8GD6 RTX3070, ĐEN)](may-tinh-de-ban-pc-server/pc-asus-rog-strix-g35dx/) | 46.360.000đ
+- [PC Asus ROG Strix G15CF (i7-12700F, 16GB, 512GB SSD, B660, WI-FI6, W11SL, 8GD6_RTX3070, Đen)](may-tinh-de-ban-pc-server/pc-asus-rog-strix-g15cf/) | Liên Hệ
+- [PC Asus ROG Strix G15CF (i5-12400F,16GB, 512G SSD, B660, WI-FI6, 700W, W11SL, 8GD6 RTX3060Ti, ĐEN)](may-tinh-de-ban-pc-server/pc-asus-rog-strix-g15cf-i512400f16gb-512g-ssd-b660-wifi6-700w-w11sl-8gd6-rtx3060ti-den/) | Liên Hệ
+- [PC Asus ROG Strix G10DK (R5-5600G, 8GD4, 512GB, WiFi6, BT5, LAN, W11SL, 6GD6 GTX1660Ti, Xám)](may-tinh-de-ban-pc-server/pc-asus-rog-strix-g10dk/) | 22.190.000đ
+- [PC Asus D500SD SFF 512400035W (i5-12400, 4GB, 256GB SSD, Win 11 Home, Wifi + BT, 1Y)](may-tinh-de-ban-pc-server/pc-asus-d500sd-sff-512400035w/) | Liên Hệ
+- [PC Asus D500SD SFF 512400035W (i5-12400, 4GB, 256GB SSD, Win 11 Home, Wifi, 1Y)](may-tinh-de-ban-pc-server/pc-asus-d500sd-sff-512400035w-i512400-4gb-256gb-ssd-win-11-home-wifi-1y/) | Liên Hệ
+- [PC Asus 500 SC CASE SFF 511400050W (i5-11400, 4GB, 256GB SSD, Wi-Fi, Bluetooth 5.0, Win11 Home, 1Y)](may-tinh-de-ban-pc-server/pc-asus-500-sc-case-sff-511400050w/) | Liên Hệ
+- [PC Asus Mini Tower D500MD 312100025W (i3-12100, 4GB, 256GB SSD, Win 11 Home, Đen, 2YW)](may-tinh-de-ban-pc-server/pc-asus-mini-tower-d500md-312100025w/) | Liên Hệ
+- [PC Asus Mini Tower D500MD 312100023W (i3-12100, 8GB, 256GB SSD, Win 11 Home, Đen, 2YW)](may-tinh-de-ban-pc-server/pc-asus-mini-tower-d500md-312100023w/) | Liên Hệ
+- [PC Asus Mini Tower D500MD 0G7400004W (Intel Pentium Gold G7400, 4GB, 256GB SSD, Win11 Home, Đen, 2YW)](may-tinh-de-ban-pc-server/pc-asus-mini-tower-d500md-0g7400004w-intel-pentium-gold-g7400-4gb-256gb-ssd-win11-home-den-2yw/) | 9.290.000đ
+- [PC Asus D500MD 712700030W (i7-12700, 8GB, 512GB SSD, Win 11 Home, Đen, 2YW)](may-tinh-de-ban-pc-server/pc-asus-d500md-712700030w/) | Liên Hệ
+- [PC Asus D700MC (i7-11700, 8GB, 512GB SSD, TPM, B560, WiFi6, BT5, W11H)](may-tinh-de-ban-pc-server/pc-asus-d700mc-i711700-8gb-512gb-ssd-tpm-b560-wifi6-bt5-w11h/) | Liên Hệ
+- [Máy Trạm Lenovo ThinkStation P520 30BE00SHVA (Xeon W-2223, 16GB Ram, 512GB SSD, FCLGA2066, NVIDIA T1000 8GB, 3Yrs)](may-tinh-de-ban-pc-server/may-tram-lenovo-thinkstation-p520-30BE00SHVA/) | Liên Hệ
+- [PC Asus S501MD (i5-12400, 8GB, 256GB-SSD, TPM, B660, WiFi6, BT5, W11H)](may-tinh-de-ban-pc-server/pc-asus-s501md/) | Liên Hệ
+- [Máy Trạm Lenovo ThinkStation P520 30BE00SGVA (Xeon W-2223, 16GB Ram, 512GB SSD, FCLGA2066, NVIDIA T400 4GB, 3Yrs)](may-tinh-de-ban-pc-server/may-tram-lenovo-thinkstation-p520-30be00sgva/) | 38.050.000đ
+- [PC Asus D500MD 512400027W (i5-12400, 4GB, 256GB SSD, Win11 Home, Đen, 2YW)](may-tinh-de-ban-pc-server/pc-asus-d500md-512400027w-i512400-4gb-256gb-ssd-win11-home-den-2yw/) | Liên Hệ
+- [PC ASUS S500SC (i5-11400, 8GB, 256GB SSD, TPM, B560, WiFi5, BT5, W11SL)](may-tinh-de-ban-pc-server/pc-asus-s500sc-i511400-8gb-256gb-ssd-tpm-b560-wifi5-bt5-w11sl/) | Liên Hệ
+- [PC Asus D500SC (I5-11400, 8GB, 256GB, Win11, 1Y)](may-tinh-de-ban-pc-server/pc-asus-d500sc-i511400-8gb-256gb-win11-1y/) | Liên Hệ
+- [Máy Trạm Workstation Lenovo ThinkStation P348 Tower 30FM009EVA (I7-11700, 16GB RAM, 512GB SSD, FCLGA1700, NVIDIA T1000 8GB, 3Yrs)](may-tinh-de-ban-pc-server/may-tram-workstation-lenovo-thinkstation-p348-tower-30FM009EVA/) | Liên Hệ
+- [PC Asus D500SC (I5-11400, 4GB, 256GB, Win11)](may-tinh-de-ban-pc-server/pc-asus-d500sc/) | Liên Hệ
+- [Máy Trạm Workstation Lenovo ThinkStation P348 Tower 30FM009DVA (I7-11700, 16GB RAM, 512GB SSD, FCLGA1700, NVIDIA T400 4GB, 3Yrs)](may-tinh-de-ban-pc-server/may-tram-workstation-lenovo-thinkstation-p348-tower-30FM009DVA/) | Liên Hệ
+- [Máy Trạm Workstation Lenovo ThinkStation P348 Tower 30FM0094VA (I7-11700, 8GB RAM, 512GB SSD, FCLGA1700, NVIDIA T400 4GB, 3Yrs)](may-tinh-de-ban-pc-server/may-tram-workstation-lenovo-thinkstation-p348-tower-30FM0094VA/) | Liên Hệ
+- [Máy Trạm Workstation Lenovo ThinkStation P348 Tower 30FM0092VA (I7-11700, 16GB RAM, 512GB SSD, FCLGA1700, None, 3Yrs)](may-tinh-de-ban-pc-server/may-tram-workstation-lenovo-thinkstation-p348-tower-30FM0092VA/) | Liên Hệ
+- [Máy Trạm Workstation Lenovo ThinkStation P348 Tower 30FM0093VA (I7-11700, 8GB RAM, 512GB SSD, 1x FCLGA1700, None, 3Yrs)](may-tinh-de-ban-pc-server/may-tram-workstation-lenovo-thinkstation-p348-tower-30FM0093VA/) | Liên Hệ
+- [Máy Trạm Workstation Lenovo ThinkStation P348 Tower 30EQ0258VA (I7-11700, 16GB RAM, 512GB SSD, 1x FCLGA1200, None, 3Yrs)](may-tinh-de-ban-pc-server/may-tram-workstation-lenovo-thinkstation-p348-tower-30eq0258va/) | Liên Hệ
+- [PC ASUS D700TC (i3-10105, 8GB, 256GB, Win11, WIFI 6, 500W 80+ Bronze, GTX 1660Ti, 1Y OSS + 1Y PUR)](may-tinh-de-ban-pc-server/pc-asus-d700tc/) | Liên Hệ
+- [PC Asus S501MD (i3-12100, 8GB, 256GB SSD, TPM, B660, WiFi6, BT5, W11H)](may-tinh-de-ban-pc-server/pc-asus-s500sd8g-i3-12100/) | Liên Hệ
+- [PC Asus S501MD (i3-12100, 4GB, 256GB SSD, TPM, B660, WiFi6, BT5, W11H)](may-tinh-de-ban-pc-server/pc-asus-s500sd-i3-12100/) | Liên Hệ
+- [PC Asus S500SD (G7400, 4GB, 256GB SSD, TPM, B660, WiFi6, BT5, W11H)](may-tinh-de-ban-pc-server/pc-asus-s500sd-g7400/) | 13.690.000đ
+- [Máy Chủ Dell Poweredge R750 (Intel Xeon Silver 4310, 16GB RAM, HDD 1.2TB, 4Y, 02 Socket)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r750-intel-xeon-silver-4310/) | 139.990.000đ
+- [Máy Chủ Dell Poweredge R750 (Intel Xeon Silver 4310, 16GB RAM, HDD 2TB, HDD 1.2TB, 4Y, 02 Socket)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r750/) | 136.590.000đ
+- [Máy Chủ Dell Poweredge R750xs (Intel Xeon Silver 4314, 16GB RAM, HDD 2TB, 4Y, 02 Socket)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r750xs-intel-xeon-silver-4314/) | Liên Hệ
+- [Máy Chủ Dell Poweredge R750xs (Intel Xeon Silver 4310, 16GB RAM, HDD 2TB, 4Y, 02 Socket)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r750xs-intel-xeon-silver-4310-16gb-ram-hdd-2tb-4y-02-socket/) | 92.990.000đ
+- [Máy Chủ Dell Poweredge R650xs (Intel Xeon Silver 4310, 16GB RAM, HDD 1.2TB, 4Y, 02 Socket)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r650xs-intel-xeon-silver-4310/) | Liên Hệ
+- [Máy Chủ Dell Poweredge R650xs (Intel Xeon Silver 4310, 16GB RAM, HDD 2TB, 4Y, 02 Socket)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r650xs-intel-xeon-silver-4310-16gb-ram-hdd-2tb-4y-02-socket/) | Liên Hệ
+- [Máy Chủ Dell Poweredge R550 (Intel Xeon Silver 4310, 16GB RAM, HDD 1.2TB, 4Y, 02 Socket)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r550-intel-xeon-silver-4310-16gb-ram-hdd-12tb-4y-02-socket/) | 95.990.000đ
+- [Máy Chủ Dell Poweredge R450 (Intel Xeon Silver 4310, 16GB RAM, HDD 2TB, 4Y, 02 Socket)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r450-intel-xeon-silver-4310-16gb-ram-hdd-2tb-4y-02-socket/) | 89.290.000đ
+- [Máy Chủ Dell Poweredge R450 (Intel Xeon Silver 4310, 16GB RAM, HDD 1.2TB, 4Y, 02 Socket)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r450-intel-xeon-silver-4310-16gb-ram-hdd-12tb-4y-02-socket/) | 92.990.000đ
+- [Máy Chủ Dell Poweredge R350 (Intel Xeon E-2334, Ram 16GB, HDD 2TB, 4Y)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r350-intel-xeon-e2334-ram-16gb-hdd-2tb-4y/) | 62.990.000đ
+- [Máy Chủ Dell Poweredge R250 (Intel Xeon E-2324G, Ram 16GB, HDD 2TB, 4Y)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r250-intel-xeon-E-2324G/) | 55.990.000đ
+- [Máy Chủ Dell Poweredge R250 (Intel Xeon E-2334, Ram 8GB, HDD 2TB, 4Y)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r250-intel-xeon-e2334-ram-8gb-hdd-2tb-4y/) | 36.990.000đ
+- [Máy Chủ Dell Poweredge R250 (Intel Xeon E-2334, Ram 16GB, HDD 2TB, 4Y)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-r250-intel-xeon-e2334-ram-16gb-hdd-2tb-4y/) | 56.990.000đ
+- [Máy Chủ Dell Poweredge T350 (Intel Xeon E-2324, 16 Ram, HDD 2TB, 4Y)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-t350-e-2324/) | 63.590.000đ
+- [Máy Chủ Dell Poweredge T350 (Intel Xeon E-2324G, 16 Ram, HDD 2TB, 4Y)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-t350-intel-xeon-e-2324g/) | 65.390.000đ
+- [Máy Chủ Dell Poweredge T550 (Intel Xeon Silver 4310, 16 GB Ram, HDD 2TB, 4Y)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-t550-intel-xeon-silver-4310-16-gb-ram-hdd-2tb-4y/) | 94.990.000đ
+- [Máy chủ Dell Poweredge T150 (Xeon E-2334, 16GB RAM, 2TB HDD, 300W, No OS)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-t150-xeon-e-2334/) | Liên Hệ
+- [Máy chủ Dell Poweredge T150 (Xeon E-2324G, 16GB RAM, 2TB HDD, 300W, No OS)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-t150-xeon-e2314g/) | Liên Hệ
+- [Máy chủ Dell Poweredge T150 (Xeon E-2314, 8GB RAM, 1TB HDD, 300W, No OS)](may-tinh-de-ban-pc-server/may-chu-dell-poweredge-t150-xeon-e2314/) | Liên Hệ
+- [PC Mini Asus PN41 BBC097MV (Intel Celeron N4505, No Ram, No HDD, Wi-Fi6, BT5.0)](may-tinh-de-ban-pc-server/pc-mini-asus-pn41-bbc097mv/) | 4.390.000đ
+- [PC Mini Asus PN40 BBP908MV (Intel Pentium Silver J5040, No Ram, No HDD, Wi-Fi5, BT5.0, LAN)](may-tinh-de-ban-pc-server/pc-mini-asus-pn40-bbc908mv/) | 4.890.000đ
+- [PC Mini Asus PN40 BBC910MV (Intel Celeron J4025, No Ram, No HDD, Wi-Fi5/BT5.0, LAN, Intel UHD Graphics 600)](may-tinh-de-ban-pc-server/pc-mini-asus-pn40-bbc910mv/) | 3.990.000đ
+- [PC Dell Workstation Precision 5820 Tower 42PT58DW42 (Xeon W-2223, Ram 16GB, 512GB SSD, NVIDIA T400 4GB, Win10 Pro)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-5820-tower-42PT58DW42/) | 57.690.000đ
+- [Máy Trạm HP Workstation Z2 Tower 4N3U8AVG9 (i9-12900, 8GB RAM, 256GB SSD, VGA T400 4GB, Linux, 3Y)](may-tinh-de-ban-pc-server/may-tram-hp-workstation-z2-tower-g9-4N3U8AVG9/) | Liên Hệ
+- [PC Dell Workstation Precision 5820 Tower 42PT58DW41 (Xeon W-2223, Ram 16GB, 1TB SSD, NVIDIA Quadro T1000 8GB, Win11 Pro)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-5820-tower-42PT58DW41/) | 57.690.000đ
+- [PC Dell Workstation Precision 5820 Tower 42PT58DW38 (Xeon W-2223, Ram 16GB, 256GB SSD, NVIDIA T1000 8GB, Win10 Pro)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-5820-tower-42pt58dw38/) | 54.990.000đ
+- [PC Dell Workstation Precision 5820 Tower 42PT58DW27 (Xeon W-2223, Ram 16GB, HDD 1TB, NVIDIA Quadro P2200 5GB, Win10 Pro)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-5820-tower-42pt58dw27/) | 51.550.000đ
+- [PC Dell Workstation Precision 3660 Tower 42PT3660D14 (i9-12900, 16GB RAM, 1TB SSD, Nvidia T400 4GB, Ubuntu, 3Y)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-3660-tower-42PT3660D14/) | Liên Hệ
+- [PC Dell Workstation Precision 3660 Tower 42PT3660D12 (i7-12700, 8GB RAM, 512GB SSD, Nvidia T400 4GB, Ubuntu, 3Y)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-3660-tower-42PT3660D12/) | Liên Hệ
+- [PC Dell Workstation Precision 3660 Tower 42PT3660D11 (i5-12600, 8GB RAM, 512GB SSD, Nvidia T400 4GB, Ubuntu, 3Y)](may-tinh-de-ban-pc-server/pc-dell-workstation-precision-3660-tower-42pt3660d11/) | Liên Hệ
+- [Máy trạm Workstation Dell Precision 3660 Tower 71021023 (i9-12900, 32GB RAM, 512GB SSD, T1000 8GB, Ubuntu)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-3660-tower-71021023/) | Liên Hệ
+- [Máy trạm Workstation Dell Precision 3660 Tower 71015683 (i9-12900, 32GB RAM, 512GB SSD, T1000 4GB, Ubuntu)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-3660-tower-71015683/) | Liên Hệ
+- [Máy trạm Workstation Dell Precision 3660 Tower 71015681 (i9-12900, 16GB RAM, 256GB SSD + 1TB HDD, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tram-workstationdell-precision-3660-tower-71015681/) | Liên Hệ
+- [Máy trạm Workstation Dell Precision 3660 Tower 71021031 (i7-13700K, 16GB RAM, 256GB SSD + 1TB HDD, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tram-workstationdell-precision-3660-tower-71021031/) | 32.890.000đ
+- [Máy trạm Workstation Dell Precision 3660 Tower 71021032 (i7-13700K, 16GB RAM, 256GB SSD + 1TB HDD, T1000 4GB, Ubuntu)](may-tinh-de-ban-pc-server/may-tram-workstationdell-precision-3660-tower-71021032/) | Liên Hệ
+- [Máy trạm Workstation Dell Precision 3660 Tower 71016911 (i7-13700K, 16GB RAM, 256GB SSD + 1TB HDD, A2000 6GB, Ubuntu)](may-tinh-de-ban-pc-server/may-tram-workstationdell-precision-3660-tower-71016911/) | 46.980.000đ
+- [Máy trạm Workstation Dell Precision 3660 Tower 71010148 (i7-12700, 16GB RAM, 256GB SSD + 1TB HDD, T1000 4GB, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tram-workstationdell-precision-3660-tower-71010148/) | Liên Hệ
+- [Máy trạm Workstation Dell Precision 3660 Tower 71010147 (i7-12700, 16GB RAM, 256GB SSD + 1TB HDD, Ubuntu)](may-tinh-de-ban-pc-server/may-tram-workstationdell-precision-3660-tower-71010147/) | Liên Hệ
+- [Máy tính để bàn Lenovo ThinkCentre NEO 30a 27 Gen 4 AIO 12JU001CVA (i5-13420H, 8GB RAM, 512GB SSD, Intel UHD Graphics, 27 Inch FHD)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-30a-27-gen-4-aio-12ju001cva/) | 14.590.000đ
+- [Máy tính để bàn Lenovo ThinkCentre M70T Tower Gen 4 12DL000MVA (i7-13700, 16GB RAM, 512GB SSD, Intel UHD Graphics, NoOs)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-m70t-tower-gen-4-12dl000mva/) | 18.990.000đ
+- [Máy tính để bàn Lenono ThinkCentre neo 50T Tower GEN 4 12JB001KVA (i7-13700, 8GB RAM, 256GB SSD, Intel UHD Graphics)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenono-thinkcentre-neo-50t-tower-gen-4-12jb001kva/) | 17.590.000đ
+- [Máy tính để bàn Lenono ThinkCentre neo 50T Tower GEN 4 12JB001GVA (i5-13400, 8GB RAM, 256GB SSD, Intel UHD Graphics)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenono-thinkcentre-neo-50t-tower-gen-4-12jb001gva/) | 12.500.000đ
+- [Máy tính để bàn Lenovo ThinkCentre neo 50s Gen 4 12JH0008VA (i5-13400, 8GB RAM, 256GB SSD, Intel UHD graphics 730, NoOS)](may-tinh-de-ban-pc-server/may-tinh-de-banlenovo-thinkcentre-neo-50s-gen-4-12jh0008va/) | 12.839.000đ
+- [PC HP ProOne 240 G10 AIO 8W8K0PA (i5-1335U, 8G, 256GSSD, 23.8FHD, IPS, W11SL)](may-tinh-de-ban-pc-server/pc-hp-proone-240-g10-aio-8w8k0pa/) | Liên Hệ
+- [Máy tính để bàn Lenovo ThinkCentre M70s Gen 4 12DN000GVA (i5-13400, 8GB RAM, 256GB SSD, Intel UHD Graphics 730,](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-m70s-gen-4-12dn000gva/) | 12.500.000đ
+- [Máy tính để bàn Lenovo ThinkCentre neo 50t Gen 4 12JB001CVA (i3-13100, 8 GB RAM, 512GB SSD, Intel UHD graphics, NoOS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen-4-12jb001cva/) | 9.990.000đ
+- [Máy Tính Để Bàn HP Pavilion TP01-3006d 6K7A6PA (i7-12700, 8GB RAM, 512GB SSD, Intel Graphics, Win11 Home 64,1Year)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pavilion-tp013006d-6k7a6pa/) | Liên Hệ
+- [Máy Bộ Lenovo Thinkcentre Neo 50T Gen 3 11SE00DRVA (I5-12400, 8GB, 512GB SSD)](may-tinh-de-ban-pc-server/may-bo-lenovo-thinkcentre-neo-50t-gen-3-11se00drva-i512400-8gb-512gb-ssd/) | Liên Hệ
+- [PC Lenovo Thinkcentre Neo 50S Gen 4 12JH0003VA (I3-13100, 4GB, 256GB SSD)](may-tinh-de-ban-pc-server/pc-lenovo-thinkcentre-neo-50s-gen-4-12jh0003va/) | 9.590.000đ
+- [Máy Tính Đồng Bộ Lenovo ThinkCentre Neo 50T Gen 4 12JB001GV (I5-13400, 8GB, 256GB SSD, 1YR)](may-tinh-de-ban-pc-server/may-tinh-dong-bo-lenovo-thinkcentre-neo-50t-gen-4-12jb001gv/) | 13.439.000đ
+- [Máy Tính Lenovo ThinkCentre NEO 50T Gen 3 11SE008SVA (G7400, 4GB, 256GB SSD, Black)](may-tinh-de-ban-pc-server/may-tinh-lenovo-thinkcentre-neo-50t-gen-3-11se008sva/) | Liên Hệ
+- [Máy Tính Đồng Bộ Lenovo ThinkCentre neo 50t 11SE004RVA (Core i5-12400, 4GB, 256GB)](may-tinh-de-ban-pc-server/may-tinh-dong-bo-lenovo-thinkcentre-neo-50t-11se004rva/) | Liên Hệ
+- [PC Lenovo V50t-13IMB 11ED002TVA (Intel Core i3-10100, 4GB RAM, 256GB SSD)](may-tinh-de-ban-pc-server/pc-lenovo-v50t13imb-11ed002tva/) | Liên Hệ
+- [Máy Tính Để Bàn ThinkCentre M70s Gen 3 SFF 11TC000PVA (i3-12100, 4GB RAM, 256GB SSD)](may-tinh-de-ban-pc-server/may-tinh-de-ban-thinkcentre-m70s-gen-3-sff-11tc000pva/) | Liên Hệ
+- [Máy Tính Để Bàn Lenovo ThinkCentre Neo 50S Gen3 11T000AXVA (i5-12400, Ram 4GB, 256GB SSD, Wifi, Bluetooth)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50s-gen3-11t000axva/) | Liên Hệ
+- [Máy Tính Bàn Lenovo ThinkCentre Neo 50s Gen 4 SFF 12JH0004VA (i3 - 13100, RAM 8GB, 256GB SSD)](may-tinh-de-ban-pc-server/may-tinh-ban-lenovo-thinkcentre-neo-50s-gen-4-sff-12jh0004va/) | 9.590.000đ
+- [Máy Tính Để Bàn Dell Inspiron 3020 MTI51012W1 (i5-13400, 8GB RAM, SSD 512GB, Intel UHD Graphics, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3020-mti51012w1-i513400-8gb/) | 14.390.000đ
+- [Máy Tính Để Bàn HP 280 Pro G9 SFF 72K92PA (i5-12500, 8 GB RAM, SSD 256GB, Intel UHD Graphics 730, Win 11 Home SL)](may-tinh-de-ban-pc-server/may-tinh-de-banhp-280-pro-g9-sff-72K92PA/) | Liên Hệ
+- [Máy Tính Để Bàn HP 280 Pro G9 SFF 72K90PA (i3-12100, 8 GB RAM, SSD 256GB, Intel UHD Graphics 730, Win 11 Home SL)](may-tinh-de-ban-pc-server/may-tinh-de-banhp-280-pro-g9-sff-72k90pa-i312100-8-gb-ram-ssd-256gb-intel-uhd-graphics-730-win-11-home-sl/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Inspiron 3020 Small (i5-13400, 8GB RAM, 512GB SSD, Intel UHD Graphics 730, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3020-small-i513400-8gb-ram-512gb-ssd-intel-uhd-graphics-730-win-11-home/) | 14.490.000đ
+- [Máy Tính Để Bàn HP M01-F2030d 76T98PA (i7-12700, 8GB RAM, 256GB SSD, Intel Graphics, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-m01-f2030d-76t98pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP AIO 24-cb1024d 7H3Z4PA (i5-1235U, 8GB RAM, 512 GB SSD, Intel Iris Xe, 23.8 inch FHD, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-aio-24-cb1024d-7h3z4pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP M01-F2033d 76U01PA (i5-12400, 8GB RAM, 512GB SSD, Intel Graphics, Win11 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-m01-f2033d-76u01pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP M01-F2031d 76T99PA (i5-12400, 8GB RAM, 256GB SSD, Intel Graphics, Window 11 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-m01-f2031d-76t99pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pavilion TP01-3009d 6K7A8PA (i5-12400, 4GB RAM, 256GB SSD, Intel Graphics, Win 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pavilion-tp01-3009d-6k7a8pa/) | Liên Hệ
+- [Máy Tính Để Bàn Dell OptiPlex 3000 Tower 42OT300009 (i5-12500, 8GB RAM, SSD 256GB, Intel UHD Graphics, Ubuntu Linux)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-3000-tower-42ot300009/) | Liên Hệ
+- [Máy Tính Để Bàn HP Prodesk 400 G9 MT 72L02PA (i7-12700, 8GB RAM, 512GB SSD, Intel UHD Graphics 770, Win 11 SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-400-g9-mt-72l02pa/) | Liên Hệ
+- [Máy Tính Để Bàn Lenovo ThinkCentre neo 50T Tower 11SE00DQVA Gen 3 (i5-12400, 8GB RAM, 256GB SSD, Intel UHD Graphics 730, No OS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-tower-11se00dqva-gen-3/) | Liên Hệ
+- [Máy Tính Để Bàn Lenovo ThinkCentre M70T Tower 12DL000DVA Gen 4 (i3-13100, 8GB RAM, 256GB SSD, Intel UHD Graphics 730, NoOs)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-m70t-tower-12dl000dva-gen-4/) | 11.390.000đ
+- [Máy Tính Để Bàn Lenovo ThinkCentre Neo 50T Gen4 Tower 12JB001HVA (i5-13400, 8GB RAM, 512GB SSD, Intel UHD Graphics, NoOS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen4-tower-12jb001hva/) | 13.375.000đ
+- [Máy Tính Để Bàn Dell XPS 8960 XPSI78960W1 (I7-13700, 16GB RAM, 512GB SSD + 2TB HDD, GEFORCE RTX 3060, WIN 11 + OFFICE HS21)](may-tinh-de-ban-pc-server/may-tinh-de-bandell-xps-8960-xpsi78960w1/) | 49.990.000đ
+- [Máy Tính Để Bàn HP Elite Mini 600 G9 73D07PA (i7-12700, 16 GB RAM, 512 GB SSD, Intel UHD Graphics, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elite-mini-600-g9-73d07pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP ProOne 440 G9 AiO 6M3X9PA (i5-12500T, 8 GB RAM, 512 GB SSD, 23.8 Inch FHD, Intel UHD Graphics, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-440-g9-aio-6m3x9pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP AIO 24-cb1012d 6K7G9PA (i5-1235U, 8GB RAM, 512GB SSD, Intel Iris X Graphics, 23.8 Inch FHD, Win11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-aio-24-cb1012d-6k7g9pa/) | Liên Hệ
+- [Máy Trạm Workstation Dell Precision 7920 Tower (Silver 4112, 32GB RAM, 1 TB HDD + 512 GB SSD, Nvidia RTX A5000, Windows 11 Pro)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-7920-tower-silver-4112/) | 143.939.000đ
+- [Máy Trạm Workstation Dell Precision 7920 Tower (Bronze 3106, 16GB RAM, 1 TB HDD + 512 GB SSD, Nvidia RTX A4000, Windows 11 Pro)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-7920-tower-bronze-3106/) | 98.339.000đ
+- [Máy Trạm Workstation Dell Precision 7920 Tower (Bronze 3204, 16GB RAM, 1 TB HDD + 512 GB SSD, Nvidia T1000 8GB, Ubuntu)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-7920-tower/) | 65.390.000đ
+- [Máy Tính Để Bàn Dell OptiPlex 7010 SFF 7010SFF8G5121Y (i5-13500, 8GB RAM, 512GB SSD, Intel UHD Graphics 770, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7010-sff-7010sff8g5121y/) | Liên Hệ
+- [Máy Tính Để Bàn Dell OptiPlex 7010 SFF (i5-13500, 8GB RAM, 256GB SSD, Intel UHD Graphics 770, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7010-sff-7010sff8g2561y/) | Liên Hệ
+- [Máy Tính Để Bàn Dell OptiPlex 7010 SFF (i3-13100, 8GB RAM, 256GB SSD, Intel UHD Graphics 730, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7010-sff-71016921/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Optiplex 7010 Tower (i3-13100, 4GB RAM, 256GB SSD, Intel UHD Graphics 730, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7010-42ot701001/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Inspiron 3020 Tower 71011267 (i7-13700, 16GB RAM, SSD 512GB, Intel UHD Graphics, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3020-tower-71011267/) | 22.539.000đ
+- [Máy Tính Để Bàn Dell Inspiron 3020T Tower 4VGWP71 (i7-13700, 16GB RAM, SSD 256GB, Intel UHD Graphics, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3020t-4vgwp71/) | 21.339.000đ
+- [Máy Tính Để Bàn Dell Inspiron 3020T 4VGWP (i3-13100, 8GB DDR4 , SSD 256GB, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3020t-4vgwp/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Vostro 3020 Tower (i7-13700, 8GB RAM, 512GB SSD, Intel UHD Graphics, Windows 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-3020t-tower-6fm7x22/) | 20.639.000đ
+- [Máy Tính Để Bàn Dell Vostro 3020 SFF (i5-13400, 8GB RAM, 512GB SSD, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-3020-sff-42vt3020sff0003/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Vostro 3020 Tower 6FM7X11 (i5-13400, 8GB Ram, 512GB SSD, Intel UHD Graphics, Windows 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-3020t-tower-6fm7x11/) | 14.990.000đ
+- [Máy Tính Để Bàn HP All-in-One 22-dd2003d 6K7G2PA (i5-1235U, 8GB RAM, 256GB SSD, 21.5 INCH FHD, Wlac+BT5, KB, M, Win 11, TRẮNG)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-all-in-one-22-dd2003d-6k7g2pa/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Vostro 3020 SFF (i7-13700, 16GB RAM, 512GB SSD, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-3020-small-sti7v3020w1-16g-512g/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Optiplex 7000 SFF (i5-12500, 8GB RAM, 256GB SSD, DVD+/-RW, Ubuntu Linux 20.04, 3Yr)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-7000-sff-i5-12500/) | Liên Hệ
+- [Máy Bộ Dell Vostro 3020 Tower 71031596 (i3-13100, 8GB RAM, 256GB SSD, Chuột & Phím, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-vostro-3020-71010253/) | 11.190.000đ
+- [Máy Tính Để Bàn Dell OptiPlex 5000 SFF 42OT500002 (i7-12700, 8GB, 256GB SSD, DVDRW, Fedora Linux, 3yr)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-5000-sff-42ot500002/) | Liên Hệ
+- [Máy Tính Để Bàn Dell OptiPlex 5000 SFF 42OT500001 (i5-12500, 4GB RAM, 256GB SSD, DVDRW, HDMI 2.0b, Mouse, Keyboard, Ubuntu Linux)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-5000-sff-42ot500001/) | Liên Hệ
+- [Máy Tính Để Bàn Dell Optiplex 3000 SFF (i5-12500, 8GB RAM, 256GB SSD, Dell Optical Mouse & Keyboard, Ubuntu Linux 20.04)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-3000-sff-i5-12500/) | Liên Hệ
+- [Máy Tính Để Bàn Dell OptiPlex 3000 SFF i3 12100 (Core i3-12100, 4GB RAM, 256GB SSD, DVDRW, Dell Optical Mouse & Keyboard, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-3000-sff-i3-12100/) | Liên Hệ
+- [Máy tính để bàn HP 285 Pro G6 320A8PA (AMD Ryzen 7 4700G, 8GB RAM, 256GB SSD, RadeonTM Vage 8 Graphics, Wifi + Bluetooth, Windows 10 home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-285-pro-g6-320a8pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Prodesk 400 G9 72K99PA (i5-12500, 8GB RAM, 256GB SSD, Wifi + Bluetooth, Keyboard, Mouse, Windows 11 Home SL, ĐEN)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-400-g9-72k99pa/) | Liên Hệ
+- [Máy tính để bàn HP Elite Mini 800 G9 8C2S3PA (i5-12500, 8GB RAM, SSD 256GB, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elite-mini-800-g9-8c2s3pa/) | Liên Hệ
+- [Máy tính để bàn HP Pro Mini 400 G9 73D17PA (i3-12100T, 8GB RAM, 256GB SSD, Intel UHD Graphics, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-mini-400-g9-73d17pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP 280 Pro G5 SFF 60M20PA (intel G6405, 4GB RAM , 256GB SSD, Intel UHD Graphics 610, Wlac + BT4, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-280-pro-g5-sff-60m20pa/) | 8.039.000đ
+- [Máy Tính Để Bàn Lenovo ThinkCentre Neo 50T Gen3 11SE00DPVA (i5-12400, 4GB, 256GB SSD, Intel UHD Graphics 730, None OS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen3-11se00dpva/) | Liên Hệ
+- [Máy Tính Để Bàn HP EliteOne 840 G9 76N54PA AiO Touch (i7-12700, 8GB RAM, 256GB SSD, Intel Graphics, Webcam, 23.8 Inch FHD Touch, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-eliteone-840-g9-76n54pa-aio-touch/) | Liên Hệ
+- [Máy Tính Để Bàn HP EliteOne 840 G9 76N48PA AiO Touch (i5-12500, 8GB RAM, 256GB SSD, Intel Graphics, Webcam, 23.8 Inch FHD Touch, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-eliteone-840-g9-76n48pa-aio-touch/) | Liên Hệ
+- [Máy Tính Để Bàn HP ProOne 440 G9 AiO Touch 8W8L6PA (i5-13500T, 8GB RAM, 512GB SSD, DVDRW, Intel Graphics, 23.8 Inch FHD Touch, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-proone-440-g9-aio-touch-8w8l6pa/) | 22.590.000đ
+- [Máy Tính Để Bàn HP ProOne 440 G9 AiO 6M3Y0PA (i7-12700T, 8GB RAM, 512GB SSD, DVDRW, Intel Graphics, 23.8 Inch FHD Touch, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-banhp-proone-440-g9-aio-touch-6m3y0pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP ProOne 440 G9 AiO Touch 6M3X8PA (i5-12500T, 8GB RAM, 256GB SSD, DVDRW, Intel Graphics,23.8 Inch FHD Touch, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-banhp-proone-440-g9-aio-touch-6m3x8pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP ProOne 440 G9 AiO Touch 6M7W9PA (i3-12100T, 8GB RAM, 256GB SSD, DVDRW, Intel Graphics,23.8 Inch FHD Touch, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-banhp-proone-440-g9-aio-touch6m7w9pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP 200 Pro G4 AiO Non-Touch 74S24PA (i5-1235U, 8GB RAM, 256GB SSD, Intel Graphics, 21.5 Inch FHD, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-200-pro-g4-aio-non-touch74s24pa/) | Liên Hệ
+- [Máy Tính HP 200 Pro G4 AiO Non-Touch 74S25PA (i5-1235U, 8GB, 512GB SSD, 21.5 Inch, FHD, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-200-pro-g4-aio-non-touch-74s25pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP 200 Pro G4 AiO Non-Touch 74S23PA (i3-1215U, 8GB, 256GB SSD, 21.5 Inch, FHD, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-banhp-200-pro-g4-aio-non-touch74s23pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP 200 Pro G4 AiO 74S22PA (i3-1215U, 8GB RAM, 256GB SSD, Intel Graphics, 21.5 Inch FHD, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-200-pro-g4-aio-non-touch74s22pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Elitedesk 800 G9 SFF 8U8L7PA (i7-13700, 16GB RAM, 512GB SSD, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-800-g9-sff-8u8l7pa/) | 26.490.000đ
+- [Máy Tính Để Bàn HP Elitedesk 800 G9 SFF 8U8L5PA (i5-13500, 16GB RAM, 512GB SSD, DVDRW, Intel Graphics, Wlan+BT, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-800-g9-sff-8u8l5pa/) | 22.639.000đ
+- [Máy Tính Để Bàn HP Elitedesk 800 G9 SFF 8U8M4PA (i5-13500, 8GB RAM, 512GB SSD, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-800-g9-sff-8u8m4pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Elitedesk 800 G9 SFF 8G8U5PA (i7-12700,16GB RAM, 512GB SSD, DVDRW, Intel Graphics, Wlan+BT, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-800-g9-sff-8g8u5pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Elitedesk 800 G9 SFF 6M7Q4PA (i7-12700, 8GB RAM, 512GB SSD, DVDRW, Intel Graphics,Wlan+BT, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-800-g9-sff-6m7q4pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Elitedesk 800 G9 SFF 8G8U3PA (i5-12500, 16GB RAM, 512GB SSD, DVDRW, Intel Graphics,Wlan+BT, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-800-g9-sff-8g8u3pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Elitedesk 800 G9 SFF 6M7Q2PA (i5-12500, 8GB RAM, 512GB SSD, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-800-g9-sff-6m7q2pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pro SFF 400 G9 8U8J2PA (i7-13700, 8GB RAM, 512GB SSD, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-sff-400-g9-8u8j2pa/) | 20.690.000đ
+- [Máy Tính Để Bàn HP Pro SFF 400 G9 8U8H7PA (i5-13500, 8GB RAM, 512GB SSD, Intel Graphics, Wlan + BT, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-sff-400-g9-8u8h7pa/) | 16.290.000đ
+- [Máy Tính Để Bàn HP Pro SFF 400 G9 803N0PA (i7-12700, 16GB RAM, 512GB SSD, Intel Graphics, Wlan + BT, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-sff-400-g9-803n0pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pro SFF 400 G9 72L09PA (i5-12500, 8GB RAM, 256GB SSD, Intel Graphics, Wlan + BT, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-sff-400-g972l09pa/) | Liên Hệ
+- [Máy Tính Dell Inspiron 3020T 42IN3020MT0001 (i3-13100, 8GB DDR4 , SSD 256GB, Wlan + Bluetooth, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-inspiron-3020t42in3020mt0001/) | Liên Hệ
+- [Máy tính để bàn Dell OptiPlex 3000 Tower I3 42OT300011 (i3-12100, RAM 4GB, 256GB SSD, UHD Graphics, Ubuntu)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-3000-tower/) | Liên Hệ
+- [Máy Tính Để Bàn Dell OptiPlex 3000 SFF i3 (I3-13100, 8GB Ram, 512GB SSD, Intel UHD Graphics, Windows 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiPlex-3000-sff-i3/) | Liên Hệ
+- [Máy Tính Để Bàn HP Elite Tower 600 G9 7B8Y9PA (i5-12500, 8GB Ram, SSD 512GB, Wifi+BT, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-banhp-elite-600-g9-7b8y9pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 72G62PA (i7-12700, 16GB RAM, 512GB SSD, Intel UHD Graphics, Win 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-banhp-pro-tower-280-g9-72g62pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 PCI 8U8E7PA (i7-13700, 8GB RAM, 512GB SSD, Win 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-banhp-pro-tower-280-g9-pci-8u8e7pa/) | 19.939.000đ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 8G8U1PA (i5-12500, 16GB RAM, 512GB SSD, Intel UHD Graphics,Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-8g8u1pa/) | Liên Hệ
+- [Máy Tính Để Bàn Dell OptiPlex 3000 Tower 42OT300010 (i5-12500, Ram 8GB, SSD 256GB, UBUNTU)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-tower-3000-42ot300010/) | Liên Hệ
+- [Máy Tính Để Bàn HP Pro Tower 280 G9 72G88PA (i7-12700, 8GB RAM, 256GB SSD, Win 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-72g88pa/) | Liên Hệ
+- [Máy Tính Để Bàn HP M01-F2029D 77B55PA (i3-12100, 8GB RAM, 256GB SSD, Intel UHD Graphics 730, Windows 11 Home 64)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-m01-f2029d-77b55pa/) | 10.650.000đ
+- [Máy Bộ Lenovo ThinkCentre Neo 50T Gen3 11SC001LVA (i3-12100, 4GB, 256GB SSD, Intel UHD Graphics 730, None OS)](may-tinh-de-ban-pc-server/may-tinh-de-ban-lenovo-thinkcentre-neo-50t-gen3-11sc001lva/) | Liên Hệ
+- [Máy Tính Bộ HP Pro Tower 280 G9 PCI 8U8B3PA (i5-13500, 8GB, 256GB SSD, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-pci-8u8b3pa/) | 14.539.000đ
+- [Máy tính để bàn HP Pro Tower 280 G9 72J49PA (i5-12500, 8GB, 256GB, Intel UHD Graphics, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-72j49p/) | Liên Hệ
+- [Máy tính để bàn HP Pro Tower 280 G9 72J46PA (i3 12100/4GB/256GB/Intel UHD Graphics/Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-72j46pa/) | Liên Hệ
+- [Máy tính để bàn HP Pro Tower 280 G9 72G21PA (Intel Pentium G7400/4GB/256GB/Intel UHD Graphics/Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-72g21pa/) | 8.839.000đ
+- [PC HP 280 Pro G6 Microtower 60P78PA (i3-10105/4GB/SSD 256GB/Intel UHD Graphics/WIFI + BT/Win 11 Home)](may-tinh-de-ban-pc-server/pc-hp-280-pro-g6-mt-60p78pa/) | Liên Hệ
+- [Máy tính thanh lý Lenovo V530-15ICB 10TVA007VA (CPU i3 8100, SSD 240GB, RAM 8GB)](may-tinh-de-ban-pc-server/may-tinh-thanh-ly-lenovo-v530-15icb-10tva007va/) | Liên Hệ
+- [Máy tính để bàn HP Prodesk 400 G9 MT 72L01PA (i7-12700, RAM 8GB, 256GB SSD, Win 11SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-400-g9-mt-72l01pa/) | Liên Hệ
+- [Máy tính để bàn HP Prodesk 400 G9 MT 72L00PA (i5-12500/RAM 8GB/ 512GB SSD/ Win 11SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-400-g9-mt-72l00pa/) | Liên Hệ
+- [Máy tính để bàn HP Prodesk 400 G9 MT 72K99PA (i5-12500, RAM 8GB, 256GB SSD, Win 11SL)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-prodesk-400-g9-mt-72k99pa/) | Liên Hệ
+- [Máy tính để bàn HP Pro Tower 280 G9 72G57PA (I5-12500, RAM 8GB, 512GB SSD, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-tower-280-g9-72g57pa/) | Liên Hệ
+- [Máy tính để bàn HP Pavilion TP01-3008d 6K7A9PA (i5-12400, 8GB RAM, 256GB SSD, Win 11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pavilion-tp01-3008d-6k7a9pa/) | 13.490.000đ
+- [Máy bộ HP Prodesk 400 G9 MT 72K97PA (i3-12100, 8GB RAM, 256GB SSD, Win 11SL)](may-tinh-de-ban-pc-server/may-bo-hp-prodesk-400-g9-mt-72k97pa/) | Liên Hệ
+- [Máy Bộ Dell Inspiron 3910MT STI56020W1 (i5-12400, 8GB RAM, 512Gb SSD, Win11 + Office H&S 2021)](may-tinh-de-ban-pc-server/may-bo-dell-inspiron-3910mt-sti56020w1/) | Liên Hệ
+- [Máy Bộ Dell Vostro 3710 42VT370001 (i5-12400, 8GB RAM, 256GB SSD, Win11 + Office HS 2021)](may-tinh-de-ban-pc-server/may-bo-dell-vostro-3710-42vt370001/) | Liên Hệ
+- [Máy bộ Dell Vostro 3710 70297320 (i5-12400, 16GB RAM, 512GB SSD,OfficeHS21+ Win 11 Home)](may-tinh-de-ban-pc-server/may-bo-dell-vostro-3710-70297320/) | Liên Hệ
+- [Máy bộ Dell Vostro 3710 STI76524W1 (i7-12700, 8GB RAM, 512G SSD, Win11 + Office HS 2021)](may-tinh-de-ban-pc-server/may-bo-dell-vostro-3710-sti76524w1/) | Liên Hệ
+- [Máy bộ Dell Vostro 3910 MT 9M2DD1 (i5-12400, 8GB RAM, 256GB SSD, W11SL+OFICE HOME ST)](may-tinh-de-ban-pc-server/may-bo-dell-vos3910mt-9m2dd1/) | Liên Hệ
+- [Máy bộ Dell Vostro 3910 MT 9M2DD2 (i5-12400, 8GB RAM, 512GB SSD, W11SL+OFFICE HOME)](may-tinh-de-ban-pc-server/may-bo-dell-vos3910mt-9m2dd2/) | Liên Hệ
+- [Máy bộ HP Pavilion TP01-3007d 6K7A7PA (I5-12400, 8GB RAM, 512GB SSD, Win11 Home)](may-tinh-de-ban-pc-server/may-bo-hp-pavilion-tp013007d-6k7a7pa/) | Liên Hệ
+- [Máy bộ HP S01-pF2024d 6K7B3PA (I7-12700, 8GB RAM, 512GB SSD, W11SL)](may-tinh-de-ban-pc-server/may-bo-hp-s01pf2024d-6k7b3pa/) | Liên Hệ
+- [Máy bộ HP Slim S01-pF2025d 6K7A3PA (I5-12400, 8GB RAM, 512GB SSD, W11SL)](may-tinh-de-ban-pc-server/may-bo-hp-s01pf2025d-6k7a3pa/) | Liên Hệ
+- [Máy bộ HP Slim S01-pF2033d 6L604PA (I5-12400, 8GB RAM, 256GB SSD, W11SL)](may-tinh-de-ban-pc-server/may-bo-hp-s01pf2033d-6l604pa/) | Liên Hệ
+- [Máy bộ HP Slim S01-pF2034d 6L605PA (I3-12100, 8GB RAM, 256GB SSD, W11SL)](may-tinh-de-ban-pc-server/may-bo-hp-s01pf2034d-6l605pa/) | Liên Hệ
+- [Máy chủ Server Dell PowerEdge T150 42SVRDT150-903 (XEON E-2324, RAM 8GB, HDD 2TB, DVDRW, 300W/4Yr)](may-tinh-de-ban-pc-server/may-chu-server-dell-poweredge-t150-42svrdt150903/) | Liên Hệ

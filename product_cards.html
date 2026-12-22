@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đỉnh Vàng Computer - Danh Sách Sản Phẩm & Chi Tiết Thẻ</title>
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #ff6600;
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-color: #333333;
+            --border-color: #e0e0e0;
+            --radius: 12px;
+            --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #0056b3, #003d82);
+            color: white;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            gap: 15px;
+            background: white;
+            padding: 15px 25px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .search-box {
+            flex: 1;
+            min-width: 280px;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 12px 15px 12px 45px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-size: 1rem;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .search-box input:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.15);
+        }
+
+        .search-box svg {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            fill: #777;
+        }
+
+        .stats {
+            font-weight: 600;
+            color: #555;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+            border: 1px solid var(--border-color);
+            position: relative;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .card-img-wrapper {
+            position: relative;
+            width: 100%;
+            height: 200px;
+            background: #f0f0f0;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .card:hover .card-img-wrapper img {
+            transform: scale(1.05);
+        }
+
+        .badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            padding: 5px 12px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            border-radius: 20px;
+            color: white;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(4px);
+        }
+
+        .badge.instock {
+            background: #28a745;
+        }
+
+        .badge.outofstock {
+            background: #dc3545;
+        }
+
+        .card-content {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .sku {
+            font-size: 0.8rem;
+            color: #777;
+            font-weight: 600;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #222;
+            margin-bottom: 12px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .price-section {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--secondary-color);
+        }
+
+        .description {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 20px;
+            flex: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 15px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            background-color: #003d82;
+        }
+
+        .loading, .error {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 50px;
+            font-size: 1.2rem;
+            color: #666;
+        }
+
+        .error {
+            color: #dc3545;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid var(--primary-color);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Đỉnh Vàng Computer - Quản Lý Sản Phẩm API</h1>
+        <p>Hiển thị trực quan dữ liệu sản phẩm thời gian thực từ MockAPI REST Endpoint</p>
+    </header>
+
+    <div class="controls">
+        <div class="search-box">
+            <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 10 1 6.5 6.5 0 0 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+            <input type="text" id="searchInput" placeholder="Tìm kiếm theo tên sản phẩm hoặc SKU...">
+        </div>
+        <div class="stats" id="statsCount">Đang tải dữ liệu...</div>
+    </div>
+
+    <div class="container" id="productContainer">
+        <div class="loading">
+            <div class="spinner"></div>
+            Đang kết nối API và tải danh sách sản phẩm...
+        </div>
+    </div>
+
+    <script>
+        const API_URL = "https://6b28e3094c7d6cb62fd2c8d9.mockapi.io/posts";
+        let allProducts = [];
+
+        async function fetchProducts() {
+            try {
+                const response = await fetch(API_URL);
+                if (!response.ok) throw new Error(`Lỗi HTTP: ${response.status}`);
+                allProducts = await response.json();
+                renderProducts(allProducts);
+            } catch (error) {
+                document.getElementById('productContainer').innerHTML = `
+                    <div class="error">
+                        Không thể tải dữ liệu từ API: ${error.message}<br>
+                        Vui lòng kiểm tra lại kết nối mạng hoặc đường dẫn API.
+                    </div>
+                `;
+                document.getElementById('statsCount').textContent = 'Lỗi tải dữ liệu';
+            }
+        }
+
+        function formatPrice(price) {
+            if (!price) return "Liên Hệ";
+            const num = parseInt(price);
+            if (isNaN(num)) return price;
+            return num.toLocaleString('vi-VN') + ' đ';
+        }
+
+        function renderProducts(products) {
+            const container = document.getElementById('productContainer');
+            const stats = document.getElementById('statsCount');
+
+            stats.textContent = `Tổng số sản phẩm: ${products.length}`;
+
+            if (products.length === 0) {
+                container.innerHTML = '<div class="loading">Không tìm thấy sản phẩm phù hợp.</div>';
+                return;
+            }
+
+            container.innerHTML = products.map(item => {
+                const meta = item.meta || {};
+                const sku = meta.sku || 'SKU-N/A';
+                const price = formatPrice(meta.price);
+                const stockStatus = meta.stock_status || '';
+                const isStock = stockStatus.includes('InStock');
+                const stockText = isStock ? 'Còn hàng' : 'Hết hàng';
+                const stockClass = isStock ? 'instock' : 'outofstock';
+                const image = meta.image || 'https://via.placeholder.com/300x200?text=Dinh+Vang+Computer';
+                const productUrl = meta.url || 'https://www.dinhvangcomputer.vn/';
+                
+                const rawStatus = item.status || 'draft';
+                const statusMap = {
+                    'published': 'Đã đăng',
+                    'draft': 'Bản nháp',
+                    'pending': 'Chờ duyệt'
+                };
+                const statusText = statusMap[rawStatus.toLowerCase()] || rawStatus;
+                
+                // Trích xuất text thuần từ HTML content nếu có
+                const tempDiv = document.createElement('div');
+                tempDiv.innerHTML = item.content || 'Chưa có mô tả chi tiết.';
+                const plainDescription = tempDiv.textContent || tempDiv.innerText || '';
+
+                return `
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <span class="badge ${stockClass}">${stockText}</span>
+                            <img src="${image}" alt="${item.title || 'Sản phẩm'}" onerror="this.src='https://via.placeholder.com/300x200?text=No+Image'">
+                        </div>
+                        <div class="card-content">
+                            <div class="sku">SKU: ${sku} (ID: ${item.id})</div>
+                            <h3 class="title" title="${item.title || ''}">${item.title || 'Sản phẩm không có tên'}</h3>
+                            <div class="price-section">
+                                <span class="price">${price}</span>
+                            </div>
+                            <p class="description">${plainDescription}</p>
+                            <div class="card-footer">
+                                <span style="font-size: 0.8rem; color: #888;">Trạng thái: <strong>${statusText}</strong></span>
+                                <a href="${productUrl}" target="_blank" class="btn">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        document.getElementById('searchInput').addEventListener('input', (e) => {
+            const keyword = e.target.value.toLowerCase();
+            const filtered = allProducts.filter(item => {
+                const title = (item.title || '').toLowerCase();
+                const sku = (item.meta && item.meta.sku || '').toLowerCase();
+                return title.includes(keyword) || sku.includes(keyword);
+            });
+            renderProducts(filtered);
+        });
+
+        // Khởi động
+        fetchProducts();
+    </script>
+</body>
+</html>

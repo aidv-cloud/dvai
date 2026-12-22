@@ -1,0 +1,332 @@
+[
+  {
+    "sku": "SKU-03-01",
+    "name": "Sản phẩm mẫu AI Agent Computer - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/ai-agent-computer/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/ai-agent-1.jpg",
+    "brand": {
+      "name": "Đỉnh Vàng"
+    },
+    "offers": {
+      "price": "12000000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Đen"
+  },
+  {
+    "sku": "SKU-04-01",
+    "name": "Sản phẩm mẫu Camera quan sát báo động - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/camera-quan-sat/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/camera-1.jpg",
+    "brand": {
+      "name": "Hikvision"
+    },
+    "offers": {
+      "price": "2500000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Trắng"
+  },
+  {
+    "sku": "SKU-05-01",
+    "name": "Sản phẩm mẫu Case vỏ máy tính - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/case-vo-may-tinh/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/case-1.jpg",
+    "brand": {
+      "name": "Xigmatek"
+    },
+    "offers": {
+      "price": "1200000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Đen"
+  },
+  {
+    "sku": "SKU-06-01",
+    "name": "Sản phẩm mẫu CPU bộ vi xử lý - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/cpu-bo-vi-xu-ly/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/cpu-1.jpg",
+    "brand": {
+      "name": "Intel"
+    },
+    "offers": {
+      "price": "7500000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Bạc"
+  },
+  {
+    "sku": "SKU-07-01",
+    "name": "Sản phẩm mẫu Dịch vụ - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/dich-vu/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/dich-vu-1.jpg",
+    "brand": {
+      "name": "Đỉnh Vàng"
+    },
+    "offers": {
+      "price": "500000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Xanh"
+  },
+  {
+    "sku": "SKU-08-01",
+    "name": "Sản phẩm mẫu Đồ chơi công nghệ - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/do-choi-cong-nghe/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/do-choi-1.jpg",
+    "brand": {
+      "name": "Xiaomi"
+    },
+    "offers": {
+      "price": "800000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Trắng"
+  },
+  {
+    "sku": "SKU-09-01",
+    "name": "Sản phẩm mẫu Gaming Gear - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/gaming-gear/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/gaming-gear-1.jpg",
+    "brand": {
+      "name": "Logitech"
+    },
+    "offers": {
+      "price": "2200000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Đen"
+  },
+  {
+    "sku": "SKU-10-01",
+    "name": "Sản phẩm mẫu HDD SSD NAS - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/hdd-ssd-nas/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/ssd-1.jpg",
+    "brand": {
+      "name": "Samsung"
+    },
+    "offers": {
+      "price": "2500000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Đen"
+  },
+  {
+    "sku": "SKU-11-01",
+    "name": "Sản phẩm mẫu Kiosk - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/kiosk/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/kiosk-1.jpg",
+    "brand": {
+      "name": "Đỉnh Vàng"
+    },
+    "offers": {
+      "price": "25000000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Trắng"
+  },
+  {
+    "sku": "SKU-12-01",
+    "name": "Sản phẩm mẫu Laptop - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/laptop/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/laptop-1.jpg",
+    "brand": {
+      "name": "Dell"
+    },
+    "offers": {
+      "price": "18000000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Bạc"
+  },
+  {
+    "sku": "SKU-13-01",
+    "name": "Sản phẩm mẫu Mainboard - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/mainboard/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/mainboard-1.jpg",
+    "brand": {
+      "name": "Asus"
+    },
+    "offers": {
+      "price": "4500000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Đen"
+  },
+  {
+    "sku": "SKU-14-01",
+    "name": "Sản phẩm mẫu Màn hình máy tính - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/man-hinh/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/man-hinh-1.jpg",
+    "brand": {
+      "name": "LG"
+    },
+    "offers": {
+      "price": "5500000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Đen"
+  },
+  {
+    "sku": "SKU-15-01",
+    "name": "Sản phẩm mẫu Máy in - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/may-in/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/may-in-1.jpg",
+    "brand": {
+      "name": "Canon"
+    },
+    "offers": {
+      "price": "4200000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Trắng"
+  },
+  {
+    "sku": "SKU-16-01",
+    "name": "Sản phẩm mẫu Máy tính để bàn PC & Server - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/pc-server/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/pc-1.jpg",
+    "brand": {
+      "name": "Đỉnh Vàng"
+    },
+    "offers": {
+      "price": "15000000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Đen"
+  },
+  {
+    "sku": "SKU-17-01",
+    "name": "Sản phẩm mẫu PSU Nguồn máy tính - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/psu-nguon/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/psu-1.jpg",
+    "brand": {
+      "name": "Corsair"
+    },
+    "offers": {
+      "price": "2200000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Đen"
+  },
+  {
+    "sku": "SKU-18-01",
+    "name": "Sản phẩm mẫu Quà tặng Tết - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/qua-tang-tet/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/tet-1.jpg",
+    "brand": {
+      "name": "Đỉnh Vàng"
+    },
+    "offers": {
+      "price": "1000000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Đỏ"
+  },
+  {
+    "sku": "SKU-19-01",
+    "name": "Sản phẩm mẫu RAM Bộ nhớ trong - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/ram-bo-nho-trong/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/ram-1.jpg",
+    "brand": {
+      "name": "Kingston"
+    },
+    "offers": {
+      "price": "1800000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Đen"
+  },
+  {
+    "sku": "SKU-20-01",
+    "name": "Sản phẩm mẫu Thiết bị cũ thanh lý - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/thiet-bi-cu-thanh-ly/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/thanh-ly-1.jpg",
+    "brand": {
+      "name": "Đỉnh Vàng"
+    },
+    "offers": {
+      "price": "3000000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Đen"
+  },
+  {
+    "sku": "SKU-21-01",
+    "name": "Sản phẩm mẫu Thiết bị mạng - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/thiet-bi-mang/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/network-1.jpg",
+    "brand": {
+      "name": "TP-Link"
+    },
+    "offers": {
+      "price": "1500000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Trắng"
+  },
+  {
+    "sku": "SKU-22-01",
+    "name": "Sản phẩm mẫu Thiết bị văn phòng - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/thiet-bi-van-phong/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/office-1.jpg",
+    "brand": {
+      "name": "Brother"
+    },
+    "offers": {
+      "price": "5000000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Trắng"
+  },
+  {
+    "sku": "SKU-23-01",
+    "name": "Sản phẩm mẫu Văn phòng phẩm - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/van-phong-pham/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/vpp-1.jpg",
+    "brand": {
+      "name": "Thien Long"
+    },
+    "offers": {
+      "price": "50000",
+      "availability": "http://schema.org/OutOfStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Nhiều màu"
+  },
+  {
+    "sku": "SKU-24-01",
+    "name": "Sản phẩm mẫu VGA Card màn hình - Đỉnh Vàng Computer",
+    "url": "https://www.dinhvangcomputer.vn/vga-card-man-hinh/sp-mau-1",
+    "image": "https://www.dinhvangcomputer.vn/upload/vga-1.jpg",
+    "brand": {
+      "name": "NVIDIA"
+    },
+    "offers": {
+      "price": "12000000",
+      "availability": "http://schema.org/InStock",
+      "itemCondition": "http://schema.org/newCondition"
+    },
+    "color": "Đen"
+  }
+]

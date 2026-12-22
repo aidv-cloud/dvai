@@ -1,0 +1,96 @@
+
+--- Cập nhật danh mục & sản phẩm tự động (22 danh mục) ---
+- Danh_sach_laptop.md | Laptop VP - Gaming | Web báo: 1048 | Thu thập: 1047 sản phẩm | https://www.dinhvangcomputer.vn/laptop/
+- Danh_sach_may_tinh_de_ban_pc_server.md | Máy Tính Bàn, PC, Server | Web báo: 854 | Thu thập: 853 sản phẩm | https://www.dinhvangcomputer.vn/may-tinh-de-ban-pc-server/
+- Danh_sach_ai_agent_computer.md | AI Agent Computer | Web báo: 2 | Thu thập: 2 sản phẩm | https://www.dinhvangcomputer.vn/agent-computer/
+- Danh_sach_may_in.md | Máy in Mực in Phụ kiện | Web báo: 842 | Thu thập: 842 sản phẩm | https://www.dinhvangcomputer.vn/may-in/
+- Danh_sach_thiet_bi_van_phong.md | Thiết bị văn phòng | Web báo: 1982 | Thu thập: 1980 sản phẩm | https://www.dinhvangcomputer.vn/thiet-bi-van-phong/
+- Danh_sach_thiet_bi_mang.md | Thiết bị mạng | Web báo: 887 | Thu thập: 886 sản phẩm | https://www.dinhvangcomputer.vn/thiet-bi-mang/
+- Danh_sach_kiosk.md | Kiosk | Web báo: 127 | Thu thập: 127 sản phẩm | https://www.dinhvangcomputer.vn/kiosk/
+- Danh_sach_man_hinh_may_tinh.md | Màn Hình, TiVi | Web báo: 1238 | Thu thập: 1238 sản phẩm | https://www.dinhvangcomputer.vn/man-hinh-may-tinh/
+- Danh_sach_camera_quan_sat_bao_dong.md | Camera quan sát | Web báo: 39 | Thu thập: 39 sản phẩm | https://www.dinhvangcomputer.vn/camera-quan-sat-bao-dong/
+- Danh_sach_van_phong_pham.md | Văn Phòng Phẩm | Web báo: 9 | Thu thập: 9 sản phẩm | https://www.dinhvangcomputer.vn/van-phong-pham/
+- Danh_sach_mainboard.md | MAINBOARD | Web báo: 147 | Thu thập: 147 sản phẩm | https://www.dinhvangcomputer.vn/mainboard/
+- Danh_sach_cpu_bo_vi_xu_ly.md | CPU - Bộ Vi Xử Lý | Web báo: 33 | Thu thập: 33 sản phẩm | https://www.dinhvangcomputer.vn/cpu-bo-vi-xu-ly/
+- Danh_sach_vga_card_man_hinh.md | VGA - Card Màn Hình | Web báo: 60 | Thu thập: 60 sản phẩm | https://www.dinhvangcomputer.vn/vga-card-man-hinh/
+- Danh_sach_ram_bo_nho_trong.md | RAM - Bộ Nhớ Trong | Web báo: 102 | Thu thập: 102 sản phẩm | https://www.dinhvangcomputer.vn/ram-bo-nho-trong/
+- Danh_sach_hdd_ssd_nas.md | HDD - SSD - NAS | Web báo: 202 | Thu thập: 202 sản phẩm | https://www.dinhvangcomputer.vn/hdd-ssd-nas/
+- Danh_sach_psu_nguon_may_tinh.md | PSU - Nguồn máy tính | Web báo: 31 | Thu thập: 31 sản phẩm | https://www.dinhvangcomputer.vn/psu-nguon-may-tinh/
+- Danh_sach_case_vo_may_tinh.md | Case - Vỏ Máy Tính | Web báo: 13 | Thu thập: 13 sản phẩm | https://www.dinhvangcomputer.vn/case-vo-may-tinh/
+- Danh_sach_gaming_gear.md | Gaming Gear | Web báo: 263 | Thu thập: 262 sản phẩm | https://www.dinhvangcomputer.vn/gaming-gear/
+- Danh_sach_do_choi_cong_nghe.md | Đồ Chơi Công Nghệ | Web báo: 7 | Thu thập: 7 sản phẩm | https://www.dinhvangcomputer.vn/do-choi-cong-nghe/
+- Danh_sach_qua_tang_tet.md | Quà tặng tết | Web báo: 14 | Thu thập: 14 sản phẩm | https://www.dinhvangcomputer.vn/qua-tang-tet/
+- Danh_sach_dich_vu.md | Dịch vụ | Web báo: 11 | Thu thập: 11 sản phẩm | https://www.dinhvangcomputer.vn/dich-vu/
+- Danh_sach_thiet_bi_cu_thanh_ly.md | Thiết bị cũ, thanh lý | Web báo: 21 | Thu thập: 21 sản phẩm | https://www.dinhvangcomputer.vn/thiet-bi-cu-thanh-ly/
+
+--- Cập nhật danh mục & sản phẩm tự động (22 danh mục) ---
+- Danh_sach_laptop.md | Laptop VP - Gaming | Web báo: 1048 | Thu thập: 1047 sản phẩm | https://www.dinhvangcomputer.vn/laptop/
+- Danh_sach_may_tinh_de_ban_pc_server.md | Máy Tính Bàn, PC, Server | Web báo: 854 | Thu thập: 853 sản phẩm | https://www.dinhvangcomputer.vn/may-tinh-de-ban-pc-server/
+- Danh_sach_ai_agent_computer.md | AI Agent Computer | Web báo: 2 | Thu thập: 2 sản phẩm | https://www.dinhvangcomputer.vn/agent-computer/
+- Danh_sach_may_in.md | Máy in Mực in Phụ kiện | Web báo: 842 | Thu thập: 842 sản phẩm | https://www.dinhvangcomputer.vn/may-in/
+- Danh_sach_thiet_bi_van_phong.md | Thiết bị văn phòng | Web báo: 1982 | Thu thập: 1980 sản phẩm | https://www.dinhvangcomputer.vn/thiet-bi-van-phong/
+- Danh_sach_thiet_bi_mang.md | Thiết bị mạng | Web báo: 887 | Thu thập: 886 sản phẩm | https://www.dinhvangcomputer.vn/thiet-bi-mang/
+- Danh_sach_kiosk.md | Kiosk | Web báo: 127 | Thu thập: 127 sản phẩm | https://www.dinhvangcomputer.vn/kiosk/
+- Danh_sach_man_hinh_may_tinh.md | Màn Hình, TiVi | Web báo: 1238 | Thu thập: 1238 sản phẩm | https://www.dinhvangcomputer.vn/man-hinh-may-tinh/
+- Danh_sach_camera_quan_sat_bao_dong.md | Camera quan sát | Web báo: 39 | Thu thập: 39 sản phẩm | https://www.dinhvangcomputer.vn/camera-quan-sat-bao-dong/
+- Danh_sach_van_phong_pham.md | Văn Phòng Phẩm | Web báo: 9 | Thu thập: 9 sản phẩm | https://www.dinhvangcomputer.vn/van-phong-pham/
+- Danh_sach_mainboard.md | MAINBOARD | Web báo: 147 | Thu thập: 147 sản phẩm | https://www.dinhvangcomputer.vn/mainboard/
+- Danh_sach_cpu_bo_vi_xu_ly.md | CPU - Bộ Vi Xử Lý | Web báo: 33 | Thu thập: 33 sản phẩm | https://www.dinhvangcomputer.vn/cpu-bo-vi-xu-ly/
+- Danh_sach_vga_card_man_hinh.md | VGA - Card Màn Hình | Web báo: 60 | Thu thập: 60 sản phẩm | https://www.dinhvangcomputer.vn/vga-card-man-hinh/
+- Danh_sach_ram_bo_nho_trong.md | RAM - Bộ Nhớ Trong | Web báo: 102 | Thu thập: 102 sản phẩm | https://www.dinhvangcomputer.vn/ram-bo-nho-trong/
+- Danh_sach_hdd_ssd_nas.md | HDD - SSD - NAS | Web báo: 202 | Thu thập: 202 sản phẩm | https://www.dinhvangcomputer.vn/hdd-ssd-nas/
+- Danh_sach_psu_nguon_may_tinh.md | PSU - Nguồn máy tính | Web báo: 31 | Thu thập: 31 sản phẩm | https://www.dinhvangcomputer.vn/psu-nguon-may-tinh/
+- Danh_sach_case_vo_may_tinh.md | Case - Vỏ Máy Tính | Web báo: 13 | Thu thập: 13 sản phẩm | https://www.dinhvangcomputer.vn/case-vo-may-tinh/
+- Danh_sach_gaming_gear.md | Gaming Gear | Web báo: 263 | Thu thập: 262 sản phẩm | https://www.dinhvangcomputer.vn/gaming-gear/
+- Danh_sach_do_choi_cong_nghe.md | Đồ Chơi Công Nghệ | Web báo: 7 | Thu thập: 7 sản phẩm | https://www.dinhvangcomputer.vn/do-choi-cong-nghe/
+- Danh_sach_qua_tang_tet.md | Quà tặng tết | Web báo: 14 | Thu thập: 14 sản phẩm | https://www.dinhvangcomputer.vn/qua-tang-tet/
+- Danh_sach_dich_vu.md | Dịch vụ | Web báo: 11 | Thu thập: 11 sản phẩm | https://www.dinhvangcomputer.vn/dich-vu/
+- Danh_sach_thiet_bi_cu_thanh_ly.md | Thiết bị cũ, thanh lý | Web báo: 21 | Thu thập: 21 sản phẩm | https://www.dinhvangcomputer.vn/thiet-bi-cu-thanh-ly/
+
+--- Cập nhật danh mục & sản phẩm tự động (22 danh mục) ---
+- Danh_sach_laptop.md | Laptop VP - Gaming | Web báo: 1065 | Thu thập: 1064 sản phẩm | https://www.dinhvangcomputer.vn/laptop/
+- Danh_sach_may_tinh_de_ban_pc_server.md | Máy Tính Bàn, PC, Server | Web báo: 856 | Thu thập: 855 sản phẩm | https://www.dinhvangcomputer.vn/may-tinh-de-ban-pc-server/
+- Danh_sach_ai_agent_computer.md | AI Agent Computer | Web báo: 3 | Thu thập: 3 sản phẩm | https://www.dinhvangcomputer.vn/agent-computer/
+- Danh_sach_may_in.md | Máy in Mực in Phụ kiện | Web báo: 842 | Thu thập: 842 sản phẩm | https://www.dinhvangcomputer.vn/may-in/
+- Danh_sach_thiet_bi_van_phong.md | Thiết bị văn phòng | Web báo: 1982 | Thu thập: 1980 sản phẩm | https://www.dinhvangcomputer.vn/thiet-bi-van-phong/
+- Danh_sach_thiet_bi_mang.md | Thiết bị mạng | Web báo: 887 | Thu thập: 886 sản phẩm | https://www.dinhvangcomputer.vn/thiet-bi-mang/
+- Danh_sach_kiosk.md | Kiosk | Web báo: 127 | Thu thập: 127 sản phẩm | https://www.dinhvangcomputer.vn/kiosk/
+- Danh_sach_man_hinh_may_tinh.md | Màn Hình, TiVi | Web báo: 1238 | Thu thập: 1238 sản phẩm | https://www.dinhvangcomputer.vn/man-hinh-may-tinh/
+- Danh_sach_camera_quan_sat_bao_dong.md | Camera quan sát | Web báo: 39 | Thu thập: 39 sản phẩm | https://www.dinhvangcomputer.vn/camera-quan-sat-bao-dong/
+- Danh_sach_van_phong_pham.md | Văn Phòng Phẩm | Web báo: 9 | Thu thập: 9 sản phẩm | https://www.dinhvangcomputer.vn/van-phong-pham/
+- Danh_sach_mainboard.md | MAINBOARD | Web báo: 147 | Thu thập: 147 sản phẩm | https://www.dinhvangcomputer.vn/mainboard/
+- Danh_sach_cpu_bo_vi_xu_ly.md | CPU - Bộ Vi Xử Lý | Web báo: 33 | Thu thập: 33 sản phẩm | https://www.dinhvangcomputer.vn/cpu-bo-vi-xu-ly/
+- Danh_sach_vga_card_man_hinh.md | VGA - Card Màn Hình | Web báo: 60 | Thu thập: 60 sản phẩm | https://www.dinhvangcomputer.vn/vga-card-man-hinh/
+- Danh_sach_ram_bo_nho_trong.md | RAM - Bộ Nhớ Trong | Web báo: 102 | Thu thập: 102 sản phẩm | https://www.dinhvangcomputer.vn/ram-bo-nho-trong/
+- Danh_sach_hdd_ssd_nas.md | HDD - SSD - NAS | Web báo: 202 | Thu thập: 202 sản phẩm | https://www.dinhvangcomputer.vn/hdd-ssd-nas/
+- Danh_sach_psu_nguon_may_tinh.md | PSU - Nguồn máy tính | Web báo: 31 | Thu thập: 31 sản phẩm | https://www.dinhvangcomputer.vn/psu-nguon-may-tinh/
+- Danh_sach_case_vo_may_tinh.md | Case - Vỏ Máy Tính | Web báo: 13 | Thu thập: 13 sản phẩm | https://www.dinhvangcomputer.vn/case-vo-may-tinh/
+- Danh_sach_gaming_gear.md | Gaming Gear | Web báo: 263 | Thu thập: 262 sản phẩm | https://www.dinhvangcomputer.vn/gaming-gear/
+- Danh_sach_do_choi_cong_nghe.md | Đồ Chơi Công Nghệ | Web báo: 7 | Thu thập: 7 sản phẩm | https://www.dinhvangcomputer.vn/do-choi-cong-nghe/
+- Danh_sach_qua_tang_tet.md | Quà tặng tết | Web báo: 14 | Thu thập: 14 sản phẩm | https://www.dinhvangcomputer.vn/qua-tang-tet/
+- Danh_sach_dich_vu.md | Dịch vụ | Web báo: 11 | Thu thập: 11 sản phẩm | https://www.dinhvangcomputer.vn/dich-vu/
+- Danh_sach_thiet_bi_cu_thanh_ly.md | Thiết bị cũ, thanh lý | Web báo: 21 | Thu thập: 21 sản phẩm | https://www.dinhvangcomputer.vn/thiet-bi-cu-thanh-ly/
+
+--- Cập nhật danh mục & sản phẩm tự động (22 danh mục) ---
+- Danh_sach_laptop.md | Laptop VP - Gaming | Web báo: 1095 | Thu thập: 1094 sản phẩm | https://www.dinhvangcomputer.vn/laptop/
+- Danh_sach_may_tinh_de_ban_pc_server.md | Máy Tính Bàn, PC, Server | Web báo: 861 | Thu thập: 860 sản phẩm | https://www.dinhvangcomputer.vn/may-tinh-de-ban-pc-server/
+- Danh_sach_ai_agent_computer.md | AI Agent Computer | Web báo: 11 | Thu thập: 11 sản phẩm | https://www.dinhvangcomputer.vn/agent-computer/
+- Danh_sach_may_in.md | Máy in Mực in Phụ kiện | Web báo: 842 | Thu thập: 842 sản phẩm | https://www.dinhvangcomputer.vn/may-in/
+- Danh_sach_thiet_bi_van_phong.md | Thiết bị văn phòng | Web báo: 1983 | Thu thập: 1981 sản phẩm | https://www.dinhvangcomputer.vn/thiet-bi-van-phong/
+- Danh_sach_thiet_bi_mang.md | Thiết bị mạng | Web báo: 887 | Thu thập: 886 sản phẩm | https://www.dinhvangcomputer.vn/thiet-bi-mang/
+- Danh_sach_kiosk.md | Kiosk | Web báo: 127 | Thu thập: 127 sản phẩm | https://www.dinhvangcomputer.vn/kiosk/
+- Danh_sach_man_hinh_may_tinh.md | Màn Hình, TiVi | Web báo: 1258 | Thu thập: 1259 sản phẩm | https://www.dinhvangcomputer.vn/man-hinh-may-tinh/
+- Danh_sach_camera_quan_sat_bao_dong.md | Camera quan sát | Web báo: 39 | Thu thập: 39 sản phẩm | https://www.dinhvangcomputer.vn/camera-quan-sat-bao-dong/
+- Danh_sach_van_phong_pham.md | Văn Phòng Phẩm | Web báo: 9 | Thu thập: 9 sản phẩm | https://www.dinhvangcomputer.vn/van-phong-pham/
+- Danh_sach_mainboard.md | MAINBOARD | Web báo: 147 | Thu thập: 147 sản phẩm | https://www.dinhvangcomputer.vn/mainboard/
+- Danh_sach_cpu_bo_vi_xu_ly.md | CPU - Bộ Vi Xử Lý | Web báo: 33 | Thu thập: 33 sản phẩm | https://www.dinhvangcomputer.vn/cpu-bo-vi-xu-ly/
+- Danh_sach_vga_card_man_hinh.md | VGA - Card Màn Hình | Web báo: 60 | Thu thập: 60 sản phẩm | https://www.dinhvangcomputer.vn/vga-card-man-hinh/
+- Danh_sach_ram_bo_nho_trong.md | RAM - Bộ Nhớ Trong | Web báo: 102 | Thu thập: 102 sản phẩm | https://www.dinhvangcomputer.vn/ram-bo-nho-trong/
+- Danh_sach_hdd_ssd_nas.md | HDD - SSD - NAS | Web báo: 202 | Thu thập: 202 sản phẩm | https://www.dinhvangcomputer.vn/hdd-ssd-nas/
+- Danh_sach_psu_nguon_may_tinh.md | PSU - Nguồn máy tính | Web báo: 31 | Thu thập: 31 sản phẩm | https://www.dinhvangcomputer.vn/psu-nguon-may-tinh/
+- Danh_sach_case_vo_may_tinh.md | Case - Vỏ Máy Tính | Web báo: 13 | Thu thập: 13 sản phẩm | https://www.dinhvangcomputer.vn/case-vo-may-tinh/
+- Danh_sach_gaming_gear.md | Gaming Gear | Web báo: 263 | Thu thập: 262 sản phẩm | https://www.dinhvangcomputer.vn/gaming-gear/
+- Danh_sach_do_choi_cong_nghe.md | Đồ Chơi Công Nghệ | Web báo: 7 | Thu thập: 7 sản phẩm | https://www.dinhvangcomputer.vn/do-choi-cong-nghe/
+- Danh_sach_qua_tang_tet.md | Quà tặng tết | Web báo: 14 | Thu thập: 14 sản phẩm | https://www.dinhvangcomputer.vn/qua-tang-tet/
+- Danh_sach_dich_vu.md | Dịch vụ | Web báo: 11 | Thu thập: 11 sản phẩm | https://www.dinhvangcomputer.vn/dich-vu/
+- Danh_sach_thiet_bi_cu_thanh_ly.md | Thiết bị cũ, thanh lý | Web báo: 21 | Thu thập: 21 sản phẩm | https://www.dinhvangcomputer.vn/thiet-bi-cu-thanh-ly/

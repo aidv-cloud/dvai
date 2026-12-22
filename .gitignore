@@ -1,0 +1,14 @@
+# Environment files
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Gemini / Local Temp
+.gemini/tmp/
+logs/changes_log.txt

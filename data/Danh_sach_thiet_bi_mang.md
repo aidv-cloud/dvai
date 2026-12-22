@@ -1,0 +1,895 @@
+# Danh sách sản phẩm: Thiết bị mạng
+
+- **Danh mục gốc:** https://www.dinhvangcomputer.vn/thiet-bi-mang/
+- **Tổng số sản phẩm trên web:** 887
+- **Số sản phẩm thu thập thực tế:** 886
+- **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
+
+> Base URL: `https://www.dinhvangcomputer.vn/thiet-bi-mang/` | Mặc định: BH 12T | Còn hàng
+
+- [Bộ kết nối màn hình không dây ViewShare WPD-900](thiet-bi-mang/bo-ket-noi-man-hinh-khong-day-viewshare-wpd900/) | 2.790.000đ
+- [Bộ chuyển đổi Type C UGREEN 10919 (Type C sang HDMI, USB 3.0, Lan, PD 100W, 4K*2K@30Hz, 5Gbps)](thiet-bi-mang/bo-chuyen-doi-type-c-ugreen-10919/) | 790.000đ
+- [Bộ thu HDMI không dây băng tần kép 2.4G/5G SSK SSK-Z107](thiet-bi-mang/bo-thu-hdmi-khong-day-bang-tan-kep-24g5g-ssk-sskz107/) | 789.000đ
+- [Bộ Phát Wifi 6 Ubiquiti UniFi U6-Pro (Chuẩn AX, Ăng-ten ngầm, Wifi Mesh, Dưới 250 User, Chưa Nguồn, gắn trần, tường)](thiet-bi-mang/bo-phat-wifi-6-ubiquiti-unifi-u6pro-chua-nguon/) | 5.020.000đ
+- [Dây Cáp Mạng Cat6 UTP Commscope/AMP 1427071-6, 1427254-6 (Thùng 305m, 4 Đôi, Xanh Dương)](thiet-bi-mang/cap-mang-commscope-amp-cat6-utp/) | Liên Hệ
+- [Dây Mạng Commscope/AMP Cat5e UPT 6-219590-2 (Thùng 305m, 24AWG)](thiet-bi-mang/cap-mang-commscope-amp-cat-5e-utp/) | 2.639.000đ
+- [Dây Mạng Commscope/AMP Cat5e FTP Chống Nhiễu 219413-2 (Thùng 305m, 24AWG)](thiet-bi-mang/cap-mang-commscope-amp-cat-5e-ftp-thung-305m/) | 3.990.000đ
+- [Bộ thu phát HDMI không dây UNITEK V158A](thiet-bi-mang/bo-thu-phat-hdmi-khong-day-unitek-v158a/) | 3.150.000đ
+- [Bộ thu phát HDMI không dây qua USB UNITEK V158B](thiet-bi-mang/bo-thu-phat-hdmi-khong-day-qua-usb-unitek-v158b/) | 2.990.000đ
+- [Router Wifi 6 Asus ROG Rapture GT-AX11000 Pro (Chuẩn AX, AX11000Mbps, 8 Ăng-ten ngoài, Wifi Mesh, Dưới 80 User)](thiet-bi-mang/router-asus-rog-rapture-gtax11000-pro/) | 9.990.000đ
+- [Router Wifi 6 Asus Gaming TUF-AX4200](thiet-bi-mang/router-asus-gaming-tufax4200/) | Liên Hệ
+- [Router Wifi 6 Asus RT-AX57 (Chuẩn AX, AX3000Mbps, 4 Ăng-ten ngoài, Wifi Mesh, 45User)](thiet-bi-mang/router-asus-rtax57/) | 2.090.000đ
+- [Router Wifi 6 Asus RT-AX52 (AX1800, AIMESH)](thiet-bi-mang/router-asus-rtax52/) | 1.090.000đ
+- [Router Wifi 6 Asus RT-AX1800HP](thiet-bi-mang/router-asus-rtax1800hp/) | 1.650.000đ
+- [Bộ Thu Phát HDMI Không Dây Ugreen 50633A (HDMI, VGA, 1080P 60Hz, Wireless 5G)](thiet-bi-mang/bo-thu-phat-hdmi-khong-day-ugreen-50633a-hdmi-vga-1080p-60hz-wireless-5g/) | Liên Hệ
+- [Bộ Thu Phát HDMI Không Dây Ugreen 90909A (HDMI, VGA, 50m, 4K 30hz, 2.4/5G)](thiet-bi-mang/bo-thu-phat-hdmi-khong-day-ugreen-90909a-50m-4k-30hz-245g/) | Liên Hệ
+- [Bộ thu phát HDMI VGA không dây UNITEK V1183A01](thiet-bi-mang/bo-thu-phat-hdmi-vga-khong-day-unitek-v1183a01/) | 2.950.000đ
+- [Router Wi-Fi 5 Gigabit MU-MIMO AC1200 TP-Link Archer C6](thiet-bi-mang/router-wi-fi-gigabit-mu-mimo-ac1200-tp-link-archer-c6/) | 950.000đ
+- [Router Wi-Fi Băng Tần Kép AC1200 TP-Link Archer C54](thiet-bi-mang/router-wi-fi-bang-tan-kep-ac1200-tp-link-archer-c54/) | 599.000đ
+- [Router cân bằng tải Vigor2927 Dual WAN Enterprise VPN Router](thiet-bi-mang/router-can-bang-tai-vigor2927-dual-wan-enterprise-vpn-router/) | 5.590.000đ
+- [Router wifi Asus AX55 4 Ăng-ten chuẩn AX1800](thiet-bi-mang/router-wifi-asus-ax55-4-ang-ten-chuan-ax1800/) | 1.870.000đ
+- [Cáp Mạng Treo Ngoài Trời Dintek CAT.6 UTP 305m 1101-04057](thiet-bi-mang/cap-mang-treo-ngoai-troi-dintek-cat6-utp-305m-110104057/) | 6.475.000đ
+- [Dây Cáp Ghi Hình TV VCD DVD Camera Easycap USB 2.0](thiet-bi-mang/day-cap-ghi-hinh-tv-vcd-dvd-camera-easycap-usb-20/) | 250.000đ
+- [Cáp mạng CAT6 Hikvision DS-1LN6UZC0](thiet-bi-mang/cap-mang-cat6-hikvision-ds1ln6uzc0/) | 3.890.000đ
+- [Bộ truyền HDMI không dây Wifi 2.4G/ 5G Unitek V1162B01](thiet-bi-mang/bo-truyen-hdmi-khong-day-wifi-24g-5g-unitek-v1162b01/) | 1.250.000đ
+- [Cáp dữ liệu VIDEO HDMI 2.0 dài 50M Ugreen (45509)](thiet-bi-mang/cap-du-lieu-video-hdmi-20-dai-50m-ugreen-45509/) | 1.890.000đ
+- [Cáp dữ liệu VIDEO HDMI 2.0 hỗ trợ 4K dài 100M Ugreen (45512)](thiet-bi-mang/cap-du-lieu-video-hdmi-20-ho-tro-4k-dai-100m-ugreen-45512/) | 3.490.000đ
+- [Bộ Thu Phát HDMI Không Dây Unitek V162B (4K, 60Hz)](thiet-bi-mang/bo-thu-phat-hdmi-khong-day-4k60hz-unitek-v162b/) | 1.190.000đ
+- [Switch UniFi Hi-Capacity Aggregation USW-Pro-Aggregation](thiet-bi-mang/switch-unifi-hicapacity-aggregation-uswproaggregation/) | 27.610.000đ
+- [Switch UniFi 8 Port Aggregation USW-Aggregation](thiet-bi-mang/switch-unifi-8-port-aggregation-uswaggregation/) | 8.888.000đ
+- [Switch UniFi Pro HD 24 USW-Pro-HD-24](thiet-bi-mang/switch-unifi-pro-hd-24-uswprohd24/) | 21.912.000đ
+- [Switch Unifi Flex 2.5G PoE USW-Flex-2.5G-8-PoE](thiet-bi-mang/switch-unifi-flex-25g-poe-uswflex25g8poe/) | 7.690.000đ
+- [Switch UniFi Enterprise 48 PoE (Gen1) USW-Enterprise-48-PoE](thiet-bi-mang/switch-unifi-enterprise-48-poe-gen1-uswenterprise48poe/) | 46.750.000đ
+- [Switch UniFi Enterprise 24 PoE (Gen1) USW-Enterprise-24-PoE](thiet-bi-mang/switch-unifi-enterprise-24-poe-gen1-uswenterprise24poe/) | 25.850.000đ
+- [Switch UniFi Enterprise 8 PoE USW-Enterprise-8-PoE](thiet-bi-mang/switch-unifi-enterprise-8-poe-uswenterprise8poe/) | 15.070.000đ
+- [Switch UniFi EnterpriseXG 24 (Gen1) USW-EnterpriseXG-24](thiet-bi-mang/switch-unifi-enterprisexg-24-gen1-uswenterprisexg24/) | 41.459.000đ
+- [Switch UniFi Pro Max 48 USW-Pro-Max-48](thiet-bi-mang/switch-unifi-pro-max-48-uswpromax48/) | 22.055.000đ
+- [Switch UniFi Pro Max 48 PoE USW-Pro-Max-48-PoE](thiet-bi-mang/switch-unifi-pro-max-48-poe-uswpromax48poe/) | 47.500.000đ
+- [Switch Unifi Pro Max 24 USW-Pro-Max-24](thiet-bi-mang/switch-unifi-pro-max-24-uswpromax24/) | 15.268.000đ
+- [Switch UniFi Pro Max 24 PoE USW-Pro-Max-24-PoE](thiet-bi-mang/switch-unifi-pro-max-24-poe-uswpromax24poe/) | 30.080.000đ
+- [Switch UniFi Pro Max 16 USW-Pro-Max-16](thiet-bi-mang/switch-unifi-pro-max-16-uswpromax16/) | 9.020.000đ
+- [Switch UniFi Pro Max 16 PoE USW-Pro-Max-16-PoE](thiet-bi-mang/switch-unifi-pro-max-16-poe-uswpromax16poe/) | 15.290.000đ
+- [Switch UniFi Pro 48 PoE USW-Pro-48-POE](thiet-bi-mang/switch-unifi-pro-48-poe-uswpro48poe/) | 34.650.000đ
+- [Switch UniFi 8 Port PoE Ultra 210W USW-Ultra-210W](thiet-bi-mang/switch-unifi-8-port-poe-ultra-210w-uswultra210w/) | 6.996.000đ
+- [Switch UniFi 8 Port PoE Ultra 60W USW-Ultra-60W](thiet-bi-mang/switch-unifi-8-port-poe-ultra-60w-uswultra60w/) | 4.895.000đ
+- [Gateway UniFi Cloud Gateway Ultra 30+ thiết bị UCG-Ultra (5 port, 2.5Gbps)](thiet-bi-mang/gateway-unifi-cloud-gateway-ultra-30-thiet-bi-ucgultra-5-port-25gbps/) | 4.895.000đ
+- [Thiết bị cân bằng tải Ubiquiti EdgeRouter 4 ER-4](thiet-bi-mang/thiet-bi-can-bang-tai-ubiquiti-edgerouter-4-er4/) | 8.900.000đ
+- [Thiết bị Antenna Ubiquiti Networks AirMax Omni Antenna range AMO-5G13](thiet-bi-mang/thiet-bi-antenna-ubiquiti-networks-airmax-omni-antenna-range-amo5g13/) | 6.930.000đ
+- [Bộ Phát Wifi Ubiquiti Point To Point Airmax PowerBeam PBE-5AC-500](thiet-bi-mang/bo-phat-wifi-ubiquiti-point-to-point-airmax-powerbeam-pbe5ac500/) | 6.083.000đ
+- [Bộ phát Wifi 7 UniFi U7 Lite (Chưa Nguồn)](thiet-bi-mang/bo-phat-wifi-7-unifi-u7-lite-chua-nguon/) | 3.780.000đ
+- [Bộ Phát UniFi Âm Tường HD UAP-IW-HD](thiet-bi-mang/bo-phat-unifi-am-tuong-hd-uapiwhd/) | 4.850.000đ
+- [Thiết Bị Chuyển Mạch UniFi Switch USW-Flex-Mini (4 Cổng GbE, 1 Cổng GbE nhận nguồn PoE)](thiet-bi-mang/thiet-bi-chuyen-mach-unifi-switch-usw-flex-mini/) | 1.160.000đ
+- [Bộ Trình Chiếu HDMI Không Dây UNITEK V1715A (1080p/60Hz, Dual 5G, Cắm Là Dùng)](thiet-bi-mang/bo-trinh-chieu-hdmi-khong-day-unitek-v1715a/) | 1.750.000đ
+- [Thiết bị mạng LTE 8 kênh SIM di động Openvox SWG-3008L (SWG-3008L, LTE, 8 module, 8 khe SIM, Băng tần FDD/TDD/WCDMA/CDMA/GSM, Công suất 10W)](thiet-bi-mang/thiet-bi-mang-lte-8-kenh-sim-di-dong-openvox-swg3008l/) | 31.590.000đ
+- [Bộ thu phát HDMI không dây UNITEK V176A](thiet-bi-mang/bo-thu-phat-hdmi-khong-day-unitek-v176a/) | 5.950.000đ
+- [Bộ mở rộng sóng Wifi 6 AX1500 Mercusys ME60X](thiet-bi-mang/bo-mo-rong-song-wifi-6-ax1500-mercusys-me60x/) | 715.000đ
+- [Bộ thu HDMI không dây UNITEK V1162B](thiet-bi-mang/bo-thu-hdmi-khong-day-unitek-v1162b/) | 1.190.000đ
+- [Bộ Phát Wifi 7 Unifi U7 PRO U7-PRO (Chưa Nguồn)](thiet-bi-mang/bo-phat-wifi-7-unifi-u7-pro-u7pro-chua-nguon/) | 6.899.000đ
+- [Bộ Phát Wifi 7 Unifi U7 PRO MAX U7-PRO-MAX (Chưa Nguồn)](thiet-bi-mang/bo-phat-wifi-unifi-u7promax/) | 9.490.000đ
+- [Bộ Phát WiFi 5 UniFi Swiss Army Knife UK-Ultra (Không Nguồn)](thiet-bi-mang/bo-phat-wifi-5-unifi-swiss-army-knife-ukultra/) | 2.739.000đ
+- [Router Wifi RUIJIE REYEE RG-EW1200](thiet-bi-mang/router-wifi-ruijie-reyee-rgew1200/) | 609.000đ
+- [Bộ Chuyển Đổi USB Wi-Fi TP-Link T2U Plus (AC600) Băng Tần Kép](thiet-bi-van-phong/bo-chuyen-doi-usb-wifi-tplink-t2u-ac600/) | 290.000đ
+- [Thiết Bị Cân Bằng Tải Edge Route 12 ER-12 (10Gigabit RJ45 routing ports, 24V PoE input on port 0)](thiet-bi-mang/thiet-bi-can-bang-tai-edge-route-12-er-12/) | 7.490.000đ
+- [Cân Bằng Tải UniFi Dream Machine Special Edition UDM-SE (1,7 GHz, WAN kép, 8 Cổng Gb RJ45)](thiet-bi-mang/can-bang-tai-unifi-dream-machine-special-edition-udm-se/) | 17.639.000đ
+- [Cân Bằng Tải UniFi Dream Machine Pro UDM-Pro (1,7 GHz, 4GB DDR4, eMMC 16GB, 33W)](thiet-bi-mang/can-bang-tai-unifi-dream-machine-pro-udm-pro/) | 13.290.000đ
+- [Thiết Bị Chuyển Mạch UniFi Switch USW-48-PoE (Cổng mạng Gigabit RJ45, Ports 1-32 PoE out 802.3af/at)](thiet-bi-mang/thiet-bi-chuyen-mach-unifi-switch-usw-48-poe/) | 18.190.000đ
+- [Thiết Bị Chuyển Mạch UniFi Switch USW-24 (Non PoE)](thiet-bi-mang/thiet-bi-chuyen-mach-unifi-switch-usw-24/) | 7.350.000đ
+- [Bộ Phát Wifi Vô Tuyến Rocket M5AC-Lite (R5AC-Lite, kèm PoE)](thiet-bi-van-phong/bo-phat-wifi-vo-tuyen-rocket-m5ac-lite/) | 4.950.000đ
+- [Bộ Phát Wifi Vô Tuyến PowerBeam 5AC Gen2 (PBE-5AC-Gen2 (kèm POE)](thiet-bi-van-phong/bo-phat-wifi-vo-tuyen-powerbeam-5ac-gen2/) | 4.539.000đ
+- [Bộ Phát Wifi Vô Tuyến LiteBeam 5AC Gen2 (LBE-5AC-Gen2 kèm POE 24v)](thiet-bi-van-phong/bo-phat-wifi-vo-tuyen-litebeam-5ac-gen2/) | 2.890.000đ
+- [Bộ phát Wifi UniFi U6 LR (Non PoE)](thiet-bi-mang/bo-phat-wifi-unifi-u6-lr/) | 5.690.000đ
+- [Cáp mạng Golden Link Cat 5e UTP Platinum](thiet-bi-mang/cap-mang-golden-link-cat-5/) | 1.750.000đ
+- [UniFi Switch USW-Lite-16-POE](thiet-bi-mang/unifi-switch-usw-lite-16-poe/) | 6.968.000đ
+- [Switch 16 Port PoE L2 Managed Gigabit APTEK SG2164P](thiet-bi-mang/switch-16-port-poe-l2-managed-gigabit-aptek-sg2164p/) | 6.450.000đ
+- [Router wifi Asus AX58U 4 Ăng-ten - AX3000 ultimate AX performance](thiet-bi-mang/router-wifi-asus-ax58u-4-ang-ten-ax3000-ultimate-ax-performance/) | 2.150.000đ
+- [Bộ thu phát UniFi Switch US-8-60W](thiet-bi-mang/bo-thu-phat-unifi-switch-us-8-60w/) | 3.139.000đ
+- [Bộ thu phát UBIQUITI UniFi NanoHD (Kèm nguồn POE)](thiet-bi-mang/bo-thu-phat-ubiquiti-unifi-nanohd/) | 5.150.000đ
+- [Cáp mạng Golden Link PLATINUM CAT.6 UTP  (kCN) thùng (305m)](thiet-bi-mang/cap-mang-golden-link-platinum-cat-6-utp/) | 2.590.000đ
+- [Thiết bị chuyển mạch Switch TP Link SG1016D](thiet-bi-mang/thiet-bi-chuyen-mach-switch-tp-link-sg1016d/) | 1.650.000đ
+- [Bộ phát wifi 4G TP-link M7350 150Mbps](thiet-bi-mang/bo-phat-wifi-4g-tp-link-m7350/) | 1.350.000đ
+- [Bộ Phát Wifi 7 Grandstream GWN7672 (Tri-band BE11000, 2 Cổng 5GbE)](thiet-bi-mang/bo-phat-wifi-7-grandstream-gwn7672/) | Liên Hệ
+- [Bộ Phát Wifi 6 Grandstream GWN7661E (AX3000, Ốp Tường, PoE Out)](thiet-bi-mang/bo-phat-wifi-6-grandstream-gwn7661e/) | Liên Hệ
+- [PoE Injector Grandstream GS-POE30W-MG (2.5G, 30W, PoE+)](thiet-bi-mang/poe-injector-grandstream-gs-poe30w-mg/) | 650.000đ
+- [PoE Injector Grandstream GS-POE15W-MG (2.5G, 20W, 802.3af)](thiet-bi-mang/poe-injector-grandstream-gs-poe15w-mg/) | 550.000đ
+- [Switch Grandstream GWN7700 (5 Cổng Gigabit, Không Quản Lý, 10Gbps)](thiet-bi-mang/switch-grandstream-gwn7700/) | 270.000đ
+- [Switch Omada TP-Link ES206XPP-M2 (5 Cổng 2.5G, 4 PoE++, 120W)](thiet-bi-mang/switch-omada-tp-link-es206xpp-m2/) | 3.390.000đ
+- [Switch Omada TP-Link ES216G (16 Cổng Gigabit, Easy Managed)](thiet-bi-mang/switch-omada-tp-link-es216g/) | 1.639.000đ
+- [Switch TP-Link TL-SF1016DS (16 Cổng 10/100Mbps, Rack 1U)](thiet-bi-mang/switch-tp-link-tl-sf1016ds/) | 850.000đ
+- [Cáp Kết Nối Trực Tiếp DAC SFP+ TP-Link SM5220-1M 10Gbps Dài 1m](thiet-bi-mang/cap-dac-sfp-plus-tp-link-sm5220-1m/) | 790.000đ
+- [Module Quang SFP+ TP-Link SM5110-SR 10G Multi-Mode 300m](thiet-bi-mang/module-quang-sfp-plus-tp-link-sm5110-sr/) | 550.000đ
+- [Bộ Cấp Nguồn PoE++ 10G TP-Link Omada POE370S 60W 802.3bt](thiet-bi-mang/bo-cap-nguon-poe-10g-tp-link-omada-poe370s/) | 1.750.000đ
+- [Router VPN TP-Link Omada ER707-M2 (2.5G Multi-WAN, IPS/IDS)](thiet-bi-mang/router-vpn-tp-link-omada-er707-m2/) | 4.390.000đ
+- [Switch Omada TP-Link SG2218P (16 Cổng Gigabit PoE+, 2 SFP, 150W)](thiet-bi-mang/switch-omada-tp-link-sg2218p/) | 6.090.000đ
+- [Bộ Phát WiFi 6 Gắn Tường TP-Link Omada EAP615-Wall AX1800](thiet-bi-mang/bo-phat-wifi-gan-tuong-tp-link-omada-eap615-wall/) | 1.990.000đ
+- [Cáp Kết Nối Trực Tiếp DAC QSFP28 TP-Link SM9220-1M 100Gbps Dài 1m](thiet-bi-mang/cap-dac-qsfp28-tp-link-sm9220-1m/) | 1.990.000đ
+- [Cáp Kết Nối Trực Tiếp DAC SFP28 TP-Link SM6220-1M 25Gbps Dài 1m](thiet-bi-mang/cap-dac-sfp28-tp-link-sm6220-1m/) | 790.000đ
+- [Cáp Kết Nối Trực Tiếp DAC SFP+ TP-Link SM5220-3M 10Gbps Dài 3m](thiet-bi-mang/cap-dac-sfp-plus-tp-link-sm5220-3m/) | 650.000đ
+- [Module SFP+ RJ45 TP-Link SM5310-T 10GBASE-T Cáp Đồng 30m](thiet-bi-mang/module-sfp-plus-rj45-tp-link-sm5310-t/) | 1.150.000đ
+- [Module SFP RJ45 TP-Link SM331T Gigabit 1000BASE-T Cáp Đồng 100m](thiet-bi-mang/module-sfp-rj45-tp-link-sm331t/) | 430.000đ
+- [Module Quang QSFP28 TP-Link SM9110-SR4 100G Multi-Mode](thiet-bi-mang/module-quang-qsfp28-tp-link-sm9110-sr4/) | 2.060.000đ
+- [Module Quang SFP28 TP-Link SM6110-LR 25G Single-Mode 10km](thiet-bi-mang/module-quang-sfp28-tp-link-sm6110-lr/) | 1.650.000đ
+- [Module Quang SFP+ TP-Link SM5110LSB-10 10G WDM Single-Mode 10km](thiet-bi-mang/module-quang-sfp-plus-tp-link-sm5110lsb-10/) | 1.450.000đ
+- [Module Quang SFP+ TP-Link SM5110LSA-10 10G WDM Single-Mode 10km](thiet-bi-mang/module-quang-sfp-plus-tp-link-sm5110lsa-10/) | 1.450.000đ
+- [Module Quang SFP+ TP-Link SM5110-LR 10G Single-Mode 10km](thiet-bi-mang/module-quang-sfp-plus-tp-link-sm5110-lr/) | 860.000đ
+- [Module Quang SFP TP-Link SM321B-2 Gigabit WDM Single-Mode 2km](thiet-bi-mang/module-quang-sfp-tp-link-sm321b-2/) | 350.000đ
+- [Module Quang SFP TP-Link SM321A-2 Gigabit WDM Single-Mode 2km](thiet-bi-mang/module-quang-sfp-tp-link-sm321a-2/) | 350.000đ
+- [Module Quang SFP TP-Link SM321B Gigabit WDM Single-Mode 20km](thiet-bi-mang/module-quang-sfp-tp-link-sm321b/) | 550.000đ
+- [Module Quang SFP TP-Link SM321A Gigabit WDM Single-Mode 20km](thiet-bi-mang/module-quang-sfp-tp-link-sm321a/) | 550.000đ
+- [Module Quang SFP TP-Link SM311LM Gigabit Multi-Mode 550m](thiet-bi-mang/module-quang-sfp-tp-link-sm311lm/) | 550.000đ
+- [Bộ Tai Gắn Tủ Rack TP-Link RackMount Kit-19 Cho Switch 19 Inch](thiet-bi-mang/bo-tai-gan-tu-rack-tp-link-rackmount-kit-19/) | 155.000đ
+- [Bộ Tai Gắn Tủ Rack TP-Link RackMount Kit-13 Cho Switch 13 Inch](thiet-bi-mang/bo-tai-gan-tu-rack-tp-link-rackmount-kit-13/) | 155.000đ
+- [Bộ Điều Khiển Omada TP-Link OC220 Quản Lý 130 Thiết Bị, PoE](thiet-bi-mang/bo-dieu-khien-omada-tp-link-oc220/) | 3.490.000đ
+- [Bộ Mở Rộng PoE+ TP-Link Omada POE10E Kéo Dài Tới 250m](thiet-bi-mang/bo-mo-rong-poe-tp-link-omada-poe10e/) | 390.000đ
+- [Bộ Tách Nguồn PoE TP-Link Omada POE10R Gigabit 5V/9V/12V](thiet-bi-mang/bo-tach-nguon-poe-tp-link-omada-poe10r/) | 370.000đ
+- [Bộ Cấp Nguồn PoE+ TP-Link Omada POE160S Gigabit 30W 802.3at](thiet-bi-mang/bo-cap-nguon-poe-tp-link-omada-poe160s/) | 550.000đ
+- [Bộ Cấp Nguồn Passive PoE 24V 12W TP-Link Omada POE2412G Gigabit](thiet-bi-mang/bo-cap-nguon-passive-poe-tp-link-omada-poe2412g/) | 370.000đ
+- [Bộ Cấp Nguồn Passive PoE 48V 18W TP-Link Omada POE4818G Gigabit](thiet-bi-mang/bo-cap-nguon-passive-poe-tp-link-omada-poe4818g/) | 360.000đ
+- [Bộ Cấp Nguồn Passive PoE 48V 24W TP-Link Omada POE4824G Gigabit](thiet-bi-mang/bo-cap-nguon-passive-poe-tp-link-omada-poe4824g/) | 530.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link FC111PB-20 WDM 100Mbps 20km](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-fc111pb-20/) | 620.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link MC110CS Single-Mode 100Mbps 20km](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-mc110cs/) | 750.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link MC100CM Multi-Mode 100Mbps 2km](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-mc100cm/) | 750.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link MC111CS WDM 100Mbps 20km](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-mc111cs/) | 650.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link MC112CS WDM 100Mbps 20km](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-mc112cs/) | 650.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link MC200CM Multi-Mode Gigabit 550m](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-mc200cm/) | 750.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link MC210CS Single-Mode Gigabit 20km](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-mc210cs/) | 550.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link MC211CS-2 WDM Gigabit 2km](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-mc211cs-2/) | 490.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link MC212CS-2 WDM Gigabit 2km](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-mc212cs-2/) | 490.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link MC211CS-20 WDM Gigabit 20km](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-mc211cs-20/) | 570.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link MC212CS-20 WDM Gigabit 20km](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-mc212cs-20/) | 570.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link MC220L Gigabit RJ45 Sang SFP](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-mc220l/) | 650.000đ
+- [Bộ Chuyển Đổi Quang Điện TP-Link MC420L 10G RJ45 Sang SFP+](thiet-bi-mang/bo-chuyen-doi-quang-dien-tp-link-mc420l/) | 1.390.000đ
+- [Router VPN TP-Link Omada ER7206 (Gigabit Multi-WAN, SFP, IPS/IDS)](thiet-bi-mang/router-vpn-tp-link-omada-er7206/) | 2.790.000đ
+- [Router VPN TP-Link Omada ER605 (Gigabit Multi-WAN, Cân Bằng Tải)](thiet-bi-mang/router-vpn-tp-link-omada-er605/) | 1.750.000đ
+- [Router WiFi VPN TP-Link Omada ER605W (AC1200, Multi-WAN)](thiet-bi-mang/router-wifi-vpn-tp-link-omada-er605w/) | 1.850.000đ
+- [Switch Omada TP-Link SG3210 (8 Cổng Gigabit, 2 SFP, L2+ Managed)](thiet-bi-mang/switch-omada-tp-link-sg3210/) | 2.550.000đ
+- [Switch Omada TP-Link SL2428P (24 Cổng 10/100 PoE+, 4 Gigabit, 250W)](thiet-bi-mang/switch-omada-tp-link-sl2428p/) | 6.890.000đ
+- [Switch Omada TP-Link SG2005P-PD (5 Cổng Gigabit, PoE In, 4 PoE+ Out)](thiet-bi-mang/switch-omada-tp-link-sg2005p-pd/) | 2.520.000đ
+- [Switch Omada TP-Link SG2206MP (6 Cổng Gigabit, 4 PoE+, 63W)](thiet-bi-mang/switch-omada-tp-link-sg2206mp/) | 2.950.000đ
+- [Switch Omada TP-Link SG2008 (8 Cổng Gigabit, PoE In, Smart)](thiet-bi-mang/switch-omada-tp-link-sg2008/) | 2.150.000đ
+- [Switch Omada TP-Link SG2008P (8 Cổng Gigabit, 4 PoE+, 62W)](thiet-bi-mang/switch-omada-tp-link-sg2008p/) | 2.690.000đ
+- [Switch Omada TP-Link SG2210P (8 Cổng Gigabit PoE+, 2 SFP, 61W)](thiet-bi-mang/switch-omada-tp-link-sg2210p/) | 3.250.000đ
+- [Switch Omada TP-Link SG2016P (16 Cổng Gigabit, 8 PoE+, 120W)](thiet-bi-mang/switch-omada-tp-link-sg2016p/) | 4.890.000đ
+- [Switch Omada TP-Link SG2218 (16 Cổng Gigabit, 2 Khe SFP, Smart)](thiet-bi-mang/switch-omada-tp-link-sg2218/) | 3.890.000đ
+- [Switch Omada TP-Link SG2428LP (24 Cổng Gigabit, 16 PoE+, 4 SFP)](thiet-bi-mang/switch-omada-tp-link-sg2428lp/) | 6.490.000đ
+- [Switch Omada TP-Link SG2452LP (48 Cổng Gigabit, 32 PoE+, 4 SFP)](thiet-bi-mang/switch-omada-tp-link-sg2452lp/) | 12.850.000đ
+- [Switch Omada TP-Link ES205GP (5 Cổng Gigabit, 4 PoE+, 65W)](thiet-bi-mang/switch-omada-tp-link-es205gp/) | 800.000đ
+- [Switch PoE TP-Link LS110P (10 Cổng 10/100Mbps, 8 PoE+, 96W)](thiet-bi-mang/switch-poe-tp-link-ls110p/) | 750.000đ
+- [Switch PoE TP-Link LS106P (6 Cổng 10/100Mbps, 4 PoE+, 65W)](thiet-bi-mang/switch-poe-tp-link-ls106p/) | 640.000đ
+- [Switch TP-Link LiteWave LS1005 (5 Cổng 10/100Mbps, Để Bàn)](thiet-bi-mang/switch-tp-link-ls1005/) | 200.000đ
+- [Switch TP-Link LiteWave LS1008 (8 Cổng 10/100Mbps, Để Bàn)](thiet-bi-mang/switch-tp-link-ls1008/) | 236.000đ
+- [Switch TP-Link LiteWave LS1005G (5 Cổng Gigabit, Để Bàn)](thiet-bi-mang/switch-tp-link-ls1005g/) | 330.000đ
+- [Switch TP-Link LiteWave LS105G (5 Cổng Gigabit, Vỏ Thép Để Bàn)](thiet-bi-mang/switch-tp-link-ls105g/) | 470.000đ
+- [Switch TP-Link LiteWave LS1008G (8 Cổng Gigabit, Để Bàn)](thiet-bi-mang/switch-tp-link-ls1008g/) | 439.000đ
+- [Switch TP-Link LiteWave LS108G (8 Cổng Gigabit, Vỏ Thép Để Bàn)](thiet-bi-mang/switch-tp-link-ls108g/) | 489.000đ
+- [Switch TP-Link TL-SG1016D (16 Cổng Gigabit, Rack 1U)](thiet-bi-mang/switch-tp-link-tl-sg1016d/) | 1.380.000đ
+- [Switch TP-Link TL-SG1016 (16 Cổng Gigabit, Rack 1U)](thiet-bi-mang/switch-tp-link-tl-sg1016/) | 1.850.000đ
+- [Switch TP-Link TL-SG1024D (24 Cổng Gigabit, Rack 1U)](thiet-bi-mang/switch-tp-link-tl-sg1024d/) | 1.860.000đ
+- [Bộ Phát WiFi 4 Ốp Trần TP-Link Omada EAP110 N300](thiet-bi-mang/bo-phat-wifi-op-tran-tp-link-omada-eap110/) | 730.000đ
+- [Bộ Phát WiFi 4 Gắn Tường TP-Link Omada EAP115-Wall N300](thiet-bi-mang/bo-phat-wifi-gan-tuong-tp-link-omada-eap115-wall/) | 800.000đ
+- [Bộ Phát WiFi 4 Ốp Trần TP-Link Omada EAP115 N300](thiet-bi-mang/bo-phat-wifi-op-tran-tp-link-omada-eap115/) | 890.000đ
+- [Bộ Phát WiFi 5 Gắn Tường TP-Link Omada EAP235-Wall AC1200](thiet-bi-mang/bo-phat-wifi-gan-tuong-tp-link-omada-eap235-wall/) | 1.550.000đ
+- [Bộ Phát WiFi 5 Ngoài Trời TP-Link Omada EAP225-Outdoor AC1200](thiet-bi-mang/bo-phat-wifi-ngoai-troi-tp-link-omada-eap225-outdoor/) | 1.749.000đ
+- [Bộ Phát WiFi 5 Ốp Trần TP-Link Omada EAP223 AC1350](thiet-bi-mang/bo-phat-wifi-op-tran-tp-link-omada-eap223/) | 1.590.000đ
+- [Bộ Phát WiFi 5 Ốp Trần TP-Link Omada EAP225 AC1350](thiet-bi-mang/bo-phat-wifi-op-tran-tp-link-omada-eap225/) | 1.380.000đ
+- [Bộ Phát WiFi 6 Ngoài Trời TP-Link Omada EAP603-Outdoor AX1800](thiet-bi-mang/bo-phat-wifi-ngoai-troi-tp-link-omada-eap603-outdoor/) | 2.470.000đ
+- [Bộ Phát WiFi 6 Ốp Trần TP-Link Omada EAP613 AX1800](thiet-bi-mang/bo-phat-wifi-op-tran-tp-link-omada-eap613/) | 2.100.000đ
+- [Bộ Phát WiFi 6 Ốp Trần TP-Link Omada EAP650 AX3000](thiet-bi-mang/bo-phat-wifi-op-tran-tp-link-omada-eap650/) | 2.570.000đ
+- [Bộ Phát WiFi 6 Ốp Trần TP-Link Omada EAP670 AX5400](thiet-bi-mang/bo-phat-wifi-op-tran-tp-link-omada-eap670/) | 3.650.000đ
+- [Bộ Phát WiFi 7 Ốp Trần TP-Link Omada EAP723 BE5000](thiet-bi-mang/bo-phat-wifi-op-tran-tp-link-omada-eap723/) | 3.090.000đ
+- [Bộ Phát WiFi 7 Ốp Trần TP-Link Omada EAP720 BE5000](thiet-bi-mang/bo-phat-wifi-op-tran-tp-link-omada-eap720/) | 3.450.000đ
+- [Switch Omada TP-Link ES210XPP-M2 (8 Cổng 2.5G PoE++, 2 Cổng 10G)](thiet-bi-mang/switch-omada-tp-link-es210xpp-m2/) | 5.090.000đ
+- [Switch Omada TP-Link ES210X-M2 (8 Cổng 2.5Gbps, Easy Managed)](thiet-bi-mang/switch-omada-tp-link-es210x-m2/) | 1.990.000đ
+- [Switch Omada TP-Link ES206X-M2 (5 Cổng 2.5Gbps, Easy Managed)](thiet-bi-mang/switch-omada-tp-link-es206x-m2/) | 1.390.000đ
+- [Switch Omada TP-Link ES228GMP (28 Cổng Gigabit, 24 PoE+, 384W)](thiet-bi-mang/switch-omada-tp-link-es228gmp/) | 6.200.000đ
+- [Switch Omada TP-Link ES228GP (28 Cổng Gigabit, 24 PoE+, 250W)](thiet-bi-mang/switch-omada-tp-link-es228gp/) | 5.450.000đ
+- [Switch Omada TP-Link ES224G (24 Cổng Gigabit, Easy Managed)](thiet-bi-mang/switch-omada-tp-link-es224g/) | 2.350.000đ
+- [Switch Omada TP-Link ES220GMP (20 Cổng Gigabit, 16 PoE+, 250W)](thiet-bi-mang/switch-omada-tp-link-es220gmp/) | 4.390.000đ
+- [Switch Omada TP-Link ES220GP (20 Cổng Gigabit, 16 PoE+, 150W)](thiet-bi-mang/switch-omada-tp-link-es220gp/) | 3.350.000đ
+- [Switch Omada TP-Link ES210GMP (10 Cổng Gigabit, 8 PoE+, 123W)](thiet-bi-mang/switch-omada-tp-link-es210gmp/) | 2.350.000đ
+- [Switch Omada TP-Link ES210GP (10 Cổng Gigabit, 8 PoE+, 63W)](thiet-bi-mang/switch-omada-tp-link-es210gp/) | 1.850.000đ
+- [Switch Omada TP-Link ES208GP (8 Cổng Gigabit, 8 PoE+, 64W)](thiet-bi-mang/switch-omada-tp-link-es208gp/) | 1.210.000đ
+- [Switch Omada TP-Link ES208G (8 Cổng Gigabit, Easy Managed)](thiet-bi-mang/switch-omada-tp-link-es208g/) | 750.000đ
+- [Switch Omada TP-Link ES206GP (6 Cổng Gigabit, 4 PoE+, 65W)](thiet-bi-mang/switch-omada-tp-link-es206gp/) | 1.150.000đ
+- [Switch Omada TP-Link ES205G (5 Cổng Gigabit, Easy Managed)](thiet-bi-mang/switch-omada-tp-link-es205g/) | 529.000đ
+- [Switch TP-Link TL-SX1008 (8 Cổng 10G Multi-Gigabit, Rack 1U)](thiet-bi-mang/switch-tp-link-tl-sx1008/) | 7.050.000đ
+- [Switch TP-Link TL-SX105 (5 Cổng 10G Multi-Gigabit, Vỏ Thép)](thiet-bi-mang/switch-tp-link-tl-sx105/) | 5.030.000đ
+- [Switch TP-Link TL-SG108S-M2 (8 Cổng 2.5G Multi-Gigabit, Vỏ Thép)](thiet-bi-mang/switch-tp-link-tl-sg108s-m2/) | 1.690.000đ
+- [Switch TP-Link TL-SG108-M2 (8 Cổng 2.5G Multi-Gigabit, Vỏ Thép)](thiet-bi-mang/switch-tp-link-tl-sg108-m2/) | 1.950.000đ
+- [Switch TP-Link TL-SG105S-M2 (5 Cổng 2.5G Multi-Gigabit, Vỏ Thép)](thiet-bi-mang/switch-tp-link-tl-sg105s-m2/) | 1.250.000đ
+- [Switch TP-Link TL-SG105-M2 (5 Cổng 2.5G Multi-Gigabit, Vỏ Thép)](thiet-bi-mang/switch-tp-link-tl-sg105-m2/) | 1.130.000đ
+- [Switch TP-Link LiteWave LS1024G (24 Cổng Gigabit, Rack 1U)](thiet-bi-mang/switch-tp-link-ls1024g/) | 1.550.000đ
+- [Switch TP-Link LiteWave LS1016G (16 Cổng Gigabit, Rack 1U)](thiet-bi-mang/switch-tp-link-ls1016g/) | 1.090.000đ
+- [Switch TP-Link TL-SG116 (16 Cổng Gigabit, Vỏ Thép Để Bàn)](thiet-bi-mang/switch-tp-link-tl-sg116/) | 1.100.000đ
+- [Switch TP-Link TL-SG108 (8 Cổng Gigabit, Vỏ Thép Để Bàn)](thiet-bi-mang/switch-tp-link-tl-sg108/) | 416.000đ
+- [Switch TP-Link TL-SF1048 (48 Cổng 10/100Mbps, Rack 1U)](thiet-bi-mang/switch-tp-link-tl-sf1048/) | 2.060.000đ
+- [Switch TP-Link TL-SF1024 (24 Cổng 10/100Mbps, Rack 1U)](thiet-bi-mang/switch-tp-link-tl-sf1024/) | 1.450.000đ
+- [Switch TP-Link TL-SF1024D (24 Cổng 10/100Mbps, Rack 1U)](thiet-bi-mang/switch-tp-link-tl-sf1024d/) | 1.050.000đ
+- [Switch TP-Link TL-SF1016 (16 Cổng 10/100Mbps, Rack 1U)](thiet-bi-mang/switch-tp-link-tl-sf1016/) | 1.250.000đ
+- [Switch TP-Link TL-SF1016D (16 Cổng 10/100Mbps, Để Bàn)](thiet-bi-mang/switch-tp-link-tl-sf1016d/) | 499.000đ
+- [Switch TP-Link TL-SF1005D (5 Cổng 10/100Mbps, Để Bàn)](thiet-bi-mang/switch-tp-link-tl-sf1005d/) | 179.000đ
+- [Switch PoE TP-Link LS1210GP (10 Cổng Gigabit, 8 PoE+, 1 SFP, 61W)](thiet-bi-mang/switch-poe-tp-link-ls1210gp/) | 1.249.000đ
+- [Switch PoE TP-Link TL-SG1005P-PD (5 Cổng Gigabit, 1 PoE In, 4 PoE+)](thiet-bi-mang/switch-poe-tp-link-tl-sg1005p-pd/) | 830.000đ
+- [Switch PoE TP-Link TL-SG105PP-M2 (5 Cổng 2.5G, 4 PoE++, 123W)](thiet-bi-mang/switch-poe-tp-link-tl-sg105pp-m2/) | 2.650.000đ
+- [Switch PoE TP-Link TL-SG1210PP (10 Cổng Gigabit, 2 PoE++, 6 PoE+)](thiet-bi-mang/switch-poe-tp-link-tl-sg1210pp/) | 2.450.000đ
+- [Switch PoE TP-Link TL-SG1006PP (6 Cổng Gigabit, 1 PoE++, 3 PoE+)](thiet-bi-mang/switch-poe-tp-link-tl-sg1006pp/) | 1.150.000đ
+- [Switch PoE TP-Link LS108GP (8 Cổng Gigabit PoE+, 62W)](thiet-bi-mang/switch-poe-tp-link-ls108gp/) | 850.000đ
+- [Switch PoE TP-Link LS105GP (5 Cổng Gigabit, 4 PoE+, 65W)](thiet-bi-mang/switch-poe-tp-link-ls105gp/) | 620.000đ
+- [Switch PoE TP-Link LS1210P (8 PoE+ 10/100, 2 Gigabit, 96W)](thiet-bi-mang/switch-poe-tp-link-ls1210p/) | 780.000đ
+- [Switch PoE TP-Link LS109P (9 Cổng 10/100Mbps, 8 PoE+, 63W)](thiet-bi-mang/switch-poe-tp-link-ls109p/) | 630.000đ
+- [Switch PoE TP-Link LS106LP (6 Cổng 10/100Mbps, 4 PoE+, 41W)](thiet-bi-mang/switch-poe-tp-link-ls106lp/) | 570.000đ
+- [Switch PoE TP-Link LS105LP (5 Cổng 10/100Mbps, 4 PoE, 41W)](thiet-bi-mang/switch-poe-tp-link-ls105lp/) | 5.550.000đ
+- [Switch PoE TP-Link TL-SL1226P (24 PoE+ 10/100, 2 Gigabit, 250W)](thiet-bi-mang/switch-poe-tp-link-tl-sl1226p/) | 3.950.000đ
+- [Switch PoE TP-Link TL-SL1218MP (16 PoE+ 10/100, 2 Gigabit, 250W)](thiet-bi-mang/switch-poe-tp-link-tl-sl1218mp/) | 3.550.000đ
+- [Switch PoE TP-Link TL-SL1218P (16 PoE+ 10/100, 2 Gigabit, 150W)](thiet-bi-mang/switch-poe-tp-link-tl-sl1218p/) | 3.150.000đ
+- [Switch PoE TP-Link TL-SL1311MP (8 PoE+ 10/100, 2 Gigabit, 1 SFP, 124W)](thiet-bi-mang/switch-poe-tp-link-tl-sl1311mp/) | 1.830.000đ
+- [Switch PoE TP-Link TL-SL1311P (8 PoE+ 10/100, 2 Gigabit, 1 SFP, 65W)](thiet-bi-mang/switch-poe-tp-link-tl-sl1311p/) | 950.000đ
+- [Switch PoE TP-Link TL-SF1009P (9 Cổng 10/100Mbps, 8 PoE+, 65W)](thiet-bi-mang/switch-poe-tp-link-tl-sf1009p/) | 970.000đ
+- [Switch PoE TP-Link TL-SF1008LP (8 Cổng 10/100Mbps, 4 PoE, 41W)](thiet-bi-mang/switch-poe-tp-link-tl-sf1008lp/) | 750.000đ
+- [Switch PoE TP-Link TL-SF1008P (8 Cổng 10/100Mbps, 4 PoE+, 66W)](thiet-bi-mang/switch-poe-tp-link-tl-sf1008p/) | 1.090.000đ
+- [Switch PoE TP-Link TL-SF1006P (6 Cổng 10/100Mbps, 4 PoE+, 67W)](thiet-bi-mang/switch-poe-tp-link-tl-sf1006p/) | 850.000đ
+- [Switch PoE TP-Link TL-SF1005LP (5 Cổng 10/100Mbps, 4 PoE, 41W)](thiet-bi-mang/switch-poe-tp-link-tl-sf1005lp/) | 650.000đ
+- [Switch PoE TP-Link TL-SF1005P (5 Cổng 10/100Mbps, 4 PoE+, 67W)](thiet-bi-mang/switch-poe-tp-link-tl-sf1005p/) | 700.000đ
+- [Switch PoE TP-Link TL-SG1218MP (18 Cổng Gigabit, 16 PoE+, 250W)](thiet-bi-mang/switch-poe-tp-link-tl-sg1218mp/) | 3.590.000đ
+- [Switch PoE TP-Link TL-SG116P (16 Cổng Gigabit PoE+, 120W)](thiet-bi-mang/switch-poe-tp-link-tl-sg116p/) | 2.390.000đ
+- [Switch PoE TP-Link TL-SG1210MP (10 Cổng Gigabit, 8 PoE+, 123W)](thiet-bi-mang/switch-poe-tp-link-tl-sg1210mp/) | 2.190.000đ
+- [Switch PoE TP-Link TL-SG1210P (10 Cổng Gigabit, 8 PoE+, 63W)](thiet-bi-mang/switch-poe-tp-link-tl-sg1210p/) | 1.599.000đ
+- [Switch PoE TP-Link TL-SG1008MP (8 Cổng Gigabit PoE+, 153W)](thiet-bi-mang/switch-poe-tp-link-tl-sg1008mp/) | 1.990.000đ
+- [Switch PoE TP-Link TL-SG1008P (8 Cổng Gigabit, 4 PoE+, 64W)](thiet-bi-mang/switch-poe-tp-link-tl-sg1008p/) | 1.149.000đ
+- [Switch PoE TP-Link TL-SG1005LP (5 Cổng Gigabit, 4 PoE+, 40W)](thiet-bi-mang/switch-poe-tp-link-tl-sg1005lp/) | 750.000đ
+- [Switch PoE TP-Link TL-SG1005P (5 Cổng Gigabit, 4 PoE+, 65W)](thiet-bi-mang/switch-poe-tp-link-tl-sg1005p/) | 830.000đ
+- [Switch PoE TP-Link TL-SG1016PE (16 Cổng Gigabit, 8 PoE+, 110W)](thiet-bi-mang/switch-poe-tp-link-tl-sg1016pe/) | 2.650.000đ
+- [Switch PoE TP-Link TL-SG1210MPE (10 Cổng Gigabit, 8 PoE+, 123W)](thiet-bi-mang/switch-poe-tp-link-tl-sg1210mpe/) | 2.199.000đ
+- [Switch PoE TP-Link TL-SG105PE (5 Cổng Gigabit, 4 PoE+, 65W)](thiet-bi-mang/switch-poe-tp-link-tl-sg105pe/) | 1.250.000đ
+- [Switch PoE TP-Link TL-SG108PE (8 Cổng Gigabit, 4 PoE+, 64W)](thiet-bi-mang/switch-poe-tp-link-tl-sg108pe/) | 1.290.000đ
+- [Switch PoE TP-Link TL-SG1218MPE (18 Cổng Gigabit, 16 PoE+, 250W)](thiet-bi-mang/switch-poe-tp-link-tl-sg1218mpe/) | 3.990.000đ
+- [Bộ Phát WiFi Ngoài Trời TP-Link CPE210 (2.4GHz, 300Mbps, 9dBi, PoE)](thiet-bi-mang/bo-phat-wifi-ngoai-troi-tp-link-cpe210/) | 950.000đ
+- [Bộ Phát WiFi Ngoài Trời TP-Link CPE510 (5GHz, 300Mbps, 13dBi, PoE)](thiet-bi-mang/bo-phat-wifi-ngoai-troi-tp-link-cpe510/) | 1.320.000đ
+- [Bộ Phát WiFi Ngoài Trời TP-Link CPE610 (5GHz, 300Mbps, 23dBi, PoE)](thiet-bi-mang/bo-phat-wifi-ngoai-troi-tp-link-cpe610/) | 1.790.000đ
+- [Bộ Phát WiFi Ngoài Trời TP-Link CPE710 (5GHz, AC867, 23dBi, PoE)](thiet-bi-mang/bo-thu-phat-wifi-ngoai-troi-tp-link-cpe710/) | 1.850.000đ
+- [Switch PoE Ruijie Reyee RG-ES207GS-P (6 Cổng, 4 Cổng PoE+, 1 Cổng SFP, 54W, 14Gbps)](thiet-bi-mang/switch-poe-ruijie-reyee-rges207gsp/) | 1.490.000đ
+- [Switch TP-Link Easy Smart Switch Gigabit 28 cổng_TL-SG1428PE (24 Cổng PoE+, 2 Cổng SFP)](thiet-bi-mang/switch-tplink-easy-smart-switch-gigabit-28-congtlsg1428pe/) | 6.990.000đ
+- [Bộ truyền hình ảnh HDMI không dây 4K UNITEK V1717CBK01](thiet-bi-mang/bo-truyen-hinh-anh-hdmi-khong-day-4k-unitek-v1717cbk01/) | 2.360.000đ
+- [Bộ phát UniFi U7 Lite (Bao gồm Nguồn U-POE)](thiet-bi-mang/bo-phat-unifi-u7-lite/) | 4.010.000đ
+- [Bộ Truyền HDMI Không Dây 4K Khoảng Cách 50M Jasoz T-G168 (thay thế cho Bộ Thu Phát HDMI 90909)](thiet-bi-mang/bo-truyen-hdmi-khong-day-4k-khoang-cach-50m-jasoz-tg168/) | 2.849.000đ
+- [Bộ Thu & Phát HDMI Không Dây M-PARD MD119 (50m, 2.4GHz & 5GHz, 4K@60HZ, Hỗ trợ Airplay, Samsung Dex)](thiet-bi-mang/bo-thu-phat-hdmi-khong-day-mpard-md119/) | 2.700.000đ
+- [Cáp mạng Dintek CAT.5E UTP 100m 1101-03040](thiet-bi-mang/cap-mang-dintek-cat5e-utp-100m-110103040/) | 1.350.000đ
+- [Managed Switch 48 cổng Draytek VigorSwitch P2542XS](thiet-bi-mang/managed-switch-48-cong-draytek-vigorswitch-p2542xs/) | 18.850.000đ
+- [24-Port GE PoE L2+ Switch DrayTek VigorSwitch P2282x](thiet-bi-mang/24port-ge-poe-l2-switch-draytek-vigorswitch-p2282x/) | 11.890.000đ
+- [24-Port GE PoE Smart Switch DrayTek VigorSwitch P1282](thiet-bi-mang/24port-ge-poe-smart-switch-draytek-vigorswitch-p1282/) | 9.090.000đ
+- [8-Port Gigabit PoE Switch Draytek VigorSwitch P2100](thiet-bi-mang/8port-gigabit-poe-switch-draytek-vigorswitch-p2100/) | 4.850.000đ
+- [Switch DrayTek VigorSwitch L2+ 54 port 6 SFP+ G2542x](thiet-bi-mang/switch-draytek-vigorswitch-l2-54-port-6-sfp-g2542x/) | Liên Hệ
+- [24-Port GE L2+ Managed Switch DrayTek VigorSwitch G2282x](thiet-bi-mang/24port-ge-l2-managed-switch-draytek-vigorswitch-g2282x/) | 7.350.000đ
+- [24-Port Gigabit Smart Switch DrayTek VigorSwitch G1282](thiet-bi-mang/24port-gigabit-smart-switch-draytek-vigorswitch-g1282/) | 4.850.000đ
+- [8-Port 2.5GE PoE L2+ Switch Draytek VigorSwitch PQ2121x](thiet-bi-mang/8port-25ge-poe-l2-switch-draytek-vigorswitch-pq2121x/) | 7.190.000đ
+- [5-Port 2.5GE PoE Switch Draytek VigorSwitch PQ1070x](thiet-bi-mang/5port-25ge-poe-switch-draytek-vigorswitch-pq1070x/) | 3.320.000đ
+- [Switch Managed Layer 2 DrayTek VigorSwitch Q2300x](thiet-bi-mang/switch-managed-layer-2-draytek-vigorswitch-q2300x/) | 13.890.000đ
+- [Switch Smart Lite Managed DrayTek VigorSwitch Q1100x](thiet-bi-mang/switch-smart-lite-managed-draytek-vigorswitch-q1100x/) | 2.950.000đ
+- [Switch 5-Port 2.5GbE DrayTek VigorSwitch Q1070x](thiet-bi-mang/switch-5port-25gbe-draytek-vigorswitch-q1070x/) | 2.220.000đ
+- [Thiết bị mạng DrayTek VigorSwitch Q60x](thiet-bi-mang/thiet-bi-mang-draytek-vigorswitch-q60x/) | 2.270.000đ
+- [Thiết bị cân bằng tải DrayTek Vigor3912s](thiet-bi-mang/thiet-bi-can-bang-tai-draytek-vigor3912s/) | 26.390.000đ
+- [Thiết bị cân bằng tải DrayTek Vigor3912](thiet-bi-mang/thiet-bi-can-bang-tai-draytek-vigor3912/) | 21.250.000đ
+- [Thiết bị cân bằng tải DrayTek Vigor2928](thiet-bi-mang/thiet-bi-can-bang-tai-draytek-vigor2928/) | 6.650.000đ
+- [Thiết bị cân bằng tải router DrayTek Vigor2927Lac](thiet-bi-mang/thiet-bi-can-bang-tai-router-draytek-vigor2927lac/) | 15.750.000đ
+- [Thiết bị cân bằng tải Draytek Vigor 2927 FAX](thiet-bi-mang/thiet-bi-can-bang-tai-draytek-vigor-2927-fax/) | 5.750.000đ
+- [Router VPN WiFi 6 DrayTek Vigor2136ax (Thay thế cho Vigor2926plus)](thiet-bi-mang/router-vpn-wifi-6-draytek-vigor2136ax/) | 3.720.000đ
+- [Thiết bị mạng DrayTek Vigor2136](thiet-bi-mang/thiet-bi-mang-draytek-vigor2136/) | 3.350.000đ
+- [VPN Router Wifi DrayTek Vigor1100AX](thiet-bi-mang/vpn-router-wifi-draytek-vigor1100ax/) | 2.630.000đ
+- [Access Point DrayTek AX6000 VigorAP 1062C](thiet-bi-mang/access-point-draytek-ax6000-vigorap-1062c/) | 5.390.000đ
+- [Thiết Bị Mạng DrayTek VigorAP 962C (WiFi 6 AX3000, Mesh WiFi, LAN PoE+ 2.5Gbps, chưa bao gồm nguồn POE)](thiet-bi-mang/thiet-bi-mang-draytek-vigorap-962c/) | 3.890.000đ
+- [Thiết bị mạng DrayTek Vigor AP905](thiet-bi-mang/thiet-bi-mang-draytek-vigor-ap905/) | Liên Hệ
+- [Tủ bình dạng Rack SOROTEC BPR240V-9A (đã có bình)](thiet-bi-mang/tu-binh-dang-rack-sorotec-bpr240v9a-da-co-binh/) | 15.525.000đ
+- [Tủ đựng bình dạng Rack SOROTE BPR240V-7A (đã có bình)](thiet-bi-mang/tu-dung-binh-dang-rack-sorote-bpr240v7a-da-co-binh/) | 14.001.000đ
+- [Tủ bình dạng rack SOROTEC BPR192V-7A (đã có bình)](thiet-bi-mang/bpr192v7a-da-co-binh/) | 11.523.000đ
+- [Tủ đựng bình dạng Rack SOROTEC BPR180V-7A (đã có bình)](thiet-bi-mang/tu-dung-binh-dang-rack-sorotec-bpr180v7a-da-co-binh/) | 11.092.000đ
+- [Tủ đựng bình dạng Rack SOROTEC BPR96V-9A (đã có bình)](thiet-bi-mang/tu-dung-binh-dang-rack-sorotec-bpr96v9a-da-co-binh/) | 6.440.000đ
+- [Tủ đựng bình dạng Rack SOROTEC BPR72V-9A (đã có bình)](thiet-bi-mang/tu-dung-binh-dang-rack-sorotec-bpr72v9a-da-co-binh/) | 5.928.000đ
+- [Tủ bình dạng Rack SOROTEC BPR48V-9A (đã có bình)](thiet-bi-mang/tu-binh-dang-rack-sorotec-bpr48v9a-da-co-binh/) | 6.440.000đ
+- [Tủ đựng bình dạng Rack SOROTEC BPR192V-9A (đã có bình)](thiet-bi-mang/tu-dung-binh-dang-rack-sorotec-bpr192v9a/) | 5.647.000đ
+- [Switch mạng ASUSTOR ASW205T](thiet-bi-mang/switch-mang-asustor-asw205t/) | 2.400.000đ
+- [Switch mạng ASUSTOR Gen2 ASW209](thiet-bi-mang/switch-mang-asustor-gen2-asw209/) | Liên Hệ
+- [Card mở rộng SAS ASUSTOR AS-SAS8e](thiet-bi-mang/card-mo-rong-sas-asustor-assas8e/) | 18.300.000đ
+- [Card mạng 10GbE & SSD NVMe ASUSTOR AS-T10G3](thiet-bi-mang/card-mang-10gbe-ssd-nvme-asustor-ast10g3/) | 7.000.000đ
+- [Card mạng 10GbE ASUSTOR AS-T10G2](thiet-bi-mang/card-mang-10gbe-asustor-ast10g2/) | 3.700.000đ
+- [Bộ Chuyển Đổi Dell Thunderbolt Dock WD22TB4](thiet-bi-mang/bo-chuyen-doi-dell-thunderbolt-dock-wd22tb4/) | 7.709.000đ
+- [Dell Pro Thunderbolt 4 Smart Dock - SD25TB4](thiet-bi-mang/dell-pro-thunderbolt-4-smart-dock-sd25tb4/) | 8.890.000đ
+- [Cổng Kết Nối Mở Rộng Dell Pro Smart Dock - SD25](thiet-bi-mang/cong-ket-noi-mo-rong-dell-pro-smart-dock-sd25/) | 6.090.000đ
+- [Cổng Kết Nối Mở Rộng Dell Pro Dock - WD25 (EUR)](thiet-bi-mang/cong-ket-noi-mo-rong-dell-pro-dock-wd25-eur/) | 6.290.000đ
+- [Bộ Chuyển Đổi Docking Dell 7-in 1 (USC-C) DA310](thiet-bi-mang/bo-chuyen-doi-docking-dell-7in-1-uscc-da310/) | 2.890.000đ
+- [Bộ Chuyển Đổi Docking Dell 6-in 1 (USC-C) DA305](thiet-bi-mang/bo-chuyen-doi-docking-dell-6in-1-uscc-da305/) | 2.290.000đ
+- [Bộ nguồn AC Adapter 180W Dell (4.5mm)](thiet-bi-mang/bo-nguon-ac-adapter-180w-dell-45mm/) | 1.890.000đ
+- [Bộ nguồn Dell AC Adapter 65W (Type-C)](thiet-bi-mang/bo-nguon-dell-ac-adapter-65w-typec/) | 599.000đ
+- [Bộ nguồn AC Adapter 65W Dell (4.5mm)](thiet-bi-mang/bo-nguon-ac-adapter-65w-dell-45mm/) | 489.000đ
+- [Nguồn HP 260W D19-260P1B  for HP ProDeskk 400, EliteDesk 600,800, WorkStion Z2](thiet-bi-mang/nguon-hp-260w-d19260p1b/) | 2.990.000đ
+- [Nguồn HP 500W PA-5501-2HA for HP ProDeskk 400, EliteDesk 600,800, WorkStion Z2](thiet-bi-mang/nguon-hp-500w-pa55012ha-for-hp-prodeskk-400-elitedesk-600800-workstion-z2/) | 4.290.000đ
+- [HP Thunderbolt 120W G4 Dock_4J0A2AA (100W, HDMI + DisplayPort, Ethernet RJ45, Tương thích Windows/macOS/Chrome OS)](thiet-bi-mang/hp-thunderbolt-120w-g4-dock4j0a2aa/) | 7.290.000đ
+- [HP Thunderbolt 4 100W G6 Dock_9X472UT (100W, USB-C 10Gbps, Tương thích Windows/macOS/Linux)](thiet-bi-mang/hp-thunderbolt-4-100w-g6-dock9x472ut/) | 6.990.000đ
+- [HP USB-C,A Universal Dock G2 5TW13AA (USB Type-C, HDMI 2.0, RJ-45, 4 x USB 3.0, Lock slot, 695g)](thiet-bi-mang/hp-usbca-universal-dock-g2-5tw13aa/) | 6.290.000đ
+- [HP USB-C Dock G5_5TW10AA (LAN RJ45, Sạc 100W PD, Tương thích Windows/macOS)](thiet-bi-mang/hp-usbc-dock-g55tw10aa-lan-rj45-sac-100w-pd-tuong-thich-windowsmacos/) | 5.990.000đ
+- [HP USB-C Mini Dock - 1PM64AA](thiet-bi-mang/hp-usbc-mini-dock-1pm64aa/) | 2.990.000đ
+- [HP Universal USB-C Multiport Hub_50H55AA](thiet-bi-mang/hp-universal-usbc-multiport-hub50h55aa/) | 2.190.000đ
+- [Chuyển đổi cổng kết nối HP HDMI to VGA  Adapter_H4F02AA](thiet-bi-mang/chuyen-doi-cong-ket-noi-hp-hdmi-to-vga-adapterh4f02aa/) | 289.000đ
+- [Bộ Chuyển Đổi (Acessory) Serial Port Adapter 628646-001 for Z2 &Z4](thiet-bi-mang/bo-chuyen-doi-acessory-serial-port-adapter-628646001-for-z2-z4/) | 549.000đ
+- [Bộ truyền hình ảnh HDMI không dây Full HD 1080P UNITEK V1711ABK01](thiet-bi-mang/bo-truyen-hinh-anh-hdmi-khong-day-full-hd-1080p-unitek-v1711abk01/) | 3.550.000đ
+- [Bộ Chuyển Đổi (Accessory) HP USB-C to RJ45 Adapter G2(4Z527AA)](thiet-bi-mang/bo-chuyen-doi-accessory-hp-usbc-to-rj45-adapter-g24z527aa/) | 579.000đ
+- [Bộ Chuyển Đổi (Accessory) HP Serial Port Flex IO 2nd v2(13L57AA)](thiet-bi-mang/bo-chuyen-doi-accessory-hp-serial-port-flex-io-2nd-v213l57aa/) | 719.000đ
+- [Thiết bị trình chiếu không dây 4K@30Hz HD UNITEK V182A](thiet-bi-mang/thiet-bi-trinh-chieu-khong-day-4k30hz-hd-unitek-v182a/) | 3.625.000đ
+- [Bộ xử lý hình ảnh Novastar V760 (1280×1024, 12W, LCD, 1280×1024)](thiet-bi-mang/bo-xu-ly-hinh-anh-novastar-v760/) | Liên Hệ
+- [Nguồn LED YOUYI YY-D-300-5 (5V-60A, 200 – 240VAC, 300W)](thiet-bi-mang/nguon-led-youyi-5v60a-yyd3005/) | Liên Hệ
+- [Card thu Novastar DH7512s (2 x RJ45, 12 x HUB75E, 512 x 512 pixel / card)](thiet-bi-mang/card-thu-novastar-dh7512s/) | Liên Hệ
+- [Thiết bị Sim 32 cổng SWG-3032L (Công suất 54 W, Cổng LAN 10/100M, Cổng WAN 10/100M)](thiet-bi-mang/thiet-bi-sim-32-cong-swg3032l/) | 68.800.000đ
+- [Thiết bị Sim 16 cổng SWG-3016L (WCDMA,LTE,2 kênh,2 khe SIM,Hot-Swap,12V/2A,LAN 10/100M,WAN 10/100M,623g)](thiet-bi-mang/thiet-bi-sim-16-cong-swg3016l/) | 41.850.000đ
+- [Bộ chuyển đổi 48 cổng GXW4248](thiet-bi-mang/bo-chuyen-doi-48-cong-gxw4248/) | 29.290.000đ
+- [Bộ chuyển đổi 32 cổng GXW4232](thiet-bi-mang/bo-chuyen-doi-32-cong-gxw4232/) | 20.050.000đ
+- [Bộ chuyển đổi 24 cổng GXW4224](thiet-bi-mang/bo-chuyen-doi-24-cong-gxw4224/) | 17.450.000đ
+- [Bộ chuyển đổi 16 cổng GXW4216](thiet-bi-mang/bo-chuyen-doi-16-cong-gxw4216/) | 11.850.000đ
+- [Bộ chuyển đổi ATA VoIP Grandstream HT818](thiet-bi-mang/bo-chuyen-doi-ata-voip-grandstream-ht818/) | 4.750.000đ
+- [Thiết bị Gateway 4 cổng Grandstream HT814](thiet-bi-mang/thiet-bi-gateway-4-cong-grandstream-ht814/) | 2.832.000đ
+- [Thiết bị Gateway 2 cổng Grandstream HT812 (HT812, 2 FXS ports, 2 10/100Mbps RJ45, Caller ID, 3-way conference)](thiet-bi-mang/thiet-bi-gateway-2-cong-grandstream-ht812/) | 1.690.000đ
+- [Bộ chuyển đổi ATA VoIP Grandstream HT881 (8 RJ11 FXO, 1 RJ11 FXS, 2x 10/100/1000Mbps RJ45)](thiet-bi-mang/bo-chuyen-doi-ata-voip-grandstream-ht881/) | 7.750.000đ
+- [Bộ chuyển đổi ATA VoIP Grandstream HT841 (4 RJ11 FXO, 1 RJ11 FXS, 2 RJ45 10/100/1000Mbps)](thiet-bi-mang/bo-chuyen-doi-ata-voip-grandstream-ht841/) | 4.690.000đ
+- [Module quang 1 sợi 10G - GV-SFP+-10R (Chuẩn B, Single-Mode, 10km, LC, Tx1330nm/Rx1270nm)](thiet-bi-mang/module-quang-1-soi-10g-gvsfp10r/) | 670.000đ
+- [Module quang 1 sợi 10G - GV-SFP+-10T (Chuẩn A , Single-Mode Fiber , 10km , 1×LC , Tx1270nm/Rx1330nm)](thiet-bi-mang/module-quang-1-soi-10g-gvsfp10t/) | 670.000đ
+- [Module quang 1 sợi 1.25G - GV-GE-40R (10/100/1000Mbps)](thiet-bi-mang/module-quang-1-soi-125g-gvge40r-101001000mbps/) | 379.000đ
+- [Module quang 1 sợi 1.25G - GV-GE-40T (10/100/1000Mbps)](thiet-bi-mang/module-quang-1-soi-125g-gvge40t-101001000mbps/) | 379.000đ
+- [Module quang 1 sợi 1.25G - GV-GE-20R (10/100/1000Mbps)](thiet-bi-mang/module-quang-1-soi-125g-gvge20r-101001000mbps/) | 290.000đ
+- [Module quang 1 sợi 1.25G - GV-GE-20T (10/100/1000Mbps)](thiet-bi-mang/module-quang-1-soi-125g-gvge20t-101001000mbps/) | 290.000đ
+- [SFP+ Fiber Module - F-MM850-300M-10G (Multi-Mode, 850nm, 300-Meter, 10Gbps)](thiet-bi-mang/sfp-fiber-module-fmm850300m10g-multimode-850nm-300meter-10gbps/) | 767.000đ
+- [SFP Fiber Module - F-MM850-550M-1.25G (Multi-Mode, 850nm, 550-Meter, 1.25Gbps)](thiet-bi-mang/sfp-fiber-module-multimode-850nm-550meter-125gbps/) | 437.400đ
+- [SFP+ Fiber Module - F-SM1310-10KM-10G (Single-Mode, 1310nm, 10-Kilometer, 10Gbps)](thiet-bi-mang/sfp-fiber-module-singlemode-1310nm-10kilometer-10gbps/) | 1.130.000đ
+- [SFP Fiber Module - F-SM1310-20KM-1.25G  (Single-Mode, 1310nm, 20-Kilometer, 1.25Gbps)](thiet-bi-mang/sfp-fiber-module-singlemode-1310nm-20kilometer-125gbps/) | 519.000đ
+- [Switch mạng 48 cổng Gigabit GWN7706 (48× RJ45 10/100/1000Mbps, 2× SFP, Switching Capacity 100Gbps, Jumbo Frame 9KB)](thiet-bi-mang/switch-mang-48-cong-gigabit-gwn7706/) | 7.150.000đ
+- [Switch mạng 24 cổng Gigabit GWN7703 (24× 10/100/1000Mbps RJ45, Switching Capacity 48Gbps, Jumbo Frame 10KB, 8K MAC)](thiet-bi-mang/switch-mang-24-cong-gigabit-gwn7703/) | 2.260.000đ
+- [Switch 16 cổng gigabit PoE và không PoE GWN7702P (6× Gigabit RJ45, 8 PoE 802.3af/at, Công suất PoE 138W, Switching 32Gbps)](thiet-bi-mang/switch-16-cong-gigabit-poe-va-khong-poe-gwn7702p/) | 3.450.000đ
+- [Switch mạng 16 cổng Gigabit GWN7702 (Switching Capacity 32Gbps, 8K MAC Address Table, Jumbo Frame 10KB, Power 100-240V AC)](thiet-bi-mang/switch-mang-16-cong-gigabit-gwn7702/) | 1.790.000đ
+- [Switch 8 cổng PoE Giga GWN7701PA (8× Gigabit RJ45, PoE 802.3af/at, tổng công suất 145W, Switching 16Gbps)](thiet-bi-mang/switch-8-cong-poe-giga-gwn7701pa/) | 2.150.000đ
+- [Switch 8 cổng Giga PoE GWN7701P (8 Port Gigabit, 4 Port PoE, Công suất 60W, Switching 16Gbps, Hỗ trợ QoS & IGMP)](thiet-bi-mang/switch-8-cong-giga-poe-gwn7701p/) | 1.530.000đ
+- [Switch giga 5 cổng PoE GWN7700P (5x Gigabit RJ45, 4x PoE 802.3af/at, 60W Power Budget, Switching Capacity 10Gbps)](thiet-bi-mang/switch-giga-5-cong-poe-gwn7700p/) | 955.800đ
+- [Switch 8 cổng 2.5G GWN7701M (Switching 60Gbps, Jumbo Frame 9KB, QoS, IGMP Snooping, Vỏ kim loại)](thiet-bi-mang/switch-8-cong-25g-gwn7701m/) | 2.130.000đ
+- [Switch 5 cổng 2.5G GWN7700MP (5 cổng 2.5G, 4 cổng PoE 802.3af/at, 1 cổng SFP+, Switching Capacity 45Gbps, Hỗ trợ Jumbo Frame 9KB)](thiet-bi-mang/switch-5-cong-25g-gwn7700mp/) | 2.130.000đ
+- [Switch 5 cổng 2.5G GWN7700M (5×100/1000/2500Mbps RJ45, 1×SFP+ 10G, Switching Capacity 45Gbps, Metal Enclosure, QoS IGMP)](thiet-bi-mang/switch-5-cong-25g-gwn7700m/) | 1.899.000đ
+- [Switch 10 cổng L2 lite - GWN7721P (8 cổng 2.5GbE, 2 cổng SFP+ 10Gbps, 8 cổng PoE 130W, Switching 80Gbps, VLAN, QoS)](thiet-bi-mang/switch-10-cong-l2-lite-gwn7721p/) | Liên Hệ
+- [Switch 10 cổng L2 lite - GWN7721 (80Gbps, 8 Downlink, 2 Uplink, Gigabit, SFP, Smart Managed, Fanless, Desktop/Wall Mount)](thiet-bi-mang/switch-10-cong-l2-lite-gwn7721/) | Liên Hệ
+- [Smart switch 24 cổng PoE 2.5G layer 3 GWN7822P (6x1G, 8x2.5G, 4xSFP+, PoE 360W, Switching 152Gbps, Stacking 4 thiết bị)](thiet-bi-mang/smart-switch-24-cong-poe-25g-layer-3-gwn7822p/) | Liên Hệ
+- [Smart switch 8 cổng PoE 2.5G layer 3 GWN7821P (8x 2.5G PoE, 2x SFP+, Công suất PoE 240W, Switching 80Gbps, Throughput 40Gbps)](thiet-bi-mang/smart-switch-8-cong-poe-25g-layer-3-gwn7821p/) | Liên Hệ
+- [Switch công nghiệp ngoài trời GW-PoE-4G-1S (Chipset IP175GH, 4 cổng PoE 100/1000M, 1 cổng Uplink 1000M, 1 cổng SFP, Backplane 10Gbps)](thiet-bi-mang/switch-cong-nghiep-ngoai-troi-gwpoe4g1s/) | 3.290.000đ
+- [Switch Outdoor ngoài trời GWN7710R (1 cổng SFP 1G/2.5G, PoE in/out, 100W PoE budget, IP66, -40~60°C)](thiet-bi-mang/switch-outdoor-ngoai-troi-gwn7710r/) | 3.056.200đ
+- [Smart switch 12 cổng quang 10G layer 3 GWN7832 (120Gbps Throughput, 240Gbps Switching, 32K MAC, 4K VLAN, Routing OSPF/RIP, QoS ACL, DHCP Server)](thiet-bi-mang/smart-switch-12-cong-quang-10g-layer-3-gwn7832/) | Liên Hệ
+- [Smart switch 28 cổng quang layer 3 GWN7831 (Switching 128Gbps, Routing OSPF RIP, DHCP server/relay, QoS ACL 2K)](thiet-bi-mang/smart-switch-28-cong-quang-layer-3-gwn7831/) | Liên Hệ
+- [Smart switch 10 cổng quang layer 3 GWN7830 (2 cổng Gigabit Ethernet, 6 cổng SFP 1G, 4 cổng SFP+ 10G, Switching 96Gbps, Throughput 48Gbps)](thiet-bi-mang/smart-switch-10-cong-quang-layer-3-gwn7830/) | 5.850.000đ
+- [Smart switch 48 cổng PoE layer 3 GWN7816P (48 cổng Gigabit, 6 cổng SFP+, PoE 802.3af/at/bt, tổng công suất 740W0](thiet-bi-mang/smart-switch-48-cong-poe-layer-3-gwn7816p/) | Liên Hệ
+- [Smart switch 48 cổng layer 3 GWN7816 (48 Gigabit Ports, 6 SFP+ 10G, Switching 216Gbps, Forwarding Rate 160.7Mpps, PSU 70W)](thiet-bi-mang/smart-switch-48-cong-layer-3-gwn7816/) | Liên Hệ
+- [Smart switch 24 cổng PoE layer 3 GWN7813P (24 Gigabit PoE, 4 cổng SFP+ 10G, 128Gbps Switching, 360W PoE, Rackmount)](thiet-bi-mang/smart-switch-24-cong-poe-layer-3-gwn7813p/) | Liên Hệ
+- [Smart switch 24 cổng layer 3 GWN7813 (24 Gigabit Ethernet Ports, 4 SFP+ 10G, Switching 128Gbps, Throughput 64Gbps)](thiet-bi-mang/smart-switch-24-cong-layer-3-gwn7813/) | Liên Hệ
+- [Smart switch 16 cổng PoE layer 3 GWN7812P (16 cổng Gigabit, 4 cổng 10G SFP+, Công suất PoE 240W, Switching 112Gbps)](thiet-bi-mang/smart-switch-16-cong-poe-layer-3-gwn7812p/) | Liên Hệ
+- [Smart switch 8 cổng PoE layer 3 GWN7811P (8 Gigabit Ethernet, 2 SFP+ 10G, Công suất PoE 120W, Switching 56Gbps)](thiet-bi-mang/smart-switch-8-cong-poe-layer-3-gwn7811p/) | Liên Hệ
+- [Smart switch 8 cổng layer 3 GWN7811 (8 cổng Gigabit Ethernet, 2 cổng 10G SFP+, Switching Capacity 56Gbps)](thiet-bi-mang/smart-switch-8-cong-layer-3-gwn7811/) | Liên Hệ
+- [Smart switch 48 cổng PoE layer 2 - GWN7806P (48x Gigabit, 6x SFP+, 470W PoE, Switching 216Gbps, Rackmount)](thiet-bi-mang/smart-switch-48-cong-poe-layer-2-gwn7806p/) | Liên Hệ
+- [Smart switch 48 cổng layer 2 - GWN7806 (48 cổng Gigabit Ethernet, 6 cổng SFP+, băng thông 108Gbps, Switching 216Gbps)](thiet-bi-mang/smart-switch-48-cong-layer-2-gwn7806/) | Liên Hệ
+- [Smart switch 24 cổng PoE layer 2 - GWN7803P (24 cổng Gigabit Ethernet, 4 cổng SFP, 24 cổng PoE 30W)](thiet-bi-mang/smart-switch-24-cong-poe-layer-2-gwn7803p/) | Liên Hệ
+- [Smart switch 24 cổng layer 2 - GWN7803 (Integrated 30W Power Supply, Surge Protection ±6KV/±4KV/±2KV, Forwarding Rate 41.66 Mpps)](thiet-bi-mang/smart-switch-24-cong-layer-2-gwn7803/) | Liên Hệ
+- [Smart switch 16 cổng PoE layer 2 - GWN7802P (Smart switch 16 cổng PoE, Layer 2, 16 cổng Gigabit Ethernet, 4 cổng Gigabit SFP, PoE 30W/port, Tổng PoE 240W)](thiet-bi-mang/smart-switch-16-cong-poe-layer-2-gwn7802p/) | Liên Hệ
+- [Smart switch 16 cổng layer 2 - GWN7802 (Smart switch, 16 cổng Gigabit, 4 cổng SFP, Layer 2, GWN7802, PoE 30W, Non-blocking 20Gbps)](thiet-bi-mang/smart-switch-16-cong-layer-2-gwn7802/) | Liên Hệ
+- [Smart switch 8 cổng PoE layer 2 - GWN7801P (2 cổng SFP, PoE 30W/cổng, Tổng công suất PoE 120W, Layer 2, VLAN, QoS, ACL, IGMP Snooping, MLD Snooping)](thiet-bi-mang/smart-switch-8-cong-poe-layer-2-gwn7801p/) | Liên Hệ
+- [Smart switch 8 cổng layer 2 - GWN7801 (8 cổng Gigabit Ethernet, 2 cổng Gigabit SFP, Hỗ trợ IPv4 & IPv6, Công suất PoE 30W, Quản lý GWN Manager/GWN.Cloud)](thiet-bi-mang/smart-switch-8-cong-layer-2-gwn7801/) | Liên Hệ
+- [Nguồn PoE 30W SST-LP30G hỗ trợ LAN 1.0Gbps (Cổng RJ45 10/100/1000 Mbps, Khoảng cách truyền tải 150m, Nguồn điện 100~240VAC)](thiet-bi-mang/nguon-poe-30w-sstlp30g-ho-tro-lan-10gbps-cong-rj45-101001000-mbps-khoang-cach-truyen-tai-150m-nguon-dien-100240vac/) | 320.000đ
+- [Bộ thu phát wifi 6 PtP/PtMP GWN7302 (2 cổng Gigabit Ethernet , PoE IN/OUT , Wi-Fi 2.4Gbps , phủ sóng 5km)](thiet-bi-mang/bo-thu-phat-wifi-6-ptpptmp-gwn7302/) | Liên Hệ
+- [Bộ phát Wifi 6 outdoor băng thông AX6000 GWN7664ELR (Wi-Fi IEEE 802.11 b/g/n/ac/ax, MU-MIMO 4x4:4, 8 ăng-ten trong, tốc độ 5GHz 4804Mbps)](thiet-bi-mang/bo-phat-wifi-6-outdoor-bang-thong-ax6000-gwn7664elr/) | Liên Hệ
+- [Thiết bị Wifi 6 outodoor GWN7664LR (Chuẩn IEEE 802.11 b/g/n/ac/ax, Tốc độ 5GHz đến 2402Mbps, MU-MIMO 4×4:4)](thiet-bi-mang/thiet-bi-wifi-6-outodoor-gwn7664lr/) | Liên Hệ
+- [Thiết bị Wifi Access Point băng thông AC2.5G GWN7630LR (Wi-Fi 5 Wave-2, 4x4 MU-MIMO, 2 băng tần, tốc độ 1.73Gbps, phủ sóng 300m, IP66)](thiet-bi-mang/thiet-bi-wifi-access-point-bang-thong-ac25g-gwn7630lr/) | Liên Hệ
+- [Thiết bị Wifi 6 outdoor băng thông AX3000 GWN7660ELR (2×2 MIMO, tốc độ 2403Mbps (5GHz) + 573.5Mbps (2.4GHz), IP67, 2.5G SFP)](thiet-bi-mang/thiet-bi-wifi-6-outdoor-bang-thong-ax3000-gwn7660elr/) | 4.899.000đ
+- [Bộ phát Wifi 7 outdoor băng thông AX3600 GWN7670LR (Wi-Fi 7, AX3600, Outdoor, MU-MIMO 2x2, BLE 5.3, 2.5G Ethernet/SFP, PoE+, phạm vi phủ sóng 1.5km)](thiet-bi-mang/bo-phat-wifi-7-outdoor-bang-thong-ax3600-gwn7670lr/) | Liên Hệ
+- [Bộ phát Wi-Fi 7 Âm tường Grandstream GWN7670WM (ốc độ 5GHz 2882Mbps, 2.4GHz 688Mbps, 2×2 MIMO, phạm vi 175m, 256 user, cổng 2.5G PoE+)](thiet-bi-mang/bo-phat-wifi-7-am-tuong-grandstream-gwn7670wm/) | Liên Hệ
+- [Bộ Phát Wi-Fi 7 Grandstream GWN7670 (Wi-Fi 7, IEEE 802.11 a/b/g/n/ac/ax/be, 2.4GHz & 5GHz, 5 anten đơn tần 5.5dBi, 32 SSID, 2×2.5G Ethernet, PoE/PoE+, 14.5W, 185×185×44.5mm, 527g)](thiet-bi-mang/bo-phat-wifi-7-grandstream-gwn7670/) | Liên Hệ
+- [Bộ phát wifi 6 băng thông AX5400 GWN7665 (Wi-Fi 6/6E, AX 5.4Gbps, 2.4GHz/5GHz/6GHz, 48 SSID, 384 client, BLE 5.2, PoE, phạm vi 175m)](thiet-bi-mang/bo-phat-wifi-6-bang-thong-ax5400-gwn7665/) | Liên Hệ
+- [Bộ phát wifi 6 GWN7664 (Wi-Fi 6 AX 6Gbps, 2.4GHz 2×2:2, 5GHz 4×4:4 MU-MIMO, 32 SSID, 512+ client, 2 cổng 2.5G PoE)](thiet-bi-mang/bo-phat-wifi-6-gwn7664/) | Liên Hệ
+- [Bộ phát wifi 6 băng thông AX5400 GWN7662 (Wi-Fi 6 (802.11ax), AX5400, thông lượng 5.38Gbps, 5GHz 4x4:4 MU-MIMO)](thiet-bi-mang/bo-phat-wifi-6-bang-thong-ax5400-gwn7662/) | Liên Hệ
+- [Bộ phát Wifi 6 AX3000 GWN7660E (Wi-Fi 6 AX3000, 32 SSID, 256+ user, phạm vi 175m, MU-MIMO, Mesh, Roaming, 1 cổng LAN Gigabit)](thiet-bi-mang/bo-phat-wifi-6-ax3000-gwn7660e/) | 2.950.000đ
+- [Thiết bị wifi Grandstream GWN7630 (MU-MIMO, Mesh, 32 SSID, 200+ User, 175m, SHA256, QoS, Cloud)](thiet-bi-mang/thiet-bi-wifi-grandstream-gwn7630/) | Liên Hệ
+- [Bộ Phát Wi-Fi Trong Nhà GWN7625 (16 SSID, 200 user đồng thời, MU-MIMO, Dual-band 2.4GHz & 5GHz, phạm vi 165m)](thiet-bi-mang/bo-phat-wifi-trong-nha-gwn7625/) | Liên Hệ
+- [Bộ phát WiFi Grandstream GWN7661 (2.4GHz & 5GHz, 2x2:2 MU-MIMO, OFDMA, 500+ client, QoS nâng cao, PoE/PoE+, phủ sóng 100m, bảo mật cao)](thiet-bi-mang/bo-phat-wifi-grandstream-gwn7661/) | Liên Hệ
+- [Bộ phát wifi âm tường GWN7624 (16 SSID, 200+ client, phạm vi phủ sóng 175m, Wi-Fi 6, tốc độ 2.03Gbps, PoE)](thiet-bi-mang/bo-phat-wifi-am-tuong-gwn7624/) | 2.820.000đ
+- [Bộ phát Wi-Fi 6 gắn tường Indoor Grandstream GWN7604 (Wi-Fi 6, MU-MIMO 2x2 2.4GHz, MU-MIMO 3x3 5GHz, tốc độ 2402Mbps)](thiet-bi-mang/bo-phat-wifi-6-gan-tuong-indoor-grandstream-gwn7604/) | Liên Hệ
+- [Bộ phát wifi âm tường GWN7603 (MU-MIMO 2x2:2, tốc độ 867Mbps, băng tần kép 2.4GHz/5GHz, hỗ trợ 100+ người dùng, PoE/PoE+)](thiet-bi-mang/bo-phat-wifi-am-tuong-gwn7603/) | 2.290.000đ
+- [Router Gpon wifi 6 GWN7062G (512MB RAM, 256MB NAND, CPU 1GHz quad-core A55, NAT 64K sessions, Wi-Fi 6 AX, 5 antennas 5dBi)](thiet-bi-mang/router-gpon-wifi-6-gwn7062g/) | 2.938.200đ
+- [Thiết bị router, Firewall, tổng đài GCC6010W (2×2 MIMO, 5 cổng Gigabit Ethernet, WAN cân bằng tải và dự phòng, RAM 2GB, eMMC 32GB)](thiet-bi-mang/thiet-bi-router-firewall-tong-dai-gcc6010w/) | Liên Hệ
+- [Router Wifi 6 GWN7062 (Router Wifi 6 GWN7062, 4 anten nội bộ, tốc độ 5GHz 7.3–1201 Mbps, tốc độ 2.4GHz 7.3–573.5 Mbps, băng tần 2.4/5GHz, MIMO 2×2)](thiet-bi-mang/router-wifi-6-gwn7062/) | 4.290.000đ
+- [Router wifi 6 GWN7062E (Wi-Fi 6, 2.4GHz & 5GHz, MU-MIMO 2x2 & 3x3, 3 cổng Ethernet 1Gbps, Hỗ trợ VPN)](thiet-bi-mang/router-wifi-6-gwn7062e/) | 2.350.000đ
+- [Thiết bị router GCC6021 (GCC6021, 4 x) SFP+ 10G, 8 x 2.5G, 16 x PoE Gigabit 370W, 50 máy lẻ / 16 cuộc gọi đồng thời](thiet-bi-mang/thiet-bi-router-gcc6021-gcc6021/) | Liên Hệ
+- [Thiết bị router GCC6020 (4GB RAM, 32GB eMMC, M.2 SSD, Router Throughput 6.5Gbps, IPsec VPN 1.3Gbps, NAT 320K)](thiet-bi-mang/thiet-bi-router-gcc6020/) | 16.390.000đ
+- [Router firewall cân bằng tải GCC6011 (2GB RAM, 32GB eMMC, 1TB SSD Optional, 2.5Gbps Router Throughput)](thiet-bi-mang/router-firewall-can-bang-tai-gcc6011/) | Liên Hệ
+- [Thiết bị mạng All-in-One Grandstream GCC6010 (GB RAM, 32GB Flash, 2.5Gbps Throughput, 1Gbps IPsec VPN, 160K NAT Sessions, 12 PBX users)](thiet-bi-mang/thiet-bi-mang-allinone-grandstream-gcc6010/) | Liên Hệ
+- [Thiết bị router cân bằng tải GWN7003 (Dual ARM Cortex A53 1GHz, 512MB RAM, 256MB Flash, 60K NAT sessions, 2 x Gigabit SFP, 1 x USB 2.0)](thiet-bi-mang/thiet-bi-router-can-bang-tai-gwn7003/) | Liên Hệ
+- [Thiết bị router cân bằng tải GWN7002 (2.2Gbps NAT, 600Mbps VPN, 2 SFP + 4 LAN, 50 VPN tunnels)](thiet-bi-mang/thiet-bi-router-can-bang-tai-gwn7002/) | Liên Hệ
+- [Thiết bị router cân bằng tải GWN7001 (Dual ARM Cortex A53 1GHz, 256MB RAM, 30K NAT sessions, 6x Gigabit Ethernet, NAT 2.2Gbps, VPN 530Mbps)](thiet-bi-mang/thiet-bi-router-can-bang-tai-gwn7001/) | Liên Hệ
+- [Thiết bị Modem Router GWN7000 (2 WAN Ports, 4 LAN Ports, VPN PPTP/L2TP/IPSec/OpenVPN, Routing 1 triệu pps, Quản lý 300+ AP, PoE 802.3at)](thiet-bi-mang/thiet-bi-modem-router-gwn7000/) | 3.422.000đ
+- [Card Mạng Intel Ethernet Server Adapter I350-T4 Quad Port Network](thiet-bi-mang/card-mang-intel-ethernet-server-adapter-i350t4-quad-port-network/) | 2.700.000đ
+- [Card Mạng Intel X540-T2 Dual Port 10G BaseT Ethernet Network Adapter](thiet-bi-mang/card-mang-intel-x540t2-dual-port-10g-baset-ethernet-network-adapter/) | 3.780.000đ
+- [Intel X710 Dual Port 10GbE SFP+ Adapter](thiet-bi-mang/intel-x710-dual-port-10gbe-sfp-adapter/) | 4.125.600đ
+- [Bộ thu phát HDMI không dây Type-C UNITEK V1184A01](thiet-bi-mang/bo-thu-phat-hdmi-khong-day-typec-unitek-v1184a01/) | Liên Hệ
+- [Bộ phát HDMI không dây UNITEK V162A](thiet-bi-mang/bo-phat-hdmi-khong-day-unitek-v162a/) | 1.190.000đ
+- [WIFI Mesh Asus XT8 (2 PACK)](thiet-bi-mang/wifi-mesh-asus-xt8-2-pack/) | 8.990.000đ
+- [WIFI Mesh Asus GT6 (2 PACK)](thiet-bi-mang/wifi-mesh-asus-gt6-2-pack/) | 12.990.000đ
+- [Zen WIFI XD4S ( 3 PACK)](thiet-bi-mang/zen-wifi-xd4s-3-pack/) | 3.890.000đ
+- [Zen WIFI XD4S ( 2 PACK)](thiet-bi-mang/zen-wifi-xd4s-2-pack/) | 3.150.000đ
+- [Router Asus ROG AX6000](thiet-bi-mang/router-asus-rog-ax6000/) | 8.790.000đ
+- [Router Wifi 6 Asus Gaming TUF-AX6000](thiet-bi-mang/router-asus-gaming-tufax6000/) | 3.650.000đ
+- [Router Asus - RT-AX86U PRO](thiet-bi-mang/router-asus-rtax86u-pro/) | 5.090.000đ
+- [Router Asus - RT-AX59U](thiet-bi-mang/router-asus-rtax59u/) | 2.890.000đ
+- [Router Asus - RT-AX58U V2](thiet-bi-mang/router-asus-rtax58u-v2/) | 3.050.000đ
+- [Router Asus - RT-AC750L](thiet-bi-mang/router-asus-rtac750l/) | 690.000đ
+- [Dây nhảy đồng CAT5E STANDARD PATCH CORD 24AWG (P524001)](thiet-bi-mang/day-nhay-dong-cat5e-standard-patch-cord-24awg/) | Liên Hệ
+- [Dây nhảy đồng CAT 6 STANDARD PATCH CORD 24AWG (P624000)](thiet-bi-mang/day-nhay-dong-cat-6-standard-patch-cord-24awg/) | Liên Hệ
+- [Dây nhảy đồng CAT 6 STANDARD PATCH CORD 28 AWG SLIM (P628004)](thiet-bi-mang/day-nhay-dong-cat-6-standard-patch-cord-28-awg-slim/) | Liên Hệ
+- [Dây nhảy đồng CAT 6 STANDARD PATCH CORD 30 AWG (P630005)](thiet-bi-mang/day-nhay-dong-cat-6-standard-patch-cord-30-awg/) | Liên Hệ
+- [Cáp LAN CAT5E CCA UTP 24AWG 4PRS Solid - PVC](thiet-bi-mang/cap-lan-cat5e-cca-utp-24awg-4prs-solid-pvc/) | 1.090.000đ
+- [Cáp Mạng LAN CAT6E CCA UTP 23AWG 4PRS Solid – PVC](thiet-bi-mang/cap-mang-lan-cat6e-cca-utp-23awg-4prs-solid-pvc/) | 1.290.000đ
+- [Đầu chuyển đổi Type-C -> USB OTG UNITEK A1025GNI](thiet-bi-mang/dau-chuyen-doi-typec-usb-otg-unitek-a1025gni/) | 80.000đ
+- [Đầu chuyển đổi Type-C -> USB UNITEK Y-A025CGY](thiet-bi-mang/dau-chuyen-doi-typec-usb-unitek-ya025cgy/) | Liên Hệ
+- [Đầu chuyển đổi Type-C -> MicroUSB UNITEK Y-A027AGY](thiet-bi-mang/dau-chuyen-doi-typec-microusb-unitek-ya027agy/) | 70.000đ
+- [Bộ chuyển đổi 4 cổng USB/Type-C -> USB 3.0 + LAN UNITEK Y-3088B](thiet-bi-mang/bo-chuyen-doi-4-cong-usbtypec-usb-30-lan-unitek-y3088b/) | 600.000đ
+- [Bộ chuyển đổi 7 cổng Type-C -> USB 3.1 + HDMI + DP + VGA + LAN + TF/SD + LAN + PD 100W UNITEK D1022A](thiet-bi-mang/bo-chuyen-doi-7-cong-typec-usb-31-hdmi-dp-vga-lan-tfsd-lan-pd-100w-unitek-d1022a/) | 2.950.000đ
+- [Bộ chuyển đổi 7 cổng Type-C -> HDMI + 3.5mm + USB 3.0 + LAN + PD 100W RGB UNITEK D1029A](thiet-bi-mang/bo-chuyen-doi-7-cong-typec-hdmi-35mm-usb-30-lan-pd-100w-rgb-unitek-d1029a/) | 2.005.000đ
+- [Bộ chuyển đổi 5 cổng Type-C -> USB 3.0 + HDMI + PD 100W kèm lưu trữ M.2 SSD UNITEK D1046A](thiet-bi-mang/bo-chuyen-doi-5-cong-typec-usb-30-hdmi-pd-100w-kem-luu-tru-m2-ssd-unitek-d1046a/) | Liên Hệ
+- [Bộ chuyển đổi 5 cổng Type-C -> USB 3.0 + HDMI + LAN + PD 100W UNITEK D1028A](thiet-bi-mang/bo-chuyen-doi-5-cong-typec-usb-30-hdmi-lan-pd-100w-unitek-d1028a/) | 1.500.000đ
+- [Bộ chuyển đổi 4 cổng Type-C -> USB 3.0 + AUDIO + HDMI +TF/SD UNITEK D1070A](thiet-bi-mang/bo-chuyen-doi-4-cong-typec-usb-30-audio-hdmi-tfsd-unitek-d1070a/) | 850.000đ
+- [Bộ chuyển đổi 5 cổng Type-C -> USB3.0 + HDMI + VGA + PD 100W UNITEK D1051A](thiet-bi-mang/bo-chuyen-doi-5-cong-typec-usb30-hdmi-vga-pd-100w-unitek-d1051a/) | 890.000đ
+- [Bộ chuyển đổi 5 cổng Type-C -> USB3.0 + MicroUSB 10W UNITEK H1107A](thiet-bi-mang/bo-chuyen-doi-5-cong-typec-usb30-microusb-10w-unitek-h1107a/) | 340.000đ
+- [Bộ chuyển đổi 2 cổng Type-C -> LAN + PD 100W UNITEK U1323A](thiet-bi-mang/bo-chuyen-doi-2-cong-typec-lan-pd-100w-unitek-u1323a/) | 630.000đ
+- [Bộ chuyển đổi 2 cổng Type-C -> VGA + HDMI2.0 UNITEK V1126A](thiet-bi-mang/bo-chuyen-doi-2-cong-typec-vga-hdmi20-unitek-v1126a/) | 431.000đ
+- [Bộ chuyển đổi HDMI -> SDI UNITEK V143A](thiet-bi-mang/bo-chuyen-doi-hdmi-sdi-unitek-v143a/) | 1.285.000đ
+- [Bộ chuyển đổi SDI -> HDMI UNITEK V144A](thiet-bi-mang/bo-chuyen-doi-sdi-hdmi-unitek-v144a/) | 1.360.000đ
+- [Bộ chuyển đổi 3 cổng Type-C -> HDMI + USB 3.0 + PD UNITEK V1430A](thiet-bi-mang/bo-chuyen-doi-3-cong-typec-hdmi-usb-30-pd-unitek-v1430a/) | 190.000đ
+- [Bộ chuyển đổi 6 cổng Type-C -> USB3.0 + HDMI + LAN + PD 100W UNITEK Type-C D112B](thiet-bi-mang/bo-chuyen-doi-6-cong-typec-usb30-hdmi-lan-pd-100w-unitek-typec-d112b/) | Liên Hệ
+- [Bộ chuyển đổi 4 cổng USB3.0 -> USB3.0 + LAN 5Gbps UNITEK H1907A](thiet-bi-mang/bo-chuyen-doi-4-cong-usb30-usb30-lan-5gbps-unitek-h1907a/) | Liên Hệ
+- [Bộ chuyển đổi 4 cổng Type-C -> USB3.0 + LAN 5Gbps UNITEK H1907B](thiet-bi-mang/bo-chuyen-doi-4-cong-typec-usb30-lan-5gbps-unitek-h1907b/) | 400.000đ
+- [Bộ chuyển đổi 5 cổng Type-C -> USB3.0 + HDMI + PD 100W UNITEK D105A](thiet-bi-mang/bo-chuyen-doi-5-cong-typec-usb30-hdmi-pd-100w-unitek-d105a/) | 250.000đ
+- [Bộ chuyển đổi 5 cổng USB3.2 -> USB3.2 + PD 10Gbps UNITEK H1120A](thiet-bi-mang/bo-chuyen-doi-5-cong-usb32-usb32-pd-10gbps-unitek-h1120a/) | 390.000đ
+- [Bộ chuyển đổi 2 cổng USB -> HDMI + VGA UNITEK V305A](thiet-bi-mang/bo-chuyen-doi-2-cong-usb-hdmi-vga-unitek-v305a/) | 530.000đ
+- [Bộ chuyển đổi HDMI Capture -> HDMI + USB + Audio UNITEK V151A](thiet-bi-mang/bo-chuyen-doi-hdmi-capture-hdmi-usb-audio-unitek-v151a/) | 1.550.000đ
+- [Đầu chuyển đổi DVI -> HDMI UNITEK A007BBK](thiet-bi-mang/dau-chuyen-doi-dvi-hdmi-unitek-a007bbk/) | 70.000đ
+- [Đầu chuyển đổi HDMI -> DVI UNITEK A006BBK](thiet-bi-mang/dau-chuyen-doi-hdmi-dvi-unitek-a006bbk/) | 70.000đ
+- [Bộ chuyển đổi 2 cổng Type-C -> HDMI+VGA UNITEK V124A](thiet-bi-mang/bo-chuyen-doi-2-cong-typec-hdmivga-unitek-v124a/) | 350.000đ
+- [Bộ chuyển đổi đa năng USB4.0 Type-C UNITEK D079A](thiet-bi-mang/bo-chuyen-doi-da-nang-usb40-typec-unitek-d079a/) | 4.500.000đ
+- [Switch 5 port 10/100/1000 Mbps Tenda SG105](thiet-bi-mang/switch-5-port-101001000-mbps-tenda-sg105/) | 390.000đ
+- [Switch 5 Port 10/100/1000Mbps Totolink S505G](thiet-bi-mang/switch-5-port-101001000mbps-totolink-s505g/) | Liên Hệ
+- [Switch 5 Cổng 10/100/1,000 Mbps Mercusys MS105G](thiet-bi-mang/switch-5-cong-101001000-mbps-mercusys-ms105g/) | 199.000đ
+- [Switch 5 cổng 10/100/1000Mbps TP-LINK TL-SG105](thiet-bi-mang/switch-5-cong-101001000mbps-tplink-tlsg105/) | 589.000đ
+- [Bộ mở rộng sóng TP-link Wi-Fi Tốc Độ 300Mbps TL-WA855RE](thiet-bi-mang/bo-mo-rong-song-tplink-wifi-toc-do-300mbps-tlwa855re/) | 329.000đ
+- [Bộ mở rộng sóng Wifi Chuẩn N Xiaomi Pro CE R03](thiet-bi-mang/bo-mo-rong-song-wifi-chuan-n-xiaomi-pro-ce-r03/) | 245.000đ
+- [Bộ mở rộng sóng Wi-Fi TP-Link tốc độ 300Mbps TL-WA850RE](thiet-bi-mang/bo-mo-rong-song-wifi-toc-do-300mbps-tlwa850re/) | 370.000đ
+- [Bộ mở rộng sóng Xiaomi Mi Wifi Extender AC1200](thiet-bi-mang/bo-mo-rong-song-xiaomi-mi-wifi-extender-ac1200/) | 590.000đ
+- [Bộ chuyển đổi 5 cổng Type-C -> USB 3.0 + HDMI + PD100W UNITEK D1121A](thiet-bi-mang/bo-chuyen-doi-5-cong-typec-usb-30-hdmi-pd100w-unitek-d1121a/) | 350.000đ
+- [Bộ chuyển đổi 10 cổng Type-C ->USB 3.0 + HDMI + VGA + AUDIO + PD100W UNITEK D105D](thiet-bi-mang/bo-chuyen-doi-10-cong-typec-usb-30-hdmi-vga-audio-pd100w-unitek-d105d/) | 1.150.000đ
+- [Bộ chuyển đổi 7 cổng Type-C ->USB + HDMI + VGA + RJ45 + PD100W UNITEK D105C](thiet-bi-mang/bo-chuyen-doi-7-cong-typec-usb-hdmi-vga-rj45-pd100w-unitek-d105c/) | 860.000đ
+- [Bộ chuyển đổi 5 cổng Type-C ->USB 3.0 + HDMI + PD100W UNITEK D105B](thiet-bi-mang/bo-chuyen-doi-5-cong-typec-usb-30-hdmi-pd100w-unitek-d105b/) | 550.000đ
+- [Bộ chuyển đổi 5 cổng Type-C ->USB 3.0 + Type-C + PD100W UNITEK D107A](thiet-bi-mang/bo-chuyen-doi-5-cong-typec-usb-30-typec-pd100w-unitek-d107a/) | 860.000đ
+- [Bộ chuyển đổi 4 cổng Type-C ->USB + HDMI + PD100W UNITEK D107B](thiet-bi-mang/bo-chuyen-doi-4-cong-typec-usb-hdmi-pd100w-unitek-d107b/) | 950.000đ
+- [Bộ chuyển đổi 7 cổng Type-C ->USB + Type-C +HDMI + DP + RJ45 + PD100W UNITEK D029F](thiet-bi-mang/bo-chuyen-doi-7-cong-typec-usb-typec-hdmi-dp-rj45-pd100w-unitek-d029f/) | 2.750.000đ
+- [Bộ chuyển đổi 4 cổng Type-C ->USB + Type-C + PD100W UNITEK H311C](thiet-bi-mang/bo-chuyen-doi-4-cong-typec-usb-typec-pd100w-unitek-h311c/) | 340.000đ
+- [Bộ chuyển đổi 14 cổng Type-C -> USB 3.0 + HDMI + PD + AUDIO + LAN + SD/TF + PD100W UNITEK D096A](thiet-bi-mang/bo-chuyen-doi-14-cong-typec-usb-30-hdmi-pd-audio-lan-sdtf-pd100w-unitek-d096a/) | 5.900.000đ
+- [Bộ chuyển đổi 4 cổng USB ->USB 3.0 + LAN UNITEK H312B](thiet-bi-mang/bo-chuyen-doi-4-cong-usb-usb-30-lan-unitek-h312b/) | 480.000đ
+- [Bộ chuyển đổi 7 cổng Type-C ->USB 3.0 + HDMI + LAN UNITEK D089C](thiet-bi-mang/bo-chuyen-doi-7-cong-typec-usb-30-hdmi-lan-unitek-d089c/) | 680.000đ
+- [Bộ chuyển đổi 7 cổng Type-C ->USB 3.0 + HDMI + LAN + PD100W UNITEK D089B](thiet-bi-mang/bo-chuyen-doi-7-cong-typec-usb-30-hdmi-lan-pd100w-unitek-d089b/) | 590.000đ
+- [Bộ chuyển đổi 6 cổng Type-C ->USB3.0 + HDMI + PD100W UNITEK D095A](thiet-bi-mang/bo-chuyen-doi-6-cong-typec-usb30-hdmi-pd100w-unitek-d095a/) | 850.000đ
+- [Đầu chuyển đổi USB3.0 -> Type-C OTG UNITEK A034NI](thiet-bi-mang/dau-chuyen-doi-usb30-typec-otg-unitek-a034ni/) | 85.000đ
+- [Bộ chuyển đổi 4 cổng Type-C/USB -> USB3.0 UNITEK H206C](thiet-bi-mang/bo-chuyen-doi-4-cong-typecusb-usb30-unitek-h206c/) | 270.000đ
+- [Bộ chuyển đổi 4 cổng Type-C ->USB + LAN UNITEK Y-3083W](thiet-bi-mang/bo-chuyen-doi-4-cong-typec-usb-lan-unitek-y3083w/) | 480.000đ
+- [Bộ chia sẻ máy in qua LAN UNITEK T036A](thiet-bi-mang/bo-chia-se-may-in-qua-lan-unitek-t036a/) | 1.050.000đ
+- [Bộ chuyển đổi 4 cổng Type-C -> USB2.0 + LAN UNITEK H205A](thiet-bi-mang/bo-chuyen-doi-4-cong-typec-usb20-lan-unitek-h205a/) | 260.000đ
+- [Bộ chuyển đổi 4 cổng USB -> USB3.0 + LAN UNITEK H312A](thiet-bi-mang/bo-chuyen-doi-4-cong-usb-usb30-lan-unitek/) | 390.000đ
+- [USB Bluetooth 5.4 UNITEK B110A](thiet-bi-mang/usb-bluetooth-54-unitek-b110a/) | 280.000đ
+- [Đầu chuyển đổi RS232 -> RS485 UNITEK U210A](thiet-bi-mang/dau-chuyen-doi-rs232-rs485-unitek-u210a/) | 188.000đ
+- [Đầu chuyển đổi RS232 -> RS485/RS422 UNITEK U211A](thiet-bi-mang/dau-chuyen-doi-rs232-rs485rs422-unitek-u211a/) | 260.000đ
+- [USB Bluetooth 5.3 UNITEK B108A](thiet-bi-mang/usb-bluetooth-53-unitek-b108a/) | 160.000đ
+- [Bộ chuyển đổi 4 cổng USB3.0 -> USB3.0 + LAN UNITEK Y-3083Q](thiet-bi-mang/bo-chuyen-doi-4-cong-usb30-usb30-lan-unitek-y3083q/) | 480.000đ
+- [Đầu chuyển đổi HDMI 8K đổi góc UNITEK A1047ABK03](thiet-bi-mang/dau-chuyen-doi-hdmi-8k-doi-goc-unitek-a1047abk03/) | Liên Hệ
+- [Đầu chuyển đổi HDMI 8K đổi góc UNITEK A1046ABK03](thiet-bi-mang/dau-chuyen-doi-hdmi-8k-doi-goc-unitek-a1046abk03/) | Liên Hệ
+- [Cáp mạng CAT5E UTP UNITEK C18132GY (50 Mét)](thiet-bi-mang/cap-mang-cat5e-utp-unitek-c18132gy-50-met/) | Liên Hệ
+- [Cáp mạng CAT5E UTP UNITEK C18132GY (40 Mét)](thiet-bi-mang/cap-mang-cat5e-utp-unitek-c18132gy-40-met/) | Liên Hệ
+- [Cáp mạng CAT5E UTP UNITEK C18132GY (30 Mét)](thiet-bi-mang/cap-mang-cat5e-utp-unitek-c18132gy-30-met/) | Liên Hệ
+- [Cáp mạng CAT5E UTP UNITEK C18132GY (20 Mét)](thiet-bi-mang/cap-mang-cat5e-utp-unitek-c18132gy-20-met/) | Liên Hệ
+- [Cáp mạng CAT5E UTP UNITEK C18132GY (15 Mét)](thiet-bi-mang/cap-mang-cat5e-utp-unitek-c18132gy-15-met/) | Liên Hệ
+- [Cáp mạng CAT5E UTP UNITEK C18132GY (5 Mét)](thiet-bi-mang/cap-mang-cat5e-utp-unitek-c18132gy-5-met/) | Liên Hệ
+- [Cáp mạng CAT5E UTP UNITEK C18132GY (2 Mét)](thiet-bi-mang/cap-mang-cat5e-utp-unitek-c18132gy-2-met/) | Liên Hệ
+- [Cáp mạng CAT5E UTP UNITEK C18132GY (3 Mét)](thiet-bi-mang/cap-mang-cat5e-utp-unitek-c18132gy-3-met/) | Liên Hệ
+- [Đầu đổi Type-C -> HDMI UNITEK V1187ABK01](thiet-bi-mang/dau-doi-typec-hdmi-unitek-v1187abk01/) | 187.000đ
+- [Bộ phát HDMI không dây UNITEK V1183B01](thiet-bi-mang/bo-phat-hdmi-khong-day-unitek-v1183b01/) | 1.490.000đ
+- [Card PCI-E 2 cổng RS-232 DB9 UNITEK Y-7504BBK01](thiet-bi-mang/card-pcie-2-cong-rs232-db9-unitek-y7504bbk01/) | Liên Hệ
+- [Module quang SFP Ubiquiti Single-Mode UACC-OM-SFP28-LR](thiet-bi-mang/module-quang-sfp-ubiquiti-singlemode-uaccomsfp28lr/) | Liên Hệ
+- [USP Unifi Power Backup USP-RPS (950W)](thiet-bi-mang/usp-unifi-power-backup-usprps-950w/) | Liên Hệ
+- [25Gbps SFP+ DAC UBIQUITI UniFi UACC-DAC-SFP28-1M](thiet-bi-mang/25gbps-sfp-dac-ubiquiti-unifi-uaccdacsfp281m/) | Liên Hệ
+- [Dây nhảy 2 đầu SFP+ 10GB Ubiquiti 1 mét UACC-DAC-SFP10-1M](thiet-bi-mang/day-nhay-2-dau-sfp-10gb-ubiquiti-1-met-uaccdacsfp101m/) | Liên Hệ
+- [Module Quang SFP Ubiquiti 1G UACC-OM-SM-1G-S (cặp)](thiet-bi-mang/module-quang-sfp-ubiquiti-1g-uaccomsm1gs-cap/) | 1.100.000đ
+- [Module Quang SFP+ Ubiquiti Single-Mode 10G UACC-OM-SM-10G-D (cặp)](thiet-bi-mang/module-quang-sfp-ubiquiti-singlemode-10g-uaccomsm10gd-cap/) | 3.950.000đ
+- [Module Quang SFP Ubiquiti Multi-Mode UACC-OM-MM-1G-D (cặp)](thiet-bi-mang/module-quang-sfp-ubiquiti-multimode-uaccommm1gd-cap/) | 880.000đ
+- [Module quang SFP UBIQUITI UniFi UACC-OM-MM-10G-D (Cặp)](thiet-bi-mang/module-quang-sfp-ubiquiti-unifi-uaccommm10gd/) | 1.595.000đ
+- [Module Copper Ubiquiti SFP+ to RJ45 10G UACC-CM-RJ45-MG](thiet-bi-mang/module-copper-ubiquiti-sfp-to-rj45-10g-uacccmrj45mg/) | 2.475.000đ
+- [Module Quang Ubiquiti SFP to RJ45 Adapter UACC-CM-RJ45-1G](thiet-bi-mang/module-quang-ubiquiti-sfp-to-rj45-adapter-uacccmrj451g/) | 990.000đ
+- [UniFi Protect Viewport UFP-Viewport](thiet-bi-mang/unifi-protect-viewport-ufpviewport/) | 8.725.000đ
+- [Nguồn UniFi 2.5G PoE+ Adapter 30W UACC-PoE+-2.5G](thiet-bi-mang/nguon-unifi-25g-poe-adapter-30w-uaccpoe25g/) | 891.000đ
+- [Nguồn UniFI 48V PoE Adapter POE-48-24W-G](thiet-bi-mang/nguon-unifi-48v-poe-adapter-poe4824wg/) | 594.000đ
+- [Nguồn UniFI PoE+ Adapter 30W U-PoE+](thiet-bi-mang/nguon-unifi-poe-adapter-30w-upoe/) | 779.000đ
+- [Nguồn UniFi PoE Adapter 15W U-PoE](thiet-bi-mang/nguon-unifi-poe-adapter-15w-upoe/) | 440.000đ
+- [Bộ Nguồn UniFi PoE Injector, 802.3AF U-POE-AF](thiet-bi-mang/bo-nguon-unifi-poe-injector-8023af-upoeaf/) | 440.000đ
+- [Nguồn Ubiquiti Gigabit Power Adapter POE-24-12W-G](thiet-bi-mang/nguon-ubiquiti-gigabit-power-adapter-poe2412wg/) | 550.000đ
+- [Nguồn Adapter NetMax PoE U-POE-AF/AT 24W](thiet-bi-mang/nguon-adapter-netmax-poe-upoeafat-24w/) | 495.000đ
+- [Nguồn UniFi AC Adapter 210W UACC-Adapter-AC-210W](thiet-bi-mang/nguon-unifi-ac-adapter-210w-uaccadapterac210w/) | 3.608.000đ
+- [Bộ định tuyến UniFi Next-Generation Gateway Pro UXG-Pro](thiet-bi-mang/bo-dinh-tuyen-unifi-nextgeneration-gateway-pro-uxgpro/) | 16.995.000đ
+- [Bộ định tuyến UniFi Next-Generation Gateway Lite UXG-Lite](thiet-bi-mang/bo-dinh-tuyen-unifi-nextgeneration-gateway-lite-uxglite/) | 4.323.000đ
+- [Bộ định tuyến Router Unifi Gateway Max UXG-MAX](thiet-bi-mang/bo-dinh-tuyen-router-unifi-gateway-max-uxgmax/) | 6.534.000đ
+- [Bộ phát WiFi 6 Ubiquiti UniFi U6 Plus (U6+)](thiet-bi-van-phong/bo-phat-wifi-6-ubiquiti-unifi-u6-plus-u6/) | Liên Hệ
+- [HDMI không dây ANYCAST M9 Plus](thiet-bi-mang/hdmi-khong-day-anycast-m9-plus/) | Liên Hệ
+- [Bộ truyền HDMI không dây đa màn hình EZCast Pro Dongle II](thiet-bi-mang/bo-truyen-hdmi-khong-day-da-man-hinh-ezcast-pro-dongle-ii/) | Liên Hệ
+- [HDMI không dây EzCast M2 5G](thiet-bi-mang/hdmi-khong-day-ezcast-m2-5g/) | Liên Hệ
+- [Bộ Truyền HDMI Không Dây Ugreen 10944 WiFi 2.4G/5G](thiet-bi-mang/bo-truyen-hdmi-khong-day-ugreen-10944-wifi-24g5g/) | 1.090.000đ
+- [Router Wifi 7 Unifi U7 Outdoor (U7-Outdoor)](thiet-bi-mang/router-wifi-7-unifi-u7-outdoor-u7outdoor/) | 6.490.000đ
+- [Module Quang SFP RUIJIE REYEE MINI-GBIC-LX-SM1310](thiet-bi-mang/module-quang-sfp-ruijie-reyee-minigbiclxsm1310/) | 1.035.000đ
+- [Module Quang SFP RUIJIE REYEE MINI-GBIC-SX-MM850](thiet-bi-mang/module-quang-sfp-ruijie-reyee-minigbicsxmm850/) | 930.000đ
+- [Thiết Bị Định Tuyến Router Ruijie Reyee RG-NBR6120-E](thiet-bi-mang/thiet-bi-dinh-tuyen-router-ruijie-reyee-rgnbr6120e/) | 4.524.000đ
+- [Smart Gateway 10 Cổng RUIJIE REYEE RG-EG310GH-E](thiet-bi-mang/smart-gateway-10-cong-ruijie-reyee-rgeg310ghe/) | 4.188.000đ
+- [Smart Gateway 10 cổng RUIJIE REYEE RG-EG310GH-PE](thiet-bi-mang/smart-gateway-10-cong-ruijie-reyee-rgeg310ghpe/) | 5.290.000đ
+- [Smart Gateway 5 Cổng RUIJIE REYEE RG-EG305GH-P-E](thiet-bi-mang/smart-gateway-5-cong-ruijie-reyee-rgeg305ghpe/) | 3.720.000đ
+- [Smart Gateway 10 Cổng RUIJIE REYEE RG-EG210G-E](thiet-bi-mang/smart-gateway-10-cong-ruijie-reyee-rgeg210ge/) | 4.219.000đ
+- [Smart Gateway 10 Cổng RUIJIE REYEE RG-EG210G-P-V3](thiet-bi-mang/smart-gateway-10-cong-ruijie-reyee-rgeg210gpv3/) | Liên Hệ
+- [Smart Gateway 10 Cổng RUIJIE REYEE RG-EG210G-P](thiet-bi-mang/smart-gateway-10-cong-ruijie-reyee-rgeg210gp/) | 3.212.000đ
+- [Router 8 Cổng Ruijie Reyee RG-EG209GS](thiet-bi-mang/router-8-cong-ruijie-reyee-rgeg209gs/) | 2.233.000đ
+- [Cloud Managed PoE Router Ruijie Reyee RG-EG105G-P-V3](thiet-bi-van-phong/cloud-managed-poe-router-ruijie-reyee-rgeg105gpv3/) | 2.064.000đ
+- [Smart Gateway 5 Cổng RUIJIE REYEE RG-EG105G-V3](thiet-bi-mang/smart-gateway-5-cong-ruijie-reyee-rg-eg105g-v3/) | Liên Hệ
+- [Smart Gateway 5 Cổng RUIJIE REYEE RG-EG105G-P V2](thiet-bi-mang/smart-gateway-5-cong-ruijie-reyee-rgeg105gp-v2/) | 2.064.000đ
+- [Router cân bằng tải Ruijie Reyee RG-EG105G V2](thiet-bi-mang/router-can-bang-tai-ruijie-reyee-rgeg105g-v2/) | 2.050.000đ
+- [Bộ Phát Wifi Không Dây Ruijie Reyee RG-EG105GW(T)](thiet-bi-mang/bo-phat-wifi-khong-day-ruijie-reyee-rgeg105gwt/) | 2.030.000đ
+- [Bộ Phát Wifi Ruijie Reyee RG-RAP6260(G) AX1800 Wi-Fi 6 Dual](thiet-bi-mang/bo-phat-wifi-ruijie-reyee-rgrap6260g-ax1800-wifi-6-dual/) | 5.475.000đ
+- [Bộ Phát Wifi Ngoài Trời RUIJIE REYEE RG-RAP6262(G)](thiet-bi-mang/bo-phat-wifi-ngoai-troi-ruijie-reyee-rgrap6262g/) | 3.696.000đ
+- [Bộ Phát Wifi Lắp Ngoài Trời RUIJIE REYEE RG-RAP52-OD](thiet-bi-mang/bo-phat-wifi-lap-ngoai-troi-ruijie-reyee-rgrap52od/) | 2.208.000đ
+- [Bộ Phát Wifi Ốp Trần RUIJIE REYEE RG-RAP2260](thiet-bi-mang/bo-phat-wifi-op-tran-ruijie-reyee-rgrap2260/) | Liên Hệ
+- [Bộ Phát WiFi 6 Ốp Trần Ruijie Reyee RG-RAP2266](thiet-bi-mang/bo-phat-wifi-6-op-tran-ruijie-reyee-rgrap2266/) | 2.849.000đ
+- [Bộ Phát Wifi Ốp Trần RUIJIE REYEE RG-RAP2260(G)](thiet-bi-mang/bo-phat-wifi-op-tran-ruijie-reyee-rgrap2260g/) | 2.600.000đ
+- [Bộ Phát Wifi Ốp Trần RUIJIE REYEE RG-RAP2200(F)](thiet-bi-mang/bo-phat-wifi-op-tran-ruijie-reyee-rgrap2200f/) | 1.249.000đ
+- [Bộ Phát Wi-Fi Âm Tường Ruijie Reyee RG-RAP1201](thiet-bi-mang/bo-phat-wifi-am-tuong-ruijie-reyee-rgrap1201/) | 1.199.000đ
+- [Bộ Phát Wifi Âm Tường RUIJIE REYEE RG-RAP1200(F)](thiet-bi-mang/bo-phat-wifi-am-tuong-ruijie-reyee-rgrap1200f/) | 979.000đ
+- [Switch 48 Cổng POE RUIJIE REYEE RG-NBS3200-48GT4XS-P](thiet-bi-mang/switch-48-cong-poe-ruijie-reyee-rgnbs320048gt4xsp/) | 18.900.000đ
+- [Switch 24 Cổng POE Ruijie Reyee RG-NBS3200-24GT4XS-P](thiet-bi-mang/switch-24-cong-poe-ruijie-reyee-rgnbs320024gt4xsp/) | 13.272.000đ
+- [Switch 24 Cổng POE RUIJIE REYEE RG-NBS3100-24GT4SFP-P-V2](thiet-bi-mang/switch-24-cong-poe-ruijie-reyee-rg-nbs3100-24gt4sfp-p-v2/) | 7.560.000đ
+- [Switch 24 Cổng POE RUIJIE REYEE RG-NBS3100-24GT4SFP-P](thiet-bi-mang/switch-24-cong-poe-ruijie-reyee-rgnbs310024gt4sfpp/) | 7.560.000đ
+- [Switch 8 Cổng POE RUIJIE REYEE RG-NBS3100-8GT2SFP-P](thiet-bi-mang/switch-8-cong-poe-ruijie-reyee-rgnbs31008gt2sfpp/) | 4.224.000đ
+- [Switch 48 Cổng RUIJIE REYEE RG-NBS3200-48GT4XS](thiet-bi-mang/switch-48-cong-ruijie-reyee-rgnbs320048gt4xs/) | 12.500.000đ
+- [Switch 24 Cổng SFP RUIJIE REYEE RG-NBS3200-24SFP/8GT4XS](thiet-bi-mang/switch-24-cong-sfp-ruijie-reyee-rgnbs320024sfp8gt4xs/) | 10.896.000đ
+- [Switch 24 Cổng POE RUIJIE REYEE RG-NBS3200-24GT4XS](thiet-bi-mang/switch-24-cong-poe-ruijie-reyee-rgnbs320024gt4xs/) | 5.590.000đ
+- [Switch 8 Cổng PoE RUIJIE REYEE RG-NBS3100-8GT2SFP-P-V2](thiet-bi-mang/switch-8-cong-poe-ruijie-reyee-rgnbs31008gt2sfppv2/) | 4.224.000đ
+- [Managed Switch 28 Cổng PoE RUIJIE REYEE RG-ES228GS-P](thiet-bi-mang/managed-switch-28-cong-poe-ruijie-reyee-rges228gsp/) | 6.680.000đ
+- [Layer 2 Smart Managed PoE Switch 20 Cổng RUIJIE REYEE RG-ES220GS-P](thiet-bi-mang/layer-2-smart-managed-poe-switch-20-cong-ruijie-reyee-rges220gsp/) | 4.850.000đ
+- [Switch 18 cổng POE RUIJIE REYEE RG-ES218GC-P](thiet-bi-mang/switch-18-cong-poe-ruijie-reyee-rges218gcp/) | 4.765.000đ
+- [Smart Cloud Managed Switch 10 Cổng PoE RUIJIE REYEE RG-ES210GS-P](thiet-bi-mang/smart-cloud-managed-switch-10-cong-poe-ruijie-reyee-rges210gsp/) | 2.412.000đ
+- [Switch 9 Cổng POE RUIJIE REYEE RG-ES209GC-P](thiet-bi-mang/switch-9-cong-poe-ruijie-reyee-rges209gcp/) | Liên Hệ
+- [Switch POE 6 Cổng Ruijie Reyee RG-ES206GC-P](thiet-bi-mang/switch-poe-6-cong-ruijie-reyee-rges206gcp/) | 1.490.000đ
+- [Switch POE 4 Cổng RUIJIE REYEE RG-ES205GC-P](thiet-bi-mang/switch-poe-4-cong-ruijie-reyee-rges205gcp/) | 1.219.000đ
+- [Switch 24 Cổng RUIJIE REYEE RG-ES224GC-V2](thiet-bi-mang/switch-24-cong-ruijie-reyee-rges224gcv2/) | 2.995.000đ
+- [Switch 16 Cổng RUIJIE REYEE RG-ES216GC-V2](thiet-bi-mang/switch-16-cong-ruijie-reyee-rges216gcv2/) | 2.256.000đ
+- [Switch 8 Cổng RUIJIE REYEE RG-ES208GC](thiet-bi-mang/switch-poe-8-cong-ruijie-reyee-rges208gc/) | 754.000đ
+- [Switch POE 5 Cổng RUIJIE REYEE RG-ES205GC-P](thiet-bi-mang/switch-poe-5-cong-ruijie-reyee-rges205gcp/) | 1.190.000đ
+- [Unmanaged Switch 24 Cổng RUIJIE REYEE RG-ES126S-LP V2](thiet-bi-van-phong/unmanaged-switch-24-cong-ruijie-reyee-rges126slp-v2/) | 4.250.000đ
+- [Unmanaged Switch 24 Cổng RUIJIE REYEE RG-ES126S-P V2](thiet-bi-mang/unmanaged-switch-24-cong-ruijie-reyee-rges126sp-v2/) | 4.980.000đ
+- [Unmanaged Switch 24 Cổng PoE RUIJIE REYEE RG-ES126FGS-LP](thiet-bi-mang/unmanaged-switch-24-cong-poe-ruijie-reyee-rges126fgslp/) | 3.890.000đ
+- [Unmanaged Switch 24 Cổng PoE RUIJIE REYEE RG-ES126FGS-P](thiet-bi-mang/unmanaged-switch-24-cong-poe-ruijie-reyee-rges126fgsp/) | 4.830.000đ
+- [Unmanaged Switch 24 Cổng RUIJIE REYEE RG-ES124G-L](thiet-bi-mang/unmanaged-switch-24-cong-ruijie-reyee-rges124gl/) | 1.790.000đ
+- [Unmanaged Switch 4 Cổng RUIJIE REYEE RG-ES106D-P V2](thiet-bi-mang/unmanaged-switch-4-cong-ruijie-reyee-rges106dp-v2/) | 860.000đ
+- [Unmanaged Switch 4 Cổng PoE RUIJIE REYEE RG-ES106F-P](thiet-bi-mang/unmanaged-switch-4-cong-poe-ruijie-reyee-rges106fp/) | 670.000đ
+- [Unmanaged Switch 16 Cổng PoE RUIJIE REYEE RG-ES118FGS-LP](thiet-bi-mang/unmanaged-switch-16-cong-poe-ruijie-reyee-rges118fgslp/) | 3.090.000đ
+- [Unmanaged Switch 16 Cổng PoE RUIJIE REYEE RG-ES118GS-PL](thiet-bi-mang/unmanaged-switch-16-cong-poe-ruijie-reyee-rges118gspl/) | 3.850.000đ
+- [Unmanaged Switch 16 Cổng Ruijie Reyee RG-ES118GS-P](thiet-bi-mang/unmanaged-switch-16-cong-ruijie-reyee-rges118gsp/) | Liên Hệ
+- [Unmanaged Switch 16 Cổng Ruijie Reyee RG-ES118S-LP](thiet-bi-van-phong/unmanaged-switch-16-cong-ruijie-reyee-rges118slp/) | 3.204.000đ
+- [Unmanaged Switch 8 Cổng PoE RUIJIE REYEE RG-ES110GS-PL](thiet-bi-mang/unmanaged-switch-8-cong-poe-ruijie-reyee-rges110gspl/) | 2.520.000đ
+- [Unmanaged Switch 8 Cổng Ruijie Reyee RG-ES110GDS-P](thiet-bi-mang/unmanaged-switch-8-cong-ruijie-reyee-rges110gdsp/) | 2.550.000đ
+- [Unmanaged Switch 8 Cổng Ruijie Reyee RG-ES110D-P](thiet-bi-mang/unmanaged-switch-8-cong-ruijie-reyee-rges110dp/) | 1.800.000đ
+- [Unmanaged Switch 8 Cổng RUIJIE REYEE RG-ES110FG-P](thiet-bi-mang/unmanaged-switch-8-cong-ruijie-reyee-rges110fgp/) | 2.915.000đ
+- [Unmanaged Switch 8 Cổng RUIJIE REYEE RG-ES110F-P](thiet-bi-mang/unmanaged-switch-8-cong-ruijie-reyee-rges110fp/) | 1.150.000đ
+- [24-Port Gigabit Unmanaged Switch RUIJIE REYEE RG-ES124GD](thiet-bi-mang/24port-gigabit-unmanaged-switch-ruijie-reyee-rges124gd/) | 2.508.000đ
+- [Unmanaged Switch 16 Cổng RUIJIE REYEE RG-ES116G-L](thiet-bi-mang/unmanaged-switch-16-cong-ruijie-reyee-rges116gl/) | 1.452.000đ
+- [Unmanaged Switch 16 Cổng 10/100/1000 BASE-T Ruijie Reyee RG-ES116G](thiet-bi-mang/unmanaged-switch-16-cong-101001000-baset-ruijie-reyee-rges116g/) | 1.563.000đ
+- [Switch 8 Cổng 10/100/1000 BASE-T RUIJIE REYEE RG-ES108GD](thiet-bi-mang/switch-8-cong-101001000-baset-ruijie-reyee-rges108gd/) | 650.000đ
+- [Switch 5 Cổng 10/100/1000 BASE-T RUIJIE REYEE RG-ES105GD](thiet-bi-mang/switch-5-cong-101001000-baset-ruijie-reyee-rges105gd/) | 520.000đ
+- [Unmanaged Switch 8 Cổng RUIJIE REYEE RG-ES08G-L](thiet-bi-mang/unmanaged-switch-8-cong-ruijie-reyee-rges08gl/) | 490.000đ
+- [Switch 8 Cổng 10/100/1000 BASE-T RUIJIE REYEE RG-ES08G](thiet-bi-mang/switch-8-cong-101001000-baset-ruijie-reyee-rges08g/) | 490.000đ
+- [Unmanaged Switch 8 Cổng RUIJIE REYEE RG-ES08F](thiet-bi-mang/unmanaged-switch-8-cong-ruijie-reyee-rges08f/) | 209.000đ
+- [Switch 8 Cổng 10/100 BASE-T RUIJIE REYEE RG-ES08](thiet-bi-mang/switch-8-cong-10100-baset-ruijie-reyee-rges08/) | 257.000đ
+- [Unmanaged Switch 5 Cổng RUIJIE REYEE RG-ES05G-L](thiet-bi-mang/unmanaged-switch-5-cong-ruijie-reyee-rges05gl/) | 279.000đ
+- [Switch 5 cổng 10/100/1000 BASE-T RUIJIE REYEE RG-ES05G](thiet-bi-mang/switch-5-cong-101001000-baset-ruijie-reyee-rges05g/) | 369.000đ
+- [Unmanaged Switch 5 Cổng RUIJIE RG-ES05F](thiet-bi-mang/unmanaged-switch-5-cong-ruijie-rges05f/) | 165.000đ
+- [Switch 5 Cổng 10/100 BASE-T RUIJIE REYEE RG-ES05](thiet-bi-mang/switch-5-cong-10100-baset-ruijie-reyee-rges05/) | 259.000đ
+- [Router Wifi 6 Ruijie Reyee RG-M32 (2Pack)](thiet-bi-mang/router-wifi-6-ruijie-reyee-rgm322pack/) | 6.276.000đ
+- [Router Wifi 6 Ruijie Reyee RG-M32](thiet-bi-mang/router-wifi-6-ruijie-reyee-rgm32/) | 3.468.000đ
+- [Router Wifi 6 Ruijie Reyee RG-M18(2PACK)](thiet-bi-van-phong/router-wifi-6-ruijie-reyee-rgm182pack/) | 3.636.000đ
+- [Bộ Phát Wifi Mesh Ruijie Reyee RG-M18](thiet-bi-mang/bo-phat-wifi-mesh-ruijie-reyee-rgm18/) | 2.119.000đ
+- [Bộ Mở Rộng Sóng Ruijie Reyee RG-EW300R](thiet-bi-mang/bo-mo-rong-song-ruijie-reyee-rgew300r/) | 392.000đ
+- [Bộ phát WiFi Ruijie Reyee RG-EW300 PRO](thiet-bi-mang/bo-phat-wifi-ruijie-reyee-rgew300-pro/) | 395.000đ
+- [Bộ phát Smart Home Wifi RUIJIE REYEE RG-EW1200R](thiet-bi-mang/bo-phat-smart-home-wifi-ruijie-reyee-rgew1200r/) | 639.000đ
+- [Router Wifi RUIJIE REYEE RG-EW1200G Pro](thiet-bi-mang/router-wifi-ruijie-reyee-rgew1200g-pro/) | 957.000đ
+- [Router Wifi 6 MESH RUIJIE REYEE RG-EW1800GX PRO](thiet-bi-mang/router-wifi-6-mesh-ruijie-reyee-rgew1800gx-pro/) | 1.490.000đ
+- [Router Wifi 6 MESH Ruijie Reyee RG-EW3200GX PRO](thiet-bi-mang/router-wifi-6-mesh-ruijie-reyee-rgew3200gx-pro/) | Liên Hệ
+- [Router Wifi 6 Ruijie Reyee RG-EW3000GX PRO](thiet-bi-mang/router-wifi-6-ruijie-reyee-rgew3000gx-pro/) | 1.980.000đ
+- [Bộ phát WiFi Ruijie Reyee RG-EW300N](thiet-bi-mang/bo-phat-wifi-ruijie-reyee-rgew300n/) | 339.000đ
+- [Bộ phát WiFi Ruijie Reyee RG-EW1300G](thiet-bi-mang/bo-phat-wifi-ruijie-reyee-rgew1300g/) | 790.000đ
+- [Module Quang SFP RUIJIE REYEE XG-SFP-LR-SM1310](thiet-bi-mang/module-quang-sfp-ruijie-reyee-xgsfplrsm1310/) | 2.359.000đ
+- [Module Quang SFP RUIJIE REYEE XG-SFP-SR-MM850](thiet-bi-mang/module-quang-sfp-ruijie-reyee-xgsfpsrmm850/) | 1.359.000đ
+- [Module Quang SFP RUIJIE REYEE MINI-GBIC-LH40-SM1310](thiet-bi-mang/module-quang-sfp-ruijie-reyee-minigbiclh40sm1310/) | 2.159.000đ
+- [Module Quang SFP RUIJIE REYEE Mini-GBIC-GT](thiet-bi-mang/module-quang-sfp-ruijie-reyee-minigbicgt/) | 1.739.000đ
+- [Router Ruijie Reyee RG-NBR6215-E](thiet-bi-mang/router-ruijie-reyee-rgnbr6215e/) | Liên Hệ
+- [Router Ruijie Reyee RG-NBR6210-E](thiet-bi-mang/router-ruijie-reyee-rgnbr6210e/) | Liên Hệ
+- [Router High-performance Cloud Managed Security Reyee RG-NBR6205-E](thiet-bi-mang/router-highperformance-cloud-managed-security-reyee-rgnbr6205e/) | 10.850.000đ
+- [Router Ruijie Reyee RG-EG1510XS](thiet-bi-mang/router-ruijie-reyee-rgeg1510xs/) | Liên Hệ
+- [Router Wifi6 Ruijie Reyee RG-EG105GW-X](thiet-bi-mang/router-wifi6-ruijie-reyee-rgeg105gwx/) | 3.299.000đ
+- [Bộ Phát Wifi 7 Ruijie Reyee RG-RAP73HD](thiet-bi-mang/bo-phat-wifi-7-ruijie-reyee-rgrap73hd/) | 17.000.000đ
+- [Bộ Phát Wifi Ngoài Trời Ruijie RG-RAP6260(H)](thiet-bi-mang/bo-phat-wifi-ngoai-troi-ruijie-rgrap6260h/) | 7.300.000đ
+- [Bộ Phát Wifi Gắn Tường RUIJIE REYEE RG-RAP1200(P)](thiet-bi-mang/bo-phat-wifi-gan-tuong-ruijie-reyee-rgrap1200p/) | 1.849.000đ
+- [Switch Ruijie Reyee M7000-16XS-EA (16 10-gigabit Ethernet fiber port (SFP+,LC))](thiet-bi-mang/switch-ruijie-reyee-m700016xsea/) | 26.620.000đ
+- [Switch Ruijie Reyee M7000-8XS-EA (8 10-Gigabit Ethernet fiber port (SFP+,LC))](thiet-bi-mang/switch-ruijie-reyee-m70008xsea-8-10gigabit-ethernet-fiber-port-sfplc/) | 20.570.000đ
+- [Switch Ruijie Reyee M7000-24GT24SFP2XS-EA (24 Gigabit Ethernet copper port (RJ45) + 24 Gigabit fiber port (SFP,LC) + 2 10-gigabit Ethernet fiber port (SFP+,LC))](thiet-bi-mang/switch-ruijie-reyee-m700024gt24sfp2xsea/) | 24.200.000đ
+- [Module Ruijie Reyee RG-PA600I-FS (RG-NBS7006 Power Module (support redundancy,AC, 600W))](thiet-bi-van-phong/module-ruijie-reyee-rgpa600ifs/) | 8.380.000đ
+- [Module Ruijie Reyee RG-PA460I-FS (RG-NBS7003 Power Module (support redundancy,AC, 460W))](thiet-bi-mang/module-ruijie-reyee-rgpa460ifs-rgnbs7003-power-module-support-redundancyac-460w/) | 8.225.000đ
+- [Module Ruijie Reyee RG-PA300I-FS (RG-NBS7003 Power Module (support redundancy,AC, 300W))](thiet-bi-mang/module-ruijie-reyee-rgpa300ifs/) | 7.909.000đ
+- [Layer 3 Chassis Cloud Managed Switch Ruijie Reyee RG-NBS7006 (9U Six-Slot Modular Core Switch，2 modular fan slots)](thiet-bi-mang/layer-3-chassis-cloud-managed-switch-ruijie-reyee-rgnbs7006/) | 28.969.000đ
+- [Switch Ruijie Reyee RG-NBS7003 (4U Three-Slot Modular Core Switch)](thiet-bi-mang/switch-ruijie-reyee-rgnbs7003-4u-threeslot-modular-core-switch/) | 14.579.000đ
+- [Module Ruijie Reyee RG-PA150I-FS (RG-NBS6002 Power Module (support redundancy,AC, 150W))](thiet-bi-mang/module-ruijie-reyee-rgpa150ifs-rgnbs6002-power-module-support-redundancyac-150w/) | 7.909.000đ
+- [Module Ruijie Reyee M6000-16SFP8GT2XS (16 Gigabit Ethernet fiber port (SFP,LC) + 8Gigabit Ethernet copper port (RJ45) + 2 10-Gigabit Ethernet fiber port (SFP+,LC))](thiet-bi-van-phong/module-ruijie-reyee-m600016sfp8gt2xs/) | 8.939.000đ
+- [Module Ruijie Reyee M6000-16GT8SFP2XS (6 Gigabit Ethernet copper port (RJ45) + 8 Gigabit Ethernet fiber port (SFP,LC) + 2 10-Gigabit Ethernet fiber port (SFP+,LC))](thiet-bi-mang/module-ruijie-reyee-m600016gt8sfp2xs-6-gigabit-ethernet-copper-port-rj45-8-gigabit-ethernet-fiber-port-sfplc-2-10gigabit-ethernet-fiber-port-sfplc/) | 7.079.000đ
+- [Switch Ruijie Reyee M6000-24SFP2XS (24 Gigabit Ethernet fiber port (SFP,LC) + 2 10-Gigabit Ethernet fiber port (SFP+,LC))](thiet-bi-mang/switch-ruijie-reyee-m600024sfp2xs-24-gigabit-ethernet-fiber-port-sfplc-2-10gigabit-ethernet-fiber-port-sfplc/) | 9.655.000đ
+- [Switch Ruijie Reyee M6000-24GT2XS (24 Gigabit Ethernet copper port (RJ45) + 2 10-Gigabit Ethernet fiber port (SFP+,LC))](thiet-bi-mang/switch-ruijie-reyee-m600024gt2xs/) | 6.369.000đ
+- [Switch Ruijie Reyee RG-NBS5300-8MG2XS-UP (8 × 10/100/1000/2500 Base-T copper ports with auto-negotiation, 2 × 10GE SFP+ ports, fixed single AC power supply, 1-8 Ports support PoE++ power supply, 370 W PoE power supply)](thiet-bi-mang/switch-ruijie-reyee-rgnbs53008mg2xsup/) | 12.705.000đ
+- [Switch Ruijie Reyee RG-NBS5200-48GT4XS-UP (48 × 10/100/1000Base-T copper ports with auto-negotiation, 4 × 10GE SFP+ ports, fixed single AC power supply, 1~8 Ports support PoE++, 9~48 ports support PoE/PoE+ power supply, 740 W PoE power supply)](thiet-bi-mang/switch-ruijie-reyee-rgnbs520048gt4xsup/) | 26.259.000đ
+- [Switch Ruijie Reyee RG-NBS5200-48GT4XS (48-Port L3 Managed 10G Switch, 48 Gigabit RJ45 Ports, 4 *10G SFP+ Slots,19-inch Rack-mountable Steel Case, Static Routing)](thiet-bi-mang/switch-ruijie-reyee-rgnbs520048gt4xs/) | 12.379.000đ
+- [Switch Ruijie Reyee RG-NBS5200-24SFP/8GT4XS (24-Port SFP L3 Managed 10G Switch, 24 SFP Slots, 8 Gigabit RJ45 Combo Ports, 4*10G SFP+ Slots, 19-inch Rack-mountable Steel Case, Static Routing)](thiet-bi-mang/switch-ruijie-reyee-rgnbs520024sfp8gt4xs/) | 14.975.000đ
+- [Switch Ruijie Reyee RG-NBS5200-24GT4XS-P (24 × 10/100/1000Base-T copper ports with auto-negotiation, 4 × SFP+ ports, fixed single AC power supply, PoE/PoE+ power supply, 370 W PoE power supply)](thiet-bi-mang/switch-ruijie-reyee-rgnbs520024gt4xsp/) | 13.530.000đ
+- [Switch Ruijie Reyee RG-NBS5200-24GT4XS (24-Port L3 Managed 10G Switch, 24 Gigabit RJ45 Ports, 4*10G SFP+ Slots,19-inch Rack-mountable Steel Case, Static Routing)](thiet-bi-mang/switch-ruijie-reyee-rgnbs520024gt4xs/) | 6.809.000đ
+- [24-port Gigabit Managed Switch RG-NBS5100-48GT4SFP](thiet-bi-mang/24port-gigabit-managed-switch-rgnbs510048gt4sfp/) | 10.499.000đ
+- [24-port Gigabit Managed Switch RUIJIE RG-NBS5100-24GT4SFP-P](thiet-bi-mang/24port-gigabit-managed-switch-ruijie-rgnbs510024gt4sfpp/) | 11.435.000đ
+- [24-port Gigabit Managed Switch RUIJIE RG-NBS5100-24GT4SFP](thiet-bi-mang/24port-gigabit-managed-switch-ruijie-rgnbs510024gt4sfp/) | 5.496.000đ
+- [Router Wifi 6 Linksys E7350-AH (Sẵn Kho, AX1800, WPA3, USB 3.0, 2.4Ghz + 5GHz, 20 thiết bị)](thiet-bi-mang/router-wifi-6-linksys-e7350ah/) | 2.150.000đ
+- [Switch Hikvision DS-3E0116R-O](thiet-bi-mang/switch-hikvision-ds3e0116ro/) | 1.690.000đ
+- [Switch Hikvision DS-3E0108-O](thiet-bi-mang/switch-hikvision-ds3e0108o/) | 880.000đ
+- [Switch Hikvision DS-3E0105-O](thiet-bi-mang/switch-hikvision-ds3e0105o/) | 570.000đ
+- [Switch Hikvision DS-3E0508P-O](thiet-bi-mang/switch-hikvision-ds3e0508po/) | 2.250.000đ
+- [Switch Hikvision DS-3E0524-E(B)](thiet-bi-van-phong/switch-hikvision-ds3e0524eb/) | 3.140.000đ
+- [Switch Hikvision DS-3E0516-E(B)](thiet-bi-van-phong/switch-hikvision-ds3e0516eb/) | 2.280.000đ
+- [Switch Hikvision DS-3E0508-E(B)](thiet-bi-mang/switch-hikvision-ds3e0508eb/) | 1.040.000đ
+- [Switch Hikvision DS-3E0505-E](thiet-bi-mang/switch-hikvision-ds3e0505e/) | 630.000đ
+- [Switch Hikvision DS-3E0108D-O](thiet-bi-mang/switch-hikvision-ds3e0108do/) | 330.000đ
+- [Switch Hikvision DS-3E0105D-O](thiet-bi-mang/switch-hikvision-ds3e0105do/) | 257.000đ
+- [Switch Hikvision DS-3E0508D-O](thiet-bi-mang/switch-hikvision-ds3e0508do/) | 820.000đ
+- [Switch 5 cổng Hikvision DS-3E0505D-O](thiet-bi-mang/switch-5-cong-hikvision-ds3e0505do/) | 480.000đ
+- [Router Wifi Hikvision DS-3WR15X](thiet-bi-mang/router-wifi-hikvision-ds3wr15x/) | 1.750.000đ
+- [Router Wifi Hikvision DS-3WR4G12C](thiet-bi-mang/router-wifi-hikvision-ds3wr4g12c/) | 2.192.000đ
+- [Router Wifi Hikvision DS-3WR12GC(O-STD)/EU](thiet-bi-van-phong/router-wifi-hikvision-ds3wr12gcostdeu/) | 1.080.000đ
+- [Router Wifi Hikvision DS-3WR12C(O-STD)/EU](thiet-bi-mang/router-wifi-hikvision-ds3wr12costdeu/) | 880.000đ
+- [Router Wifi Hikvision DS-3WR3N(O-STD)/EU](thiet-bi-mang/router-wifi-hikvision-ds3wr3nostdeu/) | 570.000đ
+- [Router Wifi Tenda AC5 băng tầng kép AC1200](thiet-bi-van-phong/router-wifi-tenda-ac5-bang-tang-kep-ac1200/) | 375.000đ
+- [Router Wi-Fi Tenda AC10 Cổng Gigabit băng tần kép AC1200](thiet-bi-mang/router-wifi-tenda-ac10-cong-gigabit-bang-tan-kep-ac1200/) | 639.000đ
+- [Switch 8 Port Tenda 10/100M S108](thiet-bi-mang/switch-8-port-tenda-10100m-s108/) | 145.000đ
+- [Bộ Phát Wifi Tenda N301 Wireless N300MBPS](thiet-bi-mang/bo-phat-wifi-tenda-n301-wireless-n300mbps/) | 235.000đ
+- [Thiết Bị Cân Bằng Tải Edge Route 6P ER-6P (QoS, VPN Site-to-Site, VPN Server, Tạo VLAN, DHCP)](thiet-bi-mang/thiet-bi-can-bang-tai-edge-route-6p-er-6p/) | 6.679.000đ
+- [Thiết Bị Cân Bằng Tải Edge Route X-SFP ER-X-SFP (Firewal Policies, PPPoE, NAT Rules, QoS)](thiet-bi-mang/thiet-bi-can-bang-tai-edge-route-x-sfp-er-x-sfp/) | 1.839.000đ
+- [Thiết Bị Cân Bằng Tải Edge Router X ER-X (5 Cổng Gigabit RJ45, 1 Cổng quang, 260 kpps for 64‑byte)](thiet-bi-mang/thiet-bi-can-bang-tai-edge-router-x-er-x/) | 1.839.000đ
+- [Cân Bằng Tải UniFi Router UISP-R (8 Cổng RJ45 1Gb cấp PoE Passive 27V, 1 Cổng SFP 1G)](thiet-bi-mang/can-bang-tai-unifi-router-uisp-r/) | 5.079.000đ
+- [Thiết Bị Chuyển Mạch UniFi Switch USW-Pro-Aggregation (28 Cổng 10G SFP+ 25Gbps, 4 Cổng 25G SFP28)](thiet-bi-mang/thiet-bi-chuyen-mach-unifi-switch-usw-pro-aggregation/) | 25.339.000đ
+- [Thiết Bị Chuyển Mạch UniFi Switch USW-Aggregation (28 Cổng 10G SFP+, 4 Cổng 25G SFP28)](thiet-bi-mang/thiet-bi-chuyen-mach-unifi-switch-usw-aggregation/) | 7.939.000đ
+- [Thiết Bị Chuyển Mạch Vigor2926plus (500 - 1000 Mpps, 2 Cổng WAN Gigabit RJ45)](thiet-bi-mang/thiet-bi-chuyen-mach-vigor2926plus/) | 3.590.000đ
+- [Thiết Bị Chuyển Mạch UniFi Switch USW Enterprise-48-PoE (Tổng nguồn cấp PoE đến 720W, Layer 3)](thiet-bi-mang/thiet-bi-chuyen-mach-unifi-switch-usw-enterprise-48-poe/) | 43.539.000đ
+- [Thiết Bị Chuyển Mạch UniFi Switch USW Pro-48-PoE (Layer 2 and Layer 3 features UniFi Smart, Power RPS DC input)](thiet-bi-mang/thiet-bi-chuyen-mach-unifi-switch-usw-pro-48-poe/) | 32.179.000đ
+- [Thiết Bị Chuyển Mạch UniFi Switch USW Enterprise-24-PoE (Công suất cấp nguồn 400W, Switching capacity 124 Gbps)](thiet-bi-mang/thiet-bi-chuyen-mach-unifi-switch-usw-enterprise-24-poe/) | Liên Hệ
+- [Thiết Bị Chuyển Mạch UniFi Switch USW-Pro-24-POE (Layer 3 Features, 24 Cổng mạng tốc độ 1G)](thiet-bi-mang/thiet-bi-chuyen-mach-unifi-switch-usw-pro-24-poe/) | 20.239.000đ
+- [Thiết Bị Chuyển Mạch UniFi Switch USW Enterprise-8-PoE (8x RJ45, 2x SFP+, 120W, LCM 1,3 inch)](thiet-bi-mang/thiet-bi-chuyen-mach-unifi-switch-usw-enterprise-8-poe/) | 14.739.000đ
+- [Thiết Bị Chuyển Mạch UniFi Switch US-8-150W (10 Gbps, 150W, 2x SFP, 8x RJ45)](thiet-bi-mang/thiet-bi-chuyen-mach-unifi-switch-us-8-150w/) | 6.639.000đ
+- [Bộ Phát Wifi Vô Tuyến Nano Station 5AC Loco (NS-5ACL) (kèm POE 24v)](thiet-bi-mang/bo-phat-wifi-vo-tuyen-nano-station-ac-loco/) | 2.339.000đ
+- [Bộ Phát Wifi Ngoài Trời UniFi AP-FlexHD + Nguồn PoE](thiet-bi-van-phong/bo-phat-wifi-ngoai-troi-unifi-ap-flexhd/) | 5.239.000đ
+- [Bộ phát Wifi UniFi AP-IW-HD (Non PoE)](thiet-bi-mang/bo-phat-wifi-unifi-ap-iw-hd/) | 5.179.000đ
+- [Bộ phát Wifi UniFi AP XG (802.11ac Wave 2, 4266Mbps, MU-MIMO 4x4) + Nguồn PoE](thiet-bi-mang/bo-phat-wifi-unifi-ap-xg/) | 21.190.000đ
+- [Thiết bị cân bằng tải Draytek Vigor V2926 Plus (2 cổng WAN, Dưới 100 User)](thiet-bi-mang/thiet-bi-can-bang-tai-draytek-vigor-v2926-plus/) | 3.190.000đ
+- [Switch Mikrotik CSS326-24G-2S+RM](thiet-bi-mang/switch-mikrotik-css326-24g-2srm/) | 5.175.000đ
+- [UniFi Switch USW-Lite-08-POE](thiet-bi-mang/unifi-switch-usw-lite-08-poe/) | 4.020.000đ
+- [UniFi Inwall HD ( Non PoE)](thiet-bi-mang/unifi-inwall-hd-non-poe/) | 5.142.000đ
+- [Thiết bị Router Mikrotik RB3011UiAS-RM ( 2 Core/ Ram 1GB/ 128 MB NAND/ 10 Cổng WAN)](thiet-bi-mang/router-mikrotik-rb3011uias-rm/) | 5.490.000đ
+- [Router Mikrotik RB2011iL-IN](thiet-bi-mang/router-mikrotik-rb2011il-in/) | 3.249.000đ
+- [Router Mikrotik RB750Gr3](thiet-bi-mang/router-mikrotik-rb750Gr3/) | 2.040.000đ
+- [Thiết bị Router Mikrotik CCR1009-7G-1C-1S+ (9 lõi/ 2 Ram/ 128MB/ 220V)](thiet-bi-mang/router-mikrotik-ccr1009-7g-1c-1s/) | 14.950.000đ
+- [Router Mikrotik RB1100AHx4](thiet-bi-mang/router-mikrotik-rb1100ahx4/) | 8.800.000đ
+- [Switch Mikrotik CRS328-24P-4S+RM](thiet-bi-van-phong/switch-mikrotik-crs328-24p-4srm/) | 15.690.000đ
+- [Cáp mạng Golden Link Cat 6 FTP Chống nhiễu (305m)](thiet-bi-mang/cap-mang-golden-link-cat-6-ftp-chong-nhieu/) | 4.275.000đ
+- [Cáp máy in cổng USB 5m Unitek Y-C421GBK](thiet-bi-mang/cap-may-in-cong-usb-5m-unitek-y-c421gbk/) | 189.000đ
+- [USB Wireless SONY IFU-WLM3](thiet-bi-mang/usb-wireless-sony-ifu-wlm3/) | Liên Hệ
+- [Thiết bị phát sóng wifi trong nhà RUIJIE RG-AP720-L (1167Mbps/ 2 băng tần)](thiet-bi-mang/thiet-bi-phat-song-wifi-trong-nha-ruijie-rg-ap720-l/) | Liên Hệ
+- [Bộ phát Wifi UniFi AP AC Mesh Pro + Nguồn PoE (802.11ac/ 1750Mbps/ 200 user) Chính Hãng](thiet-bi-mang/bo-phat-wifi-unifi-ap-ac-mesh-pro-nguon-poe/) | 5.390.000đ
+- [Bộ phát Wifi UniFi 6 Pro - No PoE (AX/ MU-MIMO/ OFDMA/ 300 User) Chính Hãng](thiet-bi-mang/bo-phat-wifi-unifi-6-pro-no-poe/) | 5.150.000đ
+- [Bộ cấp nguồn PoE U-POE-at ( Dùng UniFi 6) Chính Hãng](thiet-bi-mang/bo-cap-nguon-poe-u-poe-at-dung-unifi-6/) | 650.000đ
+- [Bộ phát Wifi UniFi 6 LR - No PoE (AX/ 3.0 Gbps/ 300 User) Chính Hãng - Giá Rẻ](thiet-bi-mang/bo-phat-wifi-unifi-6-lr-no-poe/) | 5.540.000đ
+- [Bộ phát wifi UniFi AP Nano HD + Nguồn PoE (Wave2 MU-MIMO 2033Mbps 200User)](thiet-bi-mang/bo-phat-wifi-unifi-ap-nano-hd/) | 4.790.000đ
+- [BỘ CHUYỂN ĐỔI TP-Link Cloud OC200](thiet-bi-mang/bo-chuyen-doi-tp-link-cloud-oc200/) | Liên Hệ
+- [Router Wi-Fi MU-MIMO AC1900 Archer C80](thiet-bi-mang/router-wi-fi-mu-mimo-ac1900-archer-c80/) | 1.090.000đ
+- [Router WiFi MU-MIMO AC1200 router TP-Link Archer C64](thiet-bi-van-phong/router-wifi-mu-mimo-ac1200-router-tp-link-archer-c64/) | 815.000đ
+- [Router Wi-Fi Băng Tần Kép AC1200 Archer C50](thiet-bi-mang/router-wi-fi-bang-tan-kep-ac1200-archer-c50/) | 510.000đ
+- [Bộ Chuyển Đổi USB Wi-Fi Nano AC600 TP-Link Acher T2U Nano](thiet-bi-mang/bo-chuyen-doi-usb-wi-fi-nano/) | 295.000đ
+- [Bộ Chuyển Đổi USB Wi-Fi Băng Tần Kép AC600  Acher T2U](thiet-bi-mang/bo-chuyen-doi-usb-wi-fi-bang-tan-kep-ac600-acher-t2u/) | 325.000đ
+- [Thiết bị cân bằng tải TP-Link TL-R480T](thiet-bi-mang/thiet-bi-can-bang-tai-tp-link-tl-r480t/) | 1.090.000đ
+- [Router WIFI/4G TP-Link MR6400](thiet-bi-mang/router-wifi4g-tp-link-mr6400/) | 1.650.000đ
+- [Router WIFI/4G TP-Link MR3420](thiet-bi-mang/router-wifi4g-tp-link-mr3420/) | 750.000đ
+- [Thiết bị cân bằng tải Draytek Vigor2912F Dual Wan VPN Router](thiet-bi-mang/thiet-bi-can-bang-tai-draytek-vigor2912f-dual-wan-vpn-router/) | 1.590.000đ
+- [Access Point DrayTek Vigor AP903](thiet-bi-van-phong/access-point-draytek-vigor-ap903/) | 3.290.000đ
+- [Bộ phát Wifi Grandstream GWN7660LR (2x2 802.11 a/b/g/n/ac/ax Wi-Fi 6 Outdoor Long Range AP, 256+ clients)](thiet-bi-van-phong/bo-phat-wifi-grandstream-gwn7660lr-2x2-80211-abgnacax-wifi-6-outdoor-long-range-ap-256-clients/) | 4.950.000đ
+- [Bộ phát Wifi Grandstream GWN7660 (2x2 802.11 a/b/g/n/ac/ax Wi-Fi 6 AP, 256+ clients)](thiet-bi-mang/bo-phat-wifi-grandstream-gwn7660-2x2-80211-abgnacax-wifi-6-ap-256-clients/) | 3.290.000đ
+- [Bộ phát Wifi Grandstream GWN7615 (3x3 802.11ac Wave-2 Wi-Fi 5 AP, 200+ clients)](thiet-bi-mang/bo-phat-wifi-grandstream-gwn7615-3x3-80211ac-wave2-wifi-5-ap-200-clients/) | 3.290.000đ
+- [Bộ phát Wifi Grandstream GWN7605LR (2x2 802.11ac Wave-2 Wi-Fi 5 Outdoor Long Range AP, 100+ clients)](thiet-bi-mang/bo-phat-wifi-grandstream-gwn7605lr-2x2-80211ac-wave2-wifi-5-outdoor-long-range-ap-100-clients/) | 4.190.000đ
+- [Bộ phát Wifi Grandstream GWN7605 (2x2 802.11ac Wave-2 Wi-Fi 5 AP, 100+ clients)](thiet-bi-mang/bo-phat-wifi-grandstream-gwn7605-2x2-80211ac-wave2-wifi-5-ap-100-clients/) | 2.290.000đ
+- [Bộ phát Wifi Grandstream GWN7602, Inroom (2x2 802.11ac Wave-2 Wi-Fi 5 AP, 1 Uplink 3 Lan out (2 PoE out), 80+ client)](thiet-bi-mang/bo-phat-wifi-grandstream-gwn7602-inroom-2x2-80211ac-wave2-wifi-5-ap-1-uplink-3-lan-out-2-poe-out-80-client/) | Liên Hệ
+- [Đầu Điện Thoại  RJ11 - 2 line (A) (bịch 100 cái)](thiet-bi-van-phong/dau-dien-thoai-rj-11-2-line-a-bich-100-cai/) | 200.000đ
+- [Đầu Điện Thoại  RJ 11 - 4 line (A) (bịch 100 cái)](thiet-bi-van-phong/dau-dien-thoai-rj-11-4-line-a-bich-100-cai/) | 198.000đ
+- [Rệp nối dây mạng + dây điện thoại K2 (bịch 100 cái)](thiet-bi-mang/rep-noi-day-mang-day-dien-thoai-k2-bich-100-cai/) | 198.000đ
+- [Đầu nối UPT  1->2 (bịch 100 cái)](thiet-bi-mang/dau-noi-upt-1gt2-bich-100-cai/) | 6.000đ
+- [Đầu nối UPT  1->1 (bịch 100 cái)](thiet-bi-mang/dau-noi-upt-1-1-bich-100-cai/) | 5.000đ
+- [Đầu UTP Cat 6 Kingmaster KM 601 (bịch 100 cái)](thiet-bi-mang/dau-utp-cat-6-kingmaster-km-601-bich-100-cai/) | 140.000đ
+- [Đầu UTP Cat 5 Tenda 1013C (bịch 100 cái)](thiet-bi-mang/dau-utp-cat-5-tenda-1013c-bich-100-cai/) | 140.000đ
+- [Đầu UTP Cat 5 Kingmaster KM 508 (bịch 100 cái)](thiet-bi-mang/dau-utp-cat-5-kingmaster-km-508-bich-100-cai/) | 80.000đ
+- [Đầu UTP Cat 5 Kingmaster KM 503 (bịch 100 cái)](thiet-bi-mang/dau-utp-cat-5-kingmaster-km-503-bich-100-cai/) | 140.000đ
+- [Đầu UTP Cat 5 Kingmaster KM 501 (bịch 100 cái)](thiet-bi-mang/dau-utp-cat-5-kingmaster-km-501-bich-100-cai/) | 95.000đ
+- [Đầu STP UTP Cat 7 (bịch 100 cái)](thiet-bi-mang/dau-stp-utp-cat-7-bich-100-cai/) | 730.000đ
+- [Đầu STP UTP Cat 6 Kingmaster KM 612 (Chống Nhiểu) (bịch 100 cái)](thiet-bi-mang/dau-stp-utp-cat-6-kingmaster-km-612-chong-nhieu-bich-100-cai/) | 220.000đ
+- [Card mạng TP-Link TG-3468](thiet-bi-mang/card-mang-tplink-tg3468/) | 210.000đ
+- [Router Wifi TP-Link Archer AX10](thiet-bi-mang/router-wifi-tplink-archer-ax10/) | 1.300.000đ
+- [Router Wifi TP-Link AX1500](thiet-bi-mang/router-wifi-tplink-ax1500/) | 1.400.000đ
+- [Switch để bàn 8 cổng TP-Link TL SG1008D (10/100/1000)](thiet-bi-mang/switch-de-ban-8-cong-tp-link-tl-sg1008d/) | 510.000đ
+- [Đầu Bấm Mạng Golden Link RJ45 UTP Cat5e (Polycarbonate UL94-V2, 0,3mm, -400C đến 700C)](thiet-bi-mang/dau-bam-mang-golden-link-rj45-utp-cat5e-chinh-hang/) | 380.000đ
+- [Bộ Mở Rộng Sóng Wi-Fi TP-LINK TL-WA860RE](thiet-bi-van-phong/bo-mo-rong-song-wi-fi-tp-link-tl-wa860re/) | 455.000đ
+- [Cáp USB to RS232 (USB to com) dài 1m8 Z-TEK ZE533A chính hãng](thiet-bi-mang/cap-usb-to-rs232-usb-to-com-dai-1m8-z-tek-ze533a-chinh-hang/) | 299.000đ
+- [Cáp USB máy in Kingmaster KM044 5m](thiet-bi-mang/cap-usb-may-in-kingmaster-km044-5m/) | 150.000đ
+- [Cáp USB máy in Unitek 1m YC 430](thiet-bi-mang/cap-usb-may-in-unitek-1m-yc-430/) | 40.000đ
+- [Cáp USB 5m Unitek YC 418](thiet-bi-mang/cap-usb-5m-unitek-yc-418/) | 135.000đ
+- [Cáp USB máy in 1m8 Unitek YC419](thiet-bi-mang/cap-usb-may-in-1m8-unitek-yc419/) | 45.000đ
+- [Cáp USB máy in 3m Unitek YC 420](thiet-bi-mang/cap-usb-may-in-3m-unitek-yc-420/) | 85.000đ
+- [Bộ phát Wifi không dây TP-Link M7300 (150Mbps)](thiet-bi-van-phong/bo-phat-wifi-khong-day-tplink-m7300-150mbps/) | 1.090.000đ
+- [Thiết bị mạng Wireless Router CISCO LINKSYS E2500](thiet-bi-mang/thiet-bi-mang-wireless-router-cisco-linksys-e2500/) | 1.550.000đ
+- [Router không dây Wifi 5 TP-Link Archer C80 AC1900 MU-MIMO (5 GHz 1300 Mbps/ 2,4 GHz 600 Mbps)](thiet-bi-mang/router-khong-day-wifi-5-tp-link-archer-c80-ac1900-mu-mimo/) | 1.090.000đ
+- [Cục phát Wifi 4G TP-Link M7200 3G/4G LTE 150Mbps Pin sạc 2000mAh](thiet-bi-mang/cuc-phat-wifi-4g-tp-link-m7200/) | 1.130.000đ
+- [Thiết bị WIFI ngoài trời RG-AP630(CD) Ruijie](thiet-bi-mang/thiet-bi-wifi-ngoai-troi-rgap630cd-ruijie/) | 5.550.000đ
+- [Thiết bị WIFI ốp trần RG-AP710 Ruijie 2 băng tầng, tốc độ 1167Mbps](thiet-bi-mang/thiet-bi-wifi-op-tran-rg-ap710-ruijie-2-bang-tang-toc-do-1167mbps/) | 1.980.000đ
+- [Thiết bị WIFI ốp trần RG-AP210-L tốc độ 300Mbps Ruijie](thiet-bi-mang/thiet-bi-wifi-op-tran-rg-ap210-l-toc-do-300mbps-ruijie/) | 1.150.000đ
+- [Thiết bị WIFI gắn tường RG-AP130 2 băng tầng Ruijie](thiet-bi-mang/thiet-bi-wifi-gan-tuong-rgap130-2-bang-tang-ruijie/) | 2.250.000đ
+- [Bộ phát WIFI gắn tường RG-AP110-L tốc độ 300Mbps Ruijie](thiet-bi-van-phong/bo-phat-wifi-gan-tuong-rg-ap110-l-toc-do-300mbps-ruijie/) | 770.000đ
+- [Switch 4 Port PoE Gigabit APTEK SG1041P](thiet-bi-mang/switch-4-port-poe-gigabit-aptek-sg1041p/) | 1.250.000đ
+- [Switch 8-port PoE Gigabit APTEK SG1080P](thiet-bi-mang/switch-8-port-poe-gigabit-aptek-sg1080p/) | 1.550.000đ
+- [Switch 5 port POE Aptek SF1052P](thiet-bi-mang/switch-5-port-poe-aptek-sf1052p/) | 950.000đ
+- [Router wifi chuẩn AC1900 APTEK A196GU](thiet-bi-van-phong/router-wifi-chuan-ac1900-aptek-a196gu/) | Liên Hệ
+- [Router wifi APTEK A134GHU](thiet-bi-mang/router-wifi-aptek-a134ghu/) | 1.690.000đ
+- [Router wifi APTEK A12](thiet-bi-mang/router-wifi-aptek-a12/) | 595.000đ
+- [Router wifi chuẩn N300Mbps APTEK N302](thiet-bi-mang/router-wifi-chuan-n300mbps-aptek-n302/) | 315.000đ
+- [Router wifi APTEK L300](thiet-bi-mang/router-wifi-aptek-l300/) | 2.780.000đ
+- [Switch 24 Port PoE L2 Managed Gigabit APTEK SG2244P](thiet-bi-mang/switch-24-port-poe-l2-managed-gigabit-aptek-sg2244p/) | 7.890.000đ
+- [Switch 8 Port PoE L2 Managed Gigabit APTEK SG2082P](thiet-bi-mang/switch-8-port-poe-l2-managed-gigabit-aptek-sg2082p/) | 2.950.000đ
+- [Switch 16 port PoE APTEK SF1163P](thiet-bi-mang/switch-16-port-poe-aptek-sf1163p/) | 3.850.000đ
+- [Switch 8 port PoE APTEK SF1082P](thiet-bi-mang/switch-8-port-poe-aptek-sf1082p/) | 1.450.000đ
+- [Switch 4 port PoE APTEK SF1042P](thiet-bi-mang/switch-4-port-poe-aptek-sf1042p/) | 950.000đ
+- [Switch APTEK SG1240](thiet-bi-mang/switch-aptek-sg1240/) | 1.650.000đ
+- [Switch APTEK SG1160](thiet-bi-mang/switch-aptek-sg1160/) | 1.490.000đ
+- [Switch APTEK SG1080](thiet-bi-mang/switch-aptek-sg1080/) | 665.000đ
+- [Chuyển đổi quang điện Media Converter APTEK AP110-20S-PoE](thiet-bi-mang/chuyen-doi-quang-dien-media-converter-aptek-ap110-20s-poe/) | 1.080.000đ
+- [Cáp mạng Dintek CAT6A FTP 305m (1105-06006)](thiet-bi-mang/cap-mang-dintek-cat6a-ftp-305m-1105-06006/) | 6.950.000đ
+- [Dintek CAT6 cáp mạng treo ngoài trời 305m (1101-04013)](thiet-bi-mang/dintek-cat6-cap-mang-treo-ngoai-troi-305m-1101-04013/) | Liên Hệ
+- [Cáp mạng treo ngoài trời CAT5e 305m Dintek (1101-03011)](thiet-bi-mang/cap-mang-treo-ngoai-troi-cat5e-305m-dintek-1101-03011/) | 4.050.000đ
+- [Cáp mạng Dintek CAT6 S-FTP 305m/cuộn (1107-04001CH)](thiet-bi-mang/cap-mang-dintek-cat6-s-ftp-305m-cuon-1107-04001ch/) | 11.059.000đ
+- [Cáp mạng Dintek CAT6 FTP 305m/cuộn (1107-04004CH)](thiet-bi-mang/cap-mang-dintek-cat6-ftp-305m-cuon-1107-04004ch/) | 5.950.000đ
+- [Cáp mạng Dintek CAT5e FTP 305m/box (1103-03003CH)](thiet-bi-mang/cap-mang-dintek-cat5e-ftp-305m-box-1103-03003ch/) | 4.150.000đ
+- [Cáp mạng Dintek CAT5e UTP 305m/box (1101-03003)](thiet-bi-mang/cap-mang-dintek-cat5e-utp-305m-box-1101-03003/) | 2.850.000đ
+- [Cáp mạng Dintek CAT5e UTP 100m/box (1101-03004)](thiet-bi-mang/cap-mang-dintek-cat5e-utp-100m-box-1101-03004/) | 1.150.000đ
+- [Đầu mạng RJ45 DINTEK FTP Cat6 chống nhiễu (1501-88032)](thiet-bi-mang/dau-mang-rj45-dintek-ftp-cat6-chong-nhieu-1501-88032/) | 2.190.000đ
+- [Nắp chụp và chốt gài chống thoát đầu RJ45 DINTEK ezi-LOCK (1601-00008)](thiet-bi-mang/nap-chup-va-chot-gai-chong-thoat-dau-rj45-dintek-ezi-lock-1601-00008/) | 465.000đ
+- [Đầu mạng RJ45 DINTEK Cat5e/Cat6 dạng xuyên thấu (1501-88060)](thiet-bi-mang/dau-mang-rj45-dintek-cat5e-cat6-dang-xuyen-thau-1501-88060/) | 690.000đ
+- [Đầu mạng RJ45 DINTEK FTP Cat5e chống nhiễu (1501-88054)](thiet-bi-mang/dau-mang-rj45-dintek-ftp-cat5e-chong-nhieu-1501-88054/) | 895.000đ
+- [Đầu mạng RJ45 DINTEK UTP Cat6 (1501-88027)](thiet-bi-mang/dau-mang-rj45-dintek-utp-cat6-1501-88027/) | 1.150.000đ
+- [Đầu mạng RJ45 DINTEK UTP Cat5e (1501-88052)](thiet-bi-mang/dau-mang-rj45-dintek-utp-cat5e-1501-88052/) | 690.000đ
+- [Router cân bằng tải Vigor2912Fn Fiber Wireless VPN Router](thiet-bi-van-phong/router-can-bang-tai-vigor2912fn-fiber-wireless-vpn-router/) | 2.290.000đ
+- [Router cân bằng tải Vigor2912F Fiber VPN Router](thiet-bi-mang/router-can-bang-tai-vigor2912f-fiber-vpn-router/) | 1.450.000đ
+- [Router cân bằng tải Vigor2912 Dual WAN VPN Router](thiet-bi-mang/router-can-bang-tai-vigor2912-dual-wan-vpn-router/) | 1.290.000đ
+- [Router cân bằng tải Vigor2915 Dual WAN VPN Router](thiet-bi-mang/router-can-bang-tai-vigor2915-dual-wan-vpn-router/) | 3.050.000đ
+- [Router cân bằng tải Vigor2915ac Dual WAN VPN WiFi AC Router](thiet-bi-mang/router-can-bang-tai-vigor2915ac-dual-wan-vpn-wifi-ac-router/) | 3.750.000đ
+- [Router cân bằng tải Vigor2915Fac Fiber Wireless VPN Router](thiet-bi-mang/router-can-bang-tai-vigor2915fac-fiber-wireless-vpn-router/) | 4.750.000đ
+- [Router cân bằng tải Vigor3910 10G High-Performance Load-Balancing VPN Concentrator](thiet-bi-mang/router-can-bang-tai-vigor3910-10g-high-performance-load-balancing-vpn-concentrator/) | 21.850.000đ
+- [Router cân bằng tải Draytek Vigor2962 2.5G High-Performance Load-Balancing Enterprise VPN](thiet-bi-mang/router-can-bang-tai-draytek-vigor2962-2-5g/) | 8.980.000đ
+- [Router cân bằng tải DrayTek Vigor3220 4 Wan VPN Router](thiet-bi-mang/router-can-bang-tai-draytek-vigor3220-4-wan-vpn-router/) | 8.350.000đ
+- [Router cân bằng tải DrayTek Vigor2926 Dual Wan VPN Router](thiet-bi-mang/router-can-bang-tai-draytek-vigor2926-dual-wan-vpn-router/) | 3.880.000đ
+- [Router wifi DrayTek VigorAP 918R (Outdoor)](thiet-bi-mang/router-wifi-draytek-vigorap-918r-outdoor/) | 8.750.000đ
+- [Router wifi DrayTek VigorAP 1000C](thiet-bi-van-phong/router-wifi-draytek-vigorap-1000c/) | 5.950.000đ
+- [Router wifi DrayTek VigorAP 912C (ốp trần)](thiet-bi-mang/router-wifi-draytek-vigorap-912c-op-tran/) | 3.250.000đ
+- [Router wifi DrayTek VigorAP 903](thiet-bi-van-phong/router-wifi-draytek-vigorap-903/) | 3.050.000đ
+- [Thiết bị chuyển mạch DrayTek VigorSwitch P2280x](thiet-bi-mang/thiet-bi-chuyen-mach-draytek-vigorswitch-p2280x/) | 16.350.000đ
+- [Thiết bị chuyển mạch DrayTek VigorSwitch P2280](thiet-bi-mang/thiet-bi-chuyen-mach-draytek-vigorswitch-p2280/) | 14.550.000đ
+- [Thiết bị chuyển mạch DrayTek VigorSwitch P1280](thiet-bi-mang/thiet-bi-chuyen-mach-draytek-vigorswitch-p1280/) | 12.650.000đ
+- [Thiết bị chuyển mạch DrayTek VigorSwitch P1092](thiet-bi-mang/thiet-bi-chuyen-mach-draytek-vigorswitch-p1092/) | 3.980.000đ
+- [Thiết bị chuyển mạch DrayTek VigorSwitch G2540x](thiet-bi-mang/thiet-bi-chuyen-mach-draytek-vigorswitch-g2540x/) | 16.850.000đ
+- [Thiết bị chuyển mạch DrayTek VigorSwitch G2280x](thiet-bi-mang/thiet-bi-chuyen-mach-draytek-vigorswitch-g2280x/) | 9.450.000đ
+- [Thiết bị chuyển mạch DrayTek VigorSwitch G1280](thiet-bi-mang/thiet-bi-chuyen-mach-draytek-vigorswitch-g1280/) | 4.580.000đ
+- [Thiết bị chuyển mạch DrayTek VigorSwitch G2100](thiet-bi-mang/thiet-bi-chuyen-mach-draytek-vigorswitch-g2100/) | 2.850.000đ
+- [Thiết bị chuyển mạch DrayTek VigorSwitch G1080](thiet-bi-mang/thiet-bi-chuyen-mach-draytek-vigorswitch-g1080/) | 1.180.000đ
+- [Router Wifi Linksys E5600 N300 - E1700 2 ăng ten Wireless Router hoạt động ở băng tầng 2.4GHz(chuẩn B/G/N)](thiet-bi-van-phong/router-wifi-linksys-e5600-n300-e1700-2-ang-ten-wireless-router-hoat-dong-o-bang-tang-2-4ghzchuan-b-g-n/) | 1.490.000đ
+- [Router Wifi Linksys EA7500S Max-Stream™ AC1900 MU-MIMO Gigabit Router](thiet-bi-mang/router-wifi-linksys-ea7500s-max-stream-ac1900-mu-mimo-gigabit-router/) | 2.480.000đ
+- [Router wifi Asus N12+ 2 Ăng-ten 300 MBs](thiet-bi-van-phong/router-wifi-asus-n12-2-ang-ten-300-mbs/) | 550.000đ
+- [Router wifi Asus AC1200 V2 4 Ăng-ten AC1200 Wireless Dual Band 400+867Mbps](thiet-bi-van-phong/router-wifi-asus-ac1200-v2-4-ang-ten-ac1200-wireless-dual-band-400867mbps/) | 1.290.000đ
+- [Router wifi Asus AC86U 3 Ăng-ten AC2900 Dual-Band MIMO](thiet-bi-mang/router-wifi-asus-ac86u-3-ang-ten-ac2900-dual-band-mimo/) | 4.450.000đ
+- [Router wifi Asus AC5300 8 Ăng-ten 3 Băng Tần Chuẩn](thiet-bi-mang/router-wifi-asus-ac5300-8-ang-ten-3-bang-tan-chuan/) | 8.920.000đ
+- [Router wifi Asus AC1300UHP 4 Ăng-ten AC1200 Wireless Dual Band 400+867Mbps](thiet-bi-mang/router-wifi-asus-ac1300uhp-4-ang-ten-ac1200-wireless-dual-band-400867mbps/) | 1.600.000đ
+- [Router wifi Asus AC1500UHP 4 Ăng-ten, MU-MIMO băng tần kép](thiet-bi-mang/router-wifi-asus-ac1500uhp-4-ang-ten-mu-mimo-bang-tan-kep/) | 1.680.000đ
+- [Router wifi Asus AX56U 2 Ăng-ten](thiet-bi-mang/router-wifi-asus-ax56u-2-ang-ten/) | 2.710.000đ
+- [Router wifi Tenda AC7 5 ăngten - AC1200M - 1 cổng WAN - 3 cổng LAN](thiet-bi-mang/router-wifi-tenda-ac7-5-angten-ac1200m-1-cong-wan-3-cong-lan/) | 649.000đ
+- [Router wifi Tenda AC6 4 ăngten 5dbi - AC1200 Wireless Dual Band 1167Mbps](thiet-bi-mang/router-wifi-tenda-ac6-4-angten-5dbi-ac1200-wireless-dual-band-1167mbps/) | 510.000đ
+- [Router wifi Tenda AC5 4 ăng-ten 5dbi - AC1200 Wireless Dual Band](thiet-bi-mang/router-wifi-tenda-ac5-4-ang-ten-5dbi-ac1200-wireless-dual-band/) | 415.000đ
+- [Router wifi Tenda F9 3 Ăngten 6dBi - băng tần 2,4Ghz - 300Mbps](thiet-bi-mang/router-wifi-tenda-f9-3-angten-6dbi-bang-tan-24ghz-300mbps/) | 415.000đ
+- [Router wifi Tenda F6 4 ăngten 5dbi - 300Mbps - Băng tần 2.4GHz](thiet-bi-mang/router-wifi-tenda-f6-4-angten-5dbi-300mbps-bang-tan-2-4ghz/) | 330.000đ
+- [Router wifi Tenda F3 3 Ăngten - 300Mbps](thiet-bi-mang/router-wifi-tenda-f3-3-angten-300mbps/) | 350.000đ
+- [Router wifi Totolink A6004NS 6 Ăngten 5dBi - AC1900 Wireless Dual Band Gigabit NAS Router](thiet-bi-van-phong/router-wifi-totolink-a6004ns-6-angten-5dbi-ac1900-wireless-dual-band-gigabit-nas-router/) | 3.900.000đ
+- [Router wifi Totolink A950RG 4 Ăngten 5dBi - AC1200 Dual-Band MIMO](thiet-bi-mang/router-wifi-totolink-a950rg-4-angten-5dbi-ac1200-dual-band-mimo/) | 790.000đ
+- [Router wifi Totolink A810R 5 Ăngten 5dBi - AC1200 Wireless Dual Band](thiet-bi-mang/router-wifi-totolink-a810r-5-angten-5dbi-ac1200-wireless-dual-band/) | 590.000đ
+- [Router wifi Totolink A800R 4 Ăngten 5dBi - AC1200 Wireless Dual Band](thiet-bi-mang/router-wifi-totolink-a800r-4-angten-5dbi-ac1200-wireless-dual-band/) | 650.000đ
+- [Router wifi Totolink N600R 4 Ăngten 5dBi - 600Mbps Wireless N Router](thiet-bi-mang/router-wifi-totolink-n600r-4-angten-5dbi-600mbps-wireless-n-router/) | 430.000đ
+- [Router wifi Totolink N300RT 2 Ăngten 5dBi - 300Mbps - Wireless N Router](thiet-bi-mang/router-wifi-totolink-n300rt-2-angten-5dbi-300mbps-wireless-n-router/) | 320.000đ
+- [Router wifi Totolink N302R+ 3 Ăngten 5dBi - 300Mbps](thiet-bi-mang/router-wifi-totolink-n302r-3-angten-5dbi-300mbps/) | Liên Hệ
+- [Router wifi Totolink N200RE V4 2 Ăngten 5dBi - 300Mbps - Wireless N Router](thiet-bi-mang/router-wifi-totolink-n200re-v4-2-angten-5dbi-300mbps-wireless-n-router/) | 255.000đ
+- [Router wifi TP-Link Archer MR200 AC750 - Gắn SIM và sử dụng - 2 ăngten -  300Mbps](thiet-bi-mang/router-wifi-tp-link-archer-mr200-ac750/) | 1.590.000đ
+- [Router Wifi TP-Link MR6400 Gắn SIM (Sử Dụng  2 ăngten,1 Khe Cắm SIM Micro, Tốc Độ 300Mbps)](thiet-bi-mang/router-wifi-tp-link-mr6400-gan-sim-va-su-dung-2-angten1-khe-cam-sim-micro-toc-do-300mbps/) | 1.350.000đ
+- [Router wifi TP-Link MR3420 2 ăngten - Cổng USB 2.0 modem 3G/4G vào thiết bị để phát WIFI](thiet-bi-mang/router-wifi-tp-link-mr3420-2-angten-cong-usb-2-0-modem-3g-4g-vao-thiet-bi-de-phat-wifi/) | 620.000đ
+- [TP-Link MR3020 Cổng USB 2.0 modem 3G/4G vào thiết bị để phát WIFI - 150Mbps - 2.4Ghz - chế độ 3G Router](thiet-bi-mang/tp-link-mr3020-cong-usb-2-0-modem-3g-4g-vao-thiet-bi-de-phat-wifi-150mbps-2-4ghz-che-do-3g-router/) | 440.000đ
+- [ROUTER wifi TP-Link Archer C58HP 3 ăngten công suất cao - Chuẩn AC1350 - 5 Ports 10/100M](thiet-bi-van-phong/router-wifi-tp-link-archer-c58hp-3-angten-cong-suat-cao-chuan-ac1350-5-ports-10-100m/) | 1.490.000đ
+- [ROUTER wifi TP-Link Archer C7 3 ăngten - Gigabit AC1750  - 5 Ports Gigabits LAN](thiet-bi-van-phong/router-wifi-tp-link-archer-c7-3-angten-gigabit-ac1750-5-ports-gigabits-lan/) | 1.990.000đ
+- [ROUTER wifi TP-Link WR941HP 3 ăngten công suất cao - Chuẩn N 450Mbps - 5 Ports 10/100M](thiet-bi-mang/router-wifi-tp-link-wr941hp-3-angten-cong-suat-cao-chuan-n-450mbps-5-ports-10-100m/) | 1.050.000đ
+- [ROUTER wifi TP-Link WR841HP 2 ăngten - Chuẩn N 300Mbps - 5 Ports 10/100M](thiet-bi-mang/router-wifi-tp-link-wr841hp-2-angten-chuan-n-300mbps-5-ports-10-100m/) | 790.000đ
+- [ROUTER wifi TP-Link Archer C6 4 ăngten - MU-MIMO Gigabit AC1350 - 5 Ports Gigabits](thiet-bi-van-phong/router-wifi-tp-link-archer-c6-4-angten-mu-mimo-gigabit-ac1350-5-ports-gigabits/) | 950.000đ
+- [ROUTER wifi TP-Link Archer C50 4 ăngten - Chuẩn AC1200 867 Mbps + 300 Mbps - 5 Ports 10/100M](thiet-bi-mang/router-wifi-tp-link-archer-c50-4-angten-chuan-ac1200-867-mbps-300-mbps-5-ports-10-100m/) | 510.000đ
+- [ROUTER wifi TP-Link Archer C20 3 ăngten - Chuẩn AC750 433 Mbps + 300 Mbps - 5 Ports 10/100M](thiet-bi-mang/router-wifi-tp-link-archer-c20-3-angten-chuan-ac750-433-mbps-300-mbps-5-ports-10-100m/) | 660.000đ
+- [ROUTER wifi TP-Link WR940N 3 ăngten - Chuẩn N 450Mbps - 5 Ports 10/100M LAN](thiet-bi-mang/router-wifi-tp-link-wr940n-3-angten-chuan-n-450mbps-5-ports-10-100m-lan/) | 410.000đ
+- [ROUTER wifi TP-Link WR841N 2 ăngten - Chuẩn N 300Mbps - 5 Ports 10/100M LAN](thiet-bi-mang/router-wifi-tp-link-wr841n-2-angten-chuan-n-300mbps-5-ports-10-100m-lan/) | 420.000đ
+- [Router wifi TP-Link WR820N 2 ăngten - Chuẩn N 300Mbps - 3 Ports 10/100M LAN](thiet-bi-mang/router-wifi-tp-link-wr820n-2-angten-chuan-n-300mbps-3-ports-10-100m-lan/) | 235.000đ
+- [Bộ kích sóng wifi Toto Link EX200 300Mbps](thiet-bi-van-phong/bo-kich-song-wifi-toto-link-ex200-300mbps/) | Liên Hệ
+- [Hạt mạng RJ45 Cat5 AMP chính hãng](thiet-bi-mang/hat-mang-cat5-cm/) | 580.000đ
+- [Kìm mạng Talon TI-315](thiet-bi-mang/kim-mang-talon-ti315/) | 280.000đ
+- [Kìm mạng Sunkit 8468B](thiet-bi-mang/kim-mang-sunkit-8468b/) | Liên Hệ
+- [USB thu Wifi Tp-Link TL-WN822N](thiet-bi-mang/usb-thu-wifi-tp-link-tl-wn822n/) | 280.000đ
+- [USB thu Wifi TP-Link TL-WN722N](thiet-bi-mang/usb-thu-wifi-tp-link-tl-wn722n/) | 195.000đ
+- [USB thu Wifi D-Link DWA172](thiet-bi-mang/usb-thu-wifi-dlink-dwa172/) | 417.000đ
+- [USB thu Wifi D-Link DWA171](thiet-bi-mang/usb-thu-wifi-d-link-dwa171/) | 339.000đ
+- [USB thu sóng Wifi D-Link DWA131](thiet-bi-mang/usb-thu-song-wifi-d-link-dwa131/) | 199.000đ
+- [Thiết bị mạng TPLink Deco M5 AC1300 (3-pack)](thiet-bi-mang/thiet-bi-mang-tplink-deco-m5-ac1300-3-pack/) | 4.143.000đ
+- [Bộ phát Wi-Fi Deco M5 AC1300 (2-pack)](thiet-bi-van-phong/bo-phat-wi-fi-deco-m5-ac1300-2-pack/) | 2.870.000đ
+- [Bộ phát Wifi TP-Link DECO M5 AC1300](thiet-bi-mang/bo-phat-wifi-tplink-deco-m5-ac1300/) | 1.770.000đ
+- [Thiết bị thu phát Nano Station AC Loco (NS-5ACL)](thiet-bi-van-phong/thiet-bi-thu-phat-nano-station-ac-loco-ns-5acl/) | 2.050.000đ
+- [Bộ thu phát wifi UniFi Switch US-24-250W](thiet-bi-mang/bo-thu-phat-wifi-unifi-switch-us24250w/) | 12.739.000đ
+- [Bộ thu phát UniFi Switch US-24](thiet-bi-van-phong/bo-thu-phat-unifi-switch-us24/) | 5.529.000đ
+- [Bộ thu phát UniFi Switch US-16-150W](thiet-bi-mang/bo-thu-phat-unifi-switch-us-16-150w/) | 14.779.000đ
+- [Bộ thu phát UniFi Switch US-08-150W](thiet-bi-van-phong/bo-thu-phat-unifi-switch-us08150w/) | 5.449.000đ
+- [Bộ thu phát UniFi Switch US-8](thiet-bi-mang/bo-thu-phat-unifi-switch-us8/) | 2.849.000đ
+- [Bộ thu phát UBIQUITI UniFi AP-AC –Mesh](thiet-bi-mang/bo-thu-phat-ubiquiti-unifi-apac-mesh/) | 3.490.000đ
+- [Bộ thu phát UBIQUITI UniFi AP-AC-HD](thiet-bi-van-phong/bo-thu-phat-ubiquiti-unifi-ap-ac-hd/) | 8.650.000đ
+- [Bộ thu phát UBIQUITI UniFi AP AC PRO](thiet-bi-van-phong/bo-thu-phat-ubiquiti-unifi-ap-ac-pro/) | 4.390.000đ
+- [Bộ thu phát UBIQUITI UniFi AP-AC -LR](thiet-bi-van-phong/bo-thu-phat-ubiquiti-unifi-ap-ac-lr/) | 3.435.000đ
+- [UBIQUITI UniFi AC In-Wall](thiet-bi-van-phong/ubiquiti-unifi-ac-in-wall/) | 3.450.000đ
+- [Module cổng quang MiniGBIC TP-Link TL-SM311LS](thiet-bi-mang/module-cong-quang-minigbic-tplink-tlsm311ls/) | 590.000đ
+- [Đầu STP UTP Cat 5 Kingmaster KM 512 (100 cái/bịch)](thiet-bi-mang/dau-stp-utp-cat-5-kingmaster-km-512-100-caibich/) | 210.000đ
+- [Đầu STP UTP Cat 5 Kingmaster KM 511 (100 cái/bịch)](thiet-bi-mang/dau-stp-utp-cat-5-kingmaster-km-511-100-caibich/) | 180.000đ
+- [Đầu STP UTP Cat 5 Chống Nhiểu (100 cái/bịch)](thiet-bi-mang/dau-stp-utp-cat-5-chong-nhieu-100-caibich/) | 80.000đ
+- [Đấu bọc UTP Cat 6 PUDI Mềm (100 đầu/bịch)](thiet-bi-mang/dau-boc-utp-cat-6-pudi-mem/) | 115.000đ
+- [Đấu bọc UTP Cat 6 PUDI Cứng (Trắng đục) (100 đầu/bịch)](thiet-bi-mang/dau-boc-utp-cat-6-pudi-cung-trang-duc-100-daubich/) | 190.000đ
+- [Đầu bọc UTP Cat 5 PUDI (100 cái/bịch)](thiet-bi-mang/dau-boc-utp-cat-5-pudi-100-caibich/) | Liên Hệ
+- [Đầu bọc UTP (100 Cái)](thiet-bi-mang/dau-boc-utp-100-cai/) | 80.000đ
+- [Dây điện thoại saicom inside 2Px0.5 (200m)](thiet-bi-mang/day-dien-thoai-saicom-inside-2px0-5-200m/) | 770.000đ
+- [Dây điện thoại sino inside 2Px0.5 (200m)](thiet-bi-van-phong/day-dien-thoai-sino-inside-2px0-5-200m/) | Liên Hệ
+- [Cáp đồng trục alantek RG6 ( 305m/lô )](thiet-bi-van-phong/cap-dong-truc-alantek-rg6/) | 2.000.000đ
+- [Thùng cáp mạng Dintek Cat5e UTP cuộn (305M) chính hãng](thiet-bi-mang/thung-cap-mang-dintek-cat5e-utp-cuon-305m/) | 2.400.000đ
+- [Cáp mạng GoldenLink Copper Cat 5e FTP 305m (Xanh lơ)](thiet-bi-mang/cap-mang-goldenlink-copper-cat-5e-ftp-305mxanh-lo/) | 2.190.000đ
+- [Cáp mạng Golden Link PLATINUM CAT.5E UTP (Thùng 305m)](thiet-bi-mang/cap-mang-golden-link-platinum-cat-5e-utp-thung-305m/) | 1.450.000đ
+- [Thiết bị chuyển mạch Switch TP Link SF1016D](thiet-bi-mang/thiet-bi-chuyen-mach-switch-tp-link-sf1016d/) | 960.000đ
+- [Thiết bị chuyển mạch Switch D-Link 8 ports Giga DGS 108](thiet-bi-mang/thiet-bi-chuyen-mach-switch-d-link-8-ports-giga-dgs-108/) | 1.140.000đ
+- [Thiết bị chuyển mạch Switch D-Link 8 ports DES 1008C](thiet-bi-mang/thiet-bi-chuyen-mach-switch-dlink-8-ports-des-1008c/) | 380.000đ
+- [Thiết bị chuyển mạch Switch D-Link 16 ports DES 1016D](thiet-bi-mang/thiet-bi-chuyen-mach-switch-dlink-16-ports-des-1016d/) | 1.225.000đ
+- [Thiết bị chuyển mạch Switch D-Link 16 Port DGS 1016C](thiet-bi-mang/thiet-bi-chuyen-mach-switch-dlink-16-port-dgs-1016c/) | 1.940.000đ
+- [Thiết bị chuyển mạch Switch TP Link 24 Port SG 1024D](thiet-bi-mang/thiet-bi-chuyen-mach-switch-tp-link-24-port-sg-1024d/) | 2.190.000đ
+- [Thiết bị chuyển mạch Switch D-Link 24 port DGS 1024C](thiet-bi-mang/thiet-bi-chuyen-mach-switch-24-port-dlink-dgs-1024c/) | 2.260.000đ
+- [Thiết bị chuyển mạch Switch TP Link 48 Port SG1048](thiet-bi-mang/thiet-bi-chuyen-mach-switch-tp-link-48-port-sg1048/) | 6.680.000đ
+- [Bộ định tuyến DrayTek Vigor2925](thiet-bi-mang/bo-dinh-tuyen-draytek-vigor2925/) | 3.490.000đ
+- [Thiết bị chuyển mạch D-Link 5 Port GIGA DGS-105](thiet-bi-mang/thiet-bi-chuyen-mach-dlink-5-port-giga-dgs105/) | Liên Hệ
+- [Thiết bị chuyển mạch TP-Link TL-SF1008D](thiet-bi-mang/thiet-bi-chuyen-mach-tp-link-tl-sf1008d/) | 320.000đ
+- [Thiết bị chuyển mạch TP-Link TL-SG1005D](thiet-bi-mang/thiet-bi-chuyen-mach-tp-link-tl-sg1005d/) | 399.000đ
+- [Card mạng không dây D-link DWA-137 300Mbps](thiet-bi-mang/card-mang-khong-day-dlink-dwa137-300mbps/) | 349.000đ
+- [USB Wifi TP-Link TL-WN725N](thiet-bi-mang/usb-wifi-tp-link-tl-wn725n/) | 150.000đ

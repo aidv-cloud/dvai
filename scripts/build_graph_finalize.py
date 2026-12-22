@@ -1,0 +1,71 @@
+import sys
+import json
+from pathlib import Path
+from graphify.build import build_from_json
+from graphify.cluster import cluster, score_all
+from graphify.analyze import god_nodes, surprising_connections, suggest_questions
+from graphify.report import generate
+from graphify.export import to_json
+from graphify.diagnostics import diagnose_extraction, format_diagnostic_report
+from graphify.detect import save_manifest
+from datetime import datetime, timezone
+
+out_dir = Path("graphify-out")
+extract_path = out_dir / ".graphify_extract.json"
+detect_path = out_dir / ".graphify_detect.json"
+root_path = out_dir / ".graphify_root"
+
+extraction = json.loads(extract_path.read_text(encoding="utf-8"))
+detection = json.loads(detect_path.read_text(encoding="utf-8")) if detect_path.exists() else {"total_files": 26, "files": {}}
+INPUT_PATH = root_path.read_text(encoding="utf-8-sig").strip() if root_path.exists() else str(Path(".").absolute())
+
+print("Building graph...")
+G = build_from_json(extraction, root=INPUT_PATH, directed=False)
+if G.number_of_nodes() == 0:
+    print("ERROR: Graph is empty.")
+    sys.exit(1)
+
+communities = cluster(G)
+cohesion = score_all(G, communities)
+tokens = {"input": 0, "output": 0}
+gods = god_nodes(G)
+surprises = surprising_connections(G, communities)
+
+# Generate default labels
+labels = {cid: f"Community {cid}" for cid in communities}
+# Customize labels based on nodes
+for cid, n_list in communities.items():
+    if n_list:
+        # pick first node label or most common word
+        first_node = G.nodes[n_list[0]].get("label", str(n_list[0]))
+        labels[cid] = first_node[:30]
+
+questions = suggest_questions(G, communities, labels)
+
+# Export graph.json
+wrote = to_json(G, communities, str(out_dir / "graph.json"), force=True, community_labels=labels)
+if not wrote:
+    print("WARNING: to_json did not write graph.json")
+
+report = generate(G, communities, cohesion, labels, gods, surprises, detection, tokens, INPUT_PATH, suggested_questions=questions)
+(out_dir / "GRAPH_REPORT.md").write_text(report, encoding="utf-8")
+
+analysis = {
+    "communities": {str(k): v for k, v in communities.items()},
+    "cohesion": {str(k): v for k, v in cohesion.items()},
+    "gods": gods,
+    "surprises": surprises,
+    "questions": questions,
+}
+(out_dir / ".graphify_analysis.json").write_text(json.dumps(analysis, indent=2, ensure_ascii=False), encoding="utf-8")
+(out_dir / ".graphify_labels.json").write_text(json.dumps({str(k): v for k, v in labels.items()}, ensure_ascii=False), encoding="utf-8")
+
+# Run export html
+try:
+    from graphify.export import export_html
+    export_html(G, communities, out_dir / "graph.html", community_labels=labels)
+    print("HTML export generated successfully.")
+except Exception as e:
+    print(f"HTML export note: {e}")
+
+print(f"Graph complete: {G.number_of_nodes()} nodes, {G.number_of_edges()} edges, {len(communities)} communities.")
