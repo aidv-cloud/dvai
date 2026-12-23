@@ -13,11 +13,30 @@ from datetime import datetime, timezone
 out_dir = Path("graphify-out")
 extract_path = out_dir / ".graphify_extract.json"
 detect_path = out_dir / ".graphify_detect.json"
+manifest_path = out_dir / "manifest.json"
 root_path = out_dir / ".graphify_root"
 
 extraction = json.loads(extract_path.read_text(encoding="utf-8"))
 detection = json.loads(detect_path.read_text(encoding="utf-8")) if detect_path.exists() else {"total_files": 26, "files": {}}
+manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
 INPUT_PATH = root_path.read_text(encoding="utf-8-sig").strip() if root_path.exists() else str(Path(".").absolute())
+
+# Kiểm tra các file data/*.md thay đổi dựa trên mtime so với manifest.json
+changed_data_files = []
+data_dir = Path("data")
+if data_dir.exists():
+    for md_path in data_dir.glob("*.md"):
+        rel_path = md_path.as_posix()
+        current_mtime = md_path.stat().st_mtime
+        stored_entry = manifest.get(rel_path) or manifest.get(md_path.name)
+        stored_mtime = stored_entry.get("mtime", 0) if stored_entry else 0
+        if current_mtime > stored_mtime:
+            changed_data_files.append(rel_path)
+
+if changed_data_files:
+    print(f"Phát hiện {len(changed_data_files)} file trong data/*.md thay đổi (cần xử lý lại): {changed_data_files}")
+else:
+    print("Không có file nào trong data/*.md thay đổi so với manifest hiện tại.")
 
 print("Building graph...")
 G = build_from_json(extraction, root=INPUT_PATH, directed=False)

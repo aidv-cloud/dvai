@@ -37,6 +37,7 @@ Cung cấp thông tin hỗ trợ khách hàng chính xác, ngắn gọn bằng t
 ## 4. DANH MỤC FILE DỮ LIỆU `.md` THAM KHẢO
 - **Showroom, giao diện web, liên hệ chung:** `01_Trang_chu.md`
 - **Chính sách chung, bảo hành, vận chuyển, đổi trả:** `03_Chinh_sach_va_huong_dan.md`
+- **AI Agent Computer:** `Danh_sach_ai_agent_computer.md`
 - **Laptop:** `Danh_sach_laptop.md`
 - **PC & Server:** `Danh_sach_may_tinh_de_ban_pc_server.md`
 - **Màn hình & Tivi:** `Danh_sach_man_hinh_may_tinh.md`

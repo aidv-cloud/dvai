@@ -20,7 +20,7 @@ Khi người dùng cung cấp thông tin sản phẩm thô (văn bản, bảng g
 ## Quy tắc lọc F12/ldJson & tự động đăng/cập nhật
 
 1. **Nguồn đầu vào F12/ldJson:**
-   - Chỉ trích xuất object có `@type="Product"` (hoặc trong `@graphify-out\.graphify_build_state.json`).
+   - Chỉ trích xuất object có `@type="Product"` (hoặc trong `@graph`).
    - Bỏ qua hoàn toàn: `Corporation`, `NewsArticle`, `LocalBusiness`, `ItemPage`, `aggregateRating`, `review`, `priceValidUntil`.
 
 2. **Thuộc tính cần lấy & phân vai trò:**

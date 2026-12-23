@@ -1,8 +1,8 @@
 # Danh sách sản phẩm: Máy in Mực in Phụ kiện
 
 - **Danh mục gốc:** https://www.dinhvangcomputer.vn/may-in/
-- **Tổng số sản phẩm trên web:** 842
-- **Số sản phẩm thu thập thực tế:** 842
+- **Tổng số sản phẩm trên web:** 843
+- **Số sản phẩm thu thập thực tế:** 843
 - **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
 
 > Base URL: `https://www.dinhvangcomputer.vn/may-in/` | Mặc định: BH 12T | Còn hàng
@@ -391,6 +391,7 @@
 - [Máy in phun màu Canon Pixma IP2770](may-in/may-in-phun-mau-canon-pixma-ip2770/) | 1.590.000đ
 - [Máy in Canon LBP 8100N (IN A3/ A4)](may-in/may-in-canon-lbp-8100n/) | 19.790.000đ
 - [Máy in laser Canon LBP161dn+ (In Laser Đơn Sắc A4/ LAN/ USB 2.0)](may-in/may-in-laser-canon-lbp161dn/) | 5.849.000đ
+- [Máy photocopy Canon iR2425 II (A3, In, Copy, Scan, WiFi)](may-in/may-photocopy-canon-ir2425-ii/) | 32.890.000đ
 - [Máy in đa chức năng Canon laser MF275dw II (In, Copy, Scan, Fax, In 2 mặt, ADF, WiFi)](may-in/may-in-da-chuc-nang-canon-laser-mf275dw-ii/) | 8.790.000đ
 - [Máy In Mã Vạch Xprinter XP-DT426B (203dpi, 152mm/Giây, USB, LAN)](may-in/may-in-ma-vach-xprinter-xp-dt426b-usb-lan/) | 1.650.000đ
 - [Máy In Mã Vạch Xprinter XP-350B (203dpi, Khổ 82mm, USB)](may-in/may-in-ma-vach-xprinter-xp-350b-usb/) | 1.490.000đ

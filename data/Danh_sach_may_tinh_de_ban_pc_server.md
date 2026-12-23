@@ -157,6 +157,9 @@
 - [Máy chủ Dell PowerEdge T160 (Intel Xeon 6315P 2.8G, 16GB, 2TB, iDRAC9, PSU 300W, 3Y)](may-tinh-de-ban-pc-server/may-chu-dell-t160-intel-xeon-6315p-28g-16gb-2tb-idrac9-psu-300w-3y/) | 80.900.000đ
 - [Máy tính để bàn Dell OptiPlex Tower 7020MT-M7020-14500-08512W (i5-14500-vPro, 8GB, 512GB, No DVD_RW, Wifi, Win 11)](may-tinh-de-ban-pc-server/may-tinh-de-ban-dell-optiplex-tower-7020mtm70201450008512w/) | 22.400.000đ
 - [Máy Trạm Workstation Dell Precision 3660 Tower i5 (i5-12600, 8GB RAM, 256GB SSD, NVIDIA T400 4GB, Ubuntu)](may-tinh-de-ban-pc-server/may-tram-workstation-dell-precision-3660-tower/) | Liên Hệ
+- [Máy tính để bàn Apple Mac mini M5 Pro (CPU 15 lõi, GPU 16 lõi, 24GB, 512GB, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m5-pro-24gb-512gb/) | 47.990.000đ
+- [Máy tính All-in-One Apple iMac 24 inch M6 (CPU 12 lõi, GPU 12 lõi, 24GB, 512GB, 4.5K, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-imac-24-m6-24gb-512gb/) | 57.990.000đ
+- [Máy tính để bàn Apple Mac mini M4 (CPU 10 Core, GPU 10 Core, 16GB, 512GB, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m4-16gb-512gb/) | 27.490.000đ
 - [Máy tính để bàn Apple Mac mini M4 (CPU 10 Core, GPU 10 Core, 24GB, 512GB, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m4-24gb-512gb/) | 33.990.000đ
 - [Máy tính để bàn Apple Mac mini M4 (CPU 10 Core, GPU 10 Core, 16GB, 256GB, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m4-16gb-256gb/) | 21.990.000đ
 - [Máy tính để bàn Apple Mac Studio M5 Max (CPU 18 lõi, GPU 32 lõi, 36GB, 512GB, macOS) – 2026](may-tinh-de-ban-pc-server/may-tinh-apple-mac-studio-m5-max-36gb-512gb/) | 69.990.000đ
@@ -253,9 +256,6 @@
 - [Máy bộ LikeNew HP 600/800 G1 MT (i7 4790, Ram 8G, SSD 240G F1)](may-tinh-de-ban-pc-server/may-bo-likenew-hp-600800-g1-mt-i7-4790-ram-8g-ssd-240g-f1/) | Liên Hệ
 - [Máy Tính Để Bàn HP Elitedesk 800 G9 SFF 6M7Q1PA (i5-12500, 8GB RAM, 256GB SSD, DVDRW, Intel Graphics,Wlan+BT, Win 11 Pro)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-elitedesk-800-g9-sff-6m7q1pa/) | Liên Hệ
 - [Máy Tính Để Bàn HP Pro SFF 400 G9 72L11PA (i5-12500, 8GB RAM, 512GB SSD, Intel Graphics, Wlan + BT, Win11 Home)](may-tinh-de-ban-pc-server/may-tinh-de-ban-hp-pro-sff-400-g9-72l11pa/) | Liên Hệ
-- [Máy tính để bàn Apple Mac mini M5 Pro (CPU 15 lõi, GPU 16 lõi, 24GB, 512GB, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m5-pro-24gb-512gb/) | 47.990.000đ
-- [Máy tính All-in-One Apple iMac 24 inch M6 (CPU 12 lõi, GPU 12 lõi, 24GB, 512GB, 4.5K, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-imac-24-m6-24gb-512gb/) | 57.990.000đ
-- [Máy tính để bàn Apple Mac mini M4 (CPU 10 Core, GPU 10 Core, 16GB, 512GB, macOS)](may-tinh-de-ban-pc-server/may-tinh-apple-mac-mini-m4-16gb-512gb/) | 27.490.000đ
 - [Máy Ghi Âm Philips VTR 7900 64GB (Bluetooth 5.3, Thu Âm HD, Micro 2 Kênh, Pin 820mAh)](may-tinh-de-ban-pc-server/may-ghi-am-philips-vtr-7900/) | 5.489.000đ
 - [VP53 – PC Văn Phòng AMD Ryzen 7 5700G, RAM DDR4 16GB, SSD 256GB, Wi-Fi](may-tinh-de-ban-pc-server/vp53-pc-van-phong/) | 13.190.000đ
 - [VP52 – PC Văn Phòng Intel Core i3-12100, RAM DDR4 8GB, SSD NVMe 256GB, Windows 11 Pro](may-tinh-de-ban-pc-server/vp52-pc-van-phong/) | 11.480.000đ
