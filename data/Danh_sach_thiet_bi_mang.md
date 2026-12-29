@@ -1,8 +1,8 @@
 # Danh sách sản phẩm: Thiết bị mạng
 
 - **Danh mục gốc:** https://www.dinhvangcomputer.vn/thiet-bi-mang/
-- **Tổng số sản phẩm trên web:** 887
-- **Số sản phẩm thu thập thực tế:** 886
+- **Tổng số sản phẩm trên web:** 889
+- **Số sản phẩm thu thập thực tế:** 888
 - **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
 
 > Base URL: `https://www.dinhvangcomputer.vn/thiet-bi-mang/` | Mặc định: BH 12T | Còn hàng
@@ -87,6 +87,8 @@
 - [Cáp mạng Golden Link PLATINUM CAT.6 UTP  (kCN) thùng (305m)](thiet-bi-mang/cap-mang-golden-link-platinum-cat-6-utp/) | 2.590.000đ
 - [Thiết bị chuyển mạch Switch TP Link SG1016D](thiet-bi-mang/thiet-bi-chuyen-mach-switch-tp-link-sg1016d/) | 1.650.000đ
 - [Bộ phát wifi 4G TP-link M7350 150Mbps](thiet-bi-mang/bo-phat-wifi-4g-tp-link-m7350/) | 1.350.000đ
+- [Switch PoE APTEK SG1244P (24 Cổng Gigabit PoE+, 2 SFP, 400W)](thiet-bi-mang/switch-poe-aptek-sg1244p/) | 4.350.000đ
+- [Cáp Mạng Treo Ngoài Trời Dintek CAT.5E UTP 305m 1101-03037](thiet-bi-mang/cap-mang-treo-ngoai-troi-dintek-cat5e-utp-305m-1101-03037/) | Liên Hệ
 - [Bộ Phát Wifi 7 Grandstream GWN7672 (Tri-band BE11000, 2 Cổng 5GbE)](thiet-bi-mang/bo-phat-wifi-7-grandstream-gwn7672/) | Liên Hệ
 - [Bộ Phát Wifi 6 Grandstream GWN7661E (AX3000, Ốp Tường, PoE Out)](thiet-bi-mang/bo-phat-wifi-6-grandstream-gwn7661e/) | Liên Hệ
 - [PoE Injector Grandstream GS-POE30W-MG (2.5G, 30W, PoE+)](thiet-bi-mang/poe-injector-grandstream-gs-poe30w-mg/) | 650.000đ
@@ -250,7 +252,7 @@
 - [Switch TP-Link Easy Smart Switch Gigabit 28 cổng_TL-SG1428PE (24 Cổng PoE+, 2 Cổng SFP)](thiet-bi-mang/switch-tplink-easy-smart-switch-gigabit-28-congtlsg1428pe/) | 6.990.000đ
 - [Bộ truyền hình ảnh HDMI không dây 4K UNITEK V1717CBK01](thiet-bi-mang/bo-truyen-hinh-anh-hdmi-khong-day-4k-unitek-v1717cbk01/) | 2.360.000đ
 - [Bộ phát UniFi U7 Lite (Bao gồm Nguồn U-POE)](thiet-bi-mang/bo-phat-unifi-u7-lite/) | 4.010.000đ
-- [Bộ Truyền HDMI Không Dây 4K Khoảng Cách 50M Jasoz T-G168 (thay thế cho Bộ Thu Phát HDMI 90909)](thiet-bi-mang/bo-truyen-hdmi-khong-day-4k-khoang-cach-50m-jasoz-tg168/) | 2.849.000đ
+- [Bộ Truyền HDMI Không Dây 4K Khoảng Cách 50M Jasoz T-G168 (thay thế cho Bộ Thu Phát HDMI 90909)](thiet-bi-mang/bo-truyen-hdmi-khong-day-4k-khoang-cach-50m-jasoz-tg168/) | Liên Hệ
 - [Bộ Thu & Phát HDMI Không Dây M-PARD MD119 (50m, 2.4GHz & 5GHz, 4K@60HZ, Hỗ trợ Airplay, Samsung Dex)](thiet-bi-mang/bo-thu-phat-hdmi-khong-day-mpard-md119/) | 2.700.000đ
 - [Cáp mạng Dintek CAT.5E UTP 100m 1101-03040](thiet-bi-mang/cap-mang-dintek-cat5e-utp-100m-110103040/) | 1.350.000đ
 - [Managed Switch 48 cổng Draytek VigorSwitch P2542XS](thiet-bi-mang/managed-switch-48-cong-draytek-vigorswitch-p2542xs/) | 18.850.000đ
@@ -770,7 +772,7 @@
 - [Chuyển đổi quang điện Media Converter APTEK AP110-20S-PoE](thiet-bi-mang/chuyen-doi-quang-dien-media-converter-aptek-ap110-20s-poe/) | 1.080.000đ
 - [Cáp mạng Dintek CAT6A FTP 305m (1105-06006)](thiet-bi-mang/cap-mang-dintek-cat6a-ftp-305m-1105-06006/) | 6.950.000đ
 - [Dintek CAT6 cáp mạng treo ngoài trời 305m (1101-04013)](thiet-bi-mang/dintek-cat6-cap-mang-treo-ngoai-troi-305m-1101-04013/) | Liên Hệ
-- [Cáp mạng treo ngoài trời CAT5e 305m Dintek (1101-03011)](thiet-bi-mang/cap-mang-treo-ngoai-troi-cat5e-305m-dintek-1101-03011/) | 4.050.000đ
+- [Cáp mạng treo ngoài trời CAT5e 305m Dintek (1101-03011)](thiet-bi-mang/cap-mang-treo-ngoai-troi-cat5e-305m-dintek-1101-03011/) | Liên Hệ
 - [Cáp mạng Dintek CAT6 S-FTP 305m/cuộn (1107-04001CH)](thiet-bi-mang/cap-mang-dintek-cat6-s-ftp-305m-cuon-1107-04001ch/) | 11.059.000đ
 - [Cáp mạng Dintek CAT6 FTP 305m/cuộn (1107-04004CH)](thiet-bi-mang/cap-mang-dintek-cat6-ftp-305m-cuon-1107-04004ch/) | 5.950.000đ
 - [Cáp mạng Dintek CAT5e FTP 305m/box (1103-03003CH)](thiet-bi-mang/cap-mang-dintek-cat5e-ftp-305m-box-1103-03003ch/) | 4.150.000đ

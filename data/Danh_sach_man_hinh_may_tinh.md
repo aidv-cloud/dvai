@@ -1,8 +1,8 @@
 # Danh sách sản phẩm: Màn Hình, TiVi
 
 - **Danh mục gốc:** https://www.dinhvangcomputer.vn/man-hinh-may-tinh/
-- **Tổng số sản phẩm trên web:** 1278
-- **Số sản phẩm thu thập thực tế:** 1278
+- **Tổng số sản phẩm trên web:** 1295
+- **Số sản phẩm thu thập thực tế:** 1294
 - **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
 
 > Base URL: `https://www.dinhvangcomputer.vn/man-hinh-may-tinh/` | Mặc định: BH 12T | Còn hàng
@@ -336,6 +336,23 @@
 - [Màn hình PHILIP 241V824IN 241V8 (IPS-FHD/ 1920 x 1080/ VGA/ HDMI )](man-hinh-may-tinh/man-hinh-philip-241v824in-241v8-ipsfhd-1920-x-1080-vga-hdmi-/) | 2.439.000đ
 - [Màn hình Vi Tính HP P22V G4 9TT53AA (21.5 Inch, FHD 1920 x 1080, 60 Hz, 7ms)](man-hinh-may-tinh/man-hinh-vi-tinh-hp-p22va-g4-215inch/) | 2.539.000đ
 - [Màn hình máy tính LG 20MK400H-B (20Inch, HD, TN, 60Hz, HDMI, VGA)](man-hinh-may-tinh/man-hinh-may-tinh-lg-20mk400h-b/) | 3.120.000đ
+- [Màn hình Gaming EDRA EGM27F120H (27 inch/FHD/IPS/120Hz)](man-hinh-may-tinh/man-hinh-gaming-edra-egm27f120h/) | 1.985.000đ
+- [Màn hình ViewSonic VA27G1-H (27 inch/FHD/IPS/144Hz/1ms)](man-hinh-may-tinh/man-hinh-viewsonic-va27g1-h/) | 2.480.000đ
+- [Màn hình Dell Pro 24 E2425HSM (23.8 inch/FHD/IPS/100Hz)](man-hinh-may-tinh/man-hinh-dell-pro-24-e2425hsm/) | 3.280.000đ
+- [Màn hình ASUS VP227HF (21.45 inch/FHD/VA/100Hz)](man-hinh-may-tinh/man-hinh-asus-vp227hf/) | 1.845.000đ
+- [Màn hình Dell 27 Plus S2725DSM (27 inch/QHD/IPS/144Hz/Loa)](man-hinh-may-tinh/man-hinh-dell-27-plus-s2725dsm/) | 6.990.000đ
+- [Màn hình Dell Pro 24 P2426H (23.8 inch/FHD/IPS/120Hz)](man-hinh-may-tinh/man-hinh-dell-pro-24-p2426h/) | 4.480.000đ
+- [Màn hình Samsung G3 G31H LS24HG310EEXXV (24 inch/FHD/IPS/144Hz)](man-hinh-may-tinh/man-hinh-samsung-g3-g31h-ls24hg310eexxv/) | 2.260.000đ
+- [Màn hình Samsung G3 G31H LS27HG310EEXXV (27 inch/FHD/IPS/144Hz)](man-hinh-may-tinh/man-hinh-samsung-g3-g31h-ls27hg310eexxv/) | 2.580.000đ
+- [Màn hình AOC 27B36XE (27 inch/FHD/IPS/144Hz/0.5ms)](man-hinh-may-tinh/man-hinh-aoc-27b36xe/) | 2.440.000đ
+- [Màn hình Dell Pro 24 P2426HE (23.8 inch/FHD/IPS/120Hz/USB-C)](man-hinh-may-tinh/man-hinh-dell-pro-24-p2426he/) | 5.390.000đ
+- [Màn hình Samsung ViewFinity S5 S55GH LS34H550GAEXXV (34 inch/UWQHD)](man-hinh-may-tinh/man-hinh-cong-samsung-viewfinity-s5-s55gh-ls34h550gaexxv/) | 6.840.000đ
+- [Màn hình Samsung Odyssey G4 G40H LS27HG400EEXXV (27 inch/FHD/300Hz)](man-hinh-may-tinh/man-hinh-gaming-samsung-odyssey-g4-g40h-ls27hg400eexxv/) | 4.440.000đ
+- [Màn hình Gaming EDRA EGM24F144H (23.8 inch/FHD/IPS/144Hz)](man-hinh-may-tinh/man-hinh-gaming-edra-egm24f144h/) | 1.750.000đ
+- [Màn hình Gaming AOC 24G50F (24 inch/FHD/IPS/180Hz)](man-hinh-may-tinh/man-hinh-gaming-aoc-24g50f/) | 2.280.000đ
+- [Màn hình Samsung Odyssey OLED G7 G73SH LS32HG732SEXXV (32 inch/4K)](man-hinh-may-tinh/man-hinh-gaming-samsung-odyssey-oled-g7-g73sh-ls32hg732sexxv/) | 25.480.000đ
+- [Màn hình Samsung Odyssey G7 G75F LS40FG752EEXXV (40 inch/WUHD/180Hz)](man-hinh-may-tinh/man-hinh-cong-samsung-odyssey-g7-g75f-ls40fg752eexxv/) | 29.790.000đ
+- [Màn hình Gaming LG UltraGear 27GX790B-B (26.5 inch/QHD/OLED/540Hz)](man-hinh-may-tinh/man-hinh-gaming-lg-ultragear-oled-27gx790b-b/) | 23.980.000đ
 - [Màn hình QDT QT27MF (27 inch/FHD/IPS/100Hz)](man-hinh-may-tinh/man-hinh-qdt-qt27mf/) | 2.455.000đ
 - [Màn hình QDT QT24MF (23.8 inch/FHD/IPS/100Hz)](man-hinh-may-tinh/man-hinh-qdt-qt24mf/) | 1.850.000đ
 - [Màn hình Acer EK241Y P6 (23.8 inch/FHD/IPS/144Hz/Loa)](man-hinh-may-tinh/man-hinh-acer-ek241y-p6/) | 2.090.000đ
@@ -351,7 +368,7 @@
 - [Màn hình Dell Pro 22 E2226H (21.5 inch/FHD/IPS/100Hz)](man-hinh-may-tinh/man-hinh-dell-pro-22-e2226h/) | 2.340.000đ
 - [Màn hình ASUS ROG Strix OLED XG27AQWMG (26.5 inch/2K/280Hz)](man-hinh-may-tinh/man-hinh-asus-rog-strix-oled-xg27aqwmg/) | 15.980.000đ
 - [Màn hình di động ASUS ZenScreen MB16AHVE (15.6 inch/FHD/IPS/USB-C)](man-hinh-may-tinh/man-hinh-di-dong-asus-zenscreen-mb16ahve/) | 2.680.000đ
-- [Màn hình ASUS VA27AQ (27 inch/2K/IPS/75Hz/Loa/Eye Care)](man-hinh-may-tinh/man-hinh-asus-va27aq/) | 3.080.000đ
+- [Màn hình ASUS VA27AQ (27 inch/2K/IPS/75Hz)](man-hinh-may-tinh/man-hinh-asus-va27aq/) | 3.080.000đ
 - [Màn hình LG 24U411B-B (23.8 inch/FHD/IPS/144Hz/sRGB 99%)](man-hinh-may-tinh/man-hinh-lg-24u411b-b/) | 2.330.000đ
 - [Màn hình Samsung Odyssey 3D G90XF LS27FG900XEXXV (27 inch/4K/165Hz)](man-hinh-may-tinh/man-hinh-samsung-odyssey-3d-g90xf-ls27fg900xexxv/) | 18.390.000đ
 - [Màn hình Lenovo LOQ 27Q-10 68F3GACBVN (27 inch/2K/IPS/180Hz)](man-hinh-may-tinh/man-hinh-lenovo-loq-27q-10-68f3gacbvn/) | 3.780.000đ
@@ -569,7 +586,6 @@
 - [Màn Hình Gaming ASUS TUF Gaming VG27AQ5A (27 inch, IPS, 2K, 210Hz, 1ms, Speaker)](man-hinh-may-tinh/man-hinh-gaming-asus-tuf-gaming-vg27aq5a/) | 6.889.000đ
 - [Màn hình ASUS ProArt Display PA328CGV (32 inch, 2K, IPS, 165 Hz)](man-hinh-may-tinh/man-hinh-asus-proart-display-pa328cgv/) | 17.890.000đ
 - [Màn hình Asus TUF Gaming VG30VQL1A (29.5 inch, WFHD, VA, 200Hz, Cong)](man-hinh-may-tinh/man-hinh-asus-tuf-gaming-vg30vql1a/) | 7.890.000đ
-- [Màn Hình Gaming ASUS TUF Gaming VG27AQ3A (27.0 inch, QHD, IPS, 180Hz, 1ms, FreeSync - Phiên bản 2)](man-hinh-may-tinh/man-hinh-gaming-asus-tuf-gaming-vg27aq3a/) | 6.950.000đ
 - [Màn Hình Gaming ASUS TUF VG249Q3A (23.8 inch, FHD, Fast IPS, 180Hz, 1ms, ELMBSync, GSync, FreeSync)](man-hinh-may-tinh/man-hinh-gaming-asus-tuf-vg249q3a/) | 3.990.000đ
 - [Màn hình Gaming ASUS TUF VG34VQL3A (34 inch, VA, WQHD, 180Hz, 1ms, Cong)](man-hinh-may-tinh/man-hinh-gaming-asus-tuf-vg34vql3a/) | 9.890.000đ
 - [Màn hình Asus TUF VG27AQM5A (27 inch, QHD, Fast IPS, 300Hz, 1ms, loa)](man-hinh-may-tinh/man-hinh-asus-tuf-vg27aqm5a/) | 8.890.000đ

@@ -57,6 +57,7 @@ def fetch_products_for_category(cat_url):
     """Cào toàn bộ sản phẩm của một danh mục và lấy tổng số sản phẩm từ thông báo website (.count-pro)."""
     products = []
     seen_product_urls = set()
+    seen_product_names = set()
     total_reported = "Không rõ"
     page = 1
 
@@ -124,8 +125,9 @@ def fetch_products_for_category(cat_url):
 
                 if name and href:
                     full_product_url = urljoin(BASE_URL, href)
-                    if full_product_url not in seen_product_urls:
+                    if full_product_url not in seen_product_urls and name not in seen_product_names:
                         seen_product_urls.add(full_product_url)
+                        seen_product_names.add(name)
                         products.append((name, href, price))
                         page_items_count += 1
 

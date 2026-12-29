@@ -1,8 +1,8 @@
 # Danh sách sản phẩm: Máy in Mực in Phụ kiện
 
 - **Danh mục gốc:** https://www.dinhvangcomputer.vn/may-in/
-- **Tổng số sản phẩm trên web:** 843
-- **Số sản phẩm thu thập thực tế:** 843
+- **Tổng số sản phẩm trên web:** 842
+- **Số sản phẩm thu thập thực tế:** 842
 - **Trạng thái:** Được cập nhật tự động bởi `auto_scraper.py`
 
 > Base URL: `https://www.dinhvangcomputer.vn/may-in/` | Mặc định: BH 12T | Còn hàng
@@ -11,7 +11,7 @@
 - [Máy In Laser Brother HL-B2180DW (In 2 Mặt,In A4 và A5, 1200 x 1200, USB, LAN, Wifi)](may-in/may-in-laser-brother-hl-b2180dw/) | 5.150.000đ
 - [Máy in HP Smart Tank 580 1F3Y2A (In, Scan, Copy, Kết nối USB, Bluetooth, Wifi)](may-in/may-in-hp-smart-tank-580-1f3y2a/) | 3.989.000đ
 - [Máy in laser Brother MFC-L2701DW (In 2 mặt, Scan, Copy, FAX, Wifi, ADF)](may-in/may-in-da-chuc-nang-brother-mfc-l2701dw/) | 6.890.000đ
-- [Máy in phun màu Epson EcoTank L3350 (In, Scan, Copy, A4, A5, USB, Wi-Fi, thay thế máy in Epson L3250)](may-in/may-in-phun-mau-epson-ecotank-l3350/) | 4.570.000đ
+- [Máy in phun màu Epson EcoTank L3350 (In, Scan, Copy, A4, A5, USB, Wi-Fi, thay thế máy in Epson L3250)](may-in/may-in-phun-mau-epson-ecotank-l3350/) | 4.490.000đ
 - [Máy In HP LaserJet 108w 4ZB80A (In, 21 trang/phút, 1200 x 1200 dpi, A4, USB, Wifi)](may-in/may-in-hp-laserjet-108w-4zb80a/) | 3.350.000đ
 - [Máy in Laser Canon LBP 6030 (Laser trắng đen nhỏ gọn, Thay thế Canon 2900)](may-in/may-in-canon-laser-6030/) | 3.100.000đ
 - [Máy in Brother HL L2321D (In Đảo Mặt A4, Laser Trắng Đen, USB 2.0)](may-in/may-in-brother-hl-l2321d-in-dao-mat/) | 3.990.000đ
@@ -29,7 +29,7 @@
 - [Máy in HP LaserJet M211dw 9YF83A (In 2 mặt, USB, LAN, Wifi)](may-in/may-in-hp-m211dw-9yf83a/) | 3.790.000đ
 - [Máy in Brother HL-L2366DW (In 2 mặt, USB, LAN, Wifi)](may-in/may-in-brother-hl-l2366dw-in-wifi-in-dao-mat/) | 4.650.000đ
 - [Máy in phun màu Epson EcoTank L4366 (In hai mặt, Scan, Copy, A4, A5, USB 2.0, Wi-Fi)](may-in/may-in-phun-mau-epson-ecotank-l4366/) | 6.700.000đ
-- [Máy in phun màu Epson Ecotank L1350 (In 4 màu đơn năng, A4, A5, USB, Wi-Fi, máy in Epson L1250)](may-in/may-in-phun-mau-epson-ecotank-l1350/) | 3.350.000đ
+- [Máy in phun màu Epson Ecotank L1350 (In 4 màu đơn năng, A4, A5, USB, Wi-Fi, máy in Epson L1250)](may-in/may-in-phun-mau-epson-ecotank-l1350/) | 3.450.000đ
 - [Máy in phun màu Epson EcoTank L3310 (In, Scan, Copy, A4, A5, USB, thay thế máy in Epson L3210)](may-in/may-in-phun-mau-epson-ecotank-l3310/) | 3.630.000đ
 - [Máy in phun màu Brother DCP-T230 (A4, A5, In, Copy, Scan, USB)](may-in/may-in-phun-mau-brother-dcpt230-a4-a5-in-copy-scan-usb/) | 3.200.000đ
 - [Máy In Canon LBP246dw (In Hai Mặt, 40 Trang/Phút, A4, USB, LAN, WIFI)](may-in/may-in-canon-imageclass-lbp246dw/) | 7.790.000đ
@@ -37,7 +37,7 @@
 - [Máy In Canon LBP243dw (In Đen Trắng A4, In 2 Mặt, Kết Nối USB, LAN, Wifi)](may-in/may-in-canon-lbp243dw/) | 6.850.000đ
 - [Máy in Canon i-SENSYS LBP633Cdw (In Duplex, USB 2.0, LAN, Wifi)](may-in/may-in-canon-i-sensys-lbp633cdw/) | 9.390.000đ
 - [Máy in Canon i-SENSYS LBP631Cw (In laser màu, USB 2.0, LAN, Wifi)](may-in/may-in-canon-i-sensys-lbp631cw/) | 6.490.000đ
-- [Máy in HP LaserJet Pro MFP 4103fdw 2Z629A (In, Scan, Photo, Fax, LAN & Wifi, ADF 2 mặt)](may-in/may-in-hp-laserjet-pro-4103fdw-2z629a-in-2-mat-scan-photo-fax-wifi/) | 13.000.000đ
+- [Máy in HP LaserJet Pro MFP 4103fdw 2Z629A (In, Scan, Photo, Fax, LAN & Wifi, ADF 2 mặt)](may-in/may-in-hp-laserjet-pro-4103fdw-2z629a-in-2-mat-scan-photo-fax-wifi/) | 13.550.000đ
 - [Máy in HP LaserJet Pro MFP 4103fdn 2Z628A (In, Scan, Photo, Fax, ADF, 2 mặt, LAN, USB 2.0)](may-in/may-in-hp-laserjet-pro-4103fdn-2z628a/) | 12.550.000đ
 - [Máy in HP LaserJet Pro 4003dn 2Z609A (In 2 mặt, USB, LAN) Thay thế HP 404dn](may-in/may-in-hp-laserjet-pro-4003dn-2z609a/) | 10.300.000đ
 - [Máy in HP LaserJet Pro 4003dw 2Z610A (In đảo mặt/ Wifi, New Model) Thay thế HP 404dw](may-in/may-in-hp-laserjet-pro-4003dw-2z610a/) | 9.700.000đ
@@ -117,7 +117,7 @@
 - [Máy in HP Ink Tank 115 2LB19A (In phun màu, Kết nối USB)](may-in/may-in-hp-ink-tank-115-2lb19a/) | 2.239.000đ
 - [Mực in Canon GI 71 (Mực Cho Máy G1020, G2020, G3020, G3060, G1730)](may-in/muc-in-gi-71-bk-c-m-y-muc-cho-may-in-pixmag1020-g2020-g3020-g3060/) | 65.000đ
 - [Máy in Canon i-SENSYS MF754Cdw (In, Scan, Copy, Fax, 2 mặt, DADF, USB & Wifi)](may-in/may-in-canon-isensys-mf754cdw/) | Liên Hệ
-- [Máy in Canon MF455dw (In, Scan, Copy, Fax, 2 mặt, DADF, USB, Wifi, LAN)](may-in/may-in-canon-mf455dw/) | 10.890.000đ
+- [Máy in Canon MF455dw (In, Scan, Copy, Fax, 2 mặt, DADF, USB, Wifi, LAN)](may-in/may-in-canon-mf455dw/) | 13.150.000đ
 - [Máy in Canon MF453dw (In, Scan, Copy, 2 mặt, DADF, USB, Wifi, LAN)](may-in/may-in-canon-mf453dw/) | 10.690.000đ
 - [Máy in laser đa năng Brother MFC-L5900DW (In/ Scan/ Copy/ Fax/ Wifi) Chính Hãng](may-in/may-in-laser-da-nang-brother-mfc-l5900dw/) | 17.390.000đ
 - [Máy in phun màu đa năng Brother DCP-T426W (In/ Scan/ Copy/ Wifi) Chính Hãng - Giá Rẻ](may-in/may-in-phun-mau-da-nang-brother-dcp-t426w/) | 4.850.000đ
@@ -188,7 +188,7 @@
 - [Máy In Pantum M6708D (In 2 Mặt, Scan, Copy, Kết Nối USB)](may-in/may-in-pantum-da-nang-den-trang-m6708d/) | Liên Hệ
 - [Máy In Pantum P2200W (In Laser Đen Trắng, Kết Nối USB, Wifi)](may-in/may-in-pantum-don-nang-den-trang-p2200w/) | Liên Hệ
 - [Drum Brother DRB027 (Trống Máy B2100dw, B2180dw, B7620dw, B7640dw, B7810dw, 12.000 trang)](may-in/drum-brother-drb027/) | 750.000đ
-- [Máy In Canon MF461dw (In, Scan, Copy 2 Mặt, USB, LAN, Wifi, DADF)](may-in/may-in-canon-mf461dw/) | 11.750.000đ
+- [Máy In Canon MF461dw (In, Scan, Copy 2 Mặt, USB, LAN, Wifi, DADF)](may-in/may-in-canon-mf461dw/) | 13.190.000đ
 - [Máy In Epson EcoTank L3550 (In, Scan, Copy, USB, Wifi)](may-in/may-in-epson-ecotank-l3550/) | 6.839.000đ
 - [Máy In Canon imageCLASS MF271dn (In 2 Mặt, Scan, Copy, USB, LAN)](may-in/may-in-canon-imageclass-mf271dn/) | 6.550.000đ
 - [Máy In Canon imageCLASS LBP121dn (29 Trang/Phút, In Đảo Mặt, 2400 x 600 dpi, USB, LAN)](may-in/may-in-canon-imageclass-lbp121dn-29-trangphut-in-dao-mat-2400-x-600-dpi-usb-lan/) | 5.990.000đ
@@ -264,7 +264,7 @@
 - [Máy In Phun Đen Trắng Epson M2140 (In 2 Mặt, Scan, Copy, USB)](may-in/may-in-phun-epson-m2140/) | 6.439.000đ
 - [Máy In Phun EPSON M1120 (In Đen Trắng, Kết Nối USB, Wifi)](may-in/may-in-phun-epson-m1120/) | 3.950.000đ
 - [Máy in phun EPSON M1100](may-in/may-in-phun-epson-m1100/) | 3.490.000đ
-- [Máy In Laser Đen Trắng Đa Năng Canon MF461dw II (In Hai Mặt, Copy, Scan Hai Mặt, ADF, A4, A5, USB, WIFI)](may-in/may-in-laser-den-trang-da-nang-canon-mf461dw-ii/) | 11.750.000đ
+- [Máy In Laser Đen Trắng Đa Năng Canon MF461dw II (In Hai Mặt, Copy, Scan Hai Mặt, ADF, A4, A5, USB, WIFI)](may-in/may-in-laser-den-trang-da-nang-canon-mf461dw-ii/) | 13.190.000đ
 - [Máy In Phun Màu Epson Ecotank L6370 (In Hai Mặt, Scan, Copy, ADF, A4, A5, USB 2.0, LAN, WIFI)](may-in/may-in-phun-mau-epson-ecotank-l6370/) | 6.850.000đ
 - [Máy in laser màu đa năng HP Color LaserJet Pro MFP M479dw W1A77A (In Hai Mặt, Scan, Copy, USB 2.0, LAN, WIFI, A4, ADF)](may-in/may-in-laser-mau-da-nang-hp-color-laserjet-pro-mfp-m479dw-w1a77a/) | 15.890.000đ
 - [Máy In Lexmark B2236dw SFP 18M0136 (34ppm, Kết Nối USB, LAN, Wifi)](may-in/may-in-lexmark-b2236dw-sfp/) | 3.770.000đ
@@ -391,7 +391,6 @@
 - [Máy in phun màu Canon Pixma IP2770](may-in/may-in-phun-mau-canon-pixma-ip2770/) | 1.590.000đ
 - [Máy in Canon LBP 8100N (IN A3/ A4)](may-in/may-in-canon-lbp-8100n/) | 19.790.000đ
 - [Máy in laser Canon LBP161dn+ (In Laser Đơn Sắc A4/ LAN/ USB 2.0)](may-in/may-in-laser-canon-lbp161dn/) | 5.849.000đ
-- [Máy photocopy Canon iR2425 II (A3, In, Copy, Scan, WiFi)](may-in/may-photocopy-canon-ir2425-ii/) | 32.890.000đ
 - [Máy in đa chức năng Canon laser MF275dw II (In, Copy, Scan, Fax, In 2 mặt, ADF, WiFi)](may-in/may-in-da-chuc-nang-canon-laser-mf275dw-ii/) | 8.790.000đ
 - [Máy In Mã Vạch Xprinter XP-DT426B (203dpi, 152mm/Giây, USB, LAN)](may-in/may-in-ma-vach-xprinter-xp-dt426b-usb-lan/) | 1.650.000đ
 - [Máy In Mã Vạch Xprinter XP-350B (203dpi, Khổ 82mm, USB)](may-in/may-in-ma-vach-xprinter-xp-350b-usb/) | 1.490.000đ
@@ -498,7 +497,7 @@
 - [Máy In Màu HP Color LaserJet Pro 3302fdw 499Q8F (In Hai Mặt, A4, ADF, USB, LAN, Wi-Fi)](may-in/may-in-mau-hp-color-laserjet-pro-3302fdw-499q8f/) | 11.000.000đ
 - [Máy In Màu HP OfficeJet Pro 9130 (In Hai Mặt, Copy, Scan, Fax,  A4, ADF, LAN, USB 2.0, Wi-Fi, 404K9C)](may-in/may-in-mau-hp-officejet-pro-9130-404k9c/) | Liên Hệ
 - [Mực Nạp Pantum refill kit RG-208 (Dùng cho máy in Pantum P2516, P2505W, M6505)](may-in/muc-nap-pantum-refill-kit-rg208/) | 99.000đ
-- [Máy In Phun Màu Đa Năng Epson EcoTank L4360 (Hai Mặt, Scan, Copy, A4, A5, USB 2.0, Wi-Fi)](may-in/may-in-phun-mau-da-nang-epson-ecotank-l4360/) | 5.950.000đ
+- [Máy In Phun Màu Đa Năng Epson EcoTank L4360 (Hai Mặt, Scan, Copy, A4, A5, USB 2.0, Wi-Fi)](may-in/may-in-phun-mau-da-nang-epson-ecotank-l4360/) | 5.450.000đ
 - [Mực in Canon PFI-5100 MBK (Đen)](may-in/muc-in-canon-pfi5100-mbk-den/) | 1.490.000đ
 - [Mực in Epson T892 Black Cartridge 700ml (C13T892100)](may-in/muc-in-epson-t892-black-cartridge-700ml-c13t892100/) | 1.150.000đ
 - [Cụm drum HP CF219A tương thích](may-in/cum-drum-hp-cf219a-tuong-thich/) | 600.000đ
